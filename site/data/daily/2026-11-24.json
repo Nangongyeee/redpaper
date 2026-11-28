@@ -3,6 +3,169 @@
   "count": 50,
   "papers": [
     {
+      "id": "arxiv-2611-32654",
+      "source": "arxiv",
+      "title": "DexWAC: A Unified World-Actor-Critic Model for Dexterous Robot Manipulation",
+      "title_zh": "DexWAC：用于灵巧机器人操作的世界-演员-评论家统一模型",
+      "tldr_zh": "DexWAC统一世界模型、演员和评论家，联合学习提升机器人操作策略。",
+      "cover_zh": "机器人操作新突破｜世界模型+演员评论家，真实任务成功率75%！",
+      "abstract_zh": "机器人演示不仅提供了可模仿的动作，还揭示了动作如何改变世界以及这些改变如何促进任务成功。近期世界-动作模型（WAMs）通过联合预测动作和未来观测，将第一信号扩展到视觉-语言-动作（VLA）模型，但这种预测能力仅作为策略学习的辅助损失。同时，大多数策略改进方法在独立模型中学习动力学和价值，增加了训练开销并限制了这些互补目标之间的表示共享。我们提出DexWAC，一个统一的世界-演员-评论家模型，在单个机器人预训练阶段联合学习演员、动作条件世界模型和自举评论家。我们的关键见解是视觉预测鼓励控制相关特征，而价值监督促进任务相关表示；两者共同塑造适合策略学习的表示。基于图像编辑主干，DexWAC为每个动作块预测其端点的视觉潜在表示和本体感觉，以及奖励和延续性，因此世界模型单独就能高效生成完整的想象转移，而无需生成中间视频帧。在真实轨迹上调整世界模型和评论家后，我们通过想象轨迹上的PPO或评论家引导的最佳N选择来改进预训练演员。DexWAC在模拟中超越大规模预训练VLA和WAM基线，并在两个真实世界任务上达到75%的平均成功率，而π_{0.5}为45%。其世界模型比基于视频的基线更准确、更快速，消融实验证实联合学习动力学和价值能改进策略。",
+      "authors": [
+        "Hongjia Liu",
+        "Dacheng Zhou",
+        "Minghao Fu"
+      ],
+      "authors_all": [
+        "Hongjia Liu",
+        "Dacheng Zhou",
+        "Minghao Fu",
+        "Chuanjun Guo",
+        "Tianze Wang",
+        "Qingtao Liu",
+        "He Wang",
+        "Li Yi"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-24",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Galbot"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ UCSD"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ EPFL"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ 北大"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Li Yi"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-32654.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-32654-p2.jpg",
+        "assets/img/covers/arxiv-2611-32654-p3.jpg",
+        "assets/img/covers/arxiv-2611-32654-p4.jpg"
+      ],
+      "arxiv_id": "2611.32654",
+      "abs_url": "http://arxiv.org/abs/2611.32654v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.32654v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 65,
+      "judge": {},
+      "institutions": [
+        "University of California, San Diego",
+        "École Polytechnique Fédérale de Lausanne (EPFL)",
+        "Galbot",
+        "Peking University"
+      ],
+      "method_tags": [
+        "World-Actor-Critic",
+        "PPO",
+        "World Model"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-32683",
+      "source": "arxiv",
+      "title": "DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation",
+      "title_zh": "DeCoNav-Act：多机器人移动操作中集体物理能力的基准测试",
+      "tldr_zh": "新基准测试多机器人移动操作中的集体物理能力，现有方法表现不佳。",
+      "cover_zh": "机器人团队协作翻车？新基准揭示物理状态可用性难题",
+      "abstract_zh": "机器人团队可以分担工作负载或组合互补的身体，但前提是每个机器人离开共享世界时留下的状态能被队友使用。现有的多机器人基准测试强调任务分配和技能排序，很少测试由此产生的物理状态是否可用。为了评估集体物理能力，我们引入了 DeCoNav-Act，一个在共享物理模拟中语言引导的多机器人移动操作基准。它的350个同质任务和150个异质任务，每个都通过联合参考执行验证，涵盖两种协调机制：共享空间中的并行工作负载和物理依赖关系，即一个机器人为队友使用建立条件。除了团队成功之外，DeCoNav-Act还测量路径效率和交接覆盖率与成功率，并添加了来自已验证的交接前状态的诊断。评估ASPIRE和RAX的基于传感器的适应版本以及我们的智能体CoMoMa，我们发现使用GPT-5.6-luna时没有方法完成任务，最多达到8.8%的依赖关系，甚至从交接前状态也没有完成任何交接；使用GPT-6.1-sol时，CoMoMa在26.5%的试验中建立了条件，但只有4.1%成功。",
+      "authors": [
+        "Yunzi Wu",
+        "Sunyao Zhou",
+        "Xiaotao Zhang"
+      ],
+      "authors_all": [
+        "Yunzi Wu",
+        "Sunyao Zhou",
+        "Xiaotao Zhang",
+        "Yucheng Deng",
+        "Yuehao Huang",
+        "Lin Qian",
+        "Xuanrui Cui",
+        "Xinhai Li",
+        "Chenjia Bai",
+        "Hongqing Chu",
+        "Xuelong Li"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-24",
+      "channels": [
+        "manipulation",
+        "loco-manip-wbc"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ SJTU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ TeleAI"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Xuelong Li"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-32683.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-32683-p2.jpg",
+        "assets/img/covers/arxiv-2611-32683-p3.jpg",
+        "assets/img/covers/arxiv-2611-32683-p4.jpg"
+      ],
+      "arxiv_id": "2611.32683",
+      "abs_url": "http://arxiv.org/abs/2611.32683v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.32683v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 59,
+      "judge": {},
+      "institutions": [
+        "TeleAI",
+        "Tongji University",
+        "Fudan University",
+        "Shanghai Jiao Tong University"
+      ],
+      "method_tags": [
+        "multi-robot mobile manipulation",
+        "language-guided",
+        "benchmark"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "no",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2611-33380",
       "source": "arxiv",
       "title": "FOCI: Trajectory Optimization on Gaussian Splats for Gaussian Robots",
@@ -368,6 +531,348 @@
       "source_tags": [
         "llm_discover"
       ]
+    },
+    {
+      "id": "arxiv-2611-32523",
+      "source": "arxiv",
+      "title": "AirLeg: A Robust and Accurate Self-Supervised Visual-Inertial-Leg SLAM System",
+      "title_zh": "AirLeg：一种鲁棒且准确的自监督视觉-惯性-腿式SLAM系统",
+      "tldr_zh": "AirLeg自监督VIL SLAM系统，无需真值，实时低漂移。",
+      "cover_zh": "无需真值！AirLeg让腿式机器人定位误差低至0.19米",
+      "abstract_zh": "视觉-惯性-腿式（VIL）状态估计为腿式机器人提供了经济高效的定位方案，只需在机载IMU和关节编码器基础上增加一个相机。然而，基于学习的腿式里程计受限于其监督方式：在仿真中训练的网络存在仿真到现实的差距，而真实世界标签需要昂贵的传感器或继承视觉估计的误差。为解决这一问题，我们提出AirLeg，一种自监督VIL SLAM系统，其中视觉和腿部本体感知在训练到部署过程中相互促进。我们在仿真中预训练腿式里程计网络，并通过指令学习使其无需真值即可适应机器人，其中多传感器光束法平差利用腿式里程计优化视觉地图，进而监督网络。在部署期间，融合估计在线自适应网络。为提高定位和这种监督，双窗口估计器融合视觉、IMU和腿式里程计，通过变形感知约束将负载足与视觉重建地形关联，并通过方差分量估计对约束加权。AirLeg在19种方法中以最低平均误差（0.19米）完成所有17个GrandTour序列。在低成本四足机器人上，仅用0.5小时无标签数据，在嵌入式计算机上实时运行，实现了最低漂移（0.6%）。",
+      "authors": [
+        "Kuan Xu",
+        "Tianxin Hu",
+        "Ruofei Bai"
+      ],
+      "authors_all": [
+        "Kuan Xu",
+        "Tianxin Hu",
+        "Ruofei Bai",
+        "Ruimeng Liu",
+        "Yuefan Hao",
+        "Zeyu Jiang",
+        "Zitong Zhan",
+        "Shenghai Yuan",
+        "Chen Wang",
+        "Lihua Xie"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-24",
+      "channels": [
+        "locomotion",
+        "sim2real"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ NTU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-32523.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-32523-p2.jpg",
+        "assets/img/covers/arxiv-2611-32523-p3.jpg",
+        "assets/img/covers/arxiv-2611-32523-p4.jpg"
+      ],
+      "arxiv_id": "2611.32523",
+      "abs_url": "http://arxiv.org/abs/2611.32523v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.32523v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "Centre for Advanced Robotics Technology Innovation (CARTIN), School of Electrical and Electronic Engineering, Nanyang Technological University",
+        "A*STAR Institute of Advanced Intelligence and Computing (A*STAR IAIC)",
+        "Spatial AI & Robotics Lab, Department of Computer Science and Engineering, University at Buffalo",
+        "NTU-VinUni Joint Research Laboratory for Robotics and Embodied AI, School of Electrical and Electronic Engineering, Nanyang Technological University"
+      ],
+      "method_tags": [
+        "self-supervised learning",
+        "visual-inertial-leg SLAM",
+        "sim-to-real"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-32582",
+      "source": "arxiv",
+      "title": "Design, Control, and Teleoperation of a Dexterous Robotic Hand with Soft-Rigid Hybrid Fingers",
+      "title_zh": "软硬混合手指灵巧机械手的设计、控制与遥操作",
+      "tldr_zh": "软硬混合五指灵巧手实现高柔顺抓取与遥操作。",
+      "cover_zh": "软硬混合五指手｜竟能轻松抓起纸币和折叠布！",
+      "abstract_zh": "为机械手增加柔顺性可提高抓取质量并增强与环境接触的鲁棒性。软体手天生柔顺，但通常比刚性手更难以控制和建模。我们将先前关于软硬混合机器人手指的工作扩展为一个五指灵巧抓手——一个高度柔顺且可控的集成腱驱动手。结构柔顺性与刚性骨架相结合，在五指手中实现时，使我们能够使用线性控制来实现软抓取的通用性。我们在各种遥操作操作任务中评估了该手的使用，展示了整体机械设计和控制策略的有效性。我们的贡献包括：（1）五指软硬混合手的机械设计，由12个主动自由度组成，展示了软硬架构实现的高通用性，我们的抓手能够完成人类范围内33种抓取姿态中的28种（84.8%）。（2）精确、高带宽（伸展速度高达1432度/秒，而等效人类关节为700度/秒）。（3）软硬混合手指和整个手的位置和任务空间控制器。（4）用于控制该手的遥操作框架，以及其在各种抓取和操作任务中的有效性演示。进一步测试说明了该手在完成非刚性操作任务方面的优势，例如拾取薄的可变形物体（如美元纸币或折叠布）以及与软或精细目标交互。",
+      "authors": [
+        "Chao Liu",
+        "Wil J. Norton",
+        "Brandon Romero"
+      ],
+      "authors_all": [
+        "Chao Liu",
+        "Wil J. Norton",
+        "Brandon Romero",
+        "Daniela Rus"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-24",
+      "channels": [
+        "manipulation",
+        "teleop"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ MIT CSAIL"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-32582.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-32582-p2.jpg",
+        "assets/img/covers/arxiv-2611-32582-p3.jpg",
+        "assets/img/covers/arxiv-2611-32582-p4.jpg"
+      ],
+      "arxiv_id": "2611.32582",
+      "abs_url": "http://arxiv.org/abs/2611.32582v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.32582v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "MIT CSAIL",
+        "University of British Columbia"
+      ],
+      "method_tags": [
+        "teleoperation",
+        "linear control",
+        "soft-rigid hybrid"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-32639",
+      "source": "arxiv",
+      "title": "ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Learning",
+      "title_zh": "ReFocus：面向长时程机器人操作强化学习的进度引导自适应练习",
+      "tldr_zh": "ReFocus 通过进度引导的多轮 RL 交替全局与局部练习，显著提升长时程机器人操作成功率。",
+      "cover_zh": "机器人长任务总翻车？ReFocus 让策略自己找瓶颈猛练！",
+      "abstract_zh": "在线强化学习（RL）使视觉-语言-动作策略能够通过环境交互不断改进。然而，在长时程操作中，稀疏的成功/失败反馈难以提供关于策略瓶颈所在的信息。此外，重复的完整任务推演也导致这些瓶颈分析不足、练习不够。为此，我们提出 ReFocus，一个进度引导的多轮 RL 框架，它在全局 RL 和局部 RL 之间交替，以识别任务特定的瓶颈并为其分配额外练习。具体而言，在全局 RL 期间，我们将每个任务分解为子任务的有向无环图（DAG）。然后，基于 DAG 的进度奖励被用于策略训练和瓶颈诊断。根据识别出的瓶颈，ReFocus 选择自适应练习窗口，定义从入口阶段到目标阶段的任务片段。它在局部 RL 期间为这些片段分配额外的交互，同时更新整个策略。之后，它评估策略执行完整任务的表现，以进行下一轮 RL，形成全局与局部 RL 之间的迭代。在 LIBERO-Long 和 RoboCasa365 上的实验表明，ReFocus 分别达到 97.8% 和 51.3% 的成功率，而 $π_{0.5}$ 基线分别为 90.6% 和 39.3%。此外，我们在三个长时程任务上评估了真实世界适配。在 BreadBaker 上，ReFocus 达到 95% 的成功率，而 $π_{0.5}$ 为 30%。项目页面：https://refocus-robotics.github.io。",
+      "authors": [
+        "Haoyuan Li",
+        "Wei Huang",
+        "Jiehong Lin"
+      ],
+      "authors_all": [
+        "Haoyuan Li",
+        "Wei Huang",
+        "Jiehong Lin",
+        "Shengrong Zhang",
+        "Chenzhi Liu",
+        "Shengchao Zhou",
+        "Hehe Fan",
+        "Xiaojuan Qi",
+        "Yi Yang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-24",
+      "channels": [
+        "manipulation",
+        "loco-manip-wbc"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ ZJU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-32639.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-32639-p2.jpg",
+        "assets/img/covers/arxiv-2611-32639-p3.jpg",
+        "assets/img/covers/arxiv-2611-32639-p4.jpg"
+      ],
+      "arxiv_id": "2611.32639",
+      "abs_url": "http://arxiv.org/abs/2611.32639v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.32639v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "Zhejiang University",
+        "The University of Hong Kong"
+      ],
+      "method_tags": [
+        "Reinforcement Learning",
+        "long-horizon",
+        "VLA"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-32642",
+      "source": "arxiv",
+      "title": "BARE: Body-Aware Reflexive Evasion for Humanoid Robots",
+      "title_zh": "BARE：面向人形机器人的身体感知反射式规避",
+      "tldr_zh": "人形机器人利用局部身体调整实现快速规避并保持全身稳定。",
+      "cover_zh": "人形机器人不躲全身？局部调整竟能稳定规避！",
+      "abstract_zh": "动态障碍物规避对于人形机器人在真实环境中的安全部署至关重要，因为快速接近的物体需要立即的规避响应。近期反射式规避的进展主要集中于四足机器人，它们通常依赖大规模全身运动。相比之下，人形机器人可以利用其丰富的身体关节活动，通过小幅局部身体调整来规避。通过移动受威胁的身体区域而不重新定位整个身体，这些响应可能需要的执行时间更短，所需的周围自由空间也更少。然而，局部调整可能改变质量分布或支撑条件，使得在保持全身稳定性的同时实现快速规避变得具有挑战性。为此，我们提出BARE（身体感知反射式规避），一种由人体运动先验引导的人形机器人反射式规避框架，能够在保持全身稳定性的同时实现快速局部规避。设计了一个风险引导的运动适配器，根据受威胁的身体区域从重定向的人体规避运动库中选择参考运动，并根据碰撞紧迫性调整其时间相位，使机器人能够在潜在接触之前达到规避姿态。以适配后的参考和连杆级碰撞风险为条件，反射式规避策略通过强化学习学习协调局部身体调整与全身稳定。我们在仿真和真实世界实验中验证了BARE，展示了其在保持全身稳定性的同时执行有针对性的局部规避的能力。",
+      "authors": [
+        "Zihao Li",
+        "Tong Chen",
+        "Hua Song"
+      ],
+      "authors_all": [
+        "Zihao Li",
+        "Tong Chen",
+        "Hua Song",
+        "Zitong Ding",
+        "Zihao Xu",
+        "Ce Hao",
+        "Weibang Bai"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-24",
+      "channels": [
+        "locomotion",
+        "loco-manip-wbc"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ SJTU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ ShanghaiTech"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ NUS"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-32642.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-32642-p2.jpg",
+        "assets/img/covers/arxiv-2611-32642-p3.jpg",
+        "assets/img/covers/arxiv-2611-32642-p4.jpg"
+      ],
+      "arxiv_id": "2611.32642",
+      "abs_url": "http://arxiv.org/abs/2611.32642v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.32642v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "ShanghaiTech University",
+        "National University of Singapore",
+        "Zhongguancun Academy",
+        "Shanghai Jiao Tong University"
+      ],
+      "method_tags": [
+        "Reinforcement Learning",
+        "Motion Retargeting",
+        "Reflexive Evasion"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-32665",
+      "source": "arxiv",
+      "title": "DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models",
+      "title_zh": "DiffGR00T：面向人形全身视觉-语言-动作模型的执行感知可微训练",
+      "tldr_zh": "DiffGR00T用可微世界模型替代模拟器，让执行误差直接优化人形VLA。",
+      "cover_zh": "人形机器人全身控制新突破｜执行误差直接反传优化VLA",
+      "abstract_zh": "视觉-语言-动作（VLA）模型在以手臂为中心的操控任务中已取得显著成果，但人形全身控制（WBC）需要动态平衡和紧密耦合的全身协调。现有分层人形VLA通常将运动生成与物理执行解耦，导致跟踪和平衡误差无法直接优化VLA生成器。我们提出DiffGR00T，一个端到端可微训练框架，将GR00T N1.7与预训练全身行为基础模型SONIC耦合。为实现执行感知的可微训练，我们用学习到的、以动作为条件的世界模型替换不可微的模拟器，使多步身体执行损失能够通过冻结的全身控制器和流匹配采样器直接反向传播到VLA动作头。在四个HumanoidArena仿真任务上，DiffGR00T相比监督基础VLA将平均任务成功率提升了12.5个百分点（从59.2%到71.7%），表明执行感知梯度能有效对齐高层运动生成与闭环全身动力学。",
+      "authors": [
+        "Sichen Wu",
+        "Qian Sun",
+        "Mengfan Liu"
+      ],
+      "authors_all": [
+        "Sichen Wu",
+        "Qian Sun",
+        "Mengfan Liu",
+        "Weikai Qin",
+        "Bike Zhu",
+        "Hesheng Wang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-24",
+      "channels": [
+        "manipulation",
+        "loco-manip-wbc",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ SJTU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-32665.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-32665-p2.jpg",
+        "assets/img/covers/arxiv-2611-32665-p3.jpg",
+        "assets/img/covers/arxiv-2611-32665-p4.jpg"
+      ],
+      "arxiv_id": "2611.32665",
+      "abs_url": "http://arxiv.org/abs/2611.32665v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.32665v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "Shanghai Jiao Tong University"
+      ],
+      "method_tags": [
+        "VLA",
+        "World Model",
+        "Differentiable Training"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "no",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
     },
     {
       "id": "arxiv-2611-32786",
@@ -1020,12 +1525,21 @@
       "venue_announced": "",
       "score": 40,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
+      "institutions": [
+        "Galaxea"
+      ],
+      "method_tags": [
+        "World Action Model",
+        "long context",
+        "video prediction pretraining"
+      ],
+      "platform": [
+        "Galaxea R1 Pro",
+        "Galaxea R1 Lite"
+      ],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1115,121 +1629,65 @@
       ]
     },
     {
-      "id": "arxiv-2611-32654",
+      "id": "arxiv-2611-32622",
       "source": "arxiv",
-      "title": "DexWAC: A Unified World-Actor-Critic Model for Dexterous Robot Manipulation",
-      "title_zh": "DexWAC：用于灵巧机器人操作的世界-演员-评论家统一模型",
-      "tldr_zh": "DexWAC统一世界模型、演员和评论家，联合学习提升机器人操作策略。",
-      "cover_zh": "机器人操作新突破｜世界模型+演员评论家，真实任务成功率75%！",
-      "abstract_zh": "机器人演示不仅提供了可模仿的动作，还揭示了动作如何改变世界以及这些改变如何促进任务成功。近期世界-动作模型（WAMs）通过联合预测动作和未来观测，将第一信号扩展到视觉-语言-动作（VLA）模型，但这种预测能力仅作为策略学习的辅助损失。同时，大多数策略改进方法在独立模型中学习动力学和价值，增加了训练开销并限制了这些互补目标之间的表示共享。我们提出DexWAC，一个统一的世界-演员-评论家模型，在单个机器人预训练阶段联合学习演员、动作条件世界模型和自举评论家。我们的关键见解是视觉预测鼓励控制相关特征，而价值监督促进任务相关表示；两者共同塑造适合策略学习的表示。基于图像编辑主干，DexWAC为每个动作块预测其端点的视觉潜在表示和本体感觉，以及奖励和延续性，因此世界模型单独就能高效生成完整的想象转移，而无需生成中间视频帧。在真实轨迹上调整世界模型和评论家后，我们通过想象轨迹上的PPO或评论家引导的最佳N选择来改进预训练演员。DexWAC在模拟中超越大规模预训练VLA和WAM基线，并在两个真实世界任务上达到75%的平均成功率，而π_{0.5}为45%。其世界模型比基于视频的基线更准确、更快速，消融实验证实联合学习动力学和价值能改进策略。",
+      "title": "RoboRecast: Intent-Preserving Demonstration Augmentation via Diagnosis-Driven Optimization",
+      "title_zh": "RoboRecast：通过诊断驱动优化实现意图保持的演示增强",
+      "tldr_zh": "RoboRecast 通过诊断驱动优化增强演示，适应新场景且保持意图。",
+      "cover_zh": "机器人演示不够用？RoboRecast 让仿真数据自动适配新场景",
+      "abstract_zh": "收集多样化的真实世界操作演示成本高昂，这促使人们利用仿真来增强现有演示以用于机器人策略学习。当物体、布局或机器人发生变化时，将源演示中的运动迁移到新场景可能会产生语义上不合理或物理上不可行的行为。我们提出了 RoboRecast，一个智能体优化框架，它在保留源任务所需交互的同时，联合优化仿真场景和机器人运动，使这些交互在目标场景中可执行。当交互失败时，智能体利用仿真反馈诊断原因，修改相关的场景或运动参数，并测试修改是否解决了失败。这种灵活性使 RoboRecast 能够从人类和机器人演示中生成合成数据，并将其适应新的布局、物体和机器人形态。当目标演示可用时，添加 RoboRecast 数据可提高真实世界单臂和仿真双臂任务上的策略成功率。即使在目标配置中没有演示，RoboRecast 也能调整源演示以支持使用新物体或机器人形态的策略学习。",
       "authors": [
-        "Hongjia Liu",
-        "Dacheng Zhou",
-        "Minghao Fu"
+        "Yushi Long",
+        "Juzhan Xu",
+        "Haibin Huang"
       ],
       "authors_all": [
-        "Hongjia Liu",
-        "Dacheng Zhou",
-        "Minghao Fu",
-        "Chuanjun Guo",
-        "Tianze Wang",
-        "Qingtao Liu",
-        "He Wang",
-        "Li Yi"
+        "Yushi Long",
+        "Juzhan Xu",
+        "Haibin Huang",
+        "Chi Zhang",
+        "Yin Chen",
+        "Sida Peng",
+        "Ruizhen Hu",
+        "Xiaowei Zhou"
       ],
       "primary_category": "cs.RO",
       "published": "2026-11-24",
       "channels": [
-        "manipulation",
-        "world-model"
+        "manipulation"
       ],
       "badges": [
         {
           "kind": "lab",
-          "label": "⭐ Li Yi"
+          "label": "⭐ ZJU"
         }
       ],
-      "cover_image": "assets/img/covers/arxiv-2611-32654.jpg",
+      "cover_image": "assets/img/covers/arxiv-2611-32622.jpg",
       "preview_pages": [
-        "assets/img/covers/arxiv-2611-32654-p2.jpg",
-        "assets/img/covers/arxiv-2611-32654-p3.jpg",
-        "assets/img/covers/arxiv-2611-32654-p4.jpg"
+        "assets/img/covers/arxiv-2611-32622-p2.jpg",
+        "assets/img/covers/arxiv-2611-32622-p3.jpg",
+        "assets/img/covers/arxiv-2611-32622-p4.jpg"
       ],
-      "arxiv_id": "2611.32654",
-      "abs_url": "http://arxiv.org/abs/2611.32654v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.32654v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 40,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-32683",
-      "source": "arxiv",
-      "title": "DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation",
-      "title_zh": "DeCoNav-Act：多机器人移动操作中集体物理能力的基准测试",
-      "tldr_zh": "新基准测试多机器人移动操作中的集体物理能力，现有方法表现不佳。",
-      "cover_zh": "机器人团队协作翻车？新基准揭示物理状态可用性难题",
-      "abstract_zh": "机器人团队可以分担工作负载或组合互补的身体，但前提是每个机器人离开共享世界时留下的状态能被队友使用。现有的多机器人基准测试强调任务分配和技能排序，很少测试由此产生的物理状态是否可用。为了评估集体物理能力，我们引入了 DeCoNav-Act，一个在共享物理模拟中语言引导的多机器人移动操作基准。它的350个同质任务和150个异质任务，每个都通过联合参考执行验证，涵盖两种协调机制：共享空间中的并行工作负载和物理依赖关系，即一个机器人为队友使用建立条件。除了团队成功之外，DeCoNav-Act还测量路径效率和交接覆盖率与成功率，并添加了来自已验证的交接前状态的诊断。评估ASPIRE和RAX的基于传感器的适应版本以及我们的智能体CoMoMa，我们发现使用GPT-5.6-luna时没有方法完成任务，最多达到8.8%的依赖关系，甚至从交接前状态也没有完成任何交接；使用GPT-6.1-sol时，CoMoMa在26.5%的试验中建立了条件，但只有4.1%成功。",
-      "authors": [
-        "Yunzi Wu",
-        "Sunyao Zhou",
-        "Xiaotao Zhang"
-      ],
-      "authors_all": [
-        "Yunzi Wu",
-        "Sunyao Zhou",
-        "Xiaotao Zhang",
-        "Yucheng Deng",
-        "Yuehao Huang",
-        "Lin Qian",
-        "Xuanrui Cui",
-        "Xinhai Li",
-        "Chenjia Bai",
-        "Hongqing Chu",
-        "Xuelong Li"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-24",
-      "channels": [
-        "manipulation",
-        "loco-manip-wbc"
-      ],
-      "badges": [
-        {
-          "kind": "lab",
-          "label": "⭐ Xuelong Li"
-        }
-      ],
-      "cover_image": "assets/img/covers/arxiv-2611-32683.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-32683-p2.jpg",
-        "assets/img/covers/arxiv-2611-32683-p3.jpg",
-        "assets/img/covers/arxiv-2611-32683-p4.jpg"
-      ],
-      "arxiv_id": "2611.32683",
-      "abs_url": "http://arxiv.org/abs/2611.32683v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.32683v1",
+      "arxiv_id": "2611.32622",
+      "abs_url": "http://arxiv.org/abs/2611.32622v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.32622v1",
       "venue": "",
       "venue_announced": "",
       "score": 34,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Zhejiang University",
+        "Shenzhen University",
+        "China Telecom"
+      ],
+      "method_tags": [
+        "demonstration augmentation",
+        "agentic optimization"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1907,273 +2365,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2611-32523",
-      "source": "arxiv",
-      "title": "AirLeg: A Robust and Accurate Self-Supervised Visual-Inertial-Leg SLAM System",
-      "title_zh": "AirLeg：一种鲁棒且准确的自监督视觉-惯性-腿式SLAM系统",
-      "tldr_zh": "AirLeg自监督VIL SLAM系统，无需真值，实时低漂移。",
-      "cover_zh": "无需真值！AirLeg让腿式机器人定位误差低至0.19米",
-      "abstract_zh": "视觉-惯性-腿式（VIL）状态估计为腿式机器人提供了经济高效的定位方案，只需在机载IMU和关节编码器基础上增加一个相机。然而，基于学习的腿式里程计受限于其监督方式：在仿真中训练的网络存在仿真到现实的差距，而真实世界标签需要昂贵的传感器或继承视觉估计的误差。为解决这一问题，我们提出AirLeg，一种自监督VIL SLAM系统，其中视觉和腿部本体感知在训练到部署过程中相互促进。我们在仿真中预训练腿式里程计网络，并通过指令学习使其无需真值即可适应机器人，其中多传感器光束法平差利用腿式里程计优化视觉地图，进而监督网络。在部署期间，融合估计在线自适应网络。为提高定位和这种监督，双窗口估计器融合视觉、IMU和腿式里程计，通过变形感知约束将负载足与视觉重建地形关联，并通过方差分量估计对约束加权。AirLeg在19种方法中以最低平均误差（0.19米）完成所有17个GrandTour序列。在低成本四足机器人上，仅用0.5小时无标签数据，在嵌入式计算机上实时运行，实现了最低漂移（0.6%）。",
-      "authors": [
-        "Kuan Xu",
-        "Tianxin Hu",
-        "Ruofei Bai"
-      ],
-      "authors_all": [
-        "Kuan Xu",
-        "Tianxin Hu",
-        "Ruofei Bai",
-        "Ruimeng Liu",
-        "Yuefan Hao",
-        "Zeyu Jiang",
-        "Zitong Zhan",
-        "Shenghai Yuan",
-        "Chen Wang",
-        "Lihua Xie"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-24",
-      "channels": [
-        "locomotion",
-        "sim2real"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-32523.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-32523-p2.jpg",
-        "assets/img/covers/arxiv-2611-32523-p3.jpg",
-        "assets/img/covers/arxiv-2611-32523-p4.jpg"
-      ],
-      "arxiv_id": "2611.32523",
-      "abs_url": "http://arxiv.org/abs/2611.32523v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.32523v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-32582",
-      "source": "arxiv",
-      "title": "Design, Control, and Teleoperation of a Dexterous Robotic Hand with Soft-Rigid Hybrid Fingers",
-      "title_zh": "软硬混合手指灵巧机械手的设计、控制与遥操作",
-      "tldr_zh": "软硬混合五指灵巧手实现高柔顺抓取与遥操作。",
-      "cover_zh": "软硬混合五指手｜竟能轻松抓起纸币和折叠布！",
-      "abstract_zh": "为机械手增加柔顺性可提高抓取质量并增强与环境接触的鲁棒性。软体手天生柔顺，但通常比刚性手更难以控制和建模。我们将先前关于软硬混合机器人手指的工作扩展为一个五指灵巧抓手——一个高度柔顺且可控的集成腱驱动手。结构柔顺性与刚性骨架相结合，在五指手中实现时，使我们能够使用线性控制来实现软抓取的通用性。我们在各种遥操作操作任务中评估了该手的使用，展示了整体机械设计和控制策略的有效性。我们的贡献包括：（1）五指软硬混合手的机械设计，由12个主动自由度组成，展示了软硬架构实现的高通用性，我们的抓手能够完成人类范围内33种抓取姿态中的28种（84.8%）。（2）精确、高带宽（伸展速度高达1432度/秒，而等效人类关节为700度/秒）。（3）软硬混合手指和整个手的位置和任务空间控制器。（4）用于控制该手的遥操作框架，以及其在各种抓取和操作任务中的有效性演示。进一步测试说明了该手在完成非刚性操作任务方面的优势，例如拾取薄的可变形物体（如美元纸币或折叠布）以及与软或精细目标交互。",
-      "authors": [
-        "Chao Liu",
-        "Wil J. Norton",
-        "Brandon Romero"
-      ],
-      "authors_all": [
-        "Chao Liu",
-        "Wil J. Norton",
-        "Brandon Romero",
-        "Daniela Rus"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-24",
-      "channels": [
-        "manipulation",
-        "teleop"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-32582.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-32582-p2.jpg",
-        "assets/img/covers/arxiv-2611-32582-p3.jpg",
-        "assets/img/covers/arxiv-2611-32582-p4.jpg"
-      ],
-      "arxiv_id": "2611.32582",
-      "abs_url": "http://arxiv.org/abs/2611.32582v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.32582v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-32639",
-      "source": "arxiv",
-      "title": "ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Learning",
-      "title_zh": "ReFocus：面向长时程机器人操作强化学习的进度引导自适应练习",
-      "tldr_zh": "ReFocus 通过进度引导的多轮 RL 交替全局与局部练习，显著提升长时程机器人操作成功率。",
-      "cover_zh": "机器人长任务总翻车？ReFocus 让策略自己找瓶颈猛练！",
-      "abstract_zh": "在线强化学习（RL）使视觉-语言-动作策略能够通过环境交互不断改进。然而，在长时程操作中，稀疏的成功/失败反馈难以提供关于策略瓶颈所在的信息。此外，重复的完整任务推演也导致这些瓶颈分析不足、练习不够。为此，我们提出 ReFocus，一个进度引导的多轮 RL 框架，它在全局 RL 和局部 RL 之间交替，以识别任务特定的瓶颈并为其分配额外练习。具体而言，在全局 RL 期间，我们将每个任务分解为子任务的有向无环图（DAG）。然后，基于 DAG 的进度奖励被用于策略训练和瓶颈诊断。根据识别出的瓶颈，ReFocus 选择自适应练习窗口，定义从入口阶段到目标阶段的任务片段。它在局部 RL 期间为这些片段分配额外的交互，同时更新整个策略。之后，它评估策略执行完整任务的表现，以进行下一轮 RL，形成全局与局部 RL 之间的迭代。在 LIBERO-Long 和 RoboCasa365 上的实验表明，ReFocus 分别达到 97.8% 和 51.3% 的成功率，而 $π_{0.5}$ 基线分别为 90.6% 和 39.3%。此外，我们在三个长时程任务上评估了真实世界适配。在 BreadBaker 上，ReFocus 达到 95% 的成功率，而 $π_{0.5}$ 为 30%。项目页面：https://refocus-robotics.github.io。",
-      "authors": [
-        "Haoyuan Li",
-        "Wei Huang",
-        "Jiehong Lin"
-      ],
-      "authors_all": [
-        "Haoyuan Li",
-        "Wei Huang",
-        "Jiehong Lin",
-        "Shengrong Zhang",
-        "Chenzhi Liu",
-        "Shengchao Zhou",
-        "Hehe Fan",
-        "Xiaojuan Qi",
-        "Yi Yang"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-24",
-      "channels": [
-        "manipulation",
-        "loco-manip-wbc"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-32639.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-32639-p2.jpg",
-        "assets/img/covers/arxiv-2611-32639-p3.jpg",
-        "assets/img/covers/arxiv-2611-32639-p4.jpg"
-      ],
-      "arxiv_id": "2611.32639",
-      "abs_url": "http://arxiv.org/abs/2611.32639v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.32639v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-32642",
-      "source": "arxiv",
-      "title": "BARE: Body-Aware Reflexive Evasion for Humanoid Robots",
-      "title_zh": "BARE：面向人形机器人的身体感知反射式规避",
-      "tldr_zh": "人形机器人利用局部身体调整实现快速规避并保持全身稳定。",
-      "cover_zh": "人形机器人不躲全身？局部调整竟能稳定规避！",
-      "abstract_zh": "动态障碍物规避对于人形机器人在真实环境中的安全部署至关重要，因为快速接近的物体需要立即的规避响应。近期反射式规避的进展主要集中于四足机器人，它们通常依赖大规模全身运动。相比之下，人形机器人可以利用其丰富的身体关节活动，通过小幅局部身体调整来规避。通过移动受威胁的身体区域而不重新定位整个身体，这些响应可能需要的执行时间更短，所需的周围自由空间也更少。然而，局部调整可能改变质量分布或支撑条件，使得在保持全身稳定性的同时实现快速规避变得具有挑战性。为此，我们提出BARE（身体感知反射式规避），一种由人体运动先验引导的人形机器人反射式规避框架，能够在保持全身稳定性的同时实现快速局部规避。设计了一个风险引导的运动适配器，根据受威胁的身体区域从重定向的人体规避运动库中选择参考运动，并根据碰撞紧迫性调整其时间相位，使机器人能够在潜在接触之前达到规避姿态。以适配后的参考和连杆级碰撞风险为条件，反射式规避策略通过强化学习学习协调局部身体调整与全身稳定。我们在仿真和真实世界实验中验证了BARE，展示了其在保持全身稳定性的同时执行有针对性的局部规避的能力。",
-      "authors": [
-        "Zihao Li",
-        "Tong Chen",
-        "Hua Song"
-      ],
-      "authors_all": [
-        "Zihao Li",
-        "Tong Chen",
-        "Hua Song",
-        "Zitong Ding",
-        "Zihao Xu",
-        "Ce Hao",
-        "Weibang Bai"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-24",
-      "channels": [
-        "locomotion",
-        "loco-manip-wbc"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-32642.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-32642-p2.jpg",
-        "assets/img/covers/arxiv-2611-32642-p3.jpg",
-        "assets/img/covers/arxiv-2611-32642-p4.jpg"
-      ],
-      "arxiv_id": "2611.32642",
-      "abs_url": "http://arxiv.org/abs/2611.32642v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.32642v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-32665",
-      "source": "arxiv",
-      "title": "DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models",
-      "title_zh": "DiffGR00T：面向人形全身视觉-语言-动作模型的执行感知可微训练",
-      "tldr_zh": "DiffGR00T用可微世界模型替代模拟器，让执行误差直接优化人形VLA。",
-      "cover_zh": "人形机器人全身控制新突破｜执行误差直接反传优化VLA",
-      "abstract_zh": "视觉-语言-动作（VLA）模型在以手臂为中心的操控任务中已取得显著成果，但人形全身控制（WBC）需要动态平衡和紧密耦合的全身协调。现有分层人形VLA通常将运动生成与物理执行解耦，导致跟踪和平衡误差无法直接优化VLA生成器。我们提出DiffGR00T，一个端到端可微训练框架，将GR00T N1.7与预训练全身行为基础模型SONIC耦合。为实现执行感知的可微训练，我们用学习到的、以动作为条件的世界模型替换不可微的模拟器，使多步身体执行损失能够通过冻结的全身控制器和流匹配采样器直接反向传播到VLA动作头。在四个HumanoidArena仿真任务上，DiffGR00T相比监督基础VLA将平均任务成功率提升了12.5个百分点（从59.2%到71.7%），表明执行感知梯度能有效对齐高层运动生成与闭环全身动力学。",
-      "authors": [
-        "Sichen Wu",
-        "Qian Sun",
-        "Mengfan Liu"
-      ],
-      "authors_all": [
-        "Sichen Wu",
-        "Qian Sun",
-        "Mengfan Liu",
-        "Weikai Qin",
-        "Bike Zhu",
-        "Hesheng Wang"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-24",
-      "channels": [
-        "manipulation",
-        "loco-manip-wbc",
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-32665.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-32665-p2.jpg",
-        "assets/img/covers/arxiv-2611-32665-p3.jpg",
-        "assets/img/covers/arxiv-2611-32665-p4.jpg"
-      ],
-      "arxiv_id": "2611.32665",
-      "abs_url": "http://arxiv.org/abs/2611.32665v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.32665v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2611-33467",
       "source": "arxiv",
       "title": "SplatWAM: Splatting World Action Models for Real-Time 3D Imagination",
@@ -2333,12 +2524,22 @@
       "venue_announced": "",
       "score": 15,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "1011.ai",
+        "Sun Yat-sen University"
+      ],
+      "method_tags": [
+        "In-Context Learning",
+        "VLA",
+        "memory retrieval"
+      ],
       "platform": [],
-      "sim_stack": [],
+      "sim_stack": [
+        "RoboCasa365",
+        "RoboTwin 2.0"
+      ],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -2622,8 +2823,15 @@
       "venue_announced": "",
       "score": 12,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Università degli Studi di Genova",
+        "Leonardo S.p.A"
+      ],
+      "method_tags": [
+        "遥操作",
+        "XR/VR",
+        "触觉反馈"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -2811,59 +3019,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2611-32622",
-      "source": "arxiv",
-      "title": "RoboRecast: Intent-Preserving Demonstration Augmentation via Diagnosis-Driven Optimization",
-      "title_zh": "RoboRecast：通过诊断驱动优化实现意图保持的演示增强",
-      "tldr_zh": "RoboRecast 通过诊断驱动优化增强演示，适应新场景且保持意图。",
-      "cover_zh": "机器人演示不够用？RoboRecast 让仿真数据自动适配新场景",
-      "abstract_zh": "收集多样化的真实世界操作演示成本高昂，这促使人们利用仿真来增强现有演示以用于机器人策略学习。当物体、布局或机器人发生变化时，将源演示中的运动迁移到新场景可能会产生语义上不合理或物理上不可行的行为。我们提出了 RoboRecast，一个智能体优化框架，它在保留源任务所需交互的同时，联合优化仿真场景和机器人运动，使这些交互在目标场景中可执行。当交互失败时，智能体利用仿真反馈诊断原因，修改相关的场景或运动参数，并测试修改是否解决了失败。这种灵活性使 RoboRecast 能够从人类和机器人演示中生成合成数据，并将其适应新的布局、物体和机器人形态。当目标演示可用时，添加 RoboRecast 数据可提高真实世界单臂和仿真双臂任务上的策略成功率。即使在目标配置中没有演示，RoboRecast 也能调整源演示以支持使用新物体或机器人形态的策略学习。",
-      "authors": [
-        "Yushi Long",
-        "Juzhan Xu",
-        "Haibin Huang"
-      ],
-      "authors_all": [
-        "Yushi Long",
-        "Juzhan Xu",
-        "Haibin Huang",
-        "Chi Zhang",
-        "Yin Chen",
-        "Sida Peng",
-        "Ruizhen Hu",
-        "Xiaowei Zhou"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-24",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-32622.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-32622-p2.jpg",
-        "assets/img/covers/arxiv-2611-32622-p3.jpg",
-        "assets/img/covers/arxiv-2611-32622-p4.jpg"
-      ],
-      "arxiv_id": "2611.32622",
-      "abs_url": "http://arxiv.org/abs/2611.32622v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.32622v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 9,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2611-32797",
       "source": "arxiv",
       "title": "Supply Geometry, Learn Execution: Screw Attention for Zero-Shot Policy Transfer in Robot Manipulation",
@@ -3004,8 +3159,14 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Ben-Gurion University of the Negev"
+      ],
+      "method_tags": [
+        "VLA",
+        "fine-tuning",
+        "target tracking"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
