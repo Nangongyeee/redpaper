@@ -1,6 +1,6 @@
 {
   "date": "2026-11-24",
-  "count": 50,
+  "count": 51,
   "papers": [
     {
       "id": "arxiv-2611-32654",
@@ -1621,6 +1621,79 @@
       "sim_stack": [],
       "method_family": "",
       "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "llm_discover"
+      ]
+    },
+    {
+      "id": "arxiv-2611-31765",
+      "source": "arxiv_discover",
+      "title": "Dreamcatcher: Remembering What Surprises a World Model in Video Streams",
+      "title_zh": "Dreamcatcher：在视频流中记住让世界模型惊讶的内容",
+      "tldr_zh": "Dreamcatcher利用世界模型预测误差构建视觉记忆，提升流式视频问答效率。",
+      "cover_zh": "世界模型预测误差竟成记忆钥匙？流式视频问答新思路",
+      "abstract_zh": "随着实时视频流越来越长，反复编码和处理其完整历史变得日益昂贵。因此，在问题到来时作答需要一种在未知未来问题之前一次性构建的视觉记忆。现有方法主要保留与先前不同的令牌或匹配预先固定的替代查询。由于没有建模世界动态，这些标准难以区分细微的意外细节和预期变化。我们提出 Dreamcatcher，一个无需训练的框架，并且据我们所知，是首个利用独立预训练、冻结的视频世界模型的预测信号来在流式视频问答中形成在线记忆的方法。以近期历史为条件，世界模型利用学习到的世界先验预测即将到来的特征。其归一化预测误差产生时间和空间上的惊讶信号，指导在线分割和冻结 Video-LLM 原生视觉令牌的保留，在随片段年龄衰减的预算下平衡意外细节与广泛视觉覆盖。在查询时，证据门控仅当 Video-LLM 判断某片段为问题提供的证据超出当前视图时，才从基于相似度的候选列表中接纳该片段。我们在三个流式和三个离线长视频基准上评估 Dreamcatcher。在 OVO-Bench 上，对于四个冻结的 Video-LLM 中的每一个，Dreamcatcher 在比较的无需训练方法中均取得最高总体准确率，使用 Qwen3.8-27B 时达到 78.9%。使用三个 Qwen Video-LLM 时，在 1 fps 下，它还将答案生成的平均输入令牌数相对于其基础模型减少了 80% 以上。",
+      "authors": [
+        "Jinxi He",
+        "Ce Zhang",
+        "Wenhe Liu"
+      ],
+      "authors_all": [
+        "Jinxi He",
+        "Ce Zhang",
+        "Wenhe Liu",
+        "Jianshu Zhang",
+        "Katia P. Sycara",
+        "Yaqi Xie"
+      ],
+      "primary_category": "",
+      "published": "2026-11-24",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ CMU RI"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-31765.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-31765-p2.jpg",
+        "assets/img/covers/arxiv-2611-31765-p3.jpg",
+        "assets/img/covers/arxiv-2611-31765-p4.jpg"
+      ],
+      "arxiv_id": "2611.31765",
+      "abs_url": "http://arxiv.org/abs/2611.31765v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.31765v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 34,
+      "judge": {
+        "relevant": true,
+        "research_value": "medium",
+        "primary_channel": "world-model",
+        "reason": "用冻结视频世界模型的预测误差做流式视频记忆，属世界模型应用，但偏视频QA非机器人控制。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Robotics Institute, Carnegie Mellon University",
+        "Language Technologies Institute, Carnegie Mellon University",
+        "Northwestern University",
+        "University of Illinois at Urbana-Champaign"
+      ],
+      "method_tags": [
+        "World Model",
+        "Video-LLM",
+        "Streaming Video Question Answering"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
       "training_summary": "",
       "demo_videos": [],
       "github": {},

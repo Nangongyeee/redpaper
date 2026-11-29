@@ -50,8 +50,631 @@
       "venue_announced": "",
       "score": 47,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "New York University"
+      ],
+      "method_tags": [
+        "biologically grounded neural architecture",
+        "spinal circuit model",
+        "neuromechanical interface"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "no",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-23056",
+      "source": "arxiv",
+      "title": "RFW-S: Everyday Deformable Objects with Independent Simulation Verification",
+      "title_zh": "RFW-S：具有独立仿真验证的日常可变形物体数据集",
+      "tldr_zh": "提出大规模可变形物体数据集RFW-S，含独立仿真验证框架。",
+      "cover_zh": "8万多个可变形物体｜独立验证让仿真更靠谱",
+      "abstract_zh": "大规模机器人仿真需要多样化的可变形物体，这些物体应具有可执行的物理属性和真实的交互行为。然而，现有的3D资产集合主要强调视觉多样性，而可扩展的物理构建与验证仍然具有挑战性。我们提出了RFW-S，一个包含83,365个经过仿真验证的资产的大规模数据集，涵盖485个日常类别，跨越五种结构家族：软固体、布片、壳、服装和包袋。我们开发了一个自动化流程，集成了参考引导的3D生成、结构感知的物理建模以及LLM辅助的参数估计与校准。为了确保物理可靠性，我们引入了一个独立的仿真验证框架，该框架在与参数校准不同的交互条件下评估物体行为。大量实验证明了独立验证的有效性，并表征了不同物理配置下的可变形响应。我们进一步从任务成功率和物体完整性两方面评估了机器人抓取，并通过脆弱物体操作的仿真到现实回放展示了我们仿真物体的物理真实性。RFW-S为基于物理的仿真和具身机器人学习提供了可扩展的基础。",
+      "authors": [
+        "Jiarui Guo",
+        "Saining Zhang",
+        "Jiaying Wan"
+      ],
+      "authors_all": [
+        "Jiarui Guo",
+        "Saining Zhang",
+        "Jiaying Wan",
+        "Jiawei Weng",
+        "Junhao Chen",
+        "Rui Zhang",
+        "Yuanbo Lyu",
+        "Zhiheng Lee",
+        "Peishuo Li",
+        "Jingrun Du",
+        "Weiqing Xiao",
+        "Weiyi Lin",
+        "Zenan Meng",
+        "Hu Wei",
+        "Lin Qu",
+        "Zongzheng Zhang",
+        "Hao Zhao",
+        "Chaojian Li"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-17",
+      "channels": [
+        "manipulation",
+        "sim2real"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ NTU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ 阿里"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-23056.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-23056-p2.jpg",
+        "assets/img/covers/arxiv-2611-23056-p3.jpg",
+        "assets/img/covers/arxiv-2611-23056-p4.jpg"
+      ],
+      "arxiv_id": "2611.23056",
+      "abs_url": "http://arxiv.org/abs/2611.23056v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.23056v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "Alibaba Group",
+        "Tsinghua University",
+        "Nanyang Technological University",
+        "Nanjing University"
+      ],
+      "method_tags": [
+        "sim-to-real",
+        "LLM-assisted parameter estimation",
+        "deformable object simulation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-23143",
+      "source": "arxiv",
+      "title": "TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation",
+      "title_zh": "TCP4D：面向机器人操作的统一工具中心点跟踪与生成模型",
+      "tldr_zh": "TCP4D统一模型同时跟踪和生成机器人TCP轨迹，跨本体适应性强。",
+      "cover_zh": "机器人操作新突破｜一个模型搞定跟踪与生成，误差仅毫米级",
+      "abstract_zh": "机器人操作视频提供了丰富的视觉体验，但从RGB观测中恢复机器人动作和夹爪状态标注仍然具有挑战性。我们采用与具体本体无关的工具中心点（TCP）位姿作为动作空间，提出了TCP4D，一个统一模型，其中共享的4D场景表示同时跟踪观测到的TCP运动并生成未来的TCP轨迹。给定单目视频和初始2D TCP查询，跟踪器直接恢复SE(3)中的度量TCP位姿和夹爪状态，以及场景几何和相机参数。生成器从相同的4D表示中沿恢复的TCP轨迹采样局部特征，然后将其与机器人观测和语言指令结合，以预测未来的TCP状态。我们新的跨本体增强管道通过重定向恢复的运动并合成相应的观测，将现有的RGB视频转换为替代本体的演示，而无需记录的源机器人状态。实验表明，跟踪器在DROID和RoboLab上分别实现了7.60和16.07毫米的绝对轨迹误差，并且仅用十个演示就能适应新的本体。生成器在RoboTwin上实现了69.19%的平均成功率，并在两个真实世界任务上优于成熟的政策模型，而在源和增强演示上的联合训练将目标机器人的成功率比仅使用增强训练提高了41.5%。",
+      "authors": [
+        "Haosong Peng",
+        "Xiangyang Liu",
+        "Zhengshen Zhang"
+      ],
+      "authors_all": [
+        "Haosong Peng",
+        "Xiangyang Liu",
+        "Zhengshen Zhang",
+        "Yunfeng Fan",
+        "Tianyu Qi",
+        "Xin Xia",
+        "Yufeng Zhan",
+        "Wenchao Xu"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-17",
+      "channels": [
+        "manipulation",
+        "loco-manip-wbc"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ HKUST"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ NUS"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-23143.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-23143-p2.jpg",
+        "assets/img/covers/arxiv-2611-23143-p3.jpg",
+        "assets/img/covers/arxiv-2611-23143-p4.jpg"
+      ],
+      "arxiv_id": "2611.23143",
+      "abs_url": "http://arxiv.org/abs/2611.23143v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.23143v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 42,
+      "judge": {},
+      "institutions": [
+        "The Hong Kong University of Science and Technology",
+        "Beijing Institute of Technology",
+        "National University of Singapore",
+        "The Hong Kong Polytechnic University"
+      ],
+      "method_tags": [
+        "TCP tracking",
+        "trajectory generation",
+        "cross-embodiment augmentation"
+      ],
+      "platform": [
+        "UR5-WSG",
+        "Panda Hand",
+        "JACO"
+      ],
+      "sim_stack": [
+        "RoboTwin"
+      ],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-23499",
+      "source": "arxiv",
+      "title": "BiCAT: Bimanual Coordination Action Tokenization",
+      "title_zh": "BiCAT：双臂协调动作标记化",
+      "tldr_zh": "BiCAT通过共享运动表示和跨臂注意力实现双臂协调动作标记化，成功率显著提升。",
+      "cover_zh": "双臂机器人总打架？这个标记器让它们学会打配合！",
+      "abstract_zh": "自回归视觉-语言-动作（VLA）模型以其视觉-语言主干的下一词元目标预测离散动作词元，因此动作标记器定义了策略与机器人之间的接口。在双臂操作中，两条手臂共享一套动作库，但通过互补角色进行协调，动作表示应同时捕捉这两方面。然而，大多数现有标记器将双臂编码为单个拼接的动作向量，其中两臂共有的运动模式未被共享，跨臂依赖关系仍纠缠在每个词元内。因此，策略必须隐式地学习这两个方面。我们提出双臂协调动作标记化（BiCAT），它在双臂间共享一个运动表示，同时通过对称跨臂注意力和联合解码器使每条手臂的词元以其伙伴为条件。随后，策略并行预测每条手臂的所有词元，先生成左臂，再以左臂为条件生成右臂。在十个 RoboTwin 2.0 任务和三个实施例上的六个真实世界任务中，BiCAT 在比较的标记器中取得了最高成功率。在仿真中，它比八个基线中最强的一个平均成功率提高了 17.6 个百分点，在需要双臂紧密协调的任务上提升最大，而每个动作块仅需 40.5 毫秒。这些结果表明，动作标记器是建模双臂协调的自然场所。",
+      "authors": [
+        "Xuanwei Liu",
+        "Guipu Cao",
+        "Zhongyi Luo"
+      ],
+      "authors_all": [
+        "Xuanwei Liu",
+        "Guipu Cao",
+        "Zhongyi Luo",
+        "Jiafei Duan"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-17",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ NUS"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-23499.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-23499-p2.jpg",
+        "assets/img/covers/arxiv-2611-23499-p3.jpg",
+        "assets/img/covers/arxiv-2611-23499-p4.jpg"
+      ],
+      "arxiv_id": "2611.23499",
+      "abs_url": "http://arxiv.org/abs/2611.23499v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.23499v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 40,
+      "judge": {},
+      "institutions": [
+        "National University of Singapore"
+      ],
+      "method_tags": [
+        "VLA",
+        "动作tokenization",
+        "双臂协调"
+      ],
+      "platform": [],
+      "sim_stack": [
+        "RoboTwin 2.0"
+      ],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-23628",
+      "source": "arxiv",
+      "title": "LoRN: Low-Rank Noise Steering for Generative Robot Policies",
+      "title_zh": "LoRN：用于生成式机器人策略的低秩噪声引导",
+      "tldr_zh": "LoRN通过低秩噪声引导提升生成式机器人策略成功率。",
+      "cover_zh": "机器人策略新突破｜视频噪声引导让成功率飙升",
+      "abstract_zh": "噪声引导通过选择初始噪声而不更新模型权重来改进预训练的生成式机器人策略。我们发现，在评估的世界-动作模型中，动作对视频噪声比动作噪声更敏感，使得视频噪声成为引导的有效输入。然而，我们评估的噪声引导方法在其发表形式下难以扩展到大型策略类（如世界-动作模型）的高维噪声输入。我们提出低秩噪声引导（LoRN），一种将噪声引导扩展到世界-动作模型的强化学习方法。一个小的引导演员通过固定的低秩随机投影选择方向，而我们的范数控制构造使生成的噪声接近高斯样本的典型尺度。这将演员的控制维度与完整噪声维度分离，从而能够引导视频和动作输入。在三个世界-动作模型和十个模型-任务对上，视频引导比基础策略平均成功率提高26.2个百分点，而DSRL动作引导仅提高7.1个百分点。对于较小的动作策略，相同的构造在最终成功率上相当，同时通常提高了早期训练的成功率。在模拟中训练的引导演员还能迁移到两个基础策略的三个物理双臂操作任务，无需额外的真实世界训练。",
+      "authors": [
+        "Wei Liu",
+        "Abrar Anwar",
+        "Huihua Zhao"
+      ],
+      "authors_all": [
+        "Wei Liu",
+        "Abrar Anwar",
+        "Huihua Zhao",
+        "Soha Pouya",
+        "Yan Chang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-17",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ NVIDIA"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-23628.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-23628-p2.jpg",
+        "assets/img/covers/arxiv-2611-23628-p3.jpg",
+        "assets/img/covers/arxiv-2611-23628-p4.jpg"
+      ],
+      "arxiv_id": "2611.23628",
+      "abs_url": "http://arxiv.org/abs/2611.23628v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.23628v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 37,
+      "judge": {},
+      "institutions": [
+        "NVIDIA"
+      ],
+      "method_tags": [
+        "Reinforcement Learning",
+        "noise steering",
+        "world-action models"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-23531",
+      "source": "arxiv",
+      "title": "RESCUE Jumper: A Centimeter-Scale Rolling and Jumping Robot for Search and Rescue",
+      "title_zh": "RESCUE Jumper：用于搜救的厘米级滚动跳跃机器人",
+      "tldr_zh": "厘米级机器人通过反转轮子实现滚动与跳跃，可越障并控制跳跃方向。",
+      "cover_zh": "轮子反转就能跳？这个厘米级机器人靠卷尾巴越障",
+      "abstract_zh": "厘米级机器人在城市搜救中具有前景，因为它们能进入人类无法到达或不安全的狭窄空间。然而，其小尺寸限制了部署后的越障能力。本文提出 RESCUE Jumper，一种重 125 克、宽 6.2 厘米、轮径 6.2 厘米的移动机器人，结合地面滚动与跳跃以穿越超出其滚动能力的台阶和间隙。RESCUE Jumper 通过反转轮子运动方向，用两个执行器同时实现滚动和跳跃。轮子正向运动实现滚动，反向运动则卷绕弹簧钢尾以储存弹性势能并释放用于跳跃。RESCUE Jumper 通过改变尾部卷绕速度来控制跳跃方向，当卷绕速度从 0.75 rad/s 增加到 8.73 rad/s 时，跳跃从向后过渡到向前。跳跃的发射角相对于垂直轴从 45 度到 -11 度，最大高度达 9.2 厘米，最大横向位移达 11.2 厘米。我们分三个阶段对卷绕速度相关的跳跃行为建模：尾部释放以确定接触点和机器人朝向、尾部伸直直至离地、以及弹道飞行以预测跳跃高度和横向位移。最后，定性测试展示了机器人在杂乱真实环境中的运动能力。本文的模型和实验可为未来厘米级机器人中空间受限跳跃机构的设计提供参考，用于非结构化环境中的搜救和检测。",
+      "authors": [
+        "Kiran Marques",
+        "Shashwat Singh",
+        "Ben D'Ambrosia"
+      ],
+      "authors_all": [
+        "Kiran Marques",
+        "Shashwat Singh",
+        "Ben D'Ambrosia",
+        "Zeynep Temel",
+        "Melisa Orta Martinez"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-17",
+      "channels": [
+        "locomotion"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ CMU RI"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-23531.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-23531-p2.jpg",
+        "assets/img/covers/arxiv-2611-23531-p3.jpg",
+        "assets/img/covers/arxiv-2611-23531-p4.jpg"
+      ],
+      "arxiv_id": "2611.23531",
+      "abs_url": "http://arxiv.org/abs/2611.23531v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.23531v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 34,
+      "judge": {},
+      "institutions": [
+        "Carnegie Mellon University",
+        "University of Pittsburgh"
+      ],
+      "method_tags": [
+        "jumping",
+        "rolling",
+        "modeling"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-23563",
+      "source": "arxiv",
+      "title": "Learning the Dynamics of Deformable Linear Objects Through Coupled Oscillators for Bimanual Robotic Manipulation",
+      "title_zh": "通过耦合振荡器学习可变形线性物体的动力学用于双臂机器人操作",
+      "tldr_zh": "提出$Φ$-CON学习力驱动DLO动力学，参数少且控制器稳定。",
+      "cover_zh": "机器人玩转可变形物体｜这个模型参数少还稳！",
+      "abstract_zh": "许多基于学习的可变形线性物体（DLO）方法依赖于简化的变形模型，忽略了动态效应和物体的机械响应，限制了它们对轻质、柔顺物体和慢速运动的适用性。受近期使用耦合振荡器网络（CON）学习物理结构化动力学的进展启发，我们提出了$Φ$-CON来学习力驱动的DLO动力学。该模型结合了浮动基耦合振荡器网络（FBCON）——其潜在势能仅取决于DLO的形状——以及观测到的DLO位置与潜在坐标之间的学习仿射微分同胚$Φ$。其形状动力学在构造上稳定，其拉格朗日结构给出了动能和势能的显式表达式。我们利用这种结构设计了一个基于模型的比例微分（PD）控制器，该控制器补偿学习到的势能力，从而建立闭环稳定性保证并确保收敛。我们在四个模拟DLO和一个真实双臂机器人设置上评估了该方法。在模拟中，$Φ$-CON达到了与神经常微分方程（NODE）模型和拉格朗日神经网络（LNN）相当的预测精度，参数分别减少了97.2%和90.2%。相对于无模型PD基线，所提出的控制器在模拟中将平均端点调节误差降低了97.5-99.7%，在真实世界实验中实现了两个端点平均每个目标减少27.9%，证明了明确考虑刚性和重型物体机械响应的重要性。",
+      "authors": [
+        "Iván López-Broceño",
+        "Maximilian Stölzle",
+        "Daniel Feliu-Talegon"
+      ],
+      "authors_all": [
+        "Iván López-Broceño",
+        "Maximilian Stölzle",
+        "Daniel Feliu-Talegon",
+        "Daniela Rus",
+        "Cosimo Della Santina"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-17",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ MIT CSAIL"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-23563.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-23563-p2.jpg",
+        "assets/img/covers/arxiv-2611-23563-p3.jpg",
+        "assets/img/covers/arxiv-2611-23563-p4.jpg"
+      ],
+      "arxiv_id": "2611.23563",
+      "abs_url": "http://arxiv.org/abs/2611.23563v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.23563v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 34,
+      "judge": {},
+      "institutions": [
+        "Delft University of Technology",
+        "Massachusetts Institute of Technology"
+      ],
+      "method_tags": [
+        "coupled oscillator network",
+        "model-based PD control",
+        "deformable linear object manipulation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-22994",
+      "source": "arxiv",
+      "title": "Making Future-Predictive Representations Actionable",
+      "title_zh": "让未来预测表征变得可操作",
+      "tldr_zh": "RelayWAM通过显式转移空间让未来预测表征直接服务于动作生成，提升泛化。",
+      "cover_zh": "未来预测信息白学了？这个新模块让动作生成直接受益",
+      "abstract_zh": "近期的世界动作模型（WAMs）在推理时丢弃未来预测，假设通过辅助未来监督学习到的表征仍有益于动作生成。然而，我们对Fast-WAM的逐层分析揭示了一种深度依赖的错配：尽管探针从更深的视觉层更准确地解码未来状态转移，但未来目标和动作目标的梯度与视觉关注点随深度增加而日益分歧，导致大部分预测信息未被动作通路利用。为解决此问题，我们提出RelayWAM，在视频和动作骨干网络之间增加一个显式的转移空间。以任务指令、机器人状态和当前动作估计为条件，循环转移层跨深度提取与步骤相关的预测线索，并将其直接传递到动作注意力中，而无需在推理时生成未来帧。实验表明，RelayWAM大幅放大了未来监督的益处，在模拟和真实机器人任务的分布偏移下转化为更强的泛化能力。在LIBERO-Plus上，RelayWAM达到72.03%的平均成功率，而无未来监督时为56.42%，Fast-WAM为51.50%。",
+      "authors": [
+        "Fangchuan Wang",
+        "Hao Zhang",
+        "Qiyan Zhao"
+      ],
+      "authors_all": [
+        "Fangchuan Wang",
+        "Hao Zhang",
+        "Qiyan Zhao",
+        "Huanqi Zhao",
+        "Guanting Ye",
+        "Xu-Yao Zhang",
+        "Yuqing Gao"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-17",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ USTC"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-22994.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-22994-p2.jpg",
+        "assets/img/covers/arxiv-2611-22994-p3.jpg",
+        "assets/img/covers/arxiv-2611-22994-p4.jpg"
+      ],
+      "arxiv_id": "2611.22994",
+      "abs_url": "http://arxiv.org/abs/2611.22994v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.22994v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "Xinjiang University",
+        "Tongji University",
+        "Institute of Automation, Chinese Academy of Sciences",
+        "University of Science and Technology of China"
+      ],
+      "method_tags": [
+        "world action model",
+        "future prediction"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-23001",
+      "source": "arxiv",
+      "title": "NVIDIA Kumo Tabular: Pushing the Accuracy-Efficiency Frontier for Tabular Prediction",
+      "title_zh": "NVIDIA Kumo Tabular：推动表格预测的精度-效率前沿",
+      "tldr_zh": "Kumo Tabular 系列模型无需训练即可预测新表格，在八个基准上排名第一。",
+      "cover_zh": "无需训练直接预测新表格｜这个模型在八个基准上登顶",
+      "abstract_zh": "我们介绍了 Kumo Tabular，一个用于分类和回归的开放表格基础模型系列，包含三种规模：Kumo Tabular-S（2700 万参数）、Kumo Tabular-M（6100 万）和 Kumo Tabular-L（2.14 亿）。它们仅在来自 Kumo 先验的人工表格上预训练，无需任何训练即可对新表格进行预测。在我们的方法中，表格编码器将每一行压缩为一个嵌入，而上下文学习 Transformer 从已标记的行预测未标记的行。Kumo Tabular 引入了架构创新，提高了训练稳定性和预测性能，使模型能够在现代 GPU 上扩展到 1.5 亿个单元格。Kumo Tabular-L 在八个基准测试中排名第一：TabArena、TALENT、BeyondArena、ScoringBench、STRABLE、MulTaBench、RamanBench 和 TabBench-Bio。这些基准涵盖了概率回归、超过 100 万行或 10 万列的表格，以及包含字符串、文本或图像的表格。在所有测试比较中，精度随模型规模提高。所有三种规模都位于 TabArena 和 BeyondArena 的精度-速度前沿上。Kumo Tabular-L 的预测速度比第二名更快：在 TabArena 上比 LimiX-2 快 36 倍，在 BeyondArena 上比 TabPFN-3.5 快 1.7 倍。权重和预训练代码分别根据 OpenMDW-1.1 和 Apache 2.0 发布。",
+      "authors": [
+        "Jingang Qu",
+        "Valter Hudovernik",
+        "Martin Jurkovič"
+      ],
+      "authors_all": [
+        "Jingang Qu",
+        "Valter Hudovernik",
+        "Martin Jurkovič",
+        "Cedric Lorenz",
+        "David Holzmüller",
+        "Federico Lopez",
+        "Dmitry Gordeev",
+        "Akihiro Nitta",
+        "Ramona Bendias",
+        "Ardrian Wong",
+        "Vedaant Jain",
+        "Vignesh Kothapalli",
+        "Gilberto Titericz Junior",
+        "Jure Leskovec",
+        "Matthias Fey"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-11-17",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ NVIDIA"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Stanford"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-23001.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-23001-p2.jpg",
+        "assets/img/covers/arxiv-2611-23001-p3.jpg",
+        "assets/img/covers/arxiv-2611-23001-p4.jpg"
+      ],
+      "arxiv_id": "2611.23001",
+      "abs_url": "http://arxiv.org/abs/2611.23001v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.23001v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "NVIDIA",
+        "INRIA",
+        "Stanford University"
+      ],
+      "method_tags": [
+        "tabular foundation model",
+        "in-context learning",
+        "transformer"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-23477",
+      "source": "arxiv",
+      "title": "mmTherm: Absolute 3D Human Pose Estimation from Low-Resolution Thermal Images and mmWave Radar",
+      "title_zh": "mmTherm：基于低分辨率热成像与毫米波雷达的绝对3D人体姿态估计",
+      "tldr_zh": "mmTherm融合热成像与毫米波雷达，提升跨用户3D姿态估计精度。",
+      "cover_zh": "热成像+毫米波雷达，竟让3D姿态估计误差大降！",
+      "abstract_zh": "绝对3D人体姿态估计（HPE）旨在恢复人体姿态及其在3D空间中的全局位置。隐私保护的毫米波雷达提供距离和方向测量能力，但其稀疏点云使得HPE约束不足。低分辨率热成像可提供身体方向和结构的互补观测。然而，我们的评估表明，一个强大的特征级融合基线在泛化到未见过的受试者时，失去了大部分定位和HPE优势，径向定位变得不如仅雷达基线准确。受此发现启发，我们提出了mmTherm，一个轻量级框架，明确结合了热成像和毫米波雷达的互补几何特性。它将从热图像估计的身体结构和关节方向与雷达的距离信息相结合，以定位身体并重建其3D姿态。在OctoNet上的实验表明，相对于最强的对应基线，mmTherm将跨用户绝对关节误差降低了33%，根定位误差降低了38%，同时在推理时所需参数和计算量显著减少。",
+      "authors": [
+        "Zhaoxin Chang",
+        "Badii Jouaber",
+        "Daqing Zhang"
+      ],
+      "authors_all": [
+        "Zhaoxin Chang",
+        "Badii Jouaber",
+        "Daqing Zhang"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-11-17",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 北大"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-23477.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-23477-p2.jpg",
+        "assets/img/covers/arxiv-2611-23477-p3.jpg",
+        "assets/img/covers/arxiv-2611-23477-p4.jpg"
+      ],
+      "arxiv_id": "2611.23477",
+      "abs_url": "http://arxiv.org/abs/2611.23477v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.23477v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "SAMOVAR, Telecom SudParis, Institut Polytechnique de Paris",
+        "Peking University"
+      ],
+      "method_tags": [
+        "多模态融合",
+        "绝对3D人体姿态估计",
+        "热成像与毫米波雷达融合"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -159,7 +782,11 @@
       "score": 23,
       "judge": {},
       "institutions": [],
-      "method_tags": [],
+      "method_tags": [
+        "Spiking Neural Network",
+        "World Model",
+        "JEPA"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -515,70 +1142,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2611-23056",
-      "source": "arxiv",
-      "title": "RFW-S: Everyday Deformable Objects with Independent Simulation Verification",
-      "title_zh": "RFW-S：具有独立仿真验证的日常可变形物体数据集",
-      "tldr_zh": "提出大规模可变形物体数据集RFW-S，含独立仿真验证框架。",
-      "cover_zh": "8万多个可变形物体｜独立验证让仿真更靠谱",
-      "abstract_zh": "大规模机器人仿真需要多样化的可变形物体，这些物体应具有可执行的物理属性和真实的交互行为。然而，现有的3D资产集合主要强调视觉多样性，而可扩展的物理构建与验证仍然具有挑战性。我们提出了RFW-S，一个包含83,365个经过仿真验证的资产的大规模数据集，涵盖485个日常类别，跨越五种结构家族：软固体、布片、壳、服装和包袋。我们开发了一个自动化流程，集成了参考引导的3D生成、结构感知的物理建模以及LLM辅助的参数估计与校准。为了确保物理可靠性，我们引入了一个独立的仿真验证框架，该框架在与参数校准不同的交互条件下评估物体行为。大量实验证明了独立验证的有效性，并表征了不同物理配置下的可变形响应。我们进一步从任务成功率和物体完整性两方面评估了机器人抓取，并通过脆弱物体操作的仿真到现实回放展示了我们仿真物体的物理真实性。RFW-S为基于物理的仿真和具身机器人学习提供了可扩展的基础。",
-      "authors": [
-        "Jiarui Guo",
-        "Saining Zhang",
-        "Jiaying Wan"
-      ],
-      "authors_all": [
-        "Jiarui Guo",
-        "Saining Zhang",
-        "Jiaying Wan",
-        "Jiawei Weng",
-        "Junhao Chen",
-        "Rui Zhang",
-        "Yuanbo Lyu",
-        "Zhiheng Lee",
-        "Peishuo Li",
-        "Jingrun Du",
-        "Weiqing Xiao",
-        "Weiyi Lin",
-        "Zenan Meng",
-        "Hu Wei",
-        "Lin Qu",
-        "Zongzheng Zhang",
-        "Hao Zhao",
-        "Chaojian Li"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-17",
-      "channels": [
-        "manipulation",
-        "sim2real"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-23056.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-23056-p2.jpg",
-        "assets/img/covers/arxiv-2611-23056-p3.jpg",
-        "assets/img/covers/arxiv-2611-23056-p4.jpg"
-      ],
-      "arxiv_id": "2611.23056",
-      "abs_url": "http://arxiv.org/abs/2611.23056v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.23056v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2611-23118",
       "source": "arxiv",
       "title": "Auditing a Learned Simulator for Legged Robots: The Robotic World Model on ANYmal D",
@@ -612,12 +1175,22 @@
       "venue_announced": "",
       "score": 20,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
+      "institutions": [
+        "Independent Researcher"
+      ],
+      "method_tags": [
+        "World Model",
+        "Learned Simulator",
+        "Policy Training"
+      ],
+      "platform": [
+        "ANYmal D"
+      ],
+      "sim_stack": [
+        "MuJoCo"
+      ],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "no",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -663,12 +1236,19 @@
       "venue_announced": "",
       "score": 20,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "QUT Centre for Robotics",
+        "QUT Research Engineering Facility"
+      ],
+      "method_tags": [
+        "Diffusion Policy",
+        "Tactile Sensing",
+        "Learning from Demonstrations"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -752,66 +1332,18 @@
       "venue_announced": "",
       "score": 17,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "KTH Royal Institute of Technology"
+      ],
+      "method_tags": [
+        "Control Barrier Function",
+        "Safety Filter",
+        "backup-policy rollouts"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-23143",
-      "source": "arxiv",
-      "title": "TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation",
-      "title_zh": "TCP4D：面向机器人操作的统一工具中心点跟踪与生成模型",
-      "tldr_zh": "TCP4D统一模型同时跟踪和生成机器人TCP轨迹，跨本体适应性强。",
-      "cover_zh": "机器人操作新突破｜一个模型搞定跟踪与生成，误差仅毫米级",
-      "abstract_zh": "机器人操作视频提供了丰富的视觉体验，但从RGB观测中恢复机器人动作和夹爪状态标注仍然具有挑战性。我们采用与具体本体无关的工具中心点（TCP）位姿作为动作空间，提出了TCP4D，一个统一模型，其中共享的4D场景表示同时跟踪观测到的TCP运动并生成未来的TCP轨迹。给定单目视频和初始2D TCP查询，跟踪器直接恢复SE(3)中的度量TCP位姿和夹爪状态，以及场景几何和相机参数。生成器从相同的4D表示中沿恢复的TCP轨迹采样局部特征，然后将其与机器人观测和语言指令结合，以预测未来的TCP状态。我们新的跨本体增强管道通过重定向恢复的运动并合成相应的观测，将现有的RGB视频转换为替代本体的演示，而无需记录的源机器人状态。实验表明，跟踪器在DROID和RoboLab上分别实现了7.60和16.07毫米的绝对轨迹误差，并且仅用十个演示就能适应新的本体。生成器在RoboTwin上实现了69.19%的平均成功率，并在两个真实世界任务上优于成熟的政策模型，而在源和增强演示上的联合训练将目标机器人的成功率比仅使用增强训练提高了41.5%。",
-      "authors": [
-        "Haosong Peng",
-        "Xiangyang Liu",
-        "Zhengshen Zhang"
-      ],
-      "authors_all": [
-        "Haosong Peng",
-        "Xiangyang Liu",
-        "Zhengshen Zhang",
-        "Yunfeng Fan",
-        "Tianyu Qi",
-        "Xin Xia",
-        "Yufeng Zhan",
-        "Wenchao Xu"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-17",
-      "channels": [
-        "manipulation",
-        "loco-manip-wbc"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-23143.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-23143-p2.jpg",
-        "assets/img/covers/arxiv-2611-23143-p3.jpg",
-        "assets/img/covers/arxiv-2611-23143-p4.jpg"
-      ],
-      "arxiv_id": "2611.23143",
-      "abs_url": "http://arxiv.org/abs/2611.23143v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.23143v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 17,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -853,8 +1385,14 @@
       "venue_announced": "",
       "score": 17,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University of Minnesota"
+      ],
+      "method_tags": [
+        "自监督表示学习",
+        "object-centric representation",
+        "latent-space planning"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -899,8 +1437,14 @@
       "venue_announced": "",
       "score": 17,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Arizona State University"
+      ],
+      "method_tags": [
+        "JEPA",
+        "black-box optimization",
+        "learned optimizer"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1001,59 +1545,18 @@
       "venue_announced": "",
       "score": 15,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Worcester Polytechnic Institute"
+      ],
+      "method_tags": [
+        "Reinforcement Learning",
+        "Model Predictive Control",
+        "gait planning"
+      ],
       "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-23499",
-      "source": "arxiv",
-      "title": "BiCAT: Bimanual Coordination Action Tokenization",
-      "title_zh": "BiCAT：双臂协调动作标记化",
-      "tldr_zh": "BiCAT通过共享运动表示和跨臂注意力实现双臂协调动作标记化，成功率显著提升。",
-      "cover_zh": "双臂机器人总打架？这个标记器让它们学会打配合！",
-      "abstract_zh": "自回归视觉-语言-动作（VLA）模型以其视觉-语言主干的下一词元目标预测离散动作词元，因此动作标记器定义了策略与机器人之间的接口。在双臂操作中，两条手臂共享一套动作库，但通过互补角色进行协调，动作表示应同时捕捉这两方面。然而，大多数现有标记器将双臂编码为单个拼接的动作向量，其中两臂共有的运动模式未被共享，跨臂依赖关系仍纠缠在每个词元内。因此，策略必须隐式地学习这两个方面。我们提出双臂协调动作标记化（BiCAT），它在双臂间共享一个运动表示，同时通过对称跨臂注意力和联合解码器使每条手臂的词元以其伙伴为条件。随后，策略并行预测每条手臂的所有词元，先生成左臂，再以左臂为条件生成右臂。在十个 RoboTwin 2.0 任务和三个实施例上的六个真实世界任务中，BiCAT 在比较的标记器中取得了最高成功率。在仿真中，它比八个基线中最强的一个平均成功率提高了 17.6 个百分点，在需要双臂紧密协调的任务上提升最大，而每个动作块仅需 40.5 毫秒。这些结果表明，动作标记器是建模双臂协调的自然场所。",
-      "authors": [
-        "Xuanwei Liu",
-        "Guipu Cao",
-        "Zhongyi Luo"
+      "sim_stack": [
+        "MuJoCo"
       ],
-      "authors_all": [
-        "Xuanwei Liu",
-        "Guipu Cao",
-        "Zhongyi Luo",
-        "Jiafei Duan"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-17",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-23499.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-23499-p2.jpg",
-        "assets/img/covers/arxiv-2611-23499-p3.jpg",
-        "assets/img/covers/arxiv-2611-23499-p4.jpg"
-      ],
-      "arxiv_id": "2611.23499",
-      "abs_url": "http://arxiv.org/abs/2611.23499v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.23499v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 15,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
       "method_family": "",
       "real_robot": "",
       "training_summary": "",
@@ -1144,8 +1647,15 @@
       "venue_announced": "",
       "score": 14,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Kyoto University",
+        "Chuo University"
+      ],
+      "method_tags": [
+        "autoregressive language model evaluation",
+        "permutation-based analysis",
+        "entropy production"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1242,8 +1752,14 @@
       "venue_announced": "",
       "score": 12,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Tel-Aviv University"
+      ],
+      "method_tags": [
+        "tactile sensing",
+        "Vision Transformer",
+        "physics-informed loss"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1293,8 +1809,14 @@
       "venue_announced": "",
       "score": 12,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Seoul National University"
+      ],
+      "method_tags": [
+        "VLA",
+        "simulation environment",
+        "smart-home"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1355,12 +1877,23 @@
       "venue_announced": "",
       "score": 12,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Purdue University",
+        "Stony Brook University",
+        "Stevens Institute of Technology",
+        "University of Wisconsin-Madison"
+      ],
+      "method_tags": [
+        "Action Chunking Transformer",
+        "tactile sensing",
+        "three-axis force sensing"
+      ],
       "platform": [],
-      "sim_stack": [],
+      "sim_stack": [
+        "IsaacGym"
+      ],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1405,62 +1938,20 @@
       "venue_announced": "",
       "score": 12,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
+      "institutions": [
+        "The Ohio State University"
+      ],
+      "method_tags": [
+        "World Model",
+        "MPC",
+        "Self-Correction"
+      ],
+      "platform": [
+        "SO-101"
+      ],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-23628",
-      "source": "arxiv",
-      "title": "LoRN: Low-Rank Noise Steering for Generative Robot Policies",
-      "title_zh": "LoRN：用于生成式机器人策略的低秩噪声引导",
-      "tldr_zh": "LoRN通过低秩噪声引导提升生成式机器人策略成功率。",
-      "cover_zh": "机器人策略新突破｜视频噪声引导让成功率飙升",
-      "abstract_zh": "噪声引导通过选择初始噪声而不更新模型权重来改进预训练的生成式机器人策略。我们发现，在评估的世界-动作模型中，动作对视频噪声比动作噪声更敏感，使得视频噪声成为引导的有效输入。然而，我们评估的噪声引导方法在其发表形式下难以扩展到大型策略类（如世界-动作模型）的高维噪声输入。我们提出低秩噪声引导（LoRN），一种将噪声引导扩展到世界-动作模型的强化学习方法。一个小的引导演员通过固定的低秩随机投影选择方向，而我们的范数控制构造使生成的噪声接近高斯样本的典型尺度。这将演员的控制维度与完整噪声维度分离，从而能够引导视频和动作输入。在三个世界-动作模型和十个模型-任务对上，视频引导比基础策略平均成功率提高26.2个百分点，而DSRL动作引导仅提高7.1个百分点。对于较小的动作策略，相同的构造在最终成功率上相当，同时通常提高了早期训练的成功率。在模拟中训练的引导演员还能迁移到两个基础策略的三个物理双臂操作任务，无需额外的真实世界训练。",
-      "authors": [
-        "Wei Liu",
-        "Abrar Anwar",
-        "Huihua Zhao"
-      ],
-      "authors_all": [
-        "Wei Liu",
-        "Abrar Anwar",
-        "Huihua Zhao",
-        "Soha Pouya",
-        "Yan Chang"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-17",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-23628.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-23628-p2.jpg",
-        "assets/img/covers/arxiv-2611-23628-p3.jpg",
-        "assets/img/covers/arxiv-2611-23628-p4.jpg"
-      ],
-      "arxiv_id": "2611.23628",
-      "abs_url": "http://arxiv.org/abs/2611.23628v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.23628v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 12,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1706,8 +2197,15 @@
       "venue_announced": "",
       "score": 9,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "RWTH Aachen University",
+        "Monash University"
+      ],
+      "method_tags": [
+        "Reinforcement Learning",
+        "PPO",
+        "trajectory selection"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1752,108 +2250,14 @@
       "venue_announced": "",
       "score": 9,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-23531",
-      "source": "arxiv",
-      "title": "RESCUE Jumper: A Centimeter-Scale Rolling and Jumping Robot for Search and Rescue",
-      "title_zh": "RESCUE Jumper：用于搜救的厘米级滚动跳跃机器人",
-      "tldr_zh": "厘米级机器人通过反转轮子实现滚动与跳跃，可越障并控制跳跃方向。",
-      "cover_zh": "轮子反转就能跳？这个厘米级机器人靠卷尾巴越障",
-      "abstract_zh": "厘米级机器人在城市搜救中具有前景，因为它们能进入人类无法到达或不安全的狭窄空间。然而，其小尺寸限制了部署后的越障能力。本文提出 RESCUE Jumper，一种重 125 克、宽 6.2 厘米、轮径 6.2 厘米的移动机器人，结合地面滚动与跳跃以穿越超出其滚动能力的台阶和间隙。RESCUE Jumper 通过反转轮子运动方向，用两个执行器同时实现滚动和跳跃。轮子正向运动实现滚动，反向运动则卷绕弹簧钢尾以储存弹性势能并释放用于跳跃。RESCUE Jumper 通过改变尾部卷绕速度来控制跳跃方向，当卷绕速度从 0.75 rad/s 增加到 8.73 rad/s 时，跳跃从向后过渡到向前。跳跃的发射角相对于垂直轴从 45 度到 -11 度，最大高度达 9.2 厘米，最大横向位移达 11.2 厘米。我们分三个阶段对卷绕速度相关的跳跃行为建模：尾部释放以确定接触点和机器人朝向、尾部伸直直至离地、以及弹道飞行以预测跳跃高度和横向位移。最后，定性测试展示了机器人在杂乱真实环境中的运动能力。本文的模型和实验可为未来厘米级机器人中空间受限跳跃机构的设计提供参考，用于非结构化环境中的搜救和检测。",
-      "authors": [
-        "Kiran Marques",
-        "Shashwat Singh",
-        "Ben D'Ambrosia"
+      "institutions": [
+        "ragento.ai"
       ],
-      "authors_all": [
-        "Kiran Marques",
-        "Shashwat Singh",
-        "Ben D'Ambrosia",
-        "Zeynep Temel",
-        "Melisa Orta Martinez"
+      "method_tags": [
+        "VLA",
+        "data augmentation",
+        "imitation learning"
       ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-17",
-      "channels": [
-        "locomotion"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-23531.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-23531-p2.jpg",
-        "assets/img/covers/arxiv-2611-23531-p3.jpg",
-        "assets/img/covers/arxiv-2611-23531-p4.jpg"
-      ],
-      "arxiv_id": "2611.23531",
-      "abs_url": "http://arxiv.org/abs/2611.23531v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.23531v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 9,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-23563",
-      "source": "arxiv",
-      "title": "Learning the Dynamics of Deformable Linear Objects Through Coupled Oscillators for Bimanual Robotic Manipulation",
-      "title_zh": "通过耦合振荡器学习可变形线性物体的动力学用于双臂机器人操作",
-      "tldr_zh": "提出$Φ$-CON学习力驱动DLO动力学，参数少且控制器稳定。",
-      "cover_zh": "机器人玩转可变形物体｜这个模型参数少还稳！",
-      "abstract_zh": "许多基于学习的可变形线性物体（DLO）方法依赖于简化的变形模型，忽略了动态效应和物体的机械响应，限制了它们对轻质、柔顺物体和慢速运动的适用性。受近期使用耦合振荡器网络（CON）学习物理结构化动力学的进展启发，我们提出了$Φ$-CON来学习力驱动的DLO动力学。该模型结合了浮动基耦合振荡器网络（FBCON）——其潜在势能仅取决于DLO的形状——以及观测到的DLO位置与潜在坐标之间的学习仿射微分同胚$Φ$。其形状动力学在构造上稳定，其拉格朗日结构给出了动能和势能的显式表达式。我们利用这种结构设计了一个基于模型的比例微分（PD）控制器，该控制器补偿学习到的势能力，从而建立闭环稳定性保证并确保收敛。我们在四个模拟DLO和一个真实双臂机器人设置上评估了该方法。在模拟中，$Φ$-CON达到了与神经常微分方程（NODE）模型和拉格朗日神经网络（LNN）相当的预测精度，参数分别减少了97.2%和90.2%。相对于无模型PD基线，所提出的控制器在模拟中将平均端点调节误差降低了97.5-99.7%，在真实世界实验中实现了两个端点平均每个目标减少27.9%，证明了明确考虑刚性和重型物体机械响应的重要性。",
-      "authors": [
-        "Iván López-Broceño",
-        "Maximilian Stölzle",
-        "Daniel Feliu-Talegon"
-      ],
-      "authors_all": [
-        "Iván López-Broceño",
-        "Maximilian Stölzle",
-        "Daniel Feliu-Talegon",
-        "Daniela Rus",
-        "Cosimo Della Santina"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-17",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-23563.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-23563-p2.jpg",
-        "assets/img/covers/arxiv-2611-23563-p3.jpg",
-        "assets/img/covers/arxiv-2611-23563-p4.jpg"
-      ],
-      "arxiv_id": "2611.23563",
-      "abs_url": "http://arxiv.org/abs/2611.23563v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.23563v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 9,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -2178,118 +2582,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2611-22994",
-      "source": "arxiv",
-      "title": "Making Future-Predictive Representations Actionable",
-      "title_zh": "让未来预测表征变得可操作",
-      "tldr_zh": "RelayWAM通过显式转移空间让未来预测表征直接服务于动作生成，提升泛化。",
-      "cover_zh": "未来预测信息白学了？这个新模块让动作生成直接受益",
-      "abstract_zh": "近期的世界动作模型（WAMs）在推理时丢弃未来预测，假设通过辅助未来监督学习到的表征仍有益于动作生成。然而，我们对Fast-WAM的逐层分析揭示了一种深度依赖的错配：尽管探针从更深的视觉层更准确地解码未来状态转移，但未来目标和动作目标的梯度与视觉关注点随深度增加而日益分歧，导致大部分预测信息未被动作通路利用。为解决此问题，我们提出RelayWAM，在视频和动作骨干网络之间增加一个显式的转移空间。以任务指令、机器人状态和当前动作估计为条件，循环转移层跨深度提取与步骤相关的预测线索，并将其直接传递到动作注意力中，而无需在推理时生成未来帧。实验表明，RelayWAM大幅放大了未来监督的益处，在模拟和真实机器人任务的分布偏移下转化为更强的泛化能力。在LIBERO-Plus上，RelayWAM达到72.03%的平均成功率，而无未来监督时为56.42%，Fast-WAM为51.50%。",
-      "authors": [
-        "Fangchuan Wang",
-        "Hao Zhang",
-        "Qiyan Zhao"
-      ],
-      "authors_all": [
-        "Fangchuan Wang",
-        "Hao Zhang",
-        "Qiyan Zhao",
-        "Huanqi Zhao",
-        "Guanting Ye",
-        "Xu-Yao Zhang",
-        "Yuqing Gao"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-17",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-22994.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-22994-p2.jpg",
-        "assets/img/covers/arxiv-2611-22994-p3.jpg",
-        "assets/img/covers/arxiv-2611-22994-p4.jpg"
-      ],
-      "arxiv_id": "2611.22994",
-      "abs_url": "http://arxiv.org/abs/2611.22994v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.22994v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-23001",
-      "source": "arxiv",
-      "title": "NVIDIA Kumo Tabular: Pushing the Accuracy-Efficiency Frontier for Tabular Prediction",
-      "title_zh": "NVIDIA Kumo Tabular：推动表格预测的精度-效率前沿",
-      "tldr_zh": "Kumo Tabular 系列模型无需训练即可预测新表格，在八个基准上排名第一。",
-      "cover_zh": "无需训练直接预测新表格｜这个模型在八个基准上登顶",
-      "abstract_zh": "我们介绍了 Kumo Tabular，一个用于分类和回归的开放表格基础模型系列，包含三种规模：Kumo Tabular-S（2700 万参数）、Kumo Tabular-M（6100 万）和 Kumo Tabular-L（2.14 亿）。它们仅在来自 Kumo 先验的人工表格上预训练，无需任何训练即可对新表格进行预测。在我们的方法中，表格编码器将每一行压缩为一个嵌入，而上下文学习 Transformer 从已标记的行预测未标记的行。Kumo Tabular 引入了架构创新，提高了训练稳定性和预测性能，使模型能够在现代 GPU 上扩展到 1.5 亿个单元格。Kumo Tabular-L 在八个基准测试中排名第一：TabArena、TALENT、BeyondArena、ScoringBench、STRABLE、MulTaBench、RamanBench 和 TabBench-Bio。这些基准涵盖了概率回归、超过 100 万行或 10 万列的表格，以及包含字符串、文本或图像的表格。在所有测试比较中，精度随模型规模提高。所有三种规模都位于 TabArena 和 BeyondArena 的精度-速度前沿上。Kumo Tabular-L 的预测速度比第二名更快：在 TabArena 上比 LimiX-2 快 36 倍，在 BeyondArena 上比 TabPFN-3.5 快 1.7 倍。权重和预训练代码分别根据 OpenMDW-1.1 和 Apache 2.0 发布。",
-      "authors": [
-        "Jingang Qu",
-        "Valter Hudovernik",
-        "Martin Jurkovič"
-      ],
-      "authors_all": [
-        "Jingang Qu",
-        "Valter Hudovernik",
-        "Martin Jurkovič",
-        "Cedric Lorenz",
-        "David Holzmüller",
-        "Federico Lopez",
-        "Dmitry Gordeev",
-        "Akihiro Nitta",
-        "Ramona Bendias",
-        "Ardrian Wong",
-        "Vedaant Jain",
-        "Vignesh Kothapalli",
-        "Gilberto Titericz Junior",
-        "Jure Leskovec",
-        "Matthias Fey"
-      ],
-      "primary_category": "cs.LG",
-      "published": "2026-11-17",
-      "channels": [
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-23001.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-23001-p2.jpg",
-        "assets/img/covers/arxiv-2611-23001-p3.jpg",
-        "assets/img/covers/arxiv-2611-23001-p4.jpg"
-      ],
-      "arxiv_id": "2611.23001",
-      "abs_url": "http://arxiv.org/abs/2611.23001v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.23001v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2611-23229",
       "source": "arxiv",
       "title": "Ambient LLMs: Data-Efficient Supervised Fine-tuning via Temperature Matching",
@@ -2328,8 +2620,16 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "MIT",
+        "Arizona State University",
+        "University of Texas at Austin"
+      ],
+      "method_tags": [
+        "Supervised Fine-Tuning",
+        "Knowledge Distillation",
+        "Temperature Matching"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -2374,10 +2674,18 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University of California, Los Angeles"
+      ],
+      "method_tags": [
+        "multimodal language models",
+        "fine-tuning",
+        "simulator-based validation"
+      ],
       "platform": [],
-      "sim_stack": [],
+      "sim_stack": [
+        "ADS Momentum"
+      ],
       "method_family": "",
       "real_robot": "",
       "training_summary": "",
@@ -2418,60 +2726,18 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "GE Appliances, a Haier company"
+      ],
+      "method_tags": [
+        "量化",
+        "混合精度",
+        "QAT"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-23477",
-      "source": "arxiv",
-      "title": "mmTherm: Absolute 3D Human Pose Estimation from Low-Resolution Thermal Images and mmWave Radar",
-      "title_zh": "mmTherm：基于低分辨率热成像与毫米波雷达的绝对3D人体姿态估计",
-      "tldr_zh": "mmTherm融合热成像与毫米波雷达，提升跨用户3D姿态估计精度。",
-      "cover_zh": "热成像+毫米波雷达，竟让3D姿态估计误差大降！",
-      "abstract_zh": "绝对3D人体姿态估计（HPE）旨在恢复人体姿态及其在3D空间中的全局位置。隐私保护的毫米波雷达提供距离和方向测量能力，但其稀疏点云使得HPE约束不足。低分辨率热成像可提供身体方向和结构的互补观测。然而，我们的评估表明，一个强大的特征级融合基线在泛化到未见过的受试者时，失去了大部分定位和HPE优势，径向定位变得不如仅雷达基线准确。受此发现启发，我们提出了mmTherm，一个轻量级框架，明确结合了热成像和毫米波雷达的互补几何特性。它将从热图像估计的身体结构和关节方向与雷达的距离信息相结合，以定位身体并重建其3D姿态。在OctoNet上的实验表明，相对于最强的对应基线，mmTherm将跨用户绝对关节误差降低了33%，根定位误差降低了38%，同时在推理时所需参数和计算量显著减少。",
-      "authors": [
-        "Zhaoxin Chang",
-        "Badii Jouaber",
-        "Daqing Zhang"
-      ],
-      "authors_all": [
-        "Zhaoxin Chang",
-        "Badii Jouaber",
-        "Daqing Zhang"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-11-17",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-23477.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-23477-p2.jpg",
-        "assets/img/covers/arxiv-2611-23477-p3.jpg",
-        "assets/img/covers/arxiv-2611-23477-p4.jpg"
-      ],
-      "arxiv_id": "2611.23477",
-      "abs_url": "http://arxiv.org/abs/2611.23477v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.23477v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
+      "real_robot": "no",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -2516,8 +2782,15 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Mohamed bin Zayed University of Artificial Intelligence",
+        "CSRE, IIT Bombay"
+      ],
+      "method_tags": [
+        "VLA",
+        "3D grounding",
+        "monocular depth lifting"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -2562,8 +2835,14 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Arizona State University"
+      ],
+      "method_tags": [
+        "cross-entropy search",
+        "grammar-based morphology representation",
+        "reinforcement-learning-trained controllers"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
