@@ -1,0 +1,95 @@
+{
+  "id": "arxiv-2611-22231",
+  "source": "arxiv_discover",
+  "title": "From Temperature-Limited to Battery-Limited Legged Locomotion",
+  "title_zh": "从温度受限到电池受限的足式机器人运动",
+  "abstract": "On legged robots, sustained locomotion often ends in thermal shutdown rather than battery depletion: the heat of walking concentrates in a few joint motors, which overheat long before the battery is empty. We train thermally aware locomotion policies by reinforcement learning without ever observing temperature, and demonstrate this on a Unitree Go2 quadruped. We first identify a coupled 13-node lumped RC thermal network, fitted on two runs of a single robot and calibrated against the measured electrical power, that predicts all twelve motor temperatures with a mean RMSE below 1 $^\\circ$C across different robot instances, gaits, payloads, and speeds. Under a sustained gait, the temperatures the motors will settle at follow directly from the gait-averaged squared torques and joint speeds. Our core contribution is a reward that drives down the hottest predicted asymptotes: thermal time constants exceed the credit-assignment horizon of reinforcement learning by orders of magnitude, but predicted asymptotes respond to torque and joint speed within a single gait cycle, so the policy learns to lower and spread heat with no temperature input. On the robot, the policy turns sustained locomotion from temperature-limited to battery-limited: with a 5 kg payload at 1 m/s, a learned baseline reaches thermal shutdown after 19 minutes (1.1 km), whereas our policy runs the battery down after 174 minutes (10.0 km) with its hottest motor 14 $^\\circ$C below the shutdown threshold in a 26 $^\\circ$C room; on an unloaded factory circuit with stairs and ramps, the baseline overheats after 25 laps (6.2 km), while our policy completes 47 (11.2 km) on one battery with 22 $^\\circ$C of margin.",
+  "abstract_zh": "在足式机器人上，持续运动往往因热关机而非电池耗尽而终止：行走产生的热量集中在少数关节电机上，这些电机在电池耗尽之前很久就过热了。我们通过强化学习训练热感知的运动策略，而无需观察温度，并在 Unitree Go2 四足机器人上进行了演示。我们首先识别出一个耦合的 13 节点集总 RC 热网络，该网络在单台机器人的两次运行中拟合，并根据测量的电功率进行校准，能够在不同机器人实例、步态、负载和速度下以低于 1°C 的平均 RMSE 预测所有十二个电机的温度。在持续步态下，电机将达到的稳态温度直接由步态平均的平方力矩和关节速度决定。我们的核心贡献是一个奖励函数，它驱动降低最热的预测渐近温度：热时间常数超过强化学习的信用分配范围数个数量级，但预测的渐近温度在一个步态周期内对力矩和关节速度做出响应，因此策略学会在没有温度输入的情况下降低和分散热量。在机器人上，该策略将持续运动从温度受限转变为电池受限：在 5 kg 负载、1 m/s 的速度下，学习到的基线在 19 分钟（1.1 km）后达到热关机，而我们的策略在 26°C 的房间中运行 174 分钟（10.0 km）后电池耗尽，其最热电机比关机阈值低 14°C；在带有楼梯和坡道的无负载工厂环路上，基线在 25 圈（6.2 km）后过热，而我们的策略在一次电池充电下完成 47 圈（11.2 km），并具有 22°C 的余量。",
+  "tldr_zh": "强化学习策略无需温度输入，通过预测渐近温度降低电机热量，使机器人续航从热关机转为电池耗尽。",
+  "cover_zh": "机器人跑一半就过热关机？这个策略让它撑到电池耗尽！",
+  "authors": [
+    {
+      "name": "Raphaël Ségas",
+      "affiliation": ""
+    },
+    {
+      "name": "Balázs Opra",
+      "affiliation": ""
+    },
+    {
+      "name": "Léo Ghafari",
+      "affiliation": ""
+    },
+    {
+      "name": "Thomas Stewart",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "",
+  "categories": [
+    "cs.LG",
+    "cs.RO",
+    "eess.SY"
+  ],
+  "published": "2026-11-17",
+  "updated": "2026-11-17",
+  "arxiv_id": "2611.22231",
+  "pdf_url": "https://arxiv.org/pdf/2611.22231v1",
+  "abs_url": "http://arxiv.org/abs/2611.22231v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2611-22231.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2611-22231-p2.jpg",
+    "assets/img/covers/arxiv-2611-22231-p3.jpg",
+    "assets/img/covers/arxiv-2611-22231-p4.jpg"
+  ],
+  "channels": [
+    "locomotion"
+  ],
+  "badges": [],
+  "related_links": [],
+  "page_count": 9,
+  "source_tags": [
+    "llm_discover"
+  ],
+  "score": 15,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 12,
+      "hint": "频道关键词命中 6 个（locomotion、quadruped、gait、legged robot）"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 9 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "loco-manip-wbc",
+    "reason": "四足机器人热感知RL运动策略，解决持续行走过热问题，真机验证显著，对足式运动有参考价值。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "Woven by Toyota"
+  ],
+  "method_tags": [
+    "Reinforcement Learning",
+    "thermal-aware locomotion",
+    "reward design"
+  ],
+  "platform": [
+    "Unitree Go2"
+  ],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "yes",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}
