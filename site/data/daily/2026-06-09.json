@@ -243,6 +243,83 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2606-11187",
+      "source": "arxiv",
+      "title": "Next Forcing: Causal World Modeling with Multi-Chunk Prediction",
+      "title_zh": "Next Forcing：基于多块预测的因果世界建模",
+      "tldr_zh": "提出多块预测框架，加速视频世界模型训练与推理，提升精度。",
+      "cover_zh": "视频生成慢如蜗牛？这个新框架训练快2.3倍，推理还翻倍！",
+      "abstract_zh": "自回归视频生成已成为世界动作模型（WAMs）的强大范式。然而，现有方法存在训练收敛慢和收敛精度有限的问题，尤其是在高帧率下，因为训练监督仅限于当前块，缺乏对未来动态的明确信号；同时，由于迭代视频去噪，推理速度也较慢。本文提出Next Forcing，一种用于因果世界建模的多块预测（MCP）框架，能够实现更快的训练、更高的精度和加速的推理。受大语言模型中多令牌预测的启发，Next Forcing引入MCP训练目标，通过轻量级辅助MCP模块增强主模型，同时去噪多个未来时间范围（next¹、next²、next³块）的视频块。这些MCP模块在预测深度上形成因果链，利用从主模型多层融合的中间特征来预测未来动态，使得近期预测能够为远期预测提供信息，并向主模型提供密集的多尺度时间监督。在训练中，MCP模块显著加速收敛并提高收敛精度，尤其是在高帧率下：在50 fps下，Next Forcing在5k训练步数上相比LingBot-VA实现了93.1%的相对改进，收敛速度提升2.3倍，并在RoboTwin基准上取得了新的最先进结果（Clean/Random上分别为94.1%/93.5%）。在推理时，MCP模块可以保留，用于与当前块并行预测下一个视频块，实现2倍推理加速。Next Forcing还在PhyWorld（评估视频生成中物理规律遵循的基准）上展示了显著改进，并在通用视频预训练上实现了超过50%的FVD降低。",
+      "authors": [
+        "Gangwei Xu",
+        "Qihang Zhang",
+        "Jiaming Zhou"
+      ],
+      "authors_all": [
+        "Gangwei Xu",
+        "Qihang Zhang",
+        "Jiaming Zhou",
+        "Xing Zhu",
+        "Yujun Shen",
+        "Xin Yang",
+        "Yinghao Xu"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-06-09",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ HKUST"
+        },
+        {
+          "kind": "venue",
+          "label": "🎉 最新收录 · NeurIPS 2026"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2606-11187.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2606-11187-p2.jpg",
+        "assets/img/covers/arxiv-2606-11187-p3.jpg",
+        "assets/img/covers/arxiv-2606-11187-p4.jpg"
+      ],
+      "arxiv_id": "2606.11187",
+      "abs_url": "http://arxiv.org/abs/2606.11187v1",
+      "pdf_url": "https://arxiv.org/pdf/2606.11187v1",
+      "venue": "NeurIPS 2026",
+      "venue_announced": "2026-11-29",
+      "score": 55,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "world-model",
+        "reason": "提出多块预测因果世界模型，加速训练推理，提升物理一致性，属世界模型核心方向",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Robbyant",
+        "HUST",
+        "HKUST",
+        "HKUST (GZ)"
+      ],
+      "method_tags": [
+        "multi-chunk prediction",
+        "causal world modeling",
+        "video generation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2606-10371",
       "source": "arxiv",
       "title": "Test-time Adversarial Takeover: A Real-time Hijacking Interface against Robotic Diffusion Policies",
@@ -617,79 +694,6 @@
       "sim_stack": [],
       "method_family": "",
       "real_robot": "yes",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2606-11187",
-      "source": "arxiv",
-      "title": "Next Forcing: Causal World Modeling with Multi-Chunk Prediction",
-      "title_zh": "Next Forcing：基于多块预测的因果世界建模",
-      "tldr_zh": "提出多块预测框架，加速视频世界模型训练与推理，提升精度。",
-      "cover_zh": "视频生成慢如蜗牛？这个新框架训练快2.3倍，推理还翻倍！",
-      "abstract_zh": "自回归视频生成已成为世界动作模型（WAMs）的强大范式。然而，现有方法存在训练收敛慢和收敛精度有限的问题，尤其是在高帧率下，因为训练监督仅限于当前块，缺乏对未来动态的明确信号；同时，由于迭代视频去噪，推理速度也较慢。本文提出Next Forcing，一种用于因果世界建模的多块预测（MCP）框架，能够实现更快的训练、更高的精度和加速的推理。受大语言模型中多令牌预测的启发，Next Forcing引入MCP训练目标，通过轻量级辅助MCP模块增强主模型，同时去噪多个未来时间范围（next¹、next²、next³块）的视频块。这些MCP模块在预测深度上形成因果链，利用从主模型多层融合的中间特征来预测未来动态，使得近期预测能够为远期预测提供信息，并向主模型提供密集的多尺度时间监督。在训练中，MCP模块显著加速收敛并提高收敛精度，尤其是在高帧率下：在50 fps下，Next Forcing在5k训练步数上相比LingBot-VA实现了93.1%的相对改进，收敛速度提升2.3倍，并在RoboTwin基准上取得了新的最先进结果（Clean/Random上分别为94.1%/93.5%）。在推理时，MCP模块可以保留，用于与当前块并行预测下一个视频块，实现2倍推理加速。Next Forcing还在PhyWorld（评估视频生成中物理规律遵循的基准）上展示了显著改进，并在通用视频预训练上实现了超过50%的FVD降低。",
-      "authors": [
-        "Gangwei Xu",
-        "Qihang Zhang",
-        "Jiaming Zhou"
-      ],
-      "authors_all": [
-        "Gangwei Xu",
-        "Qihang Zhang",
-        "Jiaming Zhou",
-        "Xing Zhu",
-        "Yujun Shen",
-        "Xin Yang",
-        "Yinghao Xu"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-06-09",
-      "channels": [
-        "manipulation",
-        "world-model"
-      ],
-      "badges": [
-        {
-          "kind": "lab",
-          "label": "⭐ HKUST"
-        }
-      ],
-      "cover_image": "assets/img/covers/arxiv-2606-11187.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2606-11187-p2.jpg",
-        "assets/img/covers/arxiv-2606-11187-p3.jpg",
-        "assets/img/covers/arxiv-2606-11187-p4.jpg"
-      ],
-      "arxiv_id": "2606.11187",
-      "abs_url": "http://arxiv.org/abs/2606.11187v1",
-      "pdf_url": "https://arxiv.org/pdf/2606.11187v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 45,
-      "judge": {
-        "relevant": true,
-        "research_value": "high",
-        "primary_channel": "world-model",
-        "reason": "提出多块预测因果世界模型，加速训练推理，提升物理一致性，属世界模型核心方向",
-        "model": "deepseek-v4-flash"
-      },
-      "institutions": [
-        "Robbyant",
-        "HUST",
-        "HKUST",
-        "HKUST (GZ)"
-      ],
-      "method_tags": [
-        "multi-chunk prediction",
-        "causal world modeling",
-        "video generation"
-      ],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1675,6 +1679,76 @@
       ]
     },
     {
+      "id": "arxiv-2606-10517",
+      "source": "arxiv",
+      "title": "LAFP: Preserving Latent Action Structure in Latent Policy Learning via Flow Matching",
+      "title_zh": "LAFP：通过流匹配在潜在策略学习中保留潜在动作结构",
+      "tldr_zh": "提出LAFP，用流匹配和推理时插值保留潜在动作结构，提升模仿学习成功率。",
+      "cover_zh": "模仿学习新突破｜流匹配+插值机制让潜在动作结构不再崩塌",
+      "abstract_zh": "从大规模无标签视频中学习高质量的潜在动作，并结合有限的真实世界交互数据训练动作解码器，已成为可扩展潜在策略学习的一种有前景的范式。然而，现有方法通常依赖行为克隆，这倾向于将固有的多模态动作分布坍缩为单模态，从而破坏预训练的潜在动作结构。虽然流匹配提供了一种潜在的替代方案，但由于所学策略的随机性，直接应用它会导致潜在动作与物理动作在动作解码器训练期间出现错位。为了解决这些问题，我们提出了潜在动作流策略（LAFP），它利用流匹配进行潜在策略学习，并引入了一种推理时插值机制来缓解随机性引起的错位。实验结果表明，LAFP在下游模仿学习任务上持续优于先前方法，成功率达到10-15%的提升，同时额外推理开销不到1倍。",
+      "authors": [
+        "Jiexi Lyu",
+        "Xizhou Bu",
+        "Qingqiu Huang"
+      ],
+      "authors_all": [
+        "Jiexi Lyu",
+        "Xizhou Bu",
+        "Qingqiu Huang",
+        "Chufeng Tang",
+        "Xiaoshuai Hao",
+        "Hongbo Wang",
+        "Wei Li"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-06-09",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "venue",
+          "label": "🎉 最新收录 · NeurIPS 2026"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2606-10517.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2606-10517-p2.jpg",
+        "assets/img/covers/arxiv-2606-10517-p3.jpg",
+        "assets/img/covers/arxiv-2606-10517-p4.jpg"
+      ],
+      "arxiv_id": "2606.10517",
+      "abs_url": "http://arxiv.org/abs/2606.10517v1",
+      "pdf_url": "https://arxiv.org/pdf/2606.10517v1",
+      "venue": "NeurIPS 2026",
+      "venue_announced": "2026-11-29",
+      "score": 16,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "提出LAFP方法，用流匹配改进潜在策略学习，解决多模态动作分布坍缩和对齐问题，在模仿学习任务上显著提升成功率。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Fudan University",
+        "Morphi"
+      ],
+      "method_tags": [
+        "Flow Matching",
+        "Latent Policy Learning",
+        "Behavior Cloning"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2606-10273",
       "source": "arxiv_discover",
       "title": "Locomotion analysis of a quadruped interacting with the lunar granular surface",
@@ -2115,71 +2189,6 @@
       "sim_stack": [],
       "method_family": "",
       "real_robot": "yes",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2606-10517",
-      "source": "arxiv",
-      "title": "LAFP: Preserving Latent Action Structure in Latent Policy Learning via Flow Matching",
-      "title_zh": "LAFP：通过流匹配在潜在策略学习中保留潜在动作结构",
-      "tldr_zh": "提出LAFP，用流匹配和推理时插值保留潜在动作结构，提升模仿学习成功率。",
-      "cover_zh": "模仿学习新突破｜流匹配+插值机制让潜在动作结构不再崩塌",
-      "abstract_zh": "从大规模无标签视频中学习高质量的潜在动作，并结合有限的真实世界交互数据训练动作解码器，已成为可扩展潜在策略学习的一种有前景的范式。然而，现有方法通常依赖行为克隆，这倾向于将固有的多模态动作分布坍缩为单模态，从而破坏预训练的潜在动作结构。虽然流匹配提供了一种潜在的替代方案，但由于所学策略的随机性，直接应用它会导致潜在动作与物理动作在动作解码器训练期间出现错位。为了解决这些问题，我们提出了潜在动作流策略（LAFP），它利用流匹配进行潜在策略学习，并引入了一种推理时插值机制来缓解随机性引起的错位。实验结果表明，LAFP在下游模仿学习任务上持续优于先前方法，成功率达到10-15%的提升，同时额外推理开销不到1倍。",
-      "authors": [
-        "Jiexi Lyu",
-        "Xizhou Bu",
-        "Qingqiu Huang"
-      ],
-      "authors_all": [
-        "Jiexi Lyu",
-        "Xizhou Bu",
-        "Qingqiu Huang",
-        "Chufeng Tang",
-        "Xiaoshuai Hao",
-        "Hongbo Wang",
-        "Wei Li"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-06-09",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2606-10517.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2606-10517-p2.jpg",
-        "assets/img/covers/arxiv-2606-10517-p3.jpg",
-        "assets/img/covers/arxiv-2606-10517-p4.jpg"
-      ],
-      "arxiv_id": "2606.10517",
-      "abs_url": "http://arxiv.org/abs/2606.10517v1",
-      "pdf_url": "https://arxiv.org/pdf/2606.10517v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {
-        "relevant": true,
-        "research_value": "high",
-        "primary_channel": "manipulation",
-        "reason": "提出LAFP方法，用流匹配改进潜在策略学习，解决多模态动作分布坍缩和对齐问题，在模仿学习任务上显著提升成功率。",
-        "model": "deepseek-v4-flash"
-      },
-      "institutions": [
-        "Fudan University",
-        "Morphi"
-      ],
-      "method_tags": [
-        "Flow Matching",
-        "Latent Policy Learning",
-        "Behavior Cloning"
-      ],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
