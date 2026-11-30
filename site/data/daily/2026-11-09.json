@@ -278,9 +278,9 @@
       "source": "video_youtube",
       "title": "Atlas on a Roll | Classical Motor Controls and Whole-Body RL | Boston Dynamics",
       "title_zh": "Atlas 滚动前进 | 经典电机控制与全身强化学习 | Boston Dynamics",
-      "tldr_zh": "Boston Dynamics 为 Atlas 加轮子，测试全身强化学习控制器与真实执行器的协同。",
-      "cover_zh": "给 Atlas 装上轮子？实测全身 RL 控制器与真实执行器的极限配合",
-      "abstract_zh": "现实世界中的机器人会面临我们无法总是预见或在实验室中重现的挑战和条件，因此我们必须发挥创造力来突破极限。为 Atlas 添加轮子是一个测试平台，用于观察学习到的全身控制器如何与真实执行器协同工作，并在其性能包络的边缘运行。了解更多关于我们如何测试系统以确保可靠性的信息：https://bostondynamics.com/blog/atlas-on-a-roll/ 加入我们的团队：https://bostondynamics.com/careers/",
+      "tldr_zh": "Boston Dynamics 为 Atlas 加轮子，测试全身强化学习控制器与真实执行器的配合。",
+      "cover_zh": "给 Atlas 装上轮子？实测全身 RL 控制器极限",
+      "abstract_zh": "现实世界中的机器人会面临我们无法总是预测或在实验室中重现的挑战和条件，因此我们必须发挥创造力来突破极限。为 Atlas 添加轮子是一个测试平台，用于观察学习到的全身控制器如何与真实执行器协同工作，并在其性能包络的边缘运行。了解更多关于我们如何测试系统以确保可靠性的信息：https://bostondynamics.com/blog/atlas-on-a-roll/ 加入我们的团队：https://bostondynamics.com/careers/",
       "authors": [],
       "authors_all": [],
       "primary_category": "video",
@@ -841,6 +841,71 @@
       "demo_videos": [],
       "github": {},
       "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-12200",
+      "source": "arxiv_discover",
+      "title": "Learning to Act with World Models by Valuing What Comes Next",
+      "title_zh": "通过评估后续状态，利用世界模型学习行动",
+      "tldr_zh": "WM-PPO结合世界模型与评论家，利用预测后继状态提升稀疏奖励任务成功率。",
+      "cover_zh": "稀疏奖励不再迷茫！世界模型让PPO成功率飙升",
+      "abstract_zh": "稀疏的终端奖励几乎无法告诉智能体每一步的贡献。大量缺失的信息隐含在环境动态中，因为每次状态转移都可能在奖励到来之前很久就改变成功的条件。在真实转移上训练的世界模型可以学习预测每个动作会改变什么，但预测的观测本身并不能表明成功是否变得更可能。在二元终端奖励下，PPO 的评论家通过估计当前策略的成功概率来做出这一判断，但仅限于智能体到达的状态。我们的方法 WM-PPO 优雅地将两者结合。对于策略采样的每个动作，无论是否执行，世界模型预测下一个观测，评论家评估预测的后继状态。在策略通道中，这些值之间的比较为策略提供辅助优势；在价值通道中，它们的均值为评论家提供辅助目标。一个共享门控根据训练早期具有相似边际的比较预测真实结果的可靠性来加权两个通道。策略、评论家和世界模型都从智能体自身的交互中学习，无需教师或特权信息，且推理时仅使用策略。在相当数量的真实环境步数下，WM-PPO 在 ALFWorld 上将成功率从 PPO 的 63.5% 提高到 87.5%，在 ScienceWorld 上从 39.3% 提高到 52.9%。在 ALFWorld 上，它匹配了我们测试的最强 PPO 改进方法，在 ScienceWorld 上比其中最好的方法高出 6.5 个百分点。训练后的策略更经常在放置物体或提交答案之前完成前置步骤。",
+      "authors": [
+        "Chenghao Gao",
+        "Zhi Zhang",
+        "Dian Jin"
+      ],
+      "authors_all": [
+        "Chenghao Gao",
+        "Zhi Zhang",
+        "Dian Jin",
+        "Yihe Pan",
+        "Doudou Zhou"
+      ],
+      "primary_category": "",
+      "published": "2026-11-09",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ NUS"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-12200.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-12200-p2.jpg",
+        "assets/img/covers/arxiv-2611-12200-p3.jpg",
+        "assets/img/covers/arxiv-2611-12200-p4.jpg"
+      ],
+      "arxiv_id": "2611.12200",
+      "abs_url": "http://arxiv.org/abs/2611.12200v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.12200v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 34,
+      "judge": {},
+      "institutions": [
+        "National University of Singapore",
+        "University of California, Los Angeles",
+        "Fudan University"
+      ],
+      "method_tags": [
+        "World Model",
+        "PPO",
+        "RL"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "no",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "llm_discover"
+      ]
     },
     {
       "id": "arxiv-2611-12295",
@@ -2181,58 +2246,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2611-12200",
-      "source": "arxiv_discover",
-      "title": "Learning to Act with World Models by Valuing What Comes Next",
-      "title_zh": "通过评估后续状态，利用世界模型学习行动",
-      "tldr_zh": "WM-PPO结合世界模型与评论家，利用预测后继状态提升稀疏奖励任务成功率。",
-      "cover_zh": "稀疏奖励不再迷茫！世界模型让PPO成功率飙升",
-      "abstract_zh": "稀疏的终端奖励几乎无法告诉智能体每一步的贡献。大量缺失的信息隐含在环境动态中，因为每次状态转移都可能在奖励到来之前很久就改变成功的条件。在真实转移上训练的世界模型可以学习预测每个动作会改变什么，但预测的观测本身并不能表明成功是否变得更可能。在二元终端奖励下，PPO 的评论家通过估计当前策略的成功概率来做出这一判断，但仅限于智能体到达的状态。我们的方法 WM-PPO 优雅地将两者结合。对于策略采样的每个动作，无论是否执行，世界模型预测下一个观测，评论家评估预测的后继状态。在策略通道中，这些值之间的比较为策略提供辅助优势；在价值通道中，它们的均值为评论家提供辅助目标。一个共享门控根据训练早期具有相似边际的比较预测真实结果的可靠性来加权两个通道。策略、评论家和世界模型都从智能体自身的交互中学习，无需教师或特权信息，且推理时仅使用策略。在相当数量的真实环境步数下，WM-PPO 在 ALFWorld 上将成功率从 PPO 的 63.5% 提高到 87.5%，在 ScienceWorld 上从 39.3% 提高到 52.9%。在 ALFWorld 上，它匹配了我们测试的最强 PPO 改进方法，在 ScienceWorld 上比其中最好的方法高出 6.5 个百分点。训练后的策略更经常在放置物体或提交答案之前完成前置步骤。",
-      "authors": [
-        "Chenghao Gao",
-        "Zhi Zhang",
-        "Dian Jin"
-      ],
-      "authors_all": [
-        "Chenghao Gao",
-        "Zhi Zhang",
-        "Dian Jin",
-        "Yihe Pan",
-        "Doudou Zhou"
-      ],
-      "primary_category": "",
-      "published": "2026-11-09",
-      "channels": [
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-12200.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-12200-p2.jpg",
-        "assets/img/covers/arxiv-2611-12200-p3.jpg",
-        "assets/img/covers/arxiv-2611-12200-p4.jpg"
-      ],
-      "arxiv_id": "2611.12200",
-      "abs_url": "http://arxiv.org/abs/2611.12200v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.12200v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 9,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": [
-        "llm_discover"
-      ]
-    },
-    {
       "id": "arxiv-2611-12324",
       "source": "arxiv_discover",
       "title": "How Many Exposures Does a World Model Need? Learning Unseen Game Mechanics at Test Time",
@@ -2270,8 +2283,15 @@
       "venue_announced": "",
       "score": 9,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Third Intelligence, Inc.",
+        "The University of Tokyo"
+      ],
+      "method_tags": [
+        "World Model",
+        "test-time training",
+        "next-frame prediction"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",

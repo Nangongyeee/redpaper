@@ -142,6 +142,71 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2611-10806",
+      "source": "arxiv_discover",
+      "title": "WARP-JEPA: World-Model-in-the-Loop Amortized Rollout Planning for Frozen Hierarchical Joint-Embedding Predictive Architectures",
+      "title_zh": "WARP-JEPA：面向冻结分层联合嵌入预测架构的世界模型在环摊销滚动规划",
+      "tldr_zh": "WARP-JEPA用学习到的提议器替代测试时梯度优化，在冻结世界模型下实现更快更准的规划。",
+      "cover_zh": "冻结世界模型也能快18倍？这个规划框架让推理起飞",
+      "abstract_zh": "分层联合嵌入预测架构（H-JEPA）能够实现长时程视觉控制，但依赖于昂贵的测试时梯度下降进行规划。我们的分析表明，迭代优化消耗了高达97.7%的回合运行时间，并且较低的预测滚动成本并不一定转化为成功的控制。我们进一步发现了长时程顶层组合与短两步子级规划之间的规划时域不对称性。为了解决这些挑战，我们提出了WARP-JEPA，一种分层摊销规划框架，它用学习到的多候选轨迹提议器取代在线梯度优化，同时保持世界模型冻结。WARP-JEPA在顶层结合了一个轻量级的世界模型在环因果Transformer，在子级则使用并行残差MLP。提议器使用基于模型的滚动成本和best-of-K行为克隆进行训练，从而无需测试时梯度优化即可实现高效的候选选择。在四个基准测试的30个冻结H-JEPA模型上，WARP-JEPA在长时程任务上实现了9.6-18.8倍的回合推理加速（在Cube上为2.9-3.0倍），并将任务成功率提高了最多33.3个百分点。这些结果表明，摊销规划可以在不重新训练世界模型的情况下显著提高推理效率和控制性能。代码可在https://github.com/hideinsewer/WARP-JEPA获取。",
+      "authors": [
+        "Junjie Li",
+        "Zhaojiacheng Zhou",
+        "Kaixiang Wang"
+      ],
+      "authors_all": [
+        "Junjie Li",
+        "Zhaojiacheng Zhou",
+        "Kaixiang Wang",
+        "Zihan Wang",
+        "QingSong Zhao",
+        "Jiong Lou",
+        "Jie Li"
+      ],
+      "primary_category": "",
+      "published": "2026-11-07",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ SJTU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-10806.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-10806-p2.jpg",
+        "assets/img/covers/arxiv-2611-10806-p3.jpg",
+        "assets/img/covers/arxiv-2611-10806-p4.jpg"
+      ],
+      "arxiv_id": "2611.10806",
+      "abs_url": "http://arxiv.org/abs/2611.10806v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.10806v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 48,
+      "judge": {},
+      "institutions": [
+        "Shanghai Jiao Tong University"
+      ],
+      "method_tags": [
+        "World Model",
+        "Behavior Cloning",
+        "Amortized Planning"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "llm_discover"
+      ]
+    },
+    {
       "id": "arxiv-2611-10343",
       "source": "arxiv",
       "title": "GUARD: Anomaly-Informed Q-Steering for Generative Robot Policies in Dexterous Manipulation",
@@ -402,60 +467,6 @@
       "demo_videos": [],
       "github": {},
       "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-10806",
-      "source": "arxiv_discover",
-      "title": "WARP-JEPA: World-Model-in-the-Loop Amortized Rollout Planning for Frozen Hierarchical Joint-Embedding Predictive Architectures",
-      "title_zh": "WARP-JEPA：面向冻结分层联合嵌入预测架构的世界模型在环摊销滚动规划",
-      "tldr_zh": "WARP-JEPA用学习到的提议器替代测试时梯度优化，在冻结世界模型下实现更快更准的规划。",
-      "cover_zh": "冻结世界模型也能快18倍？这个规划框架让推理起飞",
-      "abstract_zh": "分层联合嵌入预测架构（H-JEPA）能够实现长时程视觉控制，但依赖于昂贵的测试时梯度下降进行规划。我们的分析表明，迭代优化消耗了高达97.7%的回合运行时间，并且较低的预测滚动成本并不一定转化为成功的控制。我们进一步发现了长时程顶层组合与短两步子级规划之间的规划时域不对称性。为了解决这些挑战，我们提出了WARP-JEPA，一种分层摊销规划框架，它用学习到的多候选轨迹提议器取代在线梯度优化，同时保持世界模型冻结。WARP-JEPA在顶层结合了一个轻量级的世界模型在环因果Transformer，在子级则使用并行残差MLP。提议器使用基于模型的滚动成本和best-of-K行为克隆进行训练，从而无需测试时梯度优化即可实现高效的候选选择。在四个基准测试的30个冻结H-JEPA模型上，WARP-JEPA在长时程任务上实现了9.6-18.8倍的回合推理加速（在Cube上为2.9-3.0倍），并将任务成功率提高了最多33.3个百分点。这些结果表明，摊销规划可以在不重新训练世界模型的情况下显著提高推理效率和控制性能。代码可在https://github.com/hideinsewer/WARP-JEPA获取。",
-      "authors": [
-        "Junjie Li",
-        "Zhaojiacheng Zhou",
-        "Kaixiang Wang"
-      ],
-      "authors_all": [
-        "Junjie Li",
-        "Zhaojiacheng Zhou",
-        "Kaixiang Wang",
-        "Zihan Wang",
-        "QingSong Zhao",
-        "Jiong Lou",
-        "Jie Li"
-      ],
-      "primary_category": "",
-      "published": "2026-11-07",
-      "channels": [
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-10806.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-10806-p2.jpg",
-        "assets/img/covers/arxiv-2611-10806-p3.jpg",
-        "assets/img/covers/arxiv-2611-10806-p4.jpg"
-      ],
-      "arxiv_id": "2611.10806",
-      "abs_url": "http://arxiv.org/abs/2611.10806v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.10806v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 23,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": [
-        "llm_discover"
-      ]
     },
     {
       "id": "arxiv-2611-10451",

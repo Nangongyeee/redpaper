@@ -381,6 +381,140 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2611-07261",
+      "source": "arxiv_discover",
+      "title": "An Empirical Study of Reinforcement Learning for Keypoint Positioning of Deformable Linear Objects",
+      "title_zh": "面向可变形线性物体关键点定位的强化学习实证研究",
+      "tldr_zh": "强化学习实现可变形线性物体关键点定位，仿真到现实零样本迁移成功。",
+      "cover_zh": "不用真实数据微调！这个RL策略让可变形物体操作零样本迁移成功",
+      "abstract_zh": "可变形线性物体（DLO）操作具有挑战性，因为高维构型、非线性接触动力学以及多样的材料和几何特性会产生广泛的对象响应，这些响应既难以建模，又需要大量数据来学习。本文研究强化学习用于一端夹持的DLO平面操作，重点关注训练效率、观测设计、鲁棒性和零样本仿真到现实迁移。我们比较了三种近端策略优化训练栈，发现GPU并行的MuJoCo Playground栈在相同的实际时间预算下，比基于CPU的替代方案收敛更快且性能更一致。相对关键点观测和非对称演员-评论家公式进一步提高了学习效率。通过观测噪声、延迟、域随机化和扰动训练的策略在仿真中实现了单点跟踪96.4%、扰动恢复98.0%和两点跟踪88.8%的成功率。使用无标记RGB-D关键点估计，策略无需真实世界微调即可迁移，分别在物理试验中成功9/10、10/10和8/10次。",
+      "authors": [
+        "Vinay Rodrigues",
+        "Sara Zeynalpour",
+        "Gokhan Solak"
+      ],
+      "authors_all": [
+        "Vinay Rodrigues",
+        "Sara Zeynalpour",
+        "Gokhan Solak",
+        "Sebastian Hjorth",
+        "Arash Ajoudani"
+      ],
+      "primary_category": "",
+      "published": "2026-11-05",
+      "channels": [
+        "manipulation",
+        "sim2real"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ IIT (Italy)"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-07261.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-07261-p2.jpg",
+        "assets/img/covers/arxiv-2611-07261-p3.jpg",
+        "assets/img/covers/arxiv-2611-07261-p4.jpg"
+      ],
+      "arxiv_id": "2611.07261",
+      "abs_url": "http://arxiv.org/abs/2611.07261v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.07261v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "Istituto Italiano di Tecnologia (IIT)",
+        "Università degli Studi di Genova"
+      ],
+      "method_tags": [
+        "Reinforcement Learning",
+        "PPO",
+        "sim-to-real"
+      ],
+      "platform": [],
+      "sim_stack": [
+        "MuJoCo Playground"
+      ],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "llm_discover"
+      ]
+    },
+    {
+      "id": "arxiv-2611-07513",
+      "source": "arxiv_discover",
+      "title": "Concertina: Embodying Manipulation and Cognition in One Diffusion Vision-Language Model",
+      "title_zh": "Concertina：在一个扩散视觉语言模型中同时体现操作与认知",
+      "tldr_zh": "Concertina将连续轨迹表示与生成直接嵌入共享扩散VLM骨干，实现操作与认知统一。",
+      "cover_zh": "动作生成只占0.21%参数？这个扩散VLM把操作和认知塞进同一个骨干",
+      "abstract_zh": "大多数视觉-语言-动作（VLA）策略将操作与认知解耦，通过将外部动作机制附加到视觉语言模型（VLM）上——要么将动作量化为离散令牌，其误差与物理位移没有稳定的对应关系，要么将连续轨迹生成委托给单独的动作专家，其梯度与VLM骨干竞争或被阻止更新VLM骨干。我们认为，操作与认知应该体现在同一个模型中，从解耦的VLA转向具身视觉语言模型（eVLM）。我们介绍了Concertina，一种eVLM，它将连续轨迹表示、分块生成和物理坐标监督直接放在共享扩散VLM骨干的计算和参数路径上。每个控制时间步被编码为骨干隐藏空间中的一个连续潜在动作令牌，共享Transformer通过用于多模态预训练的相同损坏-重建算子重建时间有序的动作块。在4.46B模型中，活跃动作投影仅占参数的0.21%，且没有单独的动作生成器层，而代表性连续VLA中专用动作专家容量为16.5%-35.1%。使用我们提出的动作接口审计，我们确认跨时间轨迹耦合出现在共享骨干的中层和后期层，而不是在动作接口处。在标准基准上，Concertina在常规LIBERO上达到98.15%的平均成功率，在10,030任务的LIBERO-Plus基准上达到85.9%，在CALVIN ABC-D上平均完成链长为4.142。代码：https://github.com/lose4578/Concertina Hugging Face：https://huggingface.co/collections/Traly/concertina",
+      "authors": [
+        "Chengcheng Wang",
+        "Wei He",
+        "Wenhao Li"
+      ],
+      "authors_all": [
+        "Chengcheng Wang",
+        "Wei He",
+        "Wenhao Li",
+        "Hongguang Li",
+        "Kai Han",
+        "Jianyuan Guo",
+        "Chang Xu"
+      ],
+      "primary_category": "",
+      "published": "2026-11-05",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-07513.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-07513-p2.jpg",
+        "assets/img/covers/arxiv-2611-07513-p3.jpg",
+        "assets/img/covers/arxiv-2611-07513-p4.jpg"
+      ],
+      "arxiv_id": "2611.07513",
+      "abs_url": "http://arxiv.org/abs/2611.07513v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.07513v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "University of Sydney",
+        "TokenRhythm Technologies",
+        "City University of Hong Kong"
+      ],
+      "method_tags": [
+        "Diffusion VLM",
+        "VLA",
+        "continuous latent action token"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "llm_discover"
+      ]
+    },
+    {
       "id": "arxiv-2611-08338",
       "source": "arxiv",
       "title": "GPWM: Modeling the World as 3D Particle Motion",
@@ -1175,113 +1309,6 @@
       "demo_videos": [],
       "github": {},
       "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-07261",
-      "source": "arxiv_discover",
-      "title": "An Empirical Study of Reinforcement Learning for Keypoint Positioning of Deformable Linear Objects",
-      "title_zh": "面向可变形线性物体关键点定位的强化学习实证研究",
-      "tldr_zh": "强化学习实现可变形线性物体关键点定位，仿真到现实零样本迁移成功。",
-      "cover_zh": "不用真实数据微调！这个RL策略让可变形物体操作零样本迁移成功",
-      "abstract_zh": "可变形线性物体（DLO）操作具有挑战性，因为高维构型、非线性接触动力学以及多样的材料和几何特性会产生广泛的对象响应，这些响应既难以建模，又需要大量数据来学习。本文研究强化学习用于一端夹持的DLO平面操作，重点关注训练效率、观测设计、鲁棒性和零样本仿真到现实迁移。我们比较了三种近端策略优化训练栈，发现GPU并行的MuJoCo Playground栈在相同的实际时间预算下，比基于CPU的替代方案收敛更快且性能更一致。相对关键点观测和非对称演员-评论家公式进一步提高了学习效率。通过观测噪声、延迟、域随机化和扰动训练的策略在仿真中实现了单点跟踪96.4%、扰动恢复98.0%和两点跟踪88.8%的成功率。使用无标记RGB-D关键点估计，策略无需真实世界微调即可迁移，分别在物理试验中成功9/10、10/10和8/10次。",
-      "authors": [
-        "Vinay Rodrigues",
-        "Sara Zeynalpour",
-        "Gokhan Solak"
-      ],
-      "authors_all": [
-        "Vinay Rodrigues",
-        "Sara Zeynalpour",
-        "Gokhan Solak",
-        "Sebastian Hjorth",
-        "Arash Ajoudani"
-      ],
-      "primary_category": "",
-      "published": "2026-11-05",
-      "channels": [
-        "manipulation",
-        "sim2real"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-07261.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-07261-p2.jpg",
-        "assets/img/covers/arxiv-2611-07261-p3.jpg",
-        "assets/img/covers/arxiv-2611-07261-p4.jpg"
-      ],
-      "arxiv_id": "2611.07261",
-      "abs_url": "http://arxiv.org/abs/2611.07261v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.07261v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": [
-        "llm_discover"
-      ]
-    },
-    {
-      "id": "arxiv-2611-07513",
-      "source": "arxiv_discover",
-      "title": "Concertina: Embodying Manipulation and Cognition in One Diffusion Vision-Language Model",
-      "title_zh": "Concertina：在一个扩散视觉语言模型中同时体现操作与认知",
-      "tldr_zh": "Concertina将连续轨迹表示与生成直接嵌入共享扩散VLM骨干，实现操作与认知统一。",
-      "cover_zh": "动作生成只占0.21%参数？这个扩散VLM把操作和认知塞进同一个骨干",
-      "abstract_zh": "大多数视觉-语言-动作（VLA）策略将操作与认知解耦，通过将外部动作机制附加到视觉语言模型（VLM）上——要么将动作量化为离散令牌，其误差与物理位移没有稳定的对应关系，要么将连续轨迹生成委托给单独的动作专家，其梯度与VLM骨干竞争或被阻止更新VLM骨干。我们认为，操作与认知应该体现在同一个模型中，从解耦的VLA转向具身视觉语言模型（eVLM）。我们介绍了Concertina，一种eVLM，它将连续轨迹表示、分块生成和物理坐标监督直接放在共享扩散VLM骨干的计算和参数路径上。每个控制时间步被编码为骨干隐藏空间中的一个连续潜在动作令牌，共享Transformer通过用于多模态预训练的相同损坏-重建算子重建时间有序的动作块。在4.46B模型中，活跃动作投影仅占参数的0.21%，且没有单独的动作生成器层，而代表性连续VLA中专用动作专家容量为16.5%-35.1%。使用我们提出的动作接口审计，我们确认跨时间轨迹耦合出现在共享骨干的中层和后期层，而不是在动作接口处。在标准基准上，Concertina在常规LIBERO上达到98.15%的平均成功率，在10,030任务的LIBERO-Plus基准上达到85.9%，在CALVIN ABC-D上平均完成链长为4.142。代码：https://github.com/lose4578/Concertina Hugging Face：https://huggingface.co/collections/Traly/concertina",
-      "authors": [
-        "Chengcheng Wang",
-        "Wei He",
-        "Wenhao Li"
-      ],
-      "authors_all": [
-        "Chengcheng Wang",
-        "Wei He",
-        "Wenhao Li",
-        "Hongguang Li",
-        "Kai Han",
-        "Jianyuan Guo",
-        "Chang Xu"
-      ],
-      "primary_category": "",
-      "published": "2026-11-05",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-07513.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-07513-p2.jpg",
-        "assets/img/covers/arxiv-2611-07513-p3.jpg",
-        "assets/img/covers/arxiv-2611-07513-p4.jpg"
-      ],
-      "arxiv_id": "2611.07513",
-      "abs_url": "http://arxiv.org/abs/2611.07513v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.07513v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": [
-        "llm_discover"
-      ]
     },
     {
       "id": "arxiv-2611-07712",

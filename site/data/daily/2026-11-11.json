@@ -3,6 +3,69 @@
   "count": 17,
   "papers": [
     {
+      "id": "arxiv-2611-14985",
+      "source": "arxiv",
+      "title": "ILA: A Transferable Interface-Level Adapter for Compliant Humanoid Motion Tracking",
+      "title_zh": "ILA：一种用于合规人形运动跟踪的可迁移接口级适配器",
+      "tldr_zh": "ILA是一种无需传感器的接口级适配器，可提升人形机器人运动跟踪的合规性。",
+      "cover_zh": "无需传感器！这个适配器让机器人学会‘听话’",
+      "abstract_zh": "人形运动跟踪是复现人类运动的基础，也是遥操作和运动数据收集的重要工具。然而，在受限环境或人机物理交互中直接跟踪参考运动可能不安全，因此需要合规运动跟踪。我们提出ILA，一种无需专用交互传感器的合规人形运动跟踪接口级适配器。ILA从机器人的观测历史中调整运动参考，使机器人能够响应物理引导，同时保留预训练运动跟踪器的能力。作为接口级模块，ILA可直接插入不同的预训练运动跟踪器，无需重新训练适配器或跟踪策略。ILA完全在仿真中训练，以预测物理交互引起的参考修正。我们使用三种人形运动跟踪器评估ILA，与原始策略相比，引导目标误差降低了63.6%至75.4%。匹配的仿真研究和硬件实验进一步表明，ILA提高了对人类引导的响应性，同时保持了标称运动跟踪性能。这些结果证明，合规引导可作为预训练人形运动跟踪器的可重用、无传感器扩展。",
+      "authors": [
+        "ZhuoChang Cai",
+        "Zihao Yan",
+        "Jinxuan Zhu"
+      ],
+      "authors_all": [
+        "ZhuoChang Cai",
+        "Zihao Yan",
+        "Jinxuan Zhu",
+        "Yanjie Li",
+        "Hao Xiong"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-11",
+      "channels": [
+        "loco-manip-wbc",
+        "teleop"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ NUS"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-14985.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-14985-p2.jpg",
+        "assets/img/covers/arxiv-2611-14985-p3.jpg",
+        "assets/img/covers/arxiv-2611-14985-p4.jpg"
+      ],
+      "arxiv_id": "2611.14985",
+      "abs_url": "http://arxiv.org/abs/2611.14985v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.14985v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "Harbin Institute of Technology, Shenzhen",
+        "National University of Singapore"
+      ],
+      "method_tags": [
+        "motion tracking",
+        "compliant control",
+        "sim-to-real"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2611-15491",
       "source": "arxiv_discover",
       "title": "What Makes a VLA Reactive? A Study of Execution Strategies for Dynamic Manipulation",
@@ -248,8 +311,142 @@
       "venue_announced": "",
       "score": 32,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Beijing University of Chemical Technology",
+        "National University of Defense Technology",
+        "Noetix Robotics"
+      ],
+      "method_tags": [
+        "motion retargeting",
+        "contact-guided retargeting",
+        "humanoid motion tracking"
+      ],
+      "platform": [
+        "Unitree G1"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-14853",
+      "source": "arxiv",
+      "title": "Can I join you? Extended Social Force Based Model with Predictive Control and Barrier Functions for Humanoid Group Repositioning Amidst Obstacles",
+      "title_zh": "我能加入你们吗？基于扩展社会力模型与预测控制和障碍函数的人形机器人群体在障碍物中的重新定位",
+      "tldr_zh": "提出融合MPC与CBF的社会力模型，实现人形机器人群体安全重定位。",
+      "cover_zh": "人形机器人也能礼貌“插队”？新框架让群体重定位更安全平滑",
+      "abstract_zh": "随着社交和服务机器人越来越多地出现在公共交互空间中，它们可能在协调任务或与人互动时形成群体。仅初始的群体形成在动态环境中是不够的，因为当有人或另一个智能体加入、离开或穿过群体时，群体可能会被打乱。尽管群体动力学和重新定位已在群体机器人和虚拟智能体环境中得到广泛研究，但人形机器人群体中符合社会规范的重新定位行为却鲜有关注。现有的基于社会力的方法为群体行为提供了有用的基础，但它们处理障碍物的能力有限，并且随着环境复杂性的增加可能产生不安全行为。我们提出了一种新颖的框架，该框架调节传统的社会力，由模型预测控制（MPC）引导进行前瞻性规划，并由控制障碍函数（CBF）约束以提高机器人群体重新定位行为的安全性。该方法旨在在各种群体形成干扰下产生更安全且具有社会意识的群体重新定位行为。我们通过消融研究和在线用户研究在仿真中评估了该方法。结果表明，我们提出的方法能够在复杂环境中产生更平滑、更安全的重新定位行为，同时保持社会适当性。",
+      "authors": [
+        "Chuxuan Zhang",
+        "Niloofar Jahanshahi",
+        "Yasaman Etesam"
+      ],
+      "authors_all": [
+        "Chuxuan Zhang",
+        "Niloofar Jahanshahi",
+        "Yasaman Etesam",
+        "Mo Chen",
+        "Angelica Lim"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-11",
+      "channels": [
+        "loco-manip-wbc"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ SFU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-14853.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-14853-p2.jpg",
+        "assets/img/covers/arxiv-2611-14853-p3.jpg",
+        "assets/img/covers/arxiv-2611-14853-p4.jpg"
+      ],
+      "arxiv_id": "2611.14853",
+      "abs_url": "http://arxiv.org/abs/2611.14853v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.14853v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "Simon Fraser University"
+      ],
+      "method_tags": [
+        "Social Force",
+        "Model Predictive Control",
+        "Control Barrier Functions"
+      ],
+      "platform": [],
+      "sim_stack": [
+        "Gazebo"
+      ],
+      "method_family": "",
+      "real_robot": "no",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-14942",
+      "source": "arxiv",
+      "title": "Emergent Vision-Shaped Thinking in Text-Only Reasoning through Multimodal Training",
+      "title_zh": "多模态训练在纯文本推理中涌现出视觉形状思维",
+      "tldr_zh": "多模态训练让纯文本推理因果性依赖视觉表征。",
+      "cover_zh": "纯文本推理竟靠视觉思维？消融实验揭示因果证据",
+      "abstract_zh": "多模态训练是否会塑造语言模型的思考方式，即使输入仅为文本？我们通过针对性的因果消融实验来验证这一点，涵盖来自6个模型家族的10种多模态配置，并配有匹配的纯文本骨干网络和跨家族迁移控制。我们对比了需要心理场景构建的空间意象任务与仅靠符号规则即可解决的符号操作任务。我们在隐藏状态空间中识别出一个视觉-语言轴，并在推理时消融其投影。在Chameleon-7B中，这种消融使BIG-Bench Hard (BBH) navigate任务的准确率下降27.6个百分点，而布尔表达式任务保持不变（+5.6个百分点），形成33.2个百分点的双重分离。该效应具有方向特异性和层局部性，并扩展到心理旋转、折纸和视角采择等心理模拟任务，且不能由任务难度、推理深度或顺序更新负载解释。这些结果共同揭示了涌现的视觉形状思维（EVT）：纯文本推理因果性地征用了由视觉-语言训练引入或强化的表征，而不假设存在图像式的内部格式。所测量的效应在7-8B规模上空间集中，并在测试的32B配置中扩展到非空间视觉属性绑定。在双路径统一模型（BAGEL, Janus-Pro）中，因果手柄定位到生成路径，表现为紧凑的一维载体。理解路径也以更高秩、探针可解码的形式编码空间信息，但不是因果手柄。为了区分可解码性与因果使用，我们分析了集中度、对齐和语义位置。这些诊断解释了为什么行为、探测和干预可能产生分歧。因此，多模态训练重塑了纯文本推理的几何结构，而不仅仅是处理视觉输入的方式。",
+      "authors": [
+        "Qi Zhang",
+        "Bohan Wang",
+        "Qianru Sun"
+      ],
+      "authors_all": [
+        "Qi Zhang",
+        "Bohan Wang",
+        "Qianru Sun",
+        "Hanwang Zhang"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-11-11",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ NTU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-14942.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-14942-p2.jpg",
+        "assets/img/covers/arxiv-2611-14942-p3.jpg",
+        "assets/img/covers/arxiv-2611-14942-p4.jpg"
+      ],
+      "arxiv_id": "2611.14942",
+      "abs_url": "http://arxiv.org/abs/2611.14942v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.14942v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "Nanyang Technological University",
+        "Singapore Management University"
+      ],
+      "method_tags": [
+        "causal ablation",
+        "multimodal training",
+        "text-only reasoning"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -428,63 +625,18 @@
       "venue_announced": "",
       "score": 20,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "X Square Robot"
+      ],
+      "method_tags": [
+        "VLA",
+        "serving system",
+        "inference optimization"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-14985",
-      "source": "arxiv",
-      "title": "ILA: A Transferable Interface-Level Adapter for Compliant Humanoid Motion Tracking",
-      "title_zh": "ILA：一种用于合规人形运动跟踪的可迁移接口级适配器",
-      "tldr_zh": "ILA是一种无需传感器的接口级适配器，可提升人形机器人运动跟踪的合规性。",
-      "cover_zh": "无需传感器！这个适配器让机器人学会‘听话’",
-      "abstract_zh": "人形运动跟踪是复现人类运动的基础，也是遥操作和运动数据收集的重要工具。然而，在受限环境或人机物理交互中直接跟踪参考运动可能不安全，因此需要合规运动跟踪。我们提出ILA，一种无需专用交互传感器的合规人形运动跟踪接口级适配器。ILA从机器人的观测历史中调整运动参考，使机器人能够响应物理引导，同时保留预训练运动跟踪器的能力。作为接口级模块，ILA可直接插入不同的预训练运动跟踪器，无需重新训练适配器或跟踪策略。ILA完全在仿真中训练，以预测物理交互引起的参考修正。我们使用三种人形运动跟踪器评估ILA，与原始策略相比，引导目标误差降低了63.6%至75.4%。匹配的仿真研究和硬件实验进一步表明，ILA提高了对人类引导的响应性，同时保持了标称运动跟踪性能。这些结果证明，合规引导可作为预训练人形运动跟踪器的可重用、无传感器扩展。",
-      "authors": [
-        "ZhuoChang Cai",
-        "Zihao Yan",
-        "Jinxuan Zhu"
-      ],
-      "authors_all": [
-        "ZhuoChang Cai",
-        "Zihao Yan",
-        "Jinxuan Zhu",
-        "Yanjie Li",
-        "Hao Xiong"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-11",
-      "channels": [
-        "loco-manip-wbc",
-        "teleop"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-14985.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-14985-p2.jpg",
-        "assets/img/covers/arxiv-2611-14985-p3.jpg",
-        "assets/img/covers/arxiv-2611-14985-p4.jpg"
-      ],
-      "arxiv_id": "2611.14985",
-      "abs_url": "http://arxiv.org/abs/2611.14985v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.14985v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -661,8 +813,17 @@
       "venue_announced": "",
       "score": 19,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Seoul National University",
+        "Microsoft",
+        "Cox School of Business",
+        "Southern Methodist University"
+      ],
+      "method_tags": [
+        "causal effect estimation",
+        "time-series foundation models",
+        "tabular foundation models"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -774,58 +935,14 @@
       "venue_announced": "",
       "score": 9,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-14853",
-      "source": "arxiv",
-      "title": "Can I join you? Extended Social Force Based Model with Predictive Control and Barrier Functions for Humanoid Group Repositioning Amidst Obstacles",
-      "title_zh": "我能加入你们吗？基于扩展社会力模型与预测控制和障碍函数的人形机器人群体在障碍物中的重新定位",
-      "tldr_zh": "提出融合MPC与CBF的社会力模型，实现人形机器人群体安全重定位。",
-      "cover_zh": "人形机器人也能礼貌“插队”？新框架让群体重定位更安全平滑",
-      "abstract_zh": "随着社交和服务机器人越来越多地出现在公共交互空间中，它们可能在协调任务或与人互动时形成群体。仅初始的群体形成在动态环境中是不够的，因为当有人或另一个智能体加入、离开或穿过群体时，群体可能会被打乱。尽管群体动力学和重新定位已在群体机器人和虚拟智能体环境中得到广泛研究，但人形机器人群体中符合社会规范的重新定位行为却鲜有关注。现有的基于社会力的方法为群体行为提供了有用的基础，但它们处理障碍物的能力有限，并且随着环境复杂性的增加可能产生不安全行为。我们提出了一种新颖的框架，该框架调节传统的社会力，由模型预测控制（MPC）引导进行前瞻性规划，并由控制障碍函数（CBF）约束以提高机器人群体重新定位行为的安全性。该方法旨在在各种群体形成干扰下产生更安全且具有社会意识的群体重新定位行为。我们通过消融研究和在线用户研究在仿真中评估了该方法。结果表明，我们提出的方法能够在复杂环境中产生更平滑、更安全的重新定位行为，同时保持社会适当性。",
-      "authors": [
-        "Chuxuan Zhang",
-        "Niloofar Jahanshahi",
-        "Yasaman Etesam"
+      "institutions": [
+        "University of Texas at El Paso"
       ],
-      "authors_all": [
-        "Chuxuan Zhang",
-        "Niloofar Jahanshahi",
-        "Yasaman Etesam",
-        "Mo Chen",
-        "Angelica Lim"
+      "method_tags": [
+        "model-based RL",
+        "world model",
+        "opponent modeling"
       ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-11",
-      "channels": [
-        "loco-manip-wbc"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-14853.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-14853-p2.jpg",
-        "assets/img/covers/arxiv-2611-14853-p3.jpg",
-        "assets/img/covers/arxiv-2611-14853-p4.jpg"
-      ],
-      "arxiv_id": "2611.14853",
-      "abs_url": "http://arxiv.org/abs/2611.14853v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.14853v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -872,57 +989,14 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-14942",
-      "source": "arxiv",
-      "title": "Emergent Vision-Shaped Thinking in Text-Only Reasoning through Multimodal Training",
-      "title_zh": "多模态训练在纯文本推理中涌现出视觉形状思维",
-      "tldr_zh": "多模态训练让纯文本推理因果性依赖视觉表征。",
-      "cover_zh": "纯文本推理竟靠视觉思维？消融实验揭示因果证据",
-      "abstract_zh": "多模态训练是否会塑造语言模型的思考方式，即使输入仅为文本？我们通过针对性的因果消融实验来验证这一点，涵盖来自6个模型家族的10种多模态配置，并配有匹配的纯文本骨干网络和跨家族迁移控制。我们对比了需要心理场景构建的空间意象任务与仅靠符号规则即可解决的符号操作任务。我们在隐藏状态空间中识别出一个视觉-语言轴，并在推理时消融其投影。在Chameleon-7B中，这种消融使BIG-Bench Hard (BBH) navigate任务的准确率下降27.6个百分点，而布尔表达式任务保持不变（+5.6个百分点），形成33.2个百分点的双重分离。该效应具有方向特异性和层局部性，并扩展到心理旋转、折纸和视角采择等心理模拟任务，且不能由任务难度、推理深度或顺序更新负载解释。这些结果共同揭示了涌现的视觉形状思维（EVT）：纯文本推理因果性地征用了由视觉-语言训练引入或强化的表征，而不假设存在图像式的内部格式。所测量的效应在7-8B规模上空间集中，并在测试的32B配置中扩展到非空间视觉属性绑定。在双路径统一模型（BAGEL, Janus-Pro）中，因果手柄定位到生成路径，表现为紧凑的一维载体。理解路径也以更高秩、探针可解码的形式编码空间信息，但不是因果手柄。为了区分可解码性与因果使用，我们分析了集中度、对齐和语义位置。这些诊断解释了为什么行为、探测和干预可能产生分歧。因此，多模态训练重塑了纯文本推理的几何结构，而不仅仅是处理视觉输入的方式。",
-      "authors": [
-        "Qi Zhang",
-        "Bohan Wang",
-        "Qianru Sun"
+      "institutions": [
+        "Deakin University"
       ],
-      "authors_all": [
-        "Qi Zhang",
-        "Bohan Wang",
-        "Qianru Sun",
-        "Hanwang Zhang"
+      "method_tags": [
+        "frozen foundation-model experts",
+        "calibrated score fusion",
+        "feature fusion"
       ],
-      "primary_category": "cs.AI",
-      "published": "2026-11-11",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-14942.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-14942-p2.jpg",
-        "assets/img/covers/arxiv-2611-14942-p3.jpg",
-        "assets/img/covers/arxiv-2611-14942-p4.jpg"
-      ],
-      "arxiv_id": "2611.14942",
-      "abs_url": "http://arxiv.org/abs/2611.14942v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.14942v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -970,12 +1044,21 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University of Michigan–Dearborn",
+        "Hanyang University"
+      ],
+      "method_tags": [
+        "World Model",
+        "Active Inference",
+        "RSSM"
+      ],
       "platform": [],
-      "sim_stack": [],
+      "sim_stack": [
+        "CARLA"
+      ],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "no",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
