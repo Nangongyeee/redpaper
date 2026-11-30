@@ -1,7 +1,307 @@
 {
   "date": "2026-11-26",
-  "count": 3,
+  "count": 9,
   "papers": [
+    {
+      "id": "arxiv-2611-35402",
+      "source": "arxiv",
+      "title": "Bio-Skin-Palm: An Open-Source Multimodal Tactile Sensor for the Palm of Dexterous Robotic Hands",
+      "title_zh": "Bio-Skin-Palm：一种用于灵巧机械手掌部的开源多模态触觉传感器",
+      "tldr_zh": "开源低成本多模态手掌传感器，提升灵巧手感知与操作。",
+      "cover_zh": "手掌也能感知了？开源多模态传感器让灵巧手更聪明",
+      "abstract_zh": "触觉感知对灵巧操作至关重要，但大多数机械手仍以指尖为中心，手掌这一最大的连续交互表面却未被感知。我们的见解是，手掌感知应补充而非复制指尖感知，在交互生命周期（接触前、接触中、接触后）中提供多模态感知。我们提出 Bio-Skin-Palm，一种开源、低成本的多模态手掌传感器，用于灵巧手。其 5.1 mm 厚的分层结构集成了四种传感模态：十五个单轴霍尔通道用于分布式法向力，一个三轴霍尔传感器用于全局剪切力，两个飞行时间阵列用于接触前接近和粗略几何，以及一个加热器-热敏电阻对用于主动热感知。为提高电磁鲁棒性，坡莫合金层被动均匀化外部磁场，而覆盖的力敏电阻层可主动补偿残余霍尔传感器偏置。所得传感器对法向力和剪切力均提供 0-5 N 的量程。被动屏蔽将静态偏移和动态 RMS 误差降低最多 36.7%，而主动补偿将霍尔传感器 RMSE 降低约 75%。与 LEAP Hand 集成后，Bio-Skin-Palm 实现了从不透明行李袋中无 RGB 的遥操作取物和热材料辨别，两者成功率均超过 88%。自主闭环实验进一步展示了其在涉及异构传感模态的长时程操作中的潜力。制造成本低于 30 美元，Bio-Skin-Palm 为灵巧操作中的多模态手掌感知提供了一个经济实惠的开源平台。",
+      "authors": [
+        "Haoran Guo",
+        "Sicheng Xiong",
+        "Ruilin Zhang"
+      ],
+      "authors_all": [
+        "Haoran Guo",
+        "Sicheng Xiong",
+        "Ruilin Zhang",
+        "Haoyang Wang",
+        "Chenxi Xiao"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-26",
+      "channels": [
+        "loco-manip-wbc",
+        "manipulation",
+        "teleop"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ ShanghaiTech"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-35402.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-35402-p2.jpg",
+        "assets/img/covers/arxiv-2611-35402-p3.jpg",
+        "assets/img/covers/arxiv-2611-35402-p4.jpg"
+      ],
+      "arxiv_id": "2611.35402",
+      "abs_url": "http://arxiv.org/abs/2611.35402v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35402v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {
+        "relevant": true,
+        "research_value": "medium",
+        "primary_channel": "manipulation",
+        "reason": "开源多模态灵巧手手掌触觉传感器，含遥操作与闭环操作实验，硬件+算法有参考价值",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "ShanghaiTech University",
+        "University of Alberta"
+      ],
+      "method_tags": [
+        "多模态触觉传感",
+        "灵巧操作",
+        "遥操作"
+      ],
+      "platform": [
+        "LEAP Hand"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-35392",
+      "source": "arxiv",
+      "title": "Benchmarking Without Teaching: Unlearnable Robotic Demonstrations for Vision-Language-Action Models",
+      "title_zh": "不教而测：面向视觉-语言-动作模型的不可学习机器人演示",
+      "tldr_zh": "Mute 方法保护机器人演示不被未授权训练，同时保持其基准评估价值。",
+      "cover_zh": "机器人演示也能防偷学？新方法让模型训练直接失效！",
+      "abstract_zh": "一个用于离线策略评估的公开基准也会将相同的机器人演示暴露给未经授权的训练。现有的不可学习示例可以破坏训练，但保持演示的外观并不能确保冻结策略在其上做出可比的预测。我们引入 Mute 来保护视觉-语言-动作模型的机器人演示，同时保留其作为离线基准的价值。该方法基于训练与评估之间的不对称性：即使扰动几乎不改变冻结策略的预测，它也可能成为学习者的捷径。Mute 将连续动作窗口编码为共享噪声模式上的权重，选择能强烈激活预训练视觉编码器同时引起冻结参考策略弱响应的模式。它将这些模式放置在最不敏感的图块上，并在发布前验证动作误差变化和预测漂移。在三个 LIBERO 套件中，使用受保护演示训练的 SmolVLA 最多达到 7% 的任务成功率，而干净训练为 74--85%，同时参考策略的动作误差变化最多为 2%。保护还扩展到 Meta-World、RoboTwin 和 SO-100，并迁移到 OpenVLA。在真实双臂机器人上，使用受保护演示训练的 $π_0$ 在干净训练取得高成功率的每个试验中都失败了。",
+      "authors": [
+        "Jiaming He",
+        "Shizhe Zhang",
+        "Jingsong Liang"
+      ],
+      "authors_all": [
+        "Jiaming He",
+        "Shizhe Zhang",
+        "Jingsong Liang",
+        "Yi Yu",
+        "Chen Lv",
+        "Wanhua Li",
+        "Xudong Jiang"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-11-26",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ NTU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-35392.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-35392-p2.jpg",
+        "assets/img/covers/arxiv-2611-35392-p3.jpg",
+        "assets/img/covers/arxiv-2611-35392-p4.jpg"
+      ],
+      "arxiv_id": "2611.35392",
+      "abs_url": "http://arxiv.org/abs/2611.35392v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35392v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 40,
+      "judge": {
+        "relevant": true,
+        "research_value": "medium",
+        "primary_channel": "manipulation",
+        "reason": "针对VLA演示数据的不可学习样本保护基准，涉及LIBERO/OpenVLA/π0，属操作VLA数据安全方向，有参考价值。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Nanyang Technological University",
+        "Jilin University"
+      ],
+      "method_tags": [
+        "unlearnable examples",
+        "VLA",
+        "adversarial perturbation"
+      ],
+      "platform": [
+        "SO-100"
+      ],
+      "sim_stack": [
+        "LIBERO",
+        "Meta-World"
+      ],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-35507",
+      "source": "arxiv",
+      "title": "SteerUMI: Robot-Free Human-in-the-Loop Post-Training on Distributed UMI Devices",
+      "title_zh": "SteerUMI：在分布式UMI设备上无需机器人的人类在环后训练",
+      "tldr_zh": "SteerUMI框架利用分布式UMI设备实现无需机器人的策略引导后训练，在多个真实任务中提升性能。",
+      "cover_zh": "不用真机也能后训练？UMI设备让策略自己学！",
+      "abstract_zh": "将视觉-语言-动作（VLA）模型适配到部署场景需要覆盖策略实际访问状态的演示，然而机器人执行的人类在环方法依赖于昂贵的物理策略推演。我们提出SteerUMI，一个云边框架，利用分布式手持通用操作接口（UMI）设备进行无需机器人的、策略引导的后训练。在收集过程中，我们将时间对齐的人类-策略分歧作为策略特定挑战区域的代理，操作上称为分布外（OOD）区域。异步评估在不暂停人类收集的情况下提供反馈，而增强现实（AR）引导鼓励局部兼容的纠正演示。收集的数据支持自动化的DAgger风格迭代聚合和策略更新。我们在超过50台UMI设备的部署中，使用每次实验2-8台设备评估了五个真实世界双臂操作任务。在每轮回合数匹配的情况下，SteerUMI在五个任务上平均最终轮任务进度分数（TPS）相对传统UMI收集实现了28.6%的平均相对改进。在堆叠立方体任务上，经过三轮后，它将与真实机器人HG-DAgger的差距缩小到3.0 TPS点，并且再增加一轮后，在更少的收集时间内实现了更高的最终TPS，在我们的单单元比较中每轮收集时间减少了33.3%。",
+      "authors": [
+        "Jiafeng Xu",
+        "Qi Li",
+        "Xinke Chai"
+      ],
+      "authors_all": [
+        "Jiafeng Xu",
+        "Qi Li",
+        "Xinke Chai",
+        "Xiurui Guo",
+        "Xiaoqi Li",
+        "Xuanming Cheng",
+        "Xiang Li",
+        "Shaowen He",
+        "Hongfei Niu",
+        "Bingye Chen",
+        "Songpeng Zhang",
+        "Yifan Yang",
+        "Qian Zhu",
+        "Ran Cheng",
+        "Hao Dong"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-26",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 北大"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-35507.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-35507-p2.jpg",
+        "assets/img/covers/arxiv-2611-35507-p3.jpg",
+        "assets/img/covers/arxiv-2611-35507-p4.jpg"
+      ],
+      "arxiv_id": "2611.35507",
+      "abs_url": "http://arxiv.org/abs/2611.35507v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35507v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 37,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "UMI手持设备无机器人人在回路后训练VLA，双臂操作数据采集与DAgger迭代，方法新颖实用。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "QYRO",
+        "Peking University",
+        "Beijing Institute of Technology"
+      ],
+      "method_tags": [
+        "DAgger",
+        "VLA",
+        "human-in-the-loop"
+      ],
+      "platform": [
+        "UMI"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-35389",
+      "source": "arxiv",
+      "title": "CarryQ: Temporal Error Compensation for Robot Action Tokenization",
+      "title_zh": "CarryQ：机器人动作标记化的时序误差补偿",
+      "tldr_zh": "CarryQ通过残差反馈补偿时序误差，显著提升机器人动作标记化的重放成功率。",
+      "cover_zh": "机器人动作标记化新思路｜时序误差补偿让精细操作成功率翻倍",
+      "abstract_zh": "准确重建单个机器人动作并不一定能保持其序列所指令的运动。在精细操作中，微小的量化误差会在连续运动中累积放大，产生逐点精度无法捕捉的显著累积偏差。我们研究了机器人动作标记化中的这种时序误差结构，并提出了CarryQ，一种残差反馈编码器，它使后续的标记选择能够补偿先前的舍入误差，而无需改变码本、解码器或标记预算。我们的误差分解揭示了更强的跨时间抵消如何减少累积指令误差，即使逐点失真增加。在标量、向量码本和原生Praxis标记化中，CarryQ在匹配预算下将重放成功率提高了8.84至30.67个百分点，并在闭环机器人策略中观察到进一步增益。在8比特下，模拟USB-C和充电器插入的平均成功率从15.42%提高到43.33%。在物理机器人上，4比特下完成的充电器连接从6%增加到36%，6比特下从16%增加到42%。这些发现确立了时序误差协调作为机器人动作标记化的重要设计原则，超越了传统的逐点重建精度目标。",
+      "authors": [
+        "Shuaijun Liu",
+        "Feiyang You",
+        "Chenglong Zhang"
+      ],
+      "authors_all": [
+        "Shuaijun Liu",
+        "Feiyang You",
+        "Chenglong Zhang",
+        "Shuyang Hao",
+        "Chengyu Wu",
+        "Ningxin Su"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-26",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ HKUST"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-35389.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-35389-p2.jpg",
+        "assets/img/covers/arxiv-2611-35389-p3.jpg",
+        "assets/img/covers/arxiv-2611-35389-p4.jpg"
+      ],
+      "arxiv_id": "2611.35389",
+      "abs_url": "http://arxiv.org/abs/2611.35389v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35389v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "动作 tokenization 时序误差补偿，提升精细操作闭环成功率，属 manipulation 算法创新。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "The Hong Kong University of Science and Technology (Guangzhou)"
+      ],
+      "method_tags": [
+        "action tokenization",
+        "residual-feedback encoder",
+        "temporal error compensation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
     {
       "id": "qbitai-0976266106",
       "source": "qbitai",
@@ -135,6 +435,135 @@
           "source": "channel"
         }
       ],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-35487",
+      "source": "arxiv",
+      "title": "APLaW-V2X: Asynchronous Persistent Latent Worlds for Cooperative Generative Planning",
+      "title_zh": "APLaW-V2X：面向协同生成式规划的异步持久潜在世界",
+      "tldr_zh": "提出APLaW-V2X框架，利用持久潜在世界和延迟路侧信息提升协同规划性能。",
+      "cover_zh": "延迟的路侧信息还能用？这个框架让协同规划更精准！",
+      "abstract_zh": "路侧观测为自动驾驶提供了补充信息，但通信延迟可能导致有价值的证据在观测场景变化后才到达。这引出两个关键问题：延迟的路侧信息是否仍能有益于当前规划，以及如何在有限带宽下高效通信与规划相关的信息。为解决这些挑战，我们提出APLaW-V2X，一个基于持久共享潜在世界的协同规划框架。首先，我们维护循环世界状态以持续累积历史观测，并引入源时间重放（Source-Time Replay）在原始捕获时间吸收延迟的路侧证据，将历史修正传播到当前规划状态。其次，我们开发了面向规划的通信（POC），从持久路侧记忆中提取紧凑的潜在状态令牌（LST），以减少通信开销，同时保留对轨迹规划至关重要的信息。所得的世界表示支持轨迹生成，并通过动作条件未来预测进一步增强。在DAIR-V2X-Seq上的大量实验表明，APLaW-V2X仅用1,057字节的路侧消息就达到了90.91 PDMS和0.83米平均L2误差。全面的消融实验进一步验证了持久世界建模和面向规划的潜在状态通信的有效性。",
+      "authors": [
+        "Zhiguo Zhao",
+        "Siyi Yan",
+        "Peitong Wu"
+      ],
+      "authors_all": [
+        "Zhiguo Zhao",
+        "Siyi Yan",
+        "Peitong Wu",
+        "Xiaoxi Hu",
+        "Kun Chen",
+        "Cong Zhao",
+        "Cairong Zhao",
+        "Yuchuan Du",
+        "Yuxiong Ji"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-26",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-35487.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-35487-p2.jpg",
+        "assets/img/covers/arxiv-2611-35487-p3.jpg",
+        "assets/img/covers/arxiv-2611-35487-p4.jpg"
+      ],
+      "arxiv_id": "2611.35487",
+      "abs_url": "http://arxiv.org/abs/2611.35487v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35487v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 12,
+      "judge": {
+        "relevant": true,
+        "research_value": "medium",
+        "primary_channel": "world-model",
+        "reason": "基于持久共享潜世界模型的V2X协同规划，属world-model方法，但应用在自动驾驶规划场景。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [],
+      "method_tags": [
+        "persistent latent world",
+        "cooperative planning",
+        "generative planning"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-35375",
+      "source": "arxiv",
+      "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+      "title_zh": "VideoCoS：可执行世界状态何时有助于视频推理与生成？",
+      "tldr_zh": "可执行程序状态在几何推理任务中有效，但在物理真实感任务中不足。",
+      "cover_zh": "代码状态何时赢？几何推理反超，物理真实感却翻车",
+      "abstract_zh": "视频推理与生成通常依赖于底层世界状态，例如场景实体、它们的空间布局以及物体和相机运动。我们研究将这种状态表示为可执行程序是否以及何时能改进视频推理、生成和具身规划。我们引入了一种统一的读写公式，将推理视为状态查询，将生成视为状态编辑，并提出了通过代码状态进行视频推理与生成的框架 VideoCoS，这是一个通过 Blender 代码操作的去耦智能体框架。一个基于感知的编码智能体首先从原始视频中重建可重用的场景程序。然后，一个独立的推理智能体仅基于该程序工作，从而隔离状态的影响，并通过读取它来回答问题，或通过编辑、模拟和渲染来写入它。在七个读和写任务家族中，出现了三个发现：(1) 当任务简化为对 3D 结构的显式几何操作时，例如想象视角推理、新视角渲染和刚体物体放置，可执行状态是有帮助的。(2) 当答案结合多个噪声状态估计（例如物体顺序）或依赖于物理真实感（例如手部交互、流体和照片级真实感）时，它们表现不足。(3) 可执行状态优于原始感知输入，并且它们在推理中的有效性取决于任务相关信息的准确性，而不是视觉保真度。不同任务容忍不同级别的重建误差。我们希望我们的研究能激发混合世界模型，结合可执行代码和扩散模型的互补优势，其中代码维护持久的场景结构并支持规划，而扩散模型处理照片级真实感和非刚性渲染。",
+      "authors": [
+        "Shoubin Yu",
+        "Daeun Lee",
+        "Zun Wang"
+      ],
+      "authors_all": [
+        "Shoubin Yu",
+        "Daeun Lee",
+        "Zun Wang",
+        "Han Lin",
+        "Yue Zhang",
+        "Mohit Bansal"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-11-26",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-35375.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-35375-p2.jpg",
+        "assets/img/covers/arxiv-2611-35375-p3.jpg",
+        "assets/img/covers/arxiv-2611-35375-p4.jpg"
+      ],
+      "arxiv_id": "2611.35375",
+      "abs_url": "http://arxiv.org/abs/2611.35375v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35375v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 9,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "world-model",
+        "reason": "可执行程序化世界状态用于视频推理与具身规划，属混合世界模型研究，参考价值高。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "UNC Chapel Hill"
+      ],
+      "method_tags": [
+        "executable world state",
+        "Blender code",
+        "embodied planning"
+      ],
+      "platform": [],
+      "sim_stack": [
+        "Blender"
+      ],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
       "github": {},
       "source_tags": []
     }

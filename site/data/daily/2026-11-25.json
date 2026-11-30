@@ -1,6 +1,6 @@
 {
   "date": "2026-11-25",
-  "count": 51,
+  "count": 59,
   "papers": [
     {
       "id": "arxiv-2611-34641",
@@ -543,6 +543,82 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2611-35328",
+      "source": "arxiv",
+      "title": "VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction",
+      "title_zh": "VIRGO：面向全身人形交互的视觉运动通才",
+      "tldr_zh": "VIRGO 框架从人类演示学习全身交互，零样本迁移到人形机器人。",
+      "cover_zh": "不用遥操作数据！这个框架让人形机器人零样本学会全身交互",
+      "abstract_zh": "人形机器人领域的一个关键开放挑战是学习一个单一策略，利用机载感知自主执行多样化的全身交互。现有的运动跟踪器通常缺乏视觉反馈，而感知策略通常专精于单个任务族。接触丰富的机器人数据收集成本高昂。我们提出 VIRGO，一个视觉仿真到现实的框架，无需遥操作机器人训练数据，即可从人类演示中学习多样化的交互。我们的方法在重定向的运动捕捉（MoCap）轨迹上训练基于状态的强化学习（RL）专家，并通过混合行为克隆（BC）和在线 DAgger 将其蒸馏为一个参考条件视觉运动扩散策略。所得策略遵循 MoCap 或视频导出的参考，使用自我中心视觉反馈以闭环方式维持预期交互。实验涵盖移动物体交互、攀爬和坐下，在留出的物体交互参考上平均轨迹完成率为 0.828，优于所评估的可部署基线。相同的冻结策略零样本迁移到 Unitree G1，跨人类参考和场景变化，无需任务特定微调。项目网站：https://virgo-humanoid.github.io/。",
+      "authors": [
+        "Jinxian Zhou",
+        "Lin Wu",
+        "Xiangyu Huang"
+      ],
+      "authors_all": [
+        "Jinxian Zhou",
+        "Lin Wu",
+        "Xiangyu Huang",
+        "Yifan Sun",
+        "Siyuan Li",
+        "Peiqi Yu",
+        "Ziyu Xu",
+        "Changliu Liu"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-25",
+      "channels": [
+        "loco-manip-wbc",
+        "manipulation",
+        "teleop",
+        "sim2real"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ CMU RI"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-35328.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-35328-p2.jpg",
+        "assets/img/covers/arxiv-2611-35328-p3.jpg",
+        "assets/img/covers/arxiv-2611-35328-p4.jpg"
+      ],
+      "arxiv_id": "2611.35328",
+      "abs_url": "http://arxiv.org/abs/2611.35328v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35328v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "loco-manip-wbc",
+        "reason": "人形全身视觉运动通用策略，sim-to-real蒸馏，零样本迁移G1，属全身控制与移动操作。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Carnegie Mellon University",
+        "University of Glasgow"
+      ],
+      "method_tags": [
+        "Reinforcement Learning",
+        "Diffusion Policy",
+        "sim-to-real"
+      ],
+      "platform": [
+        "Unitree G1"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "qbitai-b59a8f2fd2",
       "source": "qbitai",
       "title": "逐际动⼒与商汤⼤装置达成合作，以高质量算力全⾯⽀撑机器⼈仿真训练与测试",
@@ -1063,8 +1139,8 @@
       "primary_category": "cs.RO",
       "published": "2026-11-25",
       "channels": [
-        "loco-manip-wbc",
-        "manipulation"
+        "manipulation",
+        "loco-manip-wbc"
       ],
       "badges": [
         {
@@ -1312,6 +1388,71 @@
         "SAPIEN",
         "RoboTwin"
       ],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-35251",
+      "source": "arxiv",
+      "title": "A World Model for Assembly Sequence Planning",
+      "title_zh": "面向装配序列规划的世界模型",
+      "tldr_zh": "提出世界模型预测乐高装配可行性，无需模拟器，规划接近最优。",
+      "cover_zh": "乐高装配新思路｜不用物理模拟器，也能预判未来步骤？",
+      "abstract_zh": "本文提出了一种用于规划乐高结构装配序列的世界模型。该模型通过在学习的潜在空间中进行前瞻预测来评估放置的可行性，而无需在搜索过程中调用物理模拟器。主要技术挑战在于判断某个放置是否会导致剩余结构无法构建，这需要对未来步骤进行推理。为解决这一问题，我们用多粒度异构图表示装配体，其中主节点将已装配结构的整体几何聚合为一组锚点令牌，而砖块级子图则携带互锁拓扑和每个砖块的静态属性。潜在动力学模型在每次放置后局部推进锚点令牌，使世界模型能够将几何向前滚动数步，并预测候选放置是否会阻碍剩余砖块的装配。我们在StableText2Lego（Pun等，2025）基准的留出测试结构上验证了该框架，并与消融实验和最近的装配序列方法进行了比较。我们的规划器实现了接近预言机的解决方案，同时每个砖块所需的精确预言机调用次数最少，并避免了基线方法中出现的后期不可行放置。项目页面：https://assembly-world-model.github.io/",
+      "authors": [
+        "Xilun Chen",
+        "Roozbeh Mottaghi"
+      ],
+      "authors_all": [
+        "Xilun Chen",
+        "Roozbeh Mottaghi"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-25",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-35251.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-35251-p2.jpg",
+        "assets/img/covers/arxiv-2611-35251-p3.jpg",
+        "assets/img/covers/arxiv-2611-35251-p4.jpg"
+      ],
+      "arxiv_id": "2611.35251",
+      "abs_url": "http://arxiv.org/abs/2611.35251v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35251v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 39,
+      "judge": {
+        "relevant": true,
+        "research_value": "medium",
+        "primary_channel": "world-model",
+        "reason": "学习式潜在世界模型用于装配序列规划，属世界模型方法，但应用偏LEGO装配，机器人相关性中等。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "The Chinese University of Hong Kong, Shenzhen",
+        "University of Washington"
+      ],
+      "method_tags": [
+        "World Model",
+        "Assembly Sequence Planning",
+        "Graph Neural Network"
+      ],
+      "platform": [],
+      "sim_stack": [],
       "method_family": "",
       "real_robot": "",
       "training_summary": "",
@@ -2028,6 +2169,73 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2611-35226",
+      "source": "arxiv",
+      "title": "Counterfactual Debugging the World Model Transfer Gap",
+      "title_zh": "反事实调试世界模型迁移差距",
+      "tldr_zh": "反事实调试方法识别世界模型迁移失败的关键错误时间步。",
+      "cover_zh": "世界模型迁移失败？反事实调试精准定位关键错误！",
+      "abstract_zh": "在模拟器或学习到的世界模型中表现优异的策略，部署到真实环境时可能失败。虽然必然存在导致这些失败的环境差异，但并非所有差异都同等重要。无关视觉细节的良性错误可能与导致不可避免灾难性失败的单个关键转移预测失败共存。本文引入反事实调试作为一种世界模型迁移差距归因方法，旨在识别那些其转移或奖励错误对真实轨迹中表现退化具有因果责任的时间步，而不仅仅是视觉或统计上不同的时间步。我们开发了一种可扩展的算法来计算这些归因，该算法利用因果错误的稀疏性，通过递归分治显著降低计算成本，在保持高归因质量的同时实现指数级加速。在不同环境下针对各种常见世界模型失败（观察损坏、奖励误预测和物理违反）的实验表明，反事实调试能正确识别导致迁移差距的错误，为世界模型的持续学习提供有原则、可操作的见解。项目页面：mingxuan.me/debugwm.html",
+      "authors": [
+        "Mingxuan Li",
+        "Kai-Zhan Lee",
+        "Michael Dennis"
+      ],
+      "authors_all": [
+        "Mingxuan Li",
+        "Kai-Zhan Lee",
+        "Michael Dennis",
+        "Elias Bareinboim"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-11-25",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Google DeepMind"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-35226.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-35226-p2.jpg",
+        "assets/img/covers/arxiv-2611-35226-p3.jpg",
+        "assets/img/covers/arxiv-2611-35226-p4.jpg"
+      ],
+      "arxiv_id": "2611.35226",
+      "abs_url": "http://arxiv.org/abs/2611.35226v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35226v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 34,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "world-model",
+        "reason": "世界模型迁移差距的因果归因与反事实调试，方法新颖，对世界模型持续学习有直接参考价值。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Columbia University",
+        "Google DeepMind"
+      ],
+      "method_tags": [
+        "world model",
+        "counterfactual debugging",
+        "transfer gap attribution"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2611-33722",
       "source": "arxiv",
       "title": "Practice Makes Fluent: Learning to Use Earlier Predictions in Looped Models",
@@ -2575,6 +2783,66 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2611-35334",
+      "source": "arxiv",
+      "title": "A Simulated LiDAR-Inertial Odometry Benchmark with Exact Trajectory and Map Ground Truth",
+      "title_zh": "一个具有精确轨迹和地图真值的模拟LiDAR-惯性里程计基准",
+      "tldr_zh": "提出MVSim-LIO模拟基准，提供精确真值，评估LIO方法。",
+      "cover_zh": "真值精确到厘米！这个LIO基准让误差无处遁形",
+      "abstract_zh": "真实世界的LiDAR-惯性里程计（LIO）基准使用本身也是估计值的参考（GNSS/INS、动作捕捉或激光扫描）来评估估计器。在厘米级，差异无法确信地归因于方法、参考或传感器模型。我们提出MVSim-LIO，一个模拟LIO基准，其真值通过构造是精确的：轨迹是模拟器的输入，地图是传感器观测到的几何。十五个世界，从街道和隧道到森林和多层建筑，由30条六自由度轨迹（20.1公里）和五种载体（汽车、地面机器人、腿式机器人、四足机器人和手持设备）穿越。一个具有逐点时间戳和语义标签的光线追踪旋转LiDAR，以及一个运动一致的200 Hz IMU，在共享运动和随机抽取的配对变体中渲染：全局或滚动快门、三种LiDAR模型和三种噪声水平，直至一个现实误差模型（距离噪声、光束足迹、混合回波、丢失和每环校准误差），其中大多数参数范围来自真实LiDAR。我们使用轨迹和地图指标评估了八种仅LiDAR和LIO配置。在高斯距离噪声上，现实误差模型使三种方法的APE增加约三分之一，其他方法最多增加16%，并且排名变化不大；去畸变吸收了大部分滚动快门；大多数失败发生在两个退化场景：开阔地和隧道。数据也可服务于需要精确真值和现实传感器误差的基于学习的方法。数据和工具发布在https://github.com/MOLAorg/mvsim_lio_benchmark。",
+      "authors": [
+        "Ana Gómez-Espinosa",
+        "José Luis Torres-Moreno",
+        "José Luis Blanco-Claraco"
+      ],
+      "authors_all": [
+        "Ana Gómez-Espinosa",
+        "José Luis Torres-Moreno",
+        "José Luis Blanco-Claraco"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-25",
+      "channels": [
+        "locomotion"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-35334.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-35334-p2.jpg",
+        "assets/img/covers/arxiv-2611-35334-p3.jpg",
+        "assets/img/covers/arxiv-2611-35334-p4.jpg"
+      ],
+      "arxiv_id": "2611.35334",
+      "abs_url": "http://arxiv.org/abs/2611.35334v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35334v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 17,
+      "judge": {
+        "relevant": true,
+        "research_value": "medium",
+        "primary_channel": "sim2real",
+        "reason": "仿真LIO基准，含精确真值与真实传感器误差模型，属仿真器/benchmark类，对SLAM与sim2real有参考价值。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [],
+      "method_tags": [
+        "LiDAR-inertial odometry",
+        "benchmark",
+        "simulation"
+      ],
+      "platform": [],
+      "sim_stack": [
+        "MVSim"
+      ],
+      "method_family": "",
+      "real_robot": "no",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2611-33644",
       "source": "arxiv",
       "title": "Physics-Informed Learning for Multiplayer Differential Games",
@@ -2882,6 +3150,128 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2611-35161",
+      "source": "arxiv",
+      "title": "What Transfers from Judging Grasps? Graded Action Assessment as Pre-Training for Vision-Language-Action Models",
+      "title_zh": "从抓取判断中迁移什么？分级动作评估作为视觉-语言-动作模型的预训练",
+      "tldr_zh": "提出AAPT预训练方法，通过分级动作评估提升VLA策略性能。",
+      "cover_zh": "预训练新思路｜让VLM判断抓取可行性，下游任务直接起飞",
+      "abstract_zh": "视觉-语言-动作（VLA）策略从预训练的视觉-语言骨干中继承视觉和空间理解，然而使用描述性机器人目标（如具身视觉问答）进行进一步预训练对下游任务的收益甚微。我们探究一种评估性目标——判断多个邻近候选动作中哪一个在物理上可行——是否迁移得更好。我们引入动作评估预训练（AAPT），训练一个VLM评估场景和候选抓取（以6自由度位姿和夹爪宽度给出），生成关于接触几何的物理推理轨迹，并输出分级可行性分数。候选动作围绕标注的成功样本合成，因此许多比较涉及仅相差毫米或度的接近失误。预训练后，评估接口被丢弃，仅骨干网络用于初始化策略。在相同候选和匹配种子上的控制实验探究了什么发生了迁移。分级目标在每个种子上都优于由模拟碰撞和稳定性结果监督的预测控制，排序奖励带来了增益，而计算匹配的持续训练无法复现该增益，破坏候选与其轨迹或分数之间的对应关系会消除种子1对齐诊断中的增益。在两个VLA流程中，AAPT在零样本LIBERO-Plus上达到88.8%，在CALVIN ABC→D上达到4.54，在相机和传感器扰动下增益最大，并且仅用一半演示就已超过用全部演示训练的基线策略。",
+      "authors": [
+        "Jayaraman J. Thiagarajan",
+        "Rushil Anirudh",
+        "Bharathan Balaji"
+      ],
+      "authors_all": [
+        "Jayaraman J. Thiagarajan",
+        "Rushil Anirudh",
+        "Bharathan Balaji"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-25",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-35161.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-35161-p2.jpg",
+        "assets/img/covers/arxiv-2611-35161-p3.jpg",
+        "assets/img/covers/arxiv-2611-35161-p4.jpg"
+      ],
+      "arxiv_id": "2611.35161",
+      "abs_url": "http://arxiv.org/abs/2611.35161v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35161v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 12,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "VLA预训练新范式，抓取评估目标迁移至策略，实验扎实，对操作VLA研究有参考价值。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Amazon AGI"
+      ],
+      "method_tags": [
+        "VLA",
+        "预训练",
+        "抓取评估"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-35243",
+      "source": "arxiv",
+      "title": "Time-Optimal Cooperative Manipulation of Heavy Objects with Dual-Arm Robots",
+      "title_zh": "双臂机器人协作操作重物的时间最优控制",
+      "tldr_zh": "双臂机器人协作操作重物的时间最优规划与控制框架，实验验证有效。",
+      "cover_zh": "双臂机器人竟能举起超两倍自重？时间最优控制新突破！",
+      "abstract_zh": "双臂协作操作使机器人能够处理超出单臂能力的重物，但在运动学、动力学和加加速度约束下的时间最优运动仍面临挑战，原因在于驱动冗余以及过大的内力可能损坏工件。本文提出一个集成的轨迹规划与控制框架来解决这些问题。通过可达性分析的三阶时间最优路径参数化（TOPP3-RA）方法被扩展至冗余驱动系统，将内力作为优化变量。与现有公式相比，它降低了问题维度，提高了效率，并允许在离散点数量上具有线性复杂度。分层二次规划（HQP）控制器在线解决剩余的内力冗余，在轨迹跟踪过程中强制执行关节力矩限制并约束内力。该框架在两个KUKA LBR iiwa 7 R800机械臂上进行了实验验证，协作操作16公斤的有效载荷，超过每个机械臂7公斤额定容量的两倍以上。系统在实时满足所有速度、加速度、加加速度和力矩约束的同时，实现了低于6毫米的位置跟踪误差和低于1.01度的方向误差。",
+      "authors": [
+        "Maximilian Dio",
+        "Knut Graichen",
+        "Andreas Voelz"
+      ],
+      "authors_all": [
+        "Maximilian Dio",
+        "Knut Graichen",
+        "Andreas Voelz"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-25",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-35243.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-35243-p2.jpg",
+        "assets/img/covers/arxiv-2611-35243-p3.jpg",
+        "assets/img/covers/arxiv-2611-35243-p4.jpg"
+      ],
+      "arxiv_id": "2611.35243",
+      "abs_url": "http://arxiv.org/abs/2611.35243v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35243v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 12,
+      "judge": {
+        "relevant": true,
+        "research_value": "medium",
+        "primary_channel": "manipulation",
+        "reason": "双臂协同重载轨迹规划+分层QP控制，真机验证，属操作方向算法工作",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Friedrich-Alexander-Universität Erlangen-Nürnberg"
+      ],
+      "method_tags": [
+        "time-optimal path parameterization",
+        "hierarchical quadratic programming",
+        "cooperative dual-arm manipulation"
+      ],
+      "platform": [
+        "KUKA LBR iiwa 7 R800"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2611-33682",
       "source": "arxiv",
       "title": "WorldUAV: Scaling UAV Data Synthesis via World Models",
@@ -3140,6 +3530,66 @@
       "sim_stack": [],
       "method_family": "",
       "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-35232",
+      "source": "arxiv",
+      "title": "Combining Admissible Velocity Propagation with Atlas-RRT for Kinodynamic Motion Planning on Constraint Manifolds",
+      "title_zh": "结合可容许速度传播与Atlas-RRT的约束流形上的运动动力学规划",
+      "tldr_zh": "结合AVP与Atlas-RRT，在约束流形上高效规划动态可行轨迹。",
+      "cover_zh": "终于不用事后验证｜这个规划器让约束流形上的动态规划一步到位",
+      "abstract_zh": "我们提出了一种针对运动学和动力学约束系统的运动动力学运动规划器，它将可容许速度传播（AVP）与基于图集的RRT框架相结合，用于隐式定义的约束流形。我们的方法在每个规划步骤中强制几何流形一致性和动态可行性，使得在准静态设置下不可行的问题能够找到解。通过利用时间最优路径参数化（TOPP）中的可达性概念，我们在树扩展过程中高效地计算AVP，消除了在找到几何解路径后进行昂贵的后验验证的需要。我们使用图集图表切空间中的圆角曲线插值生成C1连续路径，并具有闭式解。一个增强的树扩展步骤将这种方法集成到基于图集的RRT框架中。我们使用开放运动规划库（OMPL）实现了我们的方法，并在代表性问题上进行了验证，包括重型物体的协作双臂操作，在仿真和硬件实验中证明我们的方法能够找到沿规划路径具有时间最优速度剖面的运动动力学可行轨迹。",
+      "authors": [
+        "Maximilian Dio",
+        "Knut Graichen",
+        "Andreas Völz"
+      ],
+      "authors_all": [
+        "Maximilian Dio",
+        "Knut Graichen",
+        "Andreas Völz"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-25",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-35232.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-35232-p2.jpg",
+        "assets/img/covers/arxiv-2611-35232-p3.jpg",
+        "assets/img/covers/arxiv-2611-35232-p4.jpg"
+      ],
+      "arxiv_id": "2611.35232",
+      "abs_url": "http://arxiv.org/abs/2611.35232v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35232v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 9,
+      "judge": {
+        "relevant": true,
+        "research_value": "medium",
+        "primary_channel": "manipulation",
+        "reason": "约束流形上的动力学运动规划，含双臂协同操作真机验证，算法有新意但偏经典规划。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Friedrich-Alexander-Universität Erlangen-Nürnberg"
+      ],
+      "method_tags": [
+        "RRT",
+        "admissible velocity propagation",
+        "kinodynamic motion planning"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -3422,6 +3872,76 @@
       ],
       "platform": [],
       "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-35306",
+      "source": "arxiv",
+      "title": "RoboTrack: Point Tracking for Real-World Robotic Manipulation",
+      "title_zh": "RoboTrack：面向真实世界机器人操作的点跟踪",
+      "tldr_zh": "提出RoboTrack基准和训练套件，提升机器人操作中的点跟踪性能。",
+      "cover_zh": "点跟踪器在真实机器人操作中翻车？新基准+微调让性能飙升",
+      "abstract_zh": "点跟踪器将视频转化为运动轨迹，机器人系统可依赖这些轨迹从演示中学习并指导操作。然而，我们发现，在现有基准上表现强劲的现成跟踪器难以应对真实世界操作中多样的交互和视角。为弥补这一差距，我们推出了\\textbf{benchmark}，一个用于机器人操作中点跟踪的基准和训练套件。我们的基准\\textbf{benchmarkreal}包含307个真实世界视频片段，涵盖四种机器人 embodiment 和从外视角与自我视角的人类操作，共2,522条人工标注轨迹。评估表明，许多现有跟踪器在benchmarkreal上的得分低于先前的机器人基准，即使最强的基线也仅达到63.9平均Jaccard（AJ），而在RGB-Stacking上为85.5，在RoboTAP上为\\proto{73.5}{70.5}。为改进机器人操作中的跟踪，我们扩展了MolmoSpaces模拟器以生成\\textbf{benchmarkdata}，一个与操作对齐的点轨迹合成训练集。我们发现，在此数据上微调可将benchmarkreal提升高达2.1 AJ，且不影响通用视频跟踪，并在所有机器人基准上取得最先进结果，在benchmarkreal上达到66.0 AJ。最后，我们展示了如何将点跟踪应用于湿实验室环境中的现实机器人任务。使用我们微调后的跟踪器生成的点轨迹，机器人可以在20次试验中的17次成功在两个小瓶之间转移液体，尽管存在遮挡，而基于光流和掩码的替代方法最多仅成功8次。",
+      "authors": [
+        "Vincent Shao",
+        "Max Argus",
+        "Winson Han"
+      ],
+      "authors_all": [
+        "Vincent Shao",
+        "Max Argus",
+        "Winson Han",
+        "Eli VanderBilt",
+        "Carissa Schoenick",
+        "Ali Farhadi",
+        "Ranjay Krishna",
+        "Zhongzheng Ren",
+        "Jae Sung Park"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-11-25",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-35306.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-35306-p2.jpg",
+        "assets/img/covers/arxiv-2611-35306-p3.jpg",
+        "assets/img/covers/arxiv-2611-35306-p4.jpg"
+      ],
+      "arxiv_id": "2611.35306",
+      "abs_url": "http://arxiv.org/abs/2611.35306v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35306v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 6,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "面向真实机器人操作的点跟踪基准与训练集，含真机湿实验室验证，对操作学习有参考价值。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Allen Institute for AI",
+        "University of Washington",
+        "University of North Carolina at Chapel Hill"
+      ],
+      "method_tags": [
+        "point tracking",
+        "sim-to-real",
+        "fine-tuning"
+      ],
+      "platform": [],
+      "sim_stack": [
+        "MolmoSpaces"
+      ],
       "method_family": "",
       "real_robot": "yes",
       "training_summary": "",

@@ -1,0 +1,100 @@
+{
+  "id": "arxiv-2611-35251",
+  "source": "arxiv",
+  "title": "A World Model for Assembly Sequence Planning",
+  "title_zh": "面向装配序列规划的世界模型",
+  "abstract": "This paper proposes a world model for planning assembly sequences for LEGO structures. The model predicts placement feasibility by looking ahead in a learned latent space, without invoking a physical simulator inside the look-ahead search. The primary technical challenge lies in judging whether committing to a placement leaves the remaining structure buildable, which requires reasoning over future steps. To address this, we represent the assembly with a multi-granularity heterogeneous graph, in which a master node aggregates the overall geometry of the assembled structure as a set of anchor tokens, while a brick-level sub-graph carries the interlocking topology and the static attributes of each brick. A latent dynamics model advances the anchor tokens locally after each placement, which lets the world model roll the geometry forward over several steps and anticipate whether a candidate placement obstructs the assembly of the remaining bricks. We validate the framework on held-out test structures from the StableText2Lego (Pun et al., 2025) benchmark, comparing it against ablations and recent assembly-sequence methods. Our planner achieves near-oracle solutions while issuing the fewest exact-oracle calls per brick and avoiding the later-infeasible placements incurred by the baselines. Project page: https://assembly-world-model.github.io/",
+  "abstract_zh": "本文提出了一种用于规划乐高结构装配序列的世界模型。该模型通过在学习的潜在空间中进行前瞻预测来评估放置的可行性，而无需在搜索过程中调用物理模拟器。主要技术挑战在于判断某个放置是否会导致剩余结构无法构建，这需要对未来步骤进行推理。为解决这一问题，我们用多粒度异构图表示装配体，其中主节点将已装配结构的整体几何聚合为一组锚点令牌，而砖块级子图则携带互锁拓扑和每个砖块的静态属性。潜在动力学模型在每次放置后局部推进锚点令牌，使世界模型能够将几何向前滚动数步，并预测候选放置是否会阻碍剩余砖块的装配。我们在StableText2Lego（Pun等，2025）基准的留出测试结构上验证了该框架，并与消融实验和最近的装配序列方法进行了比较。我们的规划器实现了接近预言机的解决方案，同时每个砖块所需的精确预言机调用次数最少，并避免了基线方法中出现的后期不可行放置。项目页面：https://assembly-world-model.github.io/",
+  "tldr_zh": "提出世界模型预测乐高装配可行性，无需模拟器，规划接近最优。",
+  "cover_zh": "乐高装配新思路｜不用物理模拟器，也能预判未来步骤？",
+  "authors": [
+    {
+      "name": "Xilun Chen",
+      "affiliation": ""
+    },
+    {
+      "name": "Roozbeh Mottaghi",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO"
+  ],
+  "published": "2026-11-25",
+  "updated": "2026-11-25",
+  "arxiv_id": "2611.35251",
+  "pdf_url": "https://arxiv.org/pdf/2611.35251v1",
+  "abs_url": "http://arxiv.org/abs/2611.35251v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2611-35251.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2611-35251-p2.jpg",
+    "assets/img/covers/arxiv-2611-35251-p3.jpg",
+    "assets/img/covers/arxiv-2611-35251-p4.jpg"
+  ],
+  "channels": [
+    "manipulation",
+    "world-model"
+  ],
+  "badges": [
+    {
+      "kind": "lab",
+      "label": "⭐ HKU"
+    }
+  ],
+  "related_links": [],
+  "page_count": 26,
+  "source_tags": [],
+  "score": 39,
+  "score_breakdown": [
+    {
+      "id": "famous_lab",
+      "label": "顶尖实验室出品",
+      "points": 25,
+      "hint": "命中 “HKU” 关键词"
+    },
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 6,
+      "hint": "频道关键词命中 2 个（assembly、world model）"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 26 页"
+    },
+    {
+      "id": "cross_channel",
+      "label": "跨多个方向",
+      "points": 5,
+      "hint": "同时命中 2 个频道"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "medium",
+    "primary_channel": "world-model",
+    "reason": "学习式潜在世界模型用于装配序列规划，属世界模型方法，但应用偏LEGO装配，机器人相关性中等。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "The Chinese University of Hong Kong, Shenzhen",
+    "University of Washington"
+  ],
+  "method_tags": [
+    "World Model",
+    "Assembly Sequence Planning",
+    "Graph Neural Network"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

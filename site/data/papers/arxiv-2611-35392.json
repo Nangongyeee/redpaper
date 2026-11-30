@@ -1,0 +1,118 @@
+{
+  "id": "arxiv-2611-35392",
+  "source": "arxiv",
+  "title": "Benchmarking Without Teaching: Unlearnable Robotic Demonstrations for Vision-Language-Action Models",
+  "title_zh": "不教而测：面向视觉-语言-动作模型的不可学习机器人演示",
+  "abstract": "A public benchmark for offline policy evaluation also exposes the same robot demonstrations to unauthorized training. Existing unlearnable examples can undermine training, but preserving the appearance of demonstrations does not ensure that frozen policies make comparable predictions on them. We introduce Mute to protect robot demonstrations for vision-language-action models while preserving their value as an offline benchmark. The method builds on an asymmetry between training and evaluation: a perturbation can be a shortcut for a learner even when it barely changes a frozen policy's predictions. Mute encodes continuous action windows as weights over shared noise patterns, selecting patterns that strongly activate pretrained visual encoders while eliciting weak responses from frozen reference policies. It places these patterns on the least sensitive image tiles and verifies both action-error changes and prediction drift before release. Across three LIBERO suites, SmolVLA trained on protected demonstrations achieves at most 7% task success, compared with 74--85% of clean training, while the reference's action error changes by at most 2%. Protection also extends to Meta-World, RoboTwin and SO-100, and transfers to OpenVLA. On a real bimanual robot, $π_0$ trained on protected demonstrations fails every trial for which clean training achieves high success.",
+  "abstract_zh": "一个用于离线策略评估的公开基准也会将相同的机器人演示暴露给未经授权的训练。现有的不可学习示例可以破坏训练，但保持演示的外观并不能确保冻结策略在其上做出可比的预测。我们引入 Mute 来保护视觉-语言-动作模型的机器人演示，同时保留其作为离线基准的价值。该方法基于训练与评估之间的不对称性：即使扰动几乎不改变冻结策略的预测，它也可能成为学习者的捷径。Mute 将连续动作窗口编码为共享噪声模式上的权重，选择能强烈激活预训练视觉编码器同时引起冻结参考策略弱响应的模式。它将这些模式放置在最不敏感的图块上，并在发布前验证动作误差变化和预测漂移。在三个 LIBERO 套件中，使用受保护演示训练的 SmolVLA 最多达到 7% 的任务成功率，而干净训练为 74--85%，同时参考策略的动作误差变化最多为 2%。保护还扩展到 Meta-World、RoboTwin 和 SO-100，并迁移到 OpenVLA。在真实双臂机器人上，使用受保护演示训练的 $π_0$ 在干净训练取得高成功率的每个试验中都失败了。",
+  "tldr_zh": "Mute 方法保护机器人演示不被未授权训练，同时保持其基准评估价值。",
+  "cover_zh": "机器人演示也能防偷学？新方法让模型训练直接失效！",
+  "authors": [
+    {
+      "name": "Jiaming He",
+      "affiliation": ""
+    },
+    {
+      "name": "Shizhe Zhang",
+      "affiliation": ""
+    },
+    {
+      "name": "Jingsong Liang",
+      "affiliation": ""
+    },
+    {
+      "name": "Yi Yu",
+      "affiliation": ""
+    },
+    {
+      "name": "Chen Lv",
+      "affiliation": ""
+    },
+    {
+      "name": "Wanhua Li",
+      "affiliation": ""
+    },
+    {
+      "name": "Xudong Jiang",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.CV",
+  "categories": [
+    "cs.CV"
+  ],
+  "published": "2026-11-26",
+  "updated": "2026-11-26",
+  "arxiv_id": "2611.35392",
+  "pdf_url": "https://arxiv.org/pdf/2611.35392v1",
+  "abs_url": "http://arxiv.org/abs/2611.35392v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2611-35392.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2611-35392-p2.jpg",
+    "assets/img/covers/arxiv-2611-35392-p3.jpg",
+    "assets/img/covers/arxiv-2611-35392-p4.jpg"
+  ],
+  "channels": [
+    "manipulation"
+  ],
+  "badges": [
+    {
+      "kind": "lab",
+      "label": "⭐ NTU"
+    }
+  ],
+  "related_links": [],
+  "page_count": 17,
+  "source_tags": [],
+  "score": 40,
+  "score_breakdown": [
+    {
+      "id": "famous_lab",
+      "label": "顶尖实验室出品",
+      "points": 25,
+      "hint": "命中 “NTU” 关键词"
+    },
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 12,
+      "hint": "频道关键词命中 6 个（vision-language-action、π_0、openvla、bimanual）"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 17 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "medium",
+    "primary_channel": "manipulation",
+    "reason": "针对VLA演示数据的不可学习样本保护基准，涉及LIBERO/OpenVLA/π0，属操作VLA数据安全方向，有参考价值。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "Nanyang Technological University",
+    "Jilin University"
+  ],
+  "method_tags": [
+    "unlearnable examples",
+    "VLA",
+    "adversarial perturbation"
+  ],
+  "platform": [
+    "SO-100"
+  ],
+  "sim_stack": [
+    "LIBERO",
+    "Meta-World"
+  ],
+  "method_family": "",
+  "real_robot": "yes",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

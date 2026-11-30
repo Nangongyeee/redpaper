@@ -1,0 +1,86 @@
+{
+  "id": "arxiv-2611-35161",
+  "source": "arxiv",
+  "title": "What Transfers from Judging Grasps? Graded Action Assessment as Pre-Training for Vision-Language-Action Models",
+  "title_zh": "从抓取判断中迁移什么？分级动作评估作为视觉-语言-动作模型的预训练",
+  "abstract": "Vision-language-action (VLA) policies inherit their visual and spatial understanding from a pre-trained vision-language backbone, yet further pre-training with descriptive robot objectives such as embodied visual question answering yields little downstream benefit. We ask whether an evaluative objective, judging which of several nearby candidate actions is physically viable, transfers better. We introduce Action Assessment Pre-Training (AAPT), which trains a VLM to assess a scene and a candidate grasp, given as a 6-DoF pose and a gripper width, generate a physical reasoning trace about the contact geometry, and output a graded viability score. Candidates are synthesized around annotated successes, so many comparisons involve near-misses that differ by millimeters or degrees. After pre-training, the assessment interface is discarded and only the backbone initializes the policy. Controls on identical candidates and matched seeds probe what transfers. Graded targets beat a predictive control supervised by simulated collision and stability outcomes on every seed, a ranking reward adds a gain that compute-matched continued training does not reproduce, and breaking the correspondence between a candidate and either its trace or its score removes the gain in seed-1 alignment diagnostics. Across two VLA pipelines, AAPT reaches $88.8\\%$ on zero-shot LIBERO-Plus and $4.54$ on CALVIN ABC$\\rightarrow$D, gains most under camera and sensor perturbations, and with half of the demonstrations already exceeds a base policy trained on all of them.",
+  "abstract_zh": "视觉-语言-动作（VLA）策略从预训练的视觉-语言骨干中继承视觉和空间理解，然而使用描述性机器人目标（如具身视觉问答）进行进一步预训练对下游任务的收益甚微。我们探究一种评估性目标——判断多个邻近候选动作中哪一个在物理上可行——是否迁移得更好。我们引入动作评估预训练（AAPT），训练一个VLM评估场景和候选抓取（以6自由度位姿和夹爪宽度给出），生成关于接触几何的物理推理轨迹，并输出分级可行性分数。候选动作围绕标注的成功样本合成，因此许多比较涉及仅相差毫米或度的接近失误。预训练后，评估接口被丢弃，仅骨干网络用于初始化策略。在相同候选和匹配种子上的控制实验探究了什么发生了迁移。分级目标在每个种子上都优于由模拟碰撞和稳定性结果监督的预测控制，排序奖励带来了增益，而计算匹配的持续训练无法复现该增益，破坏候选与其轨迹或分数之间的对应关系会消除种子1对齐诊断中的增益。在两个VLA流程中，AAPT在零样本LIBERO-Plus上达到88.8%，在CALVIN ABC→D上达到4.54，在相机和传感器扰动下增益最大，并且仅用一半演示就已超过用全部演示训练的基线策略。",
+  "tldr_zh": "提出AAPT预训练方法，通过分级动作评估提升VLA策略性能。",
+  "cover_zh": "预训练新思路｜让VLM判断抓取可行性，下游任务直接起飞",
+  "authors": [
+    {
+      "name": "Jayaraman J. Thiagarajan",
+      "affiliation": ""
+    },
+    {
+      "name": "Rushil Anirudh",
+      "affiliation": ""
+    },
+    {
+      "name": "Bharathan Balaji",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO",
+    "cs.CV"
+  ],
+  "published": "2026-11-25",
+  "updated": "2026-11-25",
+  "arxiv_id": "2611.35161",
+  "pdf_url": "https://arxiv.org/pdf/2611.35161v1",
+  "abs_url": "http://arxiv.org/abs/2611.35161v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2611-35161.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2611-35161-p2.jpg",
+    "assets/img/covers/arxiv-2611-35161-p3.jpg",
+    "assets/img/covers/arxiv-2611-35161-p4.jpg"
+  ],
+  "channels": [
+    "manipulation"
+  ],
+  "badges": [],
+  "related_links": [],
+  "page_count": 30,
+  "source_tags": [],
+  "score": 12,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 9,
+      "hint": "频道关键词命中 3 个（vision-language-action、grasp、libero）"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 30 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "manipulation",
+    "reason": "VLA预训练新范式，抓取评估目标迁移至策略，实验扎实，对操作VLA研究有参考价值。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "Amazon AGI"
+  ],
+  "method_tags": [
+    "VLA",
+    "预训练",
+    "抓取评估"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}
