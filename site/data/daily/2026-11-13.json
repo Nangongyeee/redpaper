@@ -3,6 +3,67 @@
   "count": 33,
   "papers": [
     {
+      "id": "arxiv-2611-17626",
+      "source": "arxiv",
+      "title": "Joint World Action Models through Differentiable Trajectory Optimization",
+      "title_zh": "通过可微轨迹优化联合世界动作模型",
+      "tldr_zh": "WATO 通过可微轨迹优化训练联合世界动作模型，部署时无需迭代优化。",
+      "cover_zh": "训练时用轨迹优化，部署时直接生成｜成功率从 79.9% 到 91.7%",
+      "abstract_zh": "联合世界动作模型（WAMs）同时生成未来动作和状态，建模世界-动作轨迹而非仅动作。然而，轨迹模仿并不能确保这些轨迹任务有效或与动力学一致。我们提出世界动作轨迹优化（WATO），它联合优化生成的动作和未来状态以用于控制。WATO 将两者作为动力学约束轨迹优化问题中的参考，并通过优化后的轨迹对任务损失进行微分来训练生成器。这使得生成的轨迹具有任务感知和动力学一致性，同时仅在训练时使用轨迹优化。在部署时，WATO 直接生成候选轨迹并用世界模型排序，无需迭代轨迹优化。在 7 个视觉控制环境中，WATO 将模仿联合 WAM 的平均成功率从 79.9% 提升至 91.7%，优于强基于模型、目标条件 RL 和生成控制基线。与交叉熵方法（CEM）相比，WATO 在部署时平均快 11.5 倍，世界模型评估次数少 600.5 倍。",
+      "authors": [
+        "Mintae Kim",
+        "Koushil Sreenath"
+      ],
+      "authors_all": [
+        "Mintae Kim",
+        "Koushil Sreenath"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-11-13",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Berkeley (BAIR)"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Koushil Sreenath"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-17626.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-17626-p2.jpg",
+        "assets/img/covers/arxiv-2611-17626-p3.jpg",
+        "assets/img/covers/arxiv-2611-17626-p4.jpg"
+      ],
+      "arxiv_id": "2611.17626",
+      "abs_url": "http://arxiv.org/abs/2611.17626v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.17626v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 51,
+      "judge": {},
+      "institutions": [
+        "UC Berkeley"
+      ],
+      "method_tags": [
+        "World Action Model",
+        "Trajectory Optimization",
+        "Imitation Learning"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2611-18305",
       "source": "arxiv",
       "title": "PROOF: Perceptive Robustness via Out-of-Distribution Fallback for Legged Locomotion",
@@ -75,6 +136,453 @@
       "sim_stack": [],
       "method_family": "",
       "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-17619",
+      "source": "arxiv",
+      "title": "TouchTwin: Scaling Human Touch Data via Real-to-Sim-to-Real",
+      "title_zh": "TouchTwin：通过真实-仿真-真实管线扩展人类触觉数据",
+      "tldr_zh": "TouchTwin利用实测触觉数据弥合视觉模仿中的力差距，提升灵巧操作策略的抓取力准确性和成功率。",
+      "cover_zh": "视觉模仿抓取力总不对？TouchTwin用实测触觉让策略抓得刚刚好",
+      "abstract_zh": "人类演示正成为灵巧操作的主要数据来源，而真实-仿真-真实管线在仿真中倍增每个演示。这些管线从视觉重建交互，恢复了手如何运动。哪些手指接触、何时接触以及用多大力度仍然未被观测，因为手部姿态只显示每个手指在表面上的停止位置，而不是被驱动闭合的程度。这个差距是力差距：在留出记录上，模仿观测姿态的手部策略以记录力的0.31倍抓取，而在视觉跟踪姿态的物理回放上训练的策略以1.55倍抓取。TouchTwin通过测量的人类触觉弥合了差距。每个选定的TouchScale记录（用头部和腕部RGB-D相机以及880个taxel的手套捕获）在MuJoCo中重建。编码代理将对象编写为经过物理测试的程序，并且每个受试者的触觉手重放交互，记录的触觉设置每个手指的接触和闭合力。在仿真中，基于触觉回放训练的策略以记录力的0.99倍抓取，并在留出记录上20/20次试验成功，在35/36次未见扰动中成功；基于它们训练的接触预测器漏掉13%的真实接触帧，而基于视觉的回放为32%。每个回放还以模拟接触和力标签播种扰动演示，在新视图和场景中渲染为逼真视频。",
+      "authors": [
+        "Huiwen Han",
+        "Nuo Chen",
+        "Ziyao Zeng"
+      ],
+      "authors_all": [
+        "Huiwen Han",
+        "Nuo Chen",
+        "Ziyao Zeng",
+        "Dayou Li",
+        "Hao Wang",
+        "Amir Hossein Rahmati",
+        "Xiaoning Qian",
+        "Bangya Liu",
+        "Zhiwen Fan"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-13",
+      "channels": [
+        "manipulation",
+        "sim2real"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Stanford"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-17619.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-17619-p2.jpg",
+        "assets/img/covers/arxiv-2611-17619-p3.jpg",
+        "assets/img/covers/arxiv-2611-17619-p4.jpg"
+      ],
+      "arxiv_id": "2611.17619",
+      "abs_url": "http://arxiv.org/abs/2611.17619v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.17619v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "Stanford University",
+        "Texas A&M University",
+        "Yale University",
+        "2077AI"
+      ],
+      "method_tags": [
+        "real-to-sim-to-real",
+        "灵巧操作",
+        "触觉力建模"
+      ],
+      "platform": [],
+      "sim_stack": [
+        "MuJoCo"
+      ],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-18003",
+      "source": "arxiv",
+      "title": "Reusing Locomotion Training Recipes Across Humanoids via Body-Aligned Virtual Joints",
+      "title_zh": "通过身体对齐虚拟关节跨人形机器人复用运动训练配方",
+      "tldr_zh": "提出虚拟关节空间，使同一训练配方跨不同人形机器人稳定复用。",
+      "cover_zh": "同一套训练配方，竟能直接跑通三种人形机器人？",
+      "abstract_zh": "强化学习已使人形机器人运动控制变得鲁棒，但训练配方（奖励函数、网络架构、超参数）仍难以在不同原生关节坐标的机器人之间复用，因为策略输出的是原生关节角度，而动作尺度、边界、增益和惩罚项均定义在这些机器人特定的坐标中。现有的传动模型将原生目标转换为执行器指令，但并未标准化暴露给策略的坐标接口。我们在该映射的上游引入了一个身体对齐的虚拟关节空间：策略的动作和观测遵循共同的解剖学约定，一个确定性的运动学层将虚拟目标映射到原生目标，同时保持现有的传动和底层控制栈不变。在三个具有不同腿轴布局的人形机器人上，使用单一未修改的配方，该接口是唯一能在三者上均实现精确跟踪、保持足部与行进方向对齐并稳定训练的接口，在Unitree G1硬件上，它将航向漂移减少了近六倍。",
+      "authors": [
+        "Sol Choi",
+        "Mingon Kim",
+        "Seokin Seo"
+      ],
+      "authors_all": [
+        "Sol Choi",
+        "Mingon Kim",
+        "Seokin Seo",
+        "Jongeun Choi",
+        "Donghyeon Kim",
+        "Yisoo Lee"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-13",
+      "channels": [
+        "locomotion",
+        "loco-manip-wbc"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 1X"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-18003.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-18003-p2.jpg",
+        "assets/img/covers/arxiv-2611-18003-p3.jpg",
+        "assets/img/covers/arxiv-2611-18003-p4.jpg"
+      ],
+      "arxiv_id": "2611.18003",
+      "abs_url": "http://arxiv.org/abs/2611.18003v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.18003v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "Korea Institute of Science and Technology",
+        "LG Electronics Inc.",
+        "Yonsei University",
+        "1X Technologies"
+      ],
+      "method_tags": [
+        "Reinforcement Learning",
+        "Virtual Joint Space",
+        "Kinematic Mapping"
+      ],
+      "platform": [
+        "Unitree G1"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-17775",
+      "source": "arxiv",
+      "title": "Beyond Prediction Gain: LASR as a Metric for Action-Grounded Latents in World Models",
+      "title_zh": "超越预测增益：LASR作为世界模型中动作接地潜变量的度量指标",
+      "tldr_zh": "提出LASR指标，衡量世界模型潜变量是否真正编码动作而非预测捷径。",
+      "cover_zh": "潜变量预测好≠懂动作？新指标LASR来打假",
+      "abstract_zh": "支持规划、控制和可解释推理的世界模型需要真正编码动作的潜表示。然而，用于学习此类模型的大规模视频数据绝大多数缺乏动作标注。潜动作模型从观测序列中推断类动作变量，从而能够从无标注视频或轨迹中进行动作感知学习。然而，一个根本性的担忧仍然存在：一个改善未来预测的潜变量可能仅仅编码了当前状态、回合进度、任务身份或其他预测捷径。现有的评估实践——重建损失、展开保真度、动作恢复或下游性能——无法区分这种差异。我们引入了潜动作支持比（LASR），这是一个无量纲指标，在留出数据上的离线评估中，衡量学习到的潜变量是否在当前状态和非动作替代方案之外，为动作相关目标提供预测支持。LASR提供两个互补的汇总：GeoLASR捕捉典型支持，而WorstLASR识别最弱情况。我们使用记录的动作和相应的物理状态变化作为目标、回合留出划分、所有比较使用同一预测器类型以及正负对照，实例化了LASR基准。在记录的机器人操作数据和匹配的多任务面板上的实验表明，LASR能够检测已知的动作信息，拒绝代表性的非动作捷径，并实现对不完美潜表示的分级比较。我们进一步使用LASR来训练和审计一个轻量级残差适配器，获得了描述性更好的点估计，其不确定性通过配对比较进行评估。因此，LASR为测量世界模型潜变量中动作相关的预测支持提供了一个原则性的离线协议。",
+      "authors": [
+        "Yu Zhou",
+        "Changsong Lei",
+        "Yixiang Wei"
+      ],
+      "authors_all": [
+        "Yu Zhou",
+        "Changsong Lei",
+        "Yixiang Wei",
+        "Kairui Wen",
+        "Huankun Sheng",
+        "Ming Li",
+        "Yeying Fan",
+        "Yu-Hui Wen",
+        "Yong-Jin Liu"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-13",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-17775.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-17775-p2.jpg",
+        "assets/img/covers/arxiv-2611-17775-p3.jpg",
+        "assets/img/covers/arxiv-2611-17775-p4.jpg"
+      ],
+      "arxiv_id": "2611.17775",
+      "abs_url": "http://arxiv.org/abs/2611.17775v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.17775v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 42,
+      "judge": {},
+      "institutions": [
+        "Tsinghua University",
+        "Beijing Jiaotong University"
+      ],
+      "method_tags": [
+        "latent-action models",
+        "world models",
+        "offline evaluation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-17755",
+      "source": "arxiv",
+      "title": "VACO: Vertex-Aligned Decoding for Dense Hand Contact Estimation from a Single Image",
+      "title_zh": "VACO：基于顶点对齐解码的单图像密集手部接触估计",
+      "tldr_zh": "VACO通过顶点对齐解码提升单图像手部接触估计精度。",
+      "cover_zh": "手部接触估计新突破｜VACO让每个顶点精准对齐",
+      "abstract_zh": "从单张RGB图像进行密集手部接触估计是灵巧操作和3D交互分析的基础。直接预测器通常从单个共享查询解码整个逐顶点接触图，导致各个顶点在图像中缺乏定位，并将接触涂抹到相邻的非接触表面。我们提出VACO，一种顶点对齐的解码器，其中每个MANO顶点在其投影位置采样局部图像特征。一个联合训练用于重建和接触的手部重建骨干网络在推理时无需辅助重建器即可预测这些位置。训练使用噪声扰动的真实投影和端到端特征自适应来提高鲁棒性和接触敏感特征。单个VACO检查点在五个基准上（涵盖手-物体、手-人、手-场景和双手交互）设定了新的技术水平。在Hi4D上，它比最强的先前直接预测器将F1提高了+20.7个百分点，并泛化到保留的HOT3D和HOCap，分别获得+5.5和+2.7个百分点的提升。得到的接触预测还改善了下游HOI重建。",
+      "authors": [
+        "Binhong Ye",
+        "Jin-Chuan Shi",
+        "Tao Liu"
+      ],
+      "authors_all": [
+        "Binhong Ye",
+        "Jin-Chuan Shi",
+        "Tao Liu",
+        "Xin Wang",
+        "Hao Chen",
+        "Chunhua Shen"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-11-13",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ ZJU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-17755.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-17755-p2.jpg",
+        "assets/img/covers/arxiv-2611-17755-p3.jpg",
+        "assets/img/covers/arxiv-2611-17755-p4.jpg"
+      ],
+      "arxiv_id": "2611.17755",
+      "abs_url": "http://arxiv.org/abs/2611.17755v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.17755v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 40,
+      "judge": {},
+      "institutions": [
+        "Zhejiang University",
+        "Zhejiang University of Technology"
+      ],
+      "method_tags": [
+        "vertex-aligned decoding",
+        "hand contact estimation",
+        "MANO"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-18110",
+      "source": "arxiv",
+      "title": "PoliMop: Policy-in-the-Loop Motion Planning in 3D Spaces for Mobile Robots",
+      "title_zh": "PoliMop：面向移动机器人的三维空间策略在环运动规划",
+      "tldr_zh": "提出PoliMop规划器，利用物理仿真和策略推演，在三维空间中为不同机器人找到可行路径。",
+      "cover_zh": "机器人自己搭桥过障碍？这个规划器让策略在环，规划时间大减！",
+      "abstract_zh": "在复杂环境中到达目标状态通常需要机器人克服具有挑战性的地形和障碍物。哪些路线可通行取决于机器人的物理设计、其使用的控制策略以及它如何改变周围环境。我们提出了一种基于动力学的快速探索随机树（RRT）规划器，它利用物理仿真来利用控制策略中编码的技能，从而能够根据机器人的能力在场景中找到路径。该规划器从场景周围三维空间中的约简状态空间采样状态，并使用策略推演将RRT向每个样本扩展。我们利用简单质点模型的预规划路径引导采样，将探索集中在通向目标状态的有希望区域，从而将规划时间最多减少63%。使用四足机器人、人形机器人和轮式机器人的仿真实验表明，我们的方法支持各种机器人和控制策略的即插即用集成，利用它们的物理和策略能力而无需修改底层规划算法。预定义的环境修改（例如在间隙上放置木板以搭建桥梁）将随着机器人可达空间的扩展而被规划器自动捕捉。",
+      "authors": [
+        "Yael Fassbind",
+        "Valentin N. Hartmann",
+        "Huang Su"
+      ],
+      "authors_all": [
+        "Yael Fassbind",
+        "Valentin N. Hartmann",
+        "Huang Su",
+        "Yijiang Huang",
+        "Stelian Coros"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-13",
+      "channels": [
+        "loco-manip-wbc",
+        "locomotion"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ ETH (RSL)"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-18110.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-18110-p2.jpg",
+        "assets/img/covers/arxiv-2611-18110-p3.jpg",
+        "assets/img/covers/arxiv-2611-18110-p4.jpg"
+      ],
+      "arxiv_id": "2611.18110",
+      "abs_url": "http://arxiv.org/abs/2611.18110v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.18110v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 39,
+      "judge": {},
+      "institutions": [
+        "ETH Zurich"
+      ],
+      "method_tags": [
+        "RRT",
+        "policy rollouts",
+        "kinodynamic planning"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "no",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-17631",
+      "source": "arxiv",
+      "title": "On the Utility of Pre-Trained Visual Representations for Policy Learning of Contact-Rich Insertion Tasks",
+      "title_zh": "预训练视觉表征在接触密集型插入任务策略学习中的效用研究",
+      "tldr_zh": "预训练视觉表征在插入任务中表现依赖任务，接触中心信息价值独特但难估计。",
+      "cover_zh": "近乎相同的任务，最佳表征竟不同？接触密集型插入任务揭秘",
+      "abstract_zh": "视觉运动模仿学习已成为真实世界机器人操作的主流范式，但其数据效率低且对任务无关的视觉变化脆弱。预训练视觉表征有望通过从互联网规模数据中提取先验来减轻这一负担，但机器人领域的“正确”表征仍未解决：现有研究覆盖广泛但稀疏的任务分布，得出的结论各异甚至冲突，表明强烈的任务和设置依赖性。我们通过聚焦一个常见的接触密集型操作任务——插入——来审视这个问题。我们在两个密切相关的插入任务上比较了广泛使用的视觉基础模型表征与显式的接触中心表征，沿遮挡和物理容差两个受控轴对每个任务进行扰动，并测试结论是否能迁移到真实世界。任务依赖性被证明比之前广泛评估所揭示的更为微妙：最佳表征甚至在我们近乎相同的任务之间也存在差异，微小变化会以不可预测的方式改变趋势。尽管存在这种变异性，仿真和真实世界实验的结果表明，空间接地信息，特别是接触中心信息，对于接触密集型策略学习具有独特价值，同时强调了在现实视觉复杂性和传感器噪声下可靠估计此类线索的难度。我们希望这些发现能激发对接触密集型操作中表征的进一步研究，以及接触感知及其集成到视觉运动策略学习中的进展。",
+      "authors": [
+        "Leon Kim",
+        "Dinesh Jayaraman",
+        "Michael Posa"
+      ],
+      "authors_all": [
+        "Leon Kim",
+        "Dinesh Jayaraman",
+        "Michael Posa"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-13",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ UPenn GRASP"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-17631.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-17631-p2.jpg",
+        "assets/img/covers/arxiv-2611-17631-p3.jpg",
+        "assets/img/covers/arxiv-2611-17631-p4.jpg"
+      ],
+      "arxiv_id": "2611.17631",
+      "abs_url": "http://arxiv.org/abs/2611.17631v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.17631v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 37,
+      "judge": {},
+      "institutions": [
+        "GRASP Laboratory, University of Pennsylvania"
+      ],
+      "method_tags": [
+        "Imitation Learning",
+        "Visuomotor Policy Learning",
+        "Contact-Rich Manipulation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-17751",
+      "source": "arxiv",
+      "title": "When Does Cross-View Consistency Matter in Multi-View Appearance Augmentation? A Controlled Study for Visuomotor Policies",
+      "title_zh": "多视图外观增强中跨视图一致性何时重要？一项针对视觉运动策略的受控研究",
+      "tldr_zh": "多视图增强中，外观耦合可放宽，但几何对应需保护。",
+      "cover_zh": "跨视图一致性不是都重要！这个研究告诉你何时该松何时该紧",
+      "abstract_zh": "多视图视觉增强通常追求跨相机的一致性，但对于下游控制而言，哪种形式的一致性重要尚不清楚。我们利用模拟状态回放来操纵跨视图耦合，同时保持每个相机的扰动分布、物理轨迹和动作标签不变。在七个 LIBERO 操作任务中，全局外观、幽灵注入和目标颜色的边际匹配变化对晚期融合 Diffusion Policy 的平均成本很小：点估计接近零或为负，且 90% 后验可信区间的最大上端点仅为 2.55 个百分点。相比之下，几何反耦合观测相对于耦合观测使成功率降低 3.30 个百分点（90% CrI [0.64, 6.28]），而位移幅度、方向边际和受影响视图的数量均匹配。相机干预揭示了对手腕视图几何的显著依赖，特征分析则显示了与训练期间随机化因素相关的外观敏感性模式。ACT 显示出比 DP 更高的目标颜色成本估计，其不确定性包含零，并且对任务组成敏感。在所测试的任务和策略配置中，这些发现支持选择性一致性约束：外观耦合有时可以放宽，而任务相关的几何和跨视图空间对应关系则值得保护。",
+      "authors": [
+        "Zixuan Jiang"
+      ],
+      "authors_all": [
+        "Zixuan Jiang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-13",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 北大"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-17751.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-17751-p2.jpg",
+        "assets/img/covers/arxiv-2611-17751-p3.jpg",
+        "assets/img/covers/arxiv-2611-17751-p4.jpg"
+      ],
+      "arxiv_id": "2611.17751",
+      "abs_url": "http://arxiv.org/abs/2611.17751v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.17751v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 37,
+      "judge": {},
+      "institutions": [
+        "Peking University"
+      ],
+      "method_tags": [
+        "Diffusion Policy",
+        "ACT",
+        "视觉增强"
+      ],
+      "platform": [],
+      "sim_stack": [
+        "LIBERO"
+      ],
+      "method_family": "",
+      "real_robot": "no",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -428,57 +936,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2611-17626",
-      "source": "arxiv",
-      "title": "Joint World Action Models through Differentiable Trajectory Optimization",
-      "title_zh": "通过可微轨迹优化联合世界动作模型",
-      "tldr_zh": "WATO 通过可微轨迹优化训练联合世界动作模型，部署时无需迭代优化。",
-      "cover_zh": "训练时用轨迹优化，部署时直接生成｜成功率从 79.9% 到 91.7%",
-      "abstract_zh": "联合世界动作模型（WAMs）同时生成未来动作和状态，建模世界-动作轨迹而非仅动作。然而，轨迹模仿并不能确保这些轨迹任务有效或与动力学一致。我们提出世界动作轨迹优化（WATO），它联合优化生成的动作和未来状态以用于控制。WATO 将两者作为动力学约束轨迹优化问题中的参考，并通过优化后的轨迹对任务损失进行微分来训练生成器。这使得生成的轨迹具有任务感知和动力学一致性，同时仅在训练时使用轨迹优化。在部署时，WATO 直接生成候选轨迹并用世界模型排序，无需迭代轨迹优化。在 7 个视觉控制环境中，WATO 将模仿联合 WAM 的平均成功率从 79.9% 提升至 91.7%，优于强基于模型、目标条件 RL 和生成控制基线。与交叉熵方法（CEM）相比，WATO 在部署时平均快 11.5 倍，世界模型评估次数少 600.5 倍。",
-      "authors": [
-        "Mintae Kim",
-        "Koushil Sreenath"
-      ],
-      "authors_all": [
-        "Mintae Kim",
-        "Koushil Sreenath"
-      ],
-      "primary_category": "cs.LG",
-      "published": "2026-11-13",
-      "channels": [
-        "world-model"
-      ],
-      "badges": [
-        {
-          "kind": "lab",
-          "label": "⭐ Koushil Sreenath"
-        }
-      ],
-      "cover_image": "assets/img/covers/arxiv-2611-17626.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-17626-p2.jpg",
-        "assets/img/covers/arxiv-2611-17626-p3.jpg",
-        "assets/img/covers/arxiv-2611-17626-p4.jpg"
-      ],
-      "arxiv_id": "2611.17626",
-      "abs_url": "http://arxiv.org/abs/2611.17626v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.17626v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 26,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2611-18397",
       "source": "arxiv",
       "title": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent",
@@ -631,113 +1088,6 @@
       "source_tags": [
         "llm_discover"
       ]
-    },
-    {
-      "id": "arxiv-2611-17619",
-      "source": "arxiv",
-      "title": "TouchTwin: Scaling Human Touch Data via Real-to-Sim-to-Real",
-      "title_zh": "TouchTwin：通过真实-仿真-真实管线扩展人类触觉数据",
-      "tldr_zh": "TouchTwin利用实测触觉数据弥合视觉模仿中的力差距，提升灵巧操作策略的抓取力准确性和成功率。",
-      "cover_zh": "视觉模仿抓取力总不对？TouchTwin用实测触觉让策略抓得刚刚好",
-      "abstract_zh": "人类演示正成为灵巧操作的主要数据来源，而真实-仿真-真实管线在仿真中倍增每个演示。这些管线从视觉重建交互，恢复了手如何运动。哪些手指接触、何时接触以及用多大力度仍然未被观测，因为手部姿态只显示每个手指在表面上的停止位置，而不是被驱动闭合的程度。这个差距是力差距：在留出记录上，模仿观测姿态的手部策略以记录力的0.31倍抓取，而在视觉跟踪姿态的物理回放上训练的策略以1.55倍抓取。TouchTwin通过测量的人类触觉弥合了差距。每个选定的TouchScale记录（用头部和腕部RGB-D相机以及880个taxel的手套捕获）在MuJoCo中重建。编码代理将对象编写为经过物理测试的程序，并且每个受试者的触觉手重放交互，记录的触觉设置每个手指的接触和闭合力。在仿真中，基于触觉回放训练的策略以记录力的0.99倍抓取，并在留出记录上20/20次试验成功，在35/36次未见扰动中成功；基于它们训练的接触预测器漏掉13%的真实接触帧，而基于视觉的回放为32%。每个回放还以模拟接触和力标签播种扰动演示，在新视图和场景中渲染为逼真视频。",
-      "authors": [
-        "Huiwen Han",
-        "Nuo Chen",
-        "Ziyao Zeng"
-      ],
-      "authors_all": [
-        "Huiwen Han",
-        "Nuo Chen",
-        "Ziyao Zeng",
-        "Dayou Li",
-        "Hao Wang",
-        "Amir Hossein Rahmati",
-        "Xiaoning Qian",
-        "Bangya Liu",
-        "Zhiwen Fan"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-13",
-      "channels": [
-        "manipulation",
-        "sim2real"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-17619.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-17619-p2.jpg",
-        "assets/img/covers/arxiv-2611-17619-p3.jpg",
-        "assets/img/covers/arxiv-2611-17619-p4.jpg"
-      ],
-      "arxiv_id": "2611.17619",
-      "abs_url": "http://arxiv.org/abs/2611.17619v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.17619v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-18003",
-      "source": "arxiv",
-      "title": "Reusing Locomotion Training Recipes Across Humanoids via Body-Aligned Virtual Joints",
-      "title_zh": "通过身体对齐虚拟关节跨人形机器人复用运动训练配方",
-      "tldr_zh": "提出虚拟关节空间，使同一训练配方跨不同人形机器人稳定复用。",
-      "cover_zh": "同一套训练配方，竟能直接跑通三种人形机器人？",
-      "abstract_zh": "强化学习已使人形机器人运动控制变得鲁棒，但训练配方（奖励函数、网络架构、超参数）仍难以在不同原生关节坐标的机器人之间复用，因为策略输出的是原生关节角度，而动作尺度、边界、增益和惩罚项均定义在这些机器人特定的坐标中。现有的传动模型将原生目标转换为执行器指令，但并未标准化暴露给策略的坐标接口。我们在该映射的上游引入了一个身体对齐的虚拟关节空间：策略的动作和观测遵循共同的解剖学约定，一个确定性的运动学层将虚拟目标映射到原生目标，同时保持现有的传动和底层控制栈不变。在三个具有不同腿轴布局的人形机器人上，使用单一未修改的配方，该接口是唯一能在三者上均实现精确跟踪、保持足部与行进方向对齐并稳定训练的接口，在Unitree G1硬件上，它将航向漂移减少了近六倍。",
-      "authors": [
-        "Sol Choi",
-        "Mingon Kim",
-        "Seokin Seo"
-      ],
-      "authors_all": [
-        "Sol Choi",
-        "Mingon Kim",
-        "Seokin Seo",
-        "Jongeun Choi",
-        "Donghyeon Kim",
-        "Yisoo Lee"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-13",
-      "channels": [
-        "locomotion",
-        "loco-manip-wbc"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-18003.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-18003-p2.jpg",
-        "assets/img/covers/arxiv-2611-18003-p3.jpg",
-        "assets/img/covers/arxiv-2611-18003-p4.jpg"
-      ],
-      "arxiv_id": "2611.18003",
-      "abs_url": "http://arxiv.org/abs/2611.18003v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.18003v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
     },
     {
       "id": "arxiv-2611-18372",
@@ -918,61 +1268,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2611-17775",
-      "source": "arxiv",
-      "title": "Beyond Prediction Gain: LASR as a Metric for Action-Grounded Latents in World Models",
-      "title_zh": "超越预测增益：LASR作为世界模型中动作接地潜变量的度量指标",
-      "tldr_zh": "提出LASR指标，衡量世界模型潜变量是否真正编码动作而非预测捷径。",
-      "cover_zh": "潜变量预测好≠懂动作？新指标LASR来打假",
-      "abstract_zh": "支持规划、控制和可解释推理的世界模型需要真正编码动作的潜表示。然而，用于学习此类模型的大规模视频数据绝大多数缺乏动作标注。潜动作模型从观测序列中推断类动作变量，从而能够从无标注视频或轨迹中进行动作感知学习。然而，一个根本性的担忧仍然存在：一个改善未来预测的潜变量可能仅仅编码了当前状态、回合进度、任务身份或其他预测捷径。现有的评估实践——重建损失、展开保真度、动作恢复或下游性能——无法区分这种差异。我们引入了潜动作支持比（LASR），这是一个无量纲指标，在留出数据上的离线评估中，衡量学习到的潜变量是否在当前状态和非动作替代方案之外，为动作相关目标提供预测支持。LASR提供两个互补的汇总：GeoLASR捕捉典型支持，而WorstLASR识别最弱情况。我们使用记录的动作和相应的物理状态变化作为目标、回合留出划分、所有比较使用同一预测器类型以及正负对照，实例化了LASR基准。在记录的机器人操作数据和匹配的多任务面板上的实验表明，LASR能够检测已知的动作信息，拒绝代表性的非动作捷径，并实现对不完美潜表示的分级比较。我们进一步使用LASR来训练和审计一个轻量级残差适配器，获得了描述性更好的点估计，其不确定性通过配对比较进行评估。因此，LASR为测量世界模型潜变量中动作相关的预测支持提供了一个原则性的离线协议。",
-      "authors": [
-        "Yu Zhou",
-        "Changsong Lei",
-        "Yixiang Wei"
-      ],
-      "authors_all": [
-        "Yu Zhou",
-        "Changsong Lei",
-        "Yixiang Wei",
-        "Kairui Wen",
-        "Huankun Sheng",
-        "Ming Li",
-        "Yeying Fan",
-        "Yu-Hui Wen",
-        "Yong-Jin Liu"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-13",
-      "channels": [
-        "manipulation",
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-17775.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-17775-p2.jpg",
-        "assets/img/covers/arxiv-2611-17775-p3.jpg",
-        "assets/img/covers/arxiv-2611-17775-p4.jpg"
-      ],
-      "arxiv_id": "2611.17775",
-      "abs_url": "http://arxiv.org/abs/2611.17775v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.17775v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 17,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2611-17831",
       "source": "arxiv",
       "title": "V-JEPA-LM: Video-Language Models That Read Dynamics Beyond Static, Text-Aligned Representations",
@@ -1009,8 +1304,14 @@
       "venue_announced": "",
       "score": 17,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Hanyang University"
+      ],
+      "method_tags": [
+        "counterfactual supervision",
+        "video-language model",
+        "world model"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1143,57 +1444,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2611-17755",
-      "source": "arxiv",
-      "title": "VACO: Vertex-Aligned Decoding for Dense Hand Contact Estimation from a Single Image",
-      "title_zh": "VACO：基于顶点对齐解码的单图像密集手部接触估计",
-      "tldr_zh": "VACO通过顶点对齐解码提升单图像手部接触估计精度。",
-      "cover_zh": "手部接触估计新突破｜VACO让每个顶点精准对齐",
-      "abstract_zh": "从单张RGB图像进行密集手部接触估计是灵巧操作和3D交互分析的基础。直接预测器通常从单个共享查询解码整个逐顶点接触图，导致各个顶点在图像中缺乏定位，并将接触涂抹到相邻的非接触表面。我们提出VACO，一种顶点对齐的解码器，其中每个MANO顶点在其投影位置采样局部图像特征。一个联合训练用于重建和接触的手部重建骨干网络在推理时无需辅助重建器即可预测这些位置。训练使用噪声扰动的真实投影和端到端特征自适应来提高鲁棒性和接触敏感特征。单个VACO检查点在五个基准上（涵盖手-物体、手-人、手-场景和双手交互）设定了新的技术水平。在Hi4D上，它比最强的先前直接预测器将F1提高了+20.7个百分点，并泛化到保留的HOT3D和HOCap，分别获得+5.5和+2.7个百分点的提升。得到的接触预测还改善了下游HOI重建。",
-      "authors": [
-        "Binhong Ye",
-        "Jin-Chuan Shi",
-        "Tao Liu"
-      ],
-      "authors_all": [
-        "Binhong Ye",
-        "Jin-Chuan Shi",
-        "Tao Liu",
-        "Xin Wang",
-        "Hao Chen",
-        "Chunhua Shen"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-11-13",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-17755.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-17755-p2.jpg",
-        "assets/img/covers/arxiv-2611-17755-p3.jpg",
-        "assets/img/covers/arxiv-2611-17755-p4.jpg"
-      ],
-      "arxiv_id": "2611.17755",
-      "abs_url": "http://arxiv.org/abs/2611.17755v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.17755v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 15,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2611-18979",
       "source": "arxiv",
       "title": "Probing Where Surprise Happens: Localized Violation-of-Expectation Evaluation of Video World Models",
@@ -1283,151 +1533,14 @@
       "venue_announced": "",
       "score": 14,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-18110",
-      "source": "arxiv",
-      "title": "PoliMop: Policy-in-the-Loop Motion Planning in 3D Spaces for Mobile Robots",
-      "title_zh": "PoliMop：面向移动机器人的三维空间策略在环运动规划",
-      "tldr_zh": "提出PoliMop规划器，利用物理仿真和策略推演，在三维空间中为不同机器人找到可行路径。",
-      "cover_zh": "机器人自己搭桥过障碍？这个规划器让策略在环，规划时间大减！",
-      "abstract_zh": "在复杂环境中到达目标状态通常需要机器人克服具有挑战性的地形和障碍物。哪些路线可通行取决于机器人的物理设计、其使用的控制策略以及它如何改变周围环境。我们提出了一种基于动力学的快速探索随机树（RRT）规划器，它利用物理仿真来利用控制策略中编码的技能，从而能够根据机器人的能力在场景中找到路径。该规划器从场景周围三维空间中的约简状态空间采样状态，并使用策略推演将RRT向每个样本扩展。我们利用简单质点模型的预规划路径引导采样，将探索集中在通向目标状态的有希望区域，从而将规划时间最多减少63%。使用四足机器人、人形机器人和轮式机器人的仿真实验表明，我们的方法支持各种机器人和控制策略的即插即用集成，利用它们的物理和策略能力而无需修改底层规划算法。预定义的环境修改（例如在间隙上放置木板以搭建桥梁）将随着机器人可达空间的扩展而被规划器自动捕捉。",
-      "authors": [
-        "Yael Fassbind",
-        "Valentin N. Hartmann",
-        "Huang Su"
+      "institutions": [
+        "Luleå University of Technology"
       ],
-      "authors_all": [
-        "Yael Fassbind",
-        "Valentin N. Hartmann",
-        "Huang Su",
-        "Yijiang Huang",
-        "Stelian Coros"
+      "method_tags": [
+        "Domain Adaptation",
+        "Unsupervised Domain Adaptation",
+        "Handwritten Text Recognition"
       ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-13",
-      "channels": [
-        "loco-manip-wbc",
-        "locomotion"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-18110.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-18110-p2.jpg",
-        "assets/img/covers/arxiv-2611-18110-p3.jpg",
-        "assets/img/covers/arxiv-2611-18110-p4.jpg"
-      ],
-      "arxiv_id": "2611.18110",
-      "abs_url": "http://arxiv.org/abs/2611.18110v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.18110v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 14,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-17631",
-      "source": "arxiv",
-      "title": "On the Utility of Pre-Trained Visual Representations for Policy Learning of Contact-Rich Insertion Tasks",
-      "title_zh": "预训练视觉表征在接触密集型插入任务策略学习中的效用研究",
-      "tldr_zh": "预训练视觉表征在插入任务中表现依赖任务，接触中心信息价值独特但难估计。",
-      "cover_zh": "近乎相同的任务，最佳表征竟不同？接触密集型插入任务揭秘",
-      "abstract_zh": "视觉运动模仿学习已成为真实世界机器人操作的主流范式，但其数据效率低且对任务无关的视觉变化脆弱。预训练视觉表征有望通过从互联网规模数据中提取先验来减轻这一负担，但机器人领域的“正确”表征仍未解决：现有研究覆盖广泛但稀疏的任务分布，得出的结论各异甚至冲突，表明强烈的任务和设置依赖性。我们通过聚焦一个常见的接触密集型操作任务——插入——来审视这个问题。我们在两个密切相关的插入任务上比较了广泛使用的视觉基础模型表征与显式的接触中心表征，沿遮挡和物理容差两个受控轴对每个任务进行扰动，并测试结论是否能迁移到真实世界。任务依赖性被证明比之前广泛评估所揭示的更为微妙：最佳表征甚至在我们近乎相同的任务之间也存在差异，微小变化会以不可预测的方式改变趋势。尽管存在这种变异性，仿真和真实世界实验的结果表明，空间接地信息，特别是接触中心信息，对于接触密集型策略学习具有独特价值，同时强调了在现实视觉复杂性和传感器噪声下可靠估计此类线索的难度。我们希望这些发现能激发对接触密集型操作中表征的进一步研究，以及接触感知及其集成到视觉运动策略学习中的进展。",
-      "authors": [
-        "Leon Kim",
-        "Dinesh Jayaraman",
-        "Michael Posa"
-      ],
-      "authors_all": [
-        "Leon Kim",
-        "Dinesh Jayaraman",
-        "Michael Posa"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-13",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-17631.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-17631-p2.jpg",
-        "assets/img/covers/arxiv-2611-17631-p3.jpg",
-        "assets/img/covers/arxiv-2611-17631-p4.jpg"
-      ],
-      "arxiv_id": "2611.17631",
-      "abs_url": "http://arxiv.org/abs/2611.17631v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.17631v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 12,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-17751",
-      "source": "arxiv",
-      "title": "When Does Cross-View Consistency Matter in Multi-View Appearance Augmentation? A Controlled Study for Visuomotor Policies",
-      "title_zh": "多视图外观增强中跨视图一致性何时重要？一项针对视觉运动策略的受控研究",
-      "tldr_zh": "多视图增强中，外观耦合可放宽，但几何对应需保护。",
-      "cover_zh": "跨视图一致性不是都重要！这个研究告诉你何时该松何时该紧",
-      "abstract_zh": "多视图视觉增强通常追求跨相机的一致性，但对于下游控制而言，哪种形式的一致性重要尚不清楚。我们利用模拟状态回放来操纵跨视图耦合，同时保持每个相机的扰动分布、物理轨迹和动作标签不变。在七个 LIBERO 操作任务中，全局外观、幽灵注入和目标颜色的边际匹配变化对晚期融合 Diffusion Policy 的平均成本很小：点估计接近零或为负，且 90% 后验可信区间的最大上端点仅为 2.55 个百分点。相比之下，几何反耦合观测相对于耦合观测使成功率降低 3.30 个百分点（90% CrI [0.64, 6.28]），而位移幅度、方向边际和受影响视图的数量均匹配。相机干预揭示了对手腕视图几何的显著依赖，特征分析则显示了与训练期间随机化因素相关的外观敏感性模式。ACT 显示出比 DP 更高的目标颜色成本估计，其不确定性包含零，并且对任务组成敏感。在所测试的任务和策略配置中，这些发现支持选择性一致性约束：外观耦合有时可以放宽，而任务相关的几何和跨视图空间对应关系则值得保护。",
-      "authors": [
-        "Zixuan Jiang"
-      ],
-      "authors_all": [
-        "Zixuan Jiang"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-13",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-17751.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-17751-p2.jpg",
-        "assets/img/covers/arxiv-2611-17751-p3.jpg",
-        "assets/img/covers/arxiv-2611-17751-p4.jpg"
-      ],
-      "arxiv_id": "2611.17751",
-      "abs_url": "http://arxiv.org/abs/2611.17751v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.17751v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 12,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1751,11 +1864,14 @@
       "score": 6,
       "judge": {},
       "institutions": [],
-      "method_tags": [],
+      "method_tags": [
+        "Imitation Learning",
+        "Diffusion Policy"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "no",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1804,7 +1920,10 @@
       "score": 6,
       "judge": {},
       "institutions": [],
-      "method_tags": [],
+      "method_tags": [
+        "safety-aware planning",
+        "test-time adaptation"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",

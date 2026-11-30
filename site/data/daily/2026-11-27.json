@@ -108,7 +108,8 @@
       "primary_category": "cs.RO",
       "published": "2026-11-27",
       "channels": [
-        "locomotion"
+        "locomotion",
+        "world-model"
       ],
       "badges": [
         {
@@ -135,7 +136,7 @@
       "pdf_url": "https://arxiv.org/pdf/2611.37297v1",
       "venue": "",
       "venue_announced": "",
-      "score": 54,
+      "score": 59,
       "judge": {
         "relevant": true,
         "research_value": "high",
@@ -353,7 +354,8 @@
       "published": "2026-11-27",
       "channels": [
         "manipulation",
-        "locomotion"
+        "locomotion",
+        "loco-manip-wbc"
       ],
       "badges": [
         {
@@ -391,6 +393,88 @@
       ],
       "platform": [],
       "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-37674",
+      "source": "arxiv",
+      "title": "M-WAM: Motion-Centric World Action Model",
+      "title_zh": "M-WAM：以运动为中心的世界动作模型",
+      "tldr_zh": "M-WAM用3D运动预测作为监督目标，提升机器人操作策略成功率。",
+      "cover_zh": "机器人策略新思路｜用3D运动当监督，成功率反超RGB预测",
+      "abstract_zh": "世界动作模型在预测未来的同时学习机器人控制，但其预测目标通常强调视觉外观。我们研究密集3D场景运动作为动作学习的监督目标。我们提出M-WAM，它预测像素对齐的3D点轨迹，并将其组织成类似图像的運動图。预训练的图像生成骨干网络对这些轨迹进行建模，而运动与动作目标联合优化策略所使用的场景特征。在训练中，我们按需从每帧模拟器几何中重建密集轨迹。这避免了预计算每一帧对，并将导出和存储成本从随回合长度二次增长降低为线性增长。在部署时，策略直接生成动作，无需预测未来运动。在RoboTwin消融实验中，3D运动相比最后一帧RGB预测将成功率提高了10.9个百分点，相比2D运动提高了6.9个百分点。M-WAM在LIBERO-Plus上的平均成功率比ImageWAM高1.7个百分点。在三个真实机器人任务中，其平均成功率是LingBot-VA的两倍。这些结果支持显式3D运动预测作为操作策略的有效训练目标。所有代码和数据将公开。项目页面：https://whuzhaodingyi.github.io/M-WAM/。",
+      "authors": [
+        "Guangyang Wu",
+        "Dingyi Zhao",
+        "Xiaohong Liu"
+      ],
+      "authors_all": [
+        "Guangyang Wu",
+        "Dingyi Zhao",
+        "Xiaohong Liu",
+        "Xiufeng Song",
+        "Qi Li",
+        "Qiuhong Shen",
+        "Guangzhao Li",
+        "Yueming Lyu",
+        "Guangtao Zhai",
+        "Xinchao Wang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-27",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ SJTU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ NUS"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-37674.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-37674-p2.jpg",
+        "assets/img/covers/arxiv-2611-37674-p3.jpg",
+        "assets/img/covers/arxiv-2611-37674-p4.jpg"
+      ],
+      "arxiv_id": "2611.37674",
+      "abs_url": "http://arxiv.org/abs/2611.37674v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37674v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 42,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "world-model",
+        "reason": "以3D点轨迹为监督的世界动作模型，提升操作策略成功率，属world model+manipulation。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Shanghai Jiao Tong University",
+        "National University of Singapore",
+        "A*STAR",
+        "Shanghai Innovation Institute"
+      ],
+      "method_tags": [
+        "World Action Model",
+        "3D motion prediction",
+        "manipulation policy"
+      ],
+      "platform": [],
+      "sim_stack": [
+        "RoboTwin"
+      ],
       "method_family": "",
       "real_robot": "yes",
       "training_summary": "",
@@ -542,11 +626,11 @@
       "training_summary": "",
       "demo_videos": [
         {
-          "kind": "youtube",
-          "url": "https://www.youtube.com/watch?v=5buVJSsQuWs",
           "embed_url": "https://www.youtube.com/embed/5buVJSsQuWs",
+          "kind": "youtube",
+          "source": "project_page",
           "title": "COMPASS: Compiled Task Fields",
-          "source": "project_page"
+          "url": "https://www.youtube.com/watch?v=5buVJSsQuWs"
         }
       ],
       "github": {},
@@ -654,87 +738,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2611-37674",
-      "source": "arxiv",
-      "title": "M-WAM: Motion-Centric World Action Model",
-      "title_zh": "M-WAM：以运动为中心的世界动作模型",
-      "tldr_zh": "M-WAM用3D运动预测作为监督目标，提升机器人操作策略成功率。",
-      "cover_zh": "机器人策略新思路｜用3D运动当监督，成功率反超RGB预测",
-      "abstract_zh": "世界动作模型在预测未来的同时学习机器人控制，但其预测目标通常强调视觉外观。我们研究密集3D场景运动作为动作学习的监督目标。我们提出M-WAM，它预测像素对齐的3D点轨迹，并将其组织成类似图像的運動图。预训练的图像生成骨干网络对这些轨迹进行建模，而运动与动作目标联合优化策略所使用的场景特征。在训练中，我们按需从每帧模拟器几何中重建密集轨迹。这避免了预计算每一帧对，并将导出和存储成本从随回合长度二次增长降低为线性增长。在部署时，策略直接生成动作，无需预测未来运动。在RoboTwin消融实验中，3D运动相比最后一帧RGB预测将成功率提高了10.9个百分点，相比2D运动提高了6.9个百分点。M-WAM在LIBERO-Plus上的平均成功率比ImageWAM高1.7个百分点。在三个真实机器人任务中，其平均成功率是LingBot-VA的两倍。这些结果支持显式3D运动预测作为操作策略的有效训练目标。所有代码和数据将公开。项目页面：https://whuzhaodingyi.github.io/M-WAM/。",
-      "authors": [
-        "Guangyang Wu",
-        "Dingyi Zhao",
-        "Xiaohong Liu"
-      ],
-      "authors_all": [
-        "Guangyang Wu",
-        "Dingyi Zhao",
-        "Xiaohong Liu",
-        "Xiufeng Song",
-        "Qi Li",
-        "Qiuhong Shen",
-        "Guangzhao Li",
-        "Yueming Lyu",
-        "Guangtao Zhai",
-        "Xinchao Wang"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-27",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [
-        {
-          "kind": "lab",
-          "label": "⭐ SJTU"
-        },
-        {
-          "kind": "lab",
-          "label": "⭐ NUS"
-        }
-      ],
-      "cover_image": "assets/img/covers/arxiv-2611-37674.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-37674-p2.jpg",
-        "assets/img/covers/arxiv-2611-37674-p3.jpg",
-        "assets/img/covers/arxiv-2611-37674-p4.jpg"
-      ],
-      "arxiv_id": "2611.37674",
-      "abs_url": "http://arxiv.org/abs/2611.37674v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.37674v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 37,
-      "judge": {
-        "relevant": true,
-        "research_value": "high",
-        "primary_channel": "world-model",
-        "reason": "以3D点轨迹为监督的世界动作模型，提升操作策略成功率，属world model+manipulation。",
-        "model": "deepseek-v4-flash"
-      },
-      "institutions": [
-        "Shanghai Jiao Tong University",
-        "National University of Singapore",
-        "A*STAR",
-        "Shanghai Innovation Institute"
-      ],
-      "method_tags": [
-        "World Action Model",
-        "3D motion prediction",
-        "manipulation policy"
-      ],
-      "platform": [],
-      "sim_stack": [
-        "RoboTwin"
-      ],
-      "method_family": "",
-      "real_robot": "yes",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2611-37830",
       "source": "arxiv",
       "title": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
@@ -799,6 +802,76 @@
         "VLA",
         "3D object pose",
         "visual grounding"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-37301",
+      "source": "arxiv",
+      "title": "What Transfers in Navigation? Scaling Across Embodiments with Shared and Corrective Experience",
+      "title_zh": "导航中什么可迁移？跨具身扩展中的共享与纠正经验",
+      "tldr_zh": "NaviBridge统一模型实现跨具身导航经验迁移与纠正。",
+      "cover_zh": "共享经验+纠正训练｜导航模型跨具身迁移竟这么强",
+      "abstract_zh": "为了指导跨具身的数据收集，我们研究了哪些导航行为可通过共享经验迁移，以及哪些失败需要在策略偏离后到达的状态处进行纠正。我们提出 NaviBridge，一个统一的世界-动作模型，可联合预测室内外点目标导航、空中指令跟随和驾驶的未来观测与动作。在固定源比例下，更多数据能提升室外导航、驾驶和空中指令跟随性能，而室内性能较早趋于平稳。使用完整语料库时，NaviBridge 在 NAVSIM navhard 上达到 40.74 EPDMS，在 OpenFly 上达到 55.43% 的成功率。行为分析将共享训练与更安全的驾驶、更一致的重新规划以及接近目标后更可靠的空中任务完成联系起来，突显了对停止和继续道路前进的不同需求。纠正训练在 ABotN-PointBench 上实现了 100% 的室内成功率和 95.11% 的室外成功率，超过了在更多数据上训练的更大模型 ABot-N1。我们将 NaviBridge 部署在四足机器人和无人机上，并在真实驾驶记录上进行开环预测。",
+      "authors": [
+        "Jintao Kong",
+        "Yingnan Guo",
+        "Zedong Chu"
+      ],
+      "authors_all": [
+        "Jintao Kong",
+        "Yingnan Guo",
+        "Zedong Chu",
+        "Mu Xu",
+        "Weihuang Chen",
+        "Hongbin Sun"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-27",
+      "channels": [
+        "locomotion",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 阿里"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-37301.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-37301-p2.jpg",
+        "assets/img/covers/arxiv-2611-37301-p3.jpg",
+        "assets/img/covers/arxiv-2611-37301-p4.jpg"
+      ],
+      "arxiv_id": "2611.37301",
+      "abs_url": "http://arxiv.org/abs/2611.37301v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37301v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 36,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "world-model",
+        "reason": "统一世界-动作模型跨具身导航，含四足/UAV真机部署，属world model与跨具身迁移研究",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "AMAP, Alibaba Group",
+        "Xi'an Jiaotong University"
+      ],
+      "method_tags": [
+        "world-action model",
+        "shared training",
+        "corrective training"
       ],
       "platform": [],
       "sim_stack": [],
@@ -959,75 +1032,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2611-37301",
-      "source": "arxiv",
-      "title": "What Transfers in Navigation? Scaling Across Embodiments with Shared and Corrective Experience",
-      "title_zh": "导航中什么可迁移？跨具身扩展中的共享与纠正经验",
-      "tldr_zh": "NaviBridge统一模型实现跨具身导航经验迁移与纠正。",
-      "cover_zh": "共享经验+纠正训练｜导航模型跨具身迁移竟这么强",
-      "abstract_zh": "为了指导跨具身的数据收集，我们研究了哪些导航行为可通过共享经验迁移，以及哪些失败需要在策略偏离后到达的状态处进行纠正。我们提出 NaviBridge，一个统一的世界-动作模型，可联合预测室内外点目标导航、空中指令跟随和驾驶的未来观测与动作。在固定源比例下，更多数据能提升室外导航、驾驶和空中指令跟随性能，而室内性能较早趋于平稳。使用完整语料库时，NaviBridge 在 NAVSIM navhard 上达到 40.74 EPDMS，在 OpenFly 上达到 55.43% 的成功率。行为分析将共享训练与更安全的驾驶、更一致的重新规划以及接近目标后更可靠的空中任务完成联系起来，突显了对停止和继续道路前进的不同需求。纠正训练在 ABotN-PointBench 上实现了 100% 的室内成功率和 95.11% 的室外成功率，超过了在更多数据上训练的更大模型 ABot-N1。我们将 NaviBridge 部署在四足机器人和无人机上，并在真实驾驶记录上进行开环预测。",
-      "authors": [
-        "Jintao Kong",
-        "Yingnan Guo",
-        "Zedong Chu"
-      ],
-      "authors_all": [
-        "Jintao Kong",
-        "Yingnan Guo",
-        "Zedong Chu",
-        "Mu Xu",
-        "Weihuang Chen",
-        "Hongbin Sun"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-27",
-      "channels": [
-        "locomotion"
-      ],
-      "badges": [
-        {
-          "kind": "lab",
-          "label": "⭐ 阿里"
-        }
-      ],
-      "cover_image": "assets/img/covers/arxiv-2611-37301.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-37301-p2.jpg",
-        "assets/img/covers/arxiv-2611-37301-p3.jpg",
-        "assets/img/covers/arxiv-2611-37301-p4.jpg"
-      ],
-      "arxiv_id": "2611.37301",
-      "abs_url": "http://arxiv.org/abs/2611.37301v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.37301v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 31,
-      "judge": {
-        "relevant": true,
-        "research_value": "high",
-        "primary_channel": "world-model",
-        "reason": "统一世界-动作模型跨具身导航，含四足/UAV真机部署，属world model与跨具身迁移研究",
-        "model": "deepseek-v4-flash"
-      },
-      "institutions": [
-        "AMAP, Alibaba Group",
-        "Xi'an Jiaotong University"
-      ],
-      "method_tags": [
-        "world-action model",
-        "shared training",
-        "corrective training"
-      ],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "yes",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2611-37676",
       "source": "arxiv",
       "title": "Structuring Robotic Harnesses Through Adversarial and Collaborative Play",
@@ -1106,9 +1110,9 @@
       "source": "video_youtube",
       "title": "Unitree Embodied Avatar V3.0 Guardian",
       "title_zh": "宇树具身智能分身 V3.0 守护者",
-      "tldr_zh": "宇树发布具身分身 V3.0，支持全身遥操作与全自主模式。",
-      "cover_zh": "全身遥操作机器人来了｜同步率拉满，延迟低到离谱",
-      "abstract_zh": "最高同步率达 99.8%，最低端到端延迟为 80 ms。除全自主模式外，机器人的实时全身遥操作一直是全球广泛关注的重要方向，它能够支持复杂的远程操作、数据采集等任务。请安全、友好地使用这一功能。",
+      "tldr_zh": "宇树发布具身分身V3.0，同步率99.8%、延迟80ms，支持全身遥操作。",
+      "cover_zh": "延迟低至80ms！宇树分身让全身遥操作像照镜子",
+      "abstract_zh": "最高同步率达 99.8%，最低端到端延迟为 80 ms。除全自主模式外，机器人的实时全身遥操作一直是全球关注的重要方向，它能够支持复杂的远程操作、数据采集等任务。请安全、友好地使用这一功能。",
       "authors": [],
       "authors_all": [],
       "primary_category": "video",
@@ -1258,6 +1262,143 @@
       "source_tags": [
         "qbitai"
       ]
+    },
+    {
+      "id": "arxiv-2611-37025",
+      "source": "arxiv_discover",
+      "title": "Predicting Body-Part Engagement for Humanoid Loco-Manipulation",
+      "title_zh": "预测人形机器人移动操作中的身体部位参与度",
+      "tldr_zh": "IMPEL通过显式预测身体部位参与度，提升人形机器人移动操作成功率。",
+      "cover_zh": "人形机器人新突破｜显式预测身体部位参与度，成功率超强基线",
+      "abstract_zh": "人形机器人的移动操作需要躯干、手臂、手腕、手和基座在整个任务过程中协调运动，每个部位扮演不同角色并遵循各自的时序。主流方法使用视觉-语言-动作模型（VLA）或世界动作模型（WAM）直接从中间表示生成高维全身动作。然而，这种范式让动作头隐式推断每个身体部位何时以及以多强程度参与，这可能限制VLA和WAM学习移动操作的效果。我们提出IMPEL，在生成全身动作之前显式预测动作时域上的身体部位参与度。身体部位参与度描述每个部位的目标导向参与以及手的接触状态。为了训练，我们通过将部位目标锚定到后续事件，从遥操作演示中恢复参与度，无需标注或外部模型。参与度预测器从视觉-语言特征和本体感觉中预测参与度，其潜在表示作为先验条件作用于动作头。我们在八个模拟移动操作任务上验证IMPEL，与GR00T N1.7、Ψ₀、π₀.₅和DreamZero对比，并在八个真实世界Unitree G1任务上验证，涵盖移动操作和站立操作。IMPEL在模拟中达到74.3%的平均成功率，比最强基线Ψ₀高5.0个百分点，在真实机器人上达到69.4%，比评估基线中最佳者高14.4个百分点。项目页面：https://impel-humanoid.github.io/。",
+      "authors": [
+        "Xinzhe Chen",
+        "Liangming Zhao",
+        "Xinyi Jiang"
+      ],
+      "authors_all": [
+        "Xinzhe Chen",
+        "Liangming Zhao",
+        "Xinyi Jiang",
+        "Shaozheng Zheng",
+        "Xue Ren",
+        "Qiongjie Cui",
+        "Zeyang Liu",
+        "Xingyu Chen",
+        "Xuguang Lan"
+      ],
+      "primary_category": "",
+      "published": "2026-11-27",
+      "channels": [
+        "loco-manip-wbc",
+        "manipulation",
+        "teleop"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-37025.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-37025-p2.jpg",
+        "assets/img/covers/arxiv-2611-37025-p3.jpg",
+        "assets/img/covers/arxiv-2611-37025-p4.jpg"
+      ],
+      "arxiv_id": "2611.37025",
+      "abs_url": "http://arxiv.org/abs/2611.37025v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37025v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 20,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "loco-manip-wbc",
+        "reason": "人形全身loco-manipulation，显式预测身体部位参与度，G1真机验证，超GR00T/π0.5等基线",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "National Key Laboratory of Human-Machine Hybrid Augmented Intelligence",
+        "Institute of Artificial Intelligence and Robotics, Xi’an Jiaotong University"
+      ],
+      "method_tags": [
+        "VLA",
+        "World Action Model",
+        "loco-manipulation"
+      ],
+      "platform": [
+        "Unitree G1"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "llm_discover"
+      ]
+    },
+    {
+      "id": "arxiv-2611-37450",
+      "source": "arxiv",
+      "title": "CMC-WAM: Causal Mechanism Coupling for World Action Models",
+      "title_zh": "CMC-WAM：世界动作模型的因果机制耦合",
+      "tldr_zh": "CMC-WAM 通过分解表示和非对称耦合提升机器人控制成功率。",
+      "cover_zh": "动作预测未来？这个模型让机器人控制成功率飙升！",
+      "abstract_zh": "世界动作模型（WAM）联合生成动作并预测未来观测以用于机器人控制。然而，现有的统一架构并未显式组织这些过程所需的共享信息和角色特定信息，也未刻画它们各自不同的条件结构。我们提出 CMC-WAM，它将统一的 DiT 表示分解为共享因子和角色特定因子，并采用独立的路由器和专家网络来建模动作生成和世界演化。它进一步引入非对称耦合：候选动作条件化未来世界预测（A→W），而预测的未来状态指导动作选择（W→A）。在 RoboCasa 和 LIBERO 上的实验表明，与 Cosmos-Predict2.5 相比，平均成功率有所提高，且可训练参数仅适度增加。在双臂平台上的真实世界实验进一步证明了其在物理操作中的适用性。",
+      "authors": [
+        "Yao Zhou",
+        "Fengge Wu",
+        "Changwen Zheng"
+      ],
+      "authors_all": [
+        "Yao Zhou",
+        "Fengge Wu",
+        "Changwen Zheng",
+        "Wenwen Qiang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-27",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-37450.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-37450-p2.jpg",
+        "assets/img/covers/arxiv-2611-37450-p3.jpg",
+        "assets/img/covers/arxiv-2611-37450-p4.jpg"
+      ],
+      "arxiv_id": "2611.37450",
+      "abs_url": "http://arxiv.org/abs/2611.37450v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37450v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 20,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "world-model",
+        "reason": "提出世界动作模型因果机制耦合，联合生成动作与预测未来，属世界模型+操作方向，实验充分。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "National Key Laboratory of Space Integrated Information System, Institute of Software, Chinese Academy of Sciences",
+        "Institute of Software, Chinese Academy of Sciences",
+        "University of Chinese Academy of Sciences"
+      ],
+      "method_tags": [
+        "World Action Model",
+        "DiT",
+        "Causal Mechanism Coupling"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
     },
     {
       "id": "arxiv-2611-37632",
@@ -1453,75 +1594,70 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2611-37025",
-      "source": "arxiv_discover",
-      "title": "Predicting Body-Part Engagement for Humanoid Loco-Manipulation",
-      "title_zh": "预测人形机器人移动操作中的身体部位参与度",
-      "tldr_zh": "IMPEL通过显式预测身体部位参与度，提升人形机器人移动操作成功率。",
-      "cover_zh": "人形机器人新突破｜显式预测身体部位参与度，成功率超强基线",
-      "abstract_zh": "人形机器人的移动操作需要躯干、手臂、手腕、手和基座在整个任务过程中协调运动，每个部位扮演不同角色并遵循各自的时序。主流方法使用视觉-语言-动作模型（VLA）或世界动作模型（WAM）直接从中间表示生成高维全身动作。然而，这种范式让动作头隐式推断每个身体部位何时以及以多强程度参与，这可能限制VLA和WAM学习移动操作的效果。我们提出IMPEL，在生成全身动作之前显式预测动作时域上的身体部位参与度。身体部位参与度描述每个部位的目标导向参与以及手的接触状态。为了训练，我们通过将部位目标锚定到后续事件，从遥操作演示中恢复参与度，无需标注或外部模型。参与度预测器从视觉-语言特征和本体感觉中预测参与度，其潜在表示作为先验条件作用于动作头。我们在八个模拟移动操作任务上验证IMPEL，与GR00T N1.7、Ψ₀、π₀.₅和DreamZero对比，并在八个真实世界Unitree G1任务上验证，涵盖移动操作和站立操作。IMPEL在模拟中达到74.3%的平均成功率，比最强基线Ψ₀高5.0个百分点，在真实机器人上达到69.4%，比评估基线中最佳者高14.4个百分点。项目页面：https://impel-humanoid.github.io/。",
+      "id": "arxiv-2611-37740",
+      "source": "arxiv",
+      "title": "Bridging Stability and Flexibility in Deformable Object Robotics Grasping across FEM, SPH and Spring-Regularized SPH Models",
+      "title_zh": "跨越FEM、SPH与弹簧正则化SPH模型：在可变形物体机器人抓取中平衡稳定性与灵活性",
+      "tldr_zh": "弹簧正则化SPH模型提升可变形物体抓取稳定性，兼顾FEM鲁棒性与SPH灵活性。",
+      "cover_zh": "SPH抓取总散架？加个弹簧网络竟稳如泰山",
+      "abstract_zh": "准确模拟可变形物体对于食品处理和包装等机器人操作任务至关重要。有限元方法（FEM）广泛用于固体力学和抓取模拟，但其固定的网格连接性难以表示极端变形、分离和破裂。相比之下，光滑粒子流体动力学（SPH）无网格，自然适应大变形和复杂接触。然而，在抓取中它可能变得过于柔顺并失去内聚力。在这项工作中，我们比较了三种方法：（i）以DefGraspSim为代表的FEM；（ii）PySPH和Taichi中的SPH实现；（iii）弹簧正则化SPH变体（SPH+MSM），它在粒子集上叠加稀疏的质量-弹簧网络，以提高抓取过程中的形状保持能力。结果表明，FEM在中等材料范围内最可靠，但在极端刚度和接近不可压缩时表现不佳，而基线SPH更自然地捕捉变形和滑动行为，但往往无法保持稳定的承载接触。提出的SPH+MSM模型显著提高了内聚力并扩大了稳定抓取的范围，同时保留了SPH的无网格优势，代价是额外的超参数校准。Taichi实现也比基于CPU的PySPH提供了显著的速度优势。我们的结果表明，用稀疏弹性网络增强SPH可以将不稳定的基于粒子的抓取模型转变为适用于更广泛可变形物体抓取任务的实用模拟器。这将弹簧正则化SPH模型定位为FEM的鲁棒性和无网格粒子方法的灵活性之间的实用中间地带，用于可变形3D物体的机器人抓取模拟。",
       "authors": [
-        "Xinzhe Chen",
-        "Liangming Zhao",
-        "Xinyi Jiang"
+        "Leyi Ye",
+        "Stanley C. Obilikpa",
+        "John Oyekan"
       ],
       "authors_all": [
-        "Xinzhe Chen",
-        "Liangming Zhao",
-        "Xinyi Jiang",
-        "Shaozheng Zheng",
-        "Xue Ren",
-        "Qiongjie Cui",
-        "Zeyang Liu",
-        "Xingyu Chen",
-        "Xuguang Lan"
+        "Leyi Ye",
+        "Stanley C. Obilikpa",
+        "John Oyekan"
       ],
-      "primary_category": "",
+      "primary_category": "cs.RO",
       "published": "2026-11-27",
       "channels": [
-        "loco-manip-wbc"
+        "manipulation",
+        "sim2real"
       ],
       "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-37025.jpg",
+      "cover_image": "assets/img/covers/arxiv-2611-37740.jpg",
       "preview_pages": [
-        "assets/img/covers/arxiv-2611-37025-p2.jpg",
-        "assets/img/covers/arxiv-2611-37025-p3.jpg",
-        "assets/img/covers/arxiv-2611-37025-p4.jpg"
+        "assets/img/covers/arxiv-2611-37740-p2.jpg",
+        "assets/img/covers/arxiv-2611-37740-p3.jpg",
+        "assets/img/covers/arxiv-2611-37740-p4.jpg"
       ],
-      "arxiv_id": "2611.37025",
-      "abs_url": "http://arxiv.org/abs/2611.37025v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.37025v1",
+      "arxiv_id": "2611.37740",
+      "abs_url": "http://arxiv.org/abs/2611.37740v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37740v1",
       "venue": "",
       "venue_announced": "",
-      "score": 15,
+      "score": 17,
       "judge": {
         "relevant": true,
-        "research_value": "high",
-        "primary_channel": "loco-manip-wbc",
-        "reason": "人形全身loco-manipulation，显式预测身体部位参与度，G1真机验证，超GR00T/π0.5等基线",
+        "research_value": "medium",
+        "primary_channel": "sim2real",
+        "reason": "可变形物体抓取仿真方法对比，提出SPH+MSM改进，属仿真器与sim2real相关，对操作仿真有参考价值。",
         "model": "deepseek-v4-flash"
       },
       "institutions": [
-        "National Key Laboratory of Human-Machine Hybrid Augmented Intelligence",
-        "Institute of Artificial Intelligence and Robotics, Xi’an Jiaotong University"
+        "The University of York",
+        "The University of Sheffield",
+        "Loughborough University"
       ],
       "method_tags": [
-        "VLA",
-        "World Action Model",
-        "loco-manipulation"
+        "SPH",
+        "FEM",
+        "Mass-Spring"
       ],
-      "platform": [
-        "Unitree G1"
+      "platform": [],
+      "sim_stack": [
+        "PySPH",
+        "Taichi"
       ],
-      "sim_stack": [],
       "method_family": "",
-      "real_robot": "yes",
+      "real_robot": "",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
-      "source_tags": [
-        "llm_discover"
-      ]
+      "source_tags": []
     },
     {
       "id": "arxiv-2611-37396",
@@ -1578,69 +1714,6 @@
       ],
       "method_family": "",
       "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-37450",
-      "source": "arxiv",
-      "title": "CMC-WAM: Causal Mechanism Coupling for World Action Models",
-      "title_zh": "CMC-WAM：世界动作模型的因果机制耦合",
-      "tldr_zh": "CMC-WAM 通过分解表示和非对称耦合提升机器人控制成功率。",
-      "cover_zh": "动作预测未来？这个模型让机器人控制成功率飙升！",
-      "abstract_zh": "世界动作模型（WAM）联合生成动作并预测未来观测以用于机器人控制。然而，现有的统一架构并未显式组织这些过程所需的共享信息和角色特定信息，也未刻画它们各自不同的条件结构。我们提出 CMC-WAM，它将统一的 DiT 表示分解为共享因子和角色特定因子，并采用独立的路由器和专家网络来建模动作生成和世界演化。它进一步引入非对称耦合：候选动作条件化未来世界预测（A→W），而预测的未来状态指导动作选择（W→A）。在 RoboCasa 和 LIBERO 上的实验表明，与 Cosmos-Predict2.5 相比，平均成功率有所提高，且可训练参数仅适度增加。在双臂平台上的真实世界实验进一步证明了其在物理操作中的适用性。",
-      "authors": [
-        "Yao Zhou",
-        "Fengge Wu",
-        "Changwen Zheng"
-      ],
-      "authors_all": [
-        "Yao Zhou",
-        "Fengge Wu",
-        "Changwen Zheng",
-        "Wenwen Qiang"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-27",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-37450.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-37450-p2.jpg",
-        "assets/img/covers/arxiv-2611-37450-p3.jpg",
-        "assets/img/covers/arxiv-2611-37450-p4.jpg"
-      ],
-      "arxiv_id": "2611.37450",
-      "abs_url": "http://arxiv.org/abs/2611.37450v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.37450v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 15,
-      "judge": {
-        "relevant": true,
-        "research_value": "high",
-        "primary_channel": "world-model",
-        "reason": "提出世界动作模型因果机制耦合，联合生成动作与预测未来，属世界模型+操作方向，实验充分。",
-        "model": "deepseek-v4-flash"
-      },
-      "institutions": [
-        "National Key Laboratory of Space Integrated Information System, Institute of Software, Chinese Academy of Sciences",
-        "Institute of Software, Chinese Academy of Sciences",
-        "University of Chinese Academy of Sciences"
-      ],
-      "method_tags": [
-        "World Action Model",
-        "DiT",
-        "Causal Mechanism Coupling"
-      ],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1722,63 +1795,59 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2611-37740",
+      "id": "arxiv-2611-37954",
       "source": "arxiv",
-      "title": "Bridging Stability and Flexibility in Deformable Object Robotics Grasping across FEM, SPH and Spring-Regularized SPH Models",
-      "title_zh": "跨越FEM、SPH与弹簧正则化SPH模型：在可变形物体机器人抓取中平衡稳定性与灵活性",
-      "tldr_zh": "弹簧正则化SPH模型提升可变形物体抓取稳定性，兼顾FEM鲁棒性与SPH灵活性。",
-      "cover_zh": "SPH抓取总散架？加个弹簧网络竟稳如泰山",
-      "abstract_zh": "准确模拟可变形物体对于食品处理和包装等机器人操作任务至关重要。有限元方法（FEM）广泛用于固体力学和抓取模拟，但其固定的网格连接性难以表示极端变形、分离和破裂。相比之下，光滑粒子流体动力学（SPH）无网格，自然适应大变形和复杂接触。然而，在抓取中它可能变得过于柔顺并失去内聚力。在这项工作中，我们比较了三种方法：（i）以DefGraspSim为代表的FEM；（ii）PySPH和Taichi中的SPH实现；（iii）弹簧正则化SPH变体（SPH+MSM），它在粒子集上叠加稀疏的质量-弹簧网络，以提高抓取过程中的形状保持能力。结果表明，FEM在中等材料范围内最可靠，但在极端刚度和接近不可压缩时表现不佳，而基线SPH更自然地捕捉变形和滑动行为，但往往无法保持稳定的承载接触。提出的SPH+MSM模型显著提高了内聚力并扩大了稳定抓取的范围，同时保留了SPH的无网格优势，代价是额外的超参数校准。Taichi实现也比基于CPU的PySPH提供了显著的速度优势。我们的结果表明，用稀疏弹性网络增强SPH可以将不稳定的基于粒子的抓取模型转变为适用于更广泛可变形物体抓取任务的实用模拟器。这将弹簧正则化SPH模型定位为FEM的鲁棒性和无网格粒子方法的灵活性之间的实用中间地带，用于可变形3D物体的机器人抓取模拟。",
+      "title": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
+      "title_zh": "TrackCast：将物体运动预测为全表面3D点轨迹",
+      "tldr_zh": "提出全表面3D点轨迹预测任务及TrackCast模型，能预测物体表面所有点的未来轨迹。",
+      "cover_zh": "只追踪可见像素？TrackCast直接预测物体全表面3D轨迹！",
+      "abstract_zh": "预测物体如何运动是视觉智能的一项基本能力。点轨迹独立于外观地描述这种运动，但大多数点轨迹预测器要么预测视野内像素的2D轨迹，要么通过逐像素深度将这些像素提升到3D。它们跟踪的是像素而非物体，因此只预测物体表面的可见部分。我们引入了全表面3D点轨迹预测任务：从短帧历史中预测物体表面每个点（包括可见和不可见）的未来3D轨迹。这些轨迹覆盖整个物体，因此可以在以物体为中心的规范空间中表示。为了利用这一点，我们提出了TrackCast，一个流匹配扩散Transformer，它接收从上下文帧重建的轨迹，并在规范空间（捕捉物体变形）和世界空间（捕捉其全局运动）中联合预测每条轨迹。它可以以物体在世界空间中的移动程度和规范空间中的变形程度为条件。由于没有真实世界数据集提供此类轨迹用于训练，我们构建了一个自动流水线，从野外视频中提取它们，并发布了AiM-Track，包含超过7千个动物的全表面轨迹序列。在三个动物数据集和可变形物体的机器人操作上，TrackCast比在相同全表面轨迹上训练的最先进3D预测器更准确地预测变形。",
       "authors": [
-        "Leyi Ye",
-        "Stanley C. Obilikpa",
-        "John Oyekan"
+        "Jacob Lin",
+        "Simon Weber",
+        "Ronald Clark"
       ],
       "authors_all": [
-        "Leyi Ye",
-        "Stanley C. Obilikpa",
-        "John Oyekan"
+        "Jacob Lin",
+        "Simon Weber",
+        "Ronald Clark"
       ],
-      "primary_category": "cs.RO",
+      "primary_category": "cs.CV",
       "published": "2026-11-27",
       "channels": [
-        "manipulation"
+        "manipulation",
+        "world-model"
       ],
       "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-37740.jpg",
+      "cover_image": "assets/img/covers/arxiv-2611-37954.jpg",
       "preview_pages": [
-        "assets/img/covers/arxiv-2611-37740-p2.jpg",
-        "assets/img/covers/arxiv-2611-37740-p3.jpg",
-        "assets/img/covers/arxiv-2611-37740-p4.jpg"
+        "assets/img/covers/arxiv-2611-37954-p2.jpg",
+        "assets/img/covers/arxiv-2611-37954-p3.jpg",
+        "assets/img/covers/arxiv-2611-37954-p4.jpg"
       ],
-      "arxiv_id": "2611.37740",
-      "abs_url": "http://arxiv.org/abs/2611.37740v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.37740v1",
+      "arxiv_id": "2611.37954",
+      "abs_url": "http://arxiv.org/abs/2611.37954v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37954v1",
       "venue": "",
       "venue_announced": "",
-      "score": 12,
+      "score": 11,
       "judge": {
         "relevant": true,
         "research_value": "medium",
-        "primary_channel": "sim2real",
-        "reason": "可变形物体抓取仿真方法对比，提出SPH+MSM改进，属仿真器与sim2real相关，对操作仿真有参考价值。",
+        "primary_channel": "world-model",
+        "reason": "预测物体全表面3D点轨迹的视觉世界模型，可用于可变形物体操作，属具身预测建模。",
         "model": "deepseek-v4-flash"
       },
       "institutions": [
-        "The University of York",
-        "The University of Sheffield",
-        "Loughborough University"
+        "University of Oxford"
       ],
       "method_tags": [
-        "SPH",
-        "FEM",
-        "Mass-Spring"
+        "flow-matching diffusion transformer",
+        "3D point-track forecasting",
+        "deformable object manipulation"
       ],
       "platform": [],
-      "sim_stack": [
-        "PySPH",
-        "Taichi"
-      ],
+      "sim_stack": [],
       "method_family": "",
       "real_robot": "",
       "training_summary": "",
@@ -1837,66 +1906,6 @@
       ],
       "method_family": "",
       "real_robot": "no",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-37954",
-      "source": "arxiv",
-      "title": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
-      "title_zh": "TrackCast：将物体运动预测为全表面3D点轨迹",
-      "tldr_zh": "提出全表面3D点轨迹预测任务及TrackCast模型，能预测物体表面所有点的未来轨迹。",
-      "cover_zh": "只追踪可见像素？TrackCast直接预测物体全表面3D轨迹！",
-      "abstract_zh": "预测物体如何运动是视觉智能的一项基本能力。点轨迹独立于外观地描述这种运动，但大多数点轨迹预测器要么预测视野内像素的2D轨迹，要么通过逐像素深度将这些像素提升到3D。它们跟踪的是像素而非物体，因此只预测物体表面的可见部分。我们引入了全表面3D点轨迹预测任务：从短帧历史中预测物体表面每个点（包括可见和不可见）的未来3D轨迹。这些轨迹覆盖整个物体，因此可以在以物体为中心的规范空间中表示。为了利用这一点，我们提出了TrackCast，一个流匹配扩散Transformer，它接收从上下文帧重建的轨迹，并在规范空间（捕捉物体变形）和世界空间（捕捉其全局运动）中联合预测每条轨迹。它可以以物体在世界空间中的移动程度和规范空间中的变形程度为条件。由于没有真实世界数据集提供此类轨迹用于训练，我们构建了一个自动流水线，从野外视频中提取它们，并发布了AiM-Track，包含超过7千个动物的全表面轨迹序列。在三个动物数据集和可变形物体的机器人操作上，TrackCast比在相同全表面轨迹上训练的最先进3D预测器更准确地预测变形。",
-      "authors": [
-        "Jacob Lin",
-        "Simon Weber",
-        "Ronald Clark"
-      ],
-      "authors_all": [
-        "Jacob Lin",
-        "Simon Weber",
-        "Ronald Clark"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-11-27",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-37954.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-37954-p2.jpg",
-        "assets/img/covers/arxiv-2611-37954-p3.jpg",
-        "assets/img/covers/arxiv-2611-37954-p4.jpg"
-      ],
-      "arxiv_id": "2611.37954",
-      "abs_url": "http://arxiv.org/abs/2611.37954v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.37954v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {
-        "relevant": true,
-        "research_value": "medium",
-        "primary_channel": "world-model",
-        "reason": "预测物体全表面3D点轨迹的视觉世界模型，可用于可变形物体操作，属具身预测建模。",
-        "model": "deepseek-v4-flash"
-      },
-      "institutions": [
-        "University of Oxford"
-      ],
-      "method_tags": [
-        "flow-matching diffusion transformer",
-        "3D point-track forecasting",
-        "deformable object manipulation"
-      ],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
