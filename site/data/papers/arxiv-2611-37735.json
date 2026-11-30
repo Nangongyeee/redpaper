@@ -1,0 +1,131 @@
+{
+  "id": "arxiv-2611-37735",
+  "source": "arxiv",
+  "title": "Reinforcement Learning for VLAs Requires Updating Only a Single Layer",
+  "title_zh": "VLA的强化学习只需更新单层",
+  "abstract": "Online reinforcement learning (RL) has shown promise for improving vision-language-action (VLA) models and unlocking new manipulation capabilities. While selective VLA fine-tuning has been studied under supervised learning, the trainable capacity required during online RL remains less understood. Unlike behavior cloning on fixed demonstrations, the action distribution used to train the VLA continually evolves through environment interaction. This raises the question: How much of a pretrained VLA must remain trainable during online RL? To investigate this question, we conduct a systematic layer-wise study in an online RL framework, where the VLA is fine-tuned alongside an edit policy and critic. Across five LIBERO tasks, updating a single action expert layer of $π_{0.5}$ at higher relative depth achieves performance comparable to full VLA transformer-block fine-tuning, with several layers exhibiting competitive results. Further analyses show that individual components within a single layer can support online adaptation, while localized updates induce attention redistribution across downstream frozen layers, revealing changes in network computation beyond the updated layer. We observe similar trends across two additional VLA architectures, MolmoAct2 and GR00T-N1.6. On three real-world precision manipulation tasks, single-layer adaptation achieves 30/30 successful trials per task, matching full VLA fine-tuning under the same online RL framework.",
+  "abstract_zh": "在线强化学习（RL）已被证明有望改进视觉-语言-动作（VLA）模型并解锁新的操作能力。虽然选择性VLA微调已在监督学习下得到研究，但在线RL期间所需可训练容量仍知之甚少。与固定演示上的行为克隆不同，用于训练VLA的动作分布通过环境交互不断演变。这引出了一个问题：在在线RL期间，预训练VLA必须保持多少部分可训练？为探究此问题，我们在在线RL框架中进行系统的逐层研究，其中VLA与编辑策略和评论家一起微调。在五个LIBERO任务上，更新$π_{0.5}$中相对深度较高的单个动作专家层，其性能与全VLA transformer块微调相当，且多个层表现出有竞争力的结果。进一步分析表明，单层内的各个组件可以支持在线适应，而局部更新会引发跨下游冻结层的注意力重新分布，揭示出更新层之外网络计算的变化。我们在另外两种VLA架构MolmoAct2和GR00T-N1.6上观察到类似趋势。在三个真实世界精确操作任务上，单层适应在每个任务上实现30/30成功试验，与相同在线RL框架下的全VLA微调相匹配。",
+  "tldr_zh": "在线RL微调VLA时，仅更新单层即可媲美全模型微调。",
+  "cover_zh": "惊了！VLA强化学习只调一层｜效果竟不输全模型",
+  "authors": [
+    {
+      "name": "Yueru Jia",
+      "affiliation": ""
+    },
+    {
+      "name": "Perry Dong",
+      "affiliation": ""
+    },
+    {
+      "name": "Dorsa Sadigh",
+      "affiliation": ""
+    },
+    {
+      "name": "Chelsea Finn",
+      "affiliation": ""
+    },
+    {
+      "name": "Shanghang Zhang",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO",
+    "cs.LG"
+  ],
+  "published": "2026-11-27",
+  "updated": "2026-11-27",
+  "arxiv_id": "2611.37735",
+  "pdf_url": "https://arxiv.org/pdf/2611.37735v1",
+  "abs_url": "http://arxiv.org/abs/2611.37735v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2611-37735.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2611-37735-p2.jpg",
+    "assets/img/covers/arxiv-2611-37735-p3.jpg",
+    "assets/img/covers/arxiv-2611-37735-p4.jpg"
+  ],
+  "channels": [
+    "loco-manip-wbc",
+    "manipulation"
+  ],
+  "badges": [
+    {
+      "kind": "lab",
+      "label": "⭐ Stanford"
+    },
+    {
+      "kind": "lab",
+      "label": "⭐ 北大"
+    },
+    {
+      "kind": "lab",
+      "label": "⭐ Chelsea Finn"
+    },
+    {
+      "kind": "lab",
+      "label": "⭐ Dorsa Sadigh"
+    }
+  ],
+  "related_links": [],
+  "page_count": 15,
+  "source_tags": [],
+  "score": 65,
+  "score_breakdown": [
+    {
+      "id": "famous_lab",
+      "label": "顶尖实验室出品",
+      "points": 25,
+      "hint": "命中 “Stanford” 关键词"
+    },
+    {
+      "id": "key_author",
+      "label": "关键作者上榜",
+      "points": 20,
+      "hint": "作者列表里有 Chelsea Finn"
+    },
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 12,
+      "hint": "频道关键词命中 5 个（gr00t、vision-language-action、vla fine-tuning、manipulation）"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 15 页"
+    },
+    {
+      "id": "cross_channel",
+      "label": "跨多个方向",
+      "points": 5,
+      "hint": "同时命中 2 个频道"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "manipulation",
+    "reason": "VLA在线强化学习仅需单层微调，含真机实验与多架构验证，对操作策略研究价值高。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "Peking University",
+    "Stanford University"
+  ],
+  "method_tags": [
+    "Reinforcement Learning",
+    "VLA fine-tuning",
+    "layer-wise study"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "yes",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

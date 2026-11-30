@@ -1,0 +1,77 @@
+{
+  "id": "arxiv-2611-37657",
+  "source": "arxiv",
+  "title": "Exposure-Window Online Occupancy Calibration and Learned Backups for Safe Navigation Among Moving Obstacles",
+  "title_zh": "曝光窗口在线占据校准与学习备份策略用于移动障碍物间的安全导航",
+  "abstract": "Backup safety filters turn the invariance constraint for safety certification into the safety of finite-horizon forward simulated trajectories that reach and remain inside a terminal safe set. This formulation provides greater flexibility by eliminating the need to construct a global invariant set offline for safety-critical systems. However, the quality of the backup control law or policy strongly affects certification conservatism. We show that this conservatism is governed not only by backup policies, but also by the terminal-set condition over the exposure window $[0, t^\\star]$ -- the interval from a candidate action to terminal-set entry -- which determines whether task completion is bottlenecked by occupancy bounds alone or by their coupling with backup policy capacity. We formalize two terminal-set conditions for analysis: passive yielding in a hover set $\\mathcal{S}_H$ versus non-yielding traffic with a static safe zone $\\mathcal{S}_{\\mathrm{term}}$. Under these two terminal-set assumptions, we propose a commit-and-verify filter that combines an online per-class feedback tracker calibrating obstacle acceleration bounds over $[0, t^\\star]$ with a causal, certificate-aligned learned backup $π_b^{\\mathrm{NN}}$ trained across the tracker's bound range. We present experiments in Isaac Sim 3D and planar 2D scenarios showing that task performance depends strongly on the terminal-set condition. Ablations show that our learning-based backup also helps compress the exposure window. Furthermore, across a $2 \\times 2$ benchmark spanning both terminal-set conditions and both planar 2D and Isaac Sim 3D dynamics, our unified filter achieves zero observed collisions and outperforms Gatekeeper-2D/3D while avoiding the collisions of reactive safety shields.",
+  "abstract_zh": "备份安全过滤器将安全认证的不变性约束转化为有限时域前向模拟轨迹的安全性，这些轨迹需到达并保持在终端安全集内。该形式通过消除离线构建全局不变集的需求，为安全关键系统提供了更大的灵活性。然而，备份控制律或策略的质量强烈影响认证的保守性。我们表明，这种保守性不仅由备份策略决定，还由曝光窗口 $[0, t^\\star]$（从候选动作到终端集进入的区间）上的终端集条件决定，该条件决定了任务完成是仅受占据边界瓶颈限制，还是受其与备份策略能力的耦合限制。我们形式化了两种终端集条件进行分析：悬停集 $\\mathcal{S}_H$ 中的被动让行与具有静态安全区 $\\mathcal{S}_{\\mathrm{term}}$ 的非让行交通。在这两种终端集假设下，我们提出了一种提交-验证过滤器，它结合了在线逐类反馈跟踪器（在 $[0, t^\\star]$ 上校准障碍物加速度边界）与因果的、证书对齐的学习备份 $\\pi_b^{\\mathrm{NN}}$（在跟踪器的边界范围内训练）。我们在 Isaac Sim 3D 和平面 2D 场景中的实验表明，任务性能强烈依赖于终端集条件。消融实验表明，基于学习的备份还有助于压缩曝光窗口。此外，在涵盖两种终端集条件以及平面 2D 和 Isaac Sim 3D 动力学的 $2 \\times 2$ 基准测试中，我们的统一过滤器实现了零观测碰撞，并优于 Gatekeeper-2D/3D，同时避免了反应式安全护盾的碰撞。",
+  "tldr_zh": "提出提交-验证过滤器，结合在线校准与学习备份，实现移动障碍物间零碰撞导航。",
+  "cover_zh": "零碰撞导航｜学习备份竟能压缩曝光窗口？",
+  "authors": [
+    {
+      "name": "Jiashen Hu",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO"
+  ],
+  "published": "2026-11-27",
+  "updated": "2026-11-27",
+  "arxiv_id": "2611.37657",
+  "pdf_url": "https://arxiv.org/pdf/2611.37657v1",
+  "abs_url": "http://arxiv.org/abs/2611.37657v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2611-37657.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2611-37657-p2.jpg",
+    "assets/img/covers/arxiv-2611-37657-p3.jpg",
+    "assets/img/covers/arxiv-2611-37657-p4.jpg"
+  ],
+  "channels": [
+    "sim2real"
+  ],
+  "badges": [],
+  "related_links": [],
+  "page_count": 8,
+  "source_tags": [],
+  "score": 6,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 3,
+      "hint": "频道关键词命中 1 个（isaac sim）"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 8 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "medium",
+    "primary_channel": "sim2real",
+    "reason": "Isaac Sim中安全导航与学习备份策略，属仿真到真机迁移与安全控制，有算法新意。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [],
+  "method_tags": [
+    "learned backup policy",
+    "safety filter",
+    "occupancy calibration"
+  ],
+  "platform": [],
+  "sim_stack": [
+    "Isaac Sim"
+  ],
+  "method_family": "",
+  "real_robot": "no",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

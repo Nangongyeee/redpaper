@@ -70,6 +70,158 @@
       ]
     },
     {
+      "id": "arxiv-2611-19121",
+      "source": "arxiv",
+      "title": "DecoEdit: Beyond Flat Control for 3D-Aware Unified Image Editing",
+      "title_zh": "DecoEdit：超越平面控制的3D感知统一图像编辑",
+      "tldr_zh": "DecoEdit统一1D/2D/3D控制，实现高保真3D感知图像编辑。",
+      "cover_zh": "3D编辑还能这么玩？DecoEdit让物体姿态随意调，细节不丢！",
+      "abstract_zh": "尽管多模态图像编辑近期取得了显著进展，但当前框架仍主要局限于“平面”的2D控制（例如文本提示、边界框或掩码）。精确的3D感知几何操作——例如协调物体的位置、物理尺度和3D朝向，同时严格保持其细粒度身份——仍然是一个难以实现的挑战，通常会导致严重的细节退化或需要昂贵的逐实例微调。本文提出了DecoEdit，一个一体化的图像编辑框架，通过在一个统一架构下无缝集成1D文本、2D空间和3D体积输入，超越了平面控制。首先，为了驱动这个统一模型，我们建立了一个数据整理流程，并整理了一个大规模数据集DecoDataset，包含160万个样本，涵盖了多样化的多维（1D/2D/3D）任务及其复杂组合。此外，我们建立了一个全面的图像编辑基准DecoBench，以系统评估多任务编辑性能。最后，为了解决复杂空间变换与身份保持之间的根本权衡，我们提出了一种新颖的解耦流程：DecoEdit通过利用SAM-3D的结构引导来锚定目标几何、尺度和空间朝向，同时利用细节保持路径锁定高保真纹理，从而分解编辑过程。大量实验表明，DecoEdit达到了最先进的结果。值得注意的是，在具有挑战性的3D空间姿态和朝向控制任务上，DecoEdit在几何精度和身份一致性方面显著优于领先的闭源模型如Seedream 5.0。",
+      "authors": [
+        "Xiaotang Gai",
+        "Jinbo Xing",
+        "Zijie Meng"
+      ],
+      "authors_all": [
+        "Xiaotang Gai",
+        "Jinbo Xing",
+        "Zijie Meng",
+        "Jiayi Yi",
+        "Jimin Xiao",
+        "Yixuan Qian",
+        "Yu Liu",
+        "Chaojie Mao",
+        "Zuozhu Liu"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-11-14",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ ZJU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ 阿里"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-19121.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-19121-p2.jpg",
+        "assets/img/covers/arxiv-2611-19121-p3.jpg",
+        "assets/img/covers/arxiv-2611-19121-p4.jpg"
+      ],
+      "arxiv_id": "2611.19121",
+      "abs_url": "http://arxiv.org/abs/2611.19121v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.19121v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "Zhejiang University",
+        "Alibaba Group",
+        "University of Illinois at Urbana-Champaign"
+      ],
+      "method_tags": [
+        "3D-aware image editing",
+        "SAM-3D",
+        "identity preservation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-19138",
+      "source": "arxiv",
+      "title": "SuperGlance: Driving at a Glance with a Vision-Language Model",
+      "title_zh": "SuperGlance：用视觉语言模型一瞥驾驶",
+      "tldr_zh": "SuperGlance利用VLM隐藏状态实现快速驾驶规划，比Qwen-Drive-1.0快六倍。",
+      "cover_zh": "一瞥即驾驶！VLM隐藏状态竟能直接开车，快六倍",
+      "abstract_zh": "自动驾驶正转向视觉-语言-动作模型（VLA）。它们通过逐步解码来回答和规划，每一步都需要一次前向传播，因此一个规划可能耗费超过一秒的 GPU 时间。具身 AI 通常将这种缓慢的推理系统 2 与快速行动的系统 1 配对。人类驾驶员一瞥即规划，用的是系统 1。更快的设计通常将系统 1 置于视觉语言模型（VLM）之外，放在一个不具备其能力的规划器中。然而，在 VLM 写出第一个 token 之前，它已将场景读入一个隐藏状态。我们表明，经过训练后，这个隐藏状态足以驾驶并回答关于模型所见的问题。SuperGlance 读取它，将仅解码器 VLM 转变为编码器风格的驾驶策略。其线性头对一组固定的 5,273 条候选轨迹进行评分。由于集合固定，奖励可离线计算，因此监督目标可以奖励加权，强化学习最大化精确的期望奖励。在策略训练之前和期间，多项选择训练通过一次前向传播保持 VLM 的视觉能力，因此策略仍能回答关于驾驶场景的问题。训练问题针对捷径构建。每个问题必须在两种选项顺序下都回答正确。为防止漂移，KL 项使每个阶段保持接近其起始模型。一次前向传播为 VLA 提供了一条更合理的通往系统 1 的路径。SuperGlance 在视觉多项选择问题上与基础 VLM 解码一样好。它规划仅需 84 毫秒 GPU 时间，比 Qwen-Drive-1.0 快六倍，并且在 NAVSIM、PAI-AV 和 WOD-E2E 上至少同样好。在 AlpaSim 闭环中，每起有责事故的公里数在高达 300 毫秒延迟下对两个规划器都保持，超过则下降。将 GPU 时间计为延迟，SuperGlance 对 Qwen-Drive-1.0 的领先从 2.8 倍增长到 3.9 倍。延迟 1.2 秒时，我们的模型在 Qwen-Drive-1.0 自身的 518 毫秒下低于它。",
+      "authors": [
+        "Jieyuan Pei",
+        "Xin Yan",
+        "Mingwei Xu"
+      ],
+      "authors_all": [
+        "Jieyuan Pei",
+        "Xin Yan",
+        "Mingwei Xu",
+        "Haiyi Zhang",
+        "Siyu Zou",
+        "Zhangyi Hu",
+        "Zhuoxuan Li",
+        "Yuguang Yang",
+        "Rongjunchen Zhang",
+        "Cheng Chi",
+        "Hui Xiong",
+        "Yan Wang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-14",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ HKUST"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-19138.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-19138-p2.jpg",
+        "assets/img/covers/arxiv-2611-19138-p3.jpg",
+        "assets/img/covers/arxiv-2611-19138-p4.jpg"
+      ],
+      "arxiv_id": "2611.19138",
+      "abs_url": "http://arxiv.org/abs/2611.19138v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.19138v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "Tsinghua University",
+        "HiThink Research",
+        "The Hong Kong University of Science and Technology (Guangzhou)",
+        "A*STAR"
+      ],
+      "method_tags": [
+        "VLA",
+        "Reinforcement Learning",
+        "Vision-Language Model"
+      ],
+      "platform": [],
+      "sim_stack": [
+        "AlpaSim"
+      ],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2611-19100",
       "source": "arxiv",
       "title": "Leaning Over to Reach Far-Away Objects",
@@ -113,12 +265,23 @@
       "venue_announced": "",
       "score": 30,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
+      "institutions": [
+        "University of Colorado Boulder",
+        "University of Notre Dame"
+      ],
+      "method_tags": [
+        "Model Predictive Control",
+        "sampling-based MPC",
+        "sim-to-real"
+      ],
+      "platform": [
+        "Unitree H1-2"
+      ],
+      "sim_stack": [
+        "MuJoCo"
+      ],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -168,8 +331,16 @@
       "venue_announced": "",
       "score": 20,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Harbin Institute of Technology",
+        "Anhui Polytechnic University",
+        "Hikvision Research Institute"
+      ],
+      "method_tags": [
+        "World-Action Model",
+        "JEPA",
+        "Imitation Learning"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -332,12 +503,20 @@
       "venue_announced": "",
       "score": 16,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "MAAT Institute"
+      ],
+      "method_tags": [
+        "SmolVLA",
+        "denoising refinement",
+        "replanning frequency"
+      ],
       "platform": [],
-      "sim_stack": [],
+      "sim_stack": [
+        "LIBERO"
+      ],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "no",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -444,8 +623,14 @@
       "venue_announced": "",
       "score": 15,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University of Ottawa"
+      ],
+      "method_tags": [
+        "Constrained Deep Reinforcement Learning",
+        "Latent Reasoning",
+        "VLA"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -555,8 +740,16 @@
       "venue_announced": "",
       "score": 12,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University of Toronto",
+        "Huawei Noah's Ark Lab",
+        "Department of Foundation Model, 2012 Labs"
+      ],
+      "method_tags": [
+        "VLA",
+        "code-as-policy",
+        "failure-guided co-evolution"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -601,8 +794,15 @@
       "venue_announced": "",
       "score": 12,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Harvard University",
+        "Kempner Institute for the Study of Natural and Artificial Intelligence"
+      ],
+      "method_tags": [
+        "Reinforcement Learning",
+        "Motion Imitation",
+        "Impedance Control"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -647,10 +847,20 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "SUPSI-IDSIA",
+        "USI",
+        "Politecnico di Milano"
+      ],
+      "method_tags": [
+        "Diffusion Policy",
+        "Safety Filter",
+        "Control Barrier Function"
+      ],
       "platform": [],
-      "sim_stack": [],
+      "sim_stack": [
+        "MuJoCo"
+      ],
       "method_family": "",
       "real_robot": "",
       "training_summary": "",
@@ -697,119 +907,16 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-19121",
-      "source": "arxiv",
-      "title": "DecoEdit: Beyond Flat Control for 3D-Aware Unified Image Editing",
-      "title_zh": "DecoEdit：超越平面控制的3D感知统一图像编辑",
-      "tldr_zh": "DecoEdit统一1D/2D/3D控制，实现高保真3D感知图像编辑。",
-      "cover_zh": "3D编辑还能这么玩？DecoEdit让物体姿态随意调，细节不丢！",
-      "abstract_zh": "尽管多模态图像编辑近期取得了显著进展，但当前框架仍主要局限于“平面”的2D控制（例如文本提示、边界框或掩码）。精确的3D感知几何操作——例如协调物体的位置、物理尺度和3D朝向，同时严格保持其细粒度身份——仍然是一个难以实现的挑战，通常会导致严重的细节退化或需要昂贵的逐实例微调。本文提出了DecoEdit，一个一体化的图像编辑框架，通过在一个统一架构下无缝集成1D文本、2D空间和3D体积输入，超越了平面控制。首先，为了驱动这个统一模型，我们建立了一个数据整理流程，并整理了一个大规模数据集DecoDataset，包含160万个样本，涵盖了多样化的多维（1D/2D/3D）任务及其复杂组合。此外，我们建立了一个全面的图像编辑基准DecoBench，以系统评估多任务编辑性能。最后，为了解决复杂空间变换与身份保持之间的根本权衡，我们提出了一种新颖的解耦流程：DecoEdit通过利用SAM-3D的结构引导来锚定目标几何、尺度和空间朝向，同时利用细节保持路径锁定高保真纹理，从而分解编辑过程。大量实验表明，DecoEdit达到了最先进的结果。值得注意的是，在具有挑战性的3D空间姿态和朝向控制任务上，DecoEdit在几何精度和身份一致性方面显著优于领先的闭源模型如Seedream 5.0。",
-      "authors": [
-        "Xiaotang Gai",
-        "Jinbo Xing",
-        "Zijie Meng"
+      "institutions": [
+        "VIT Chennai",
+        "University of California, Irvine",
+        "VIT Mauritius"
       ],
-      "authors_all": [
-        "Xiaotang Gai",
-        "Jinbo Xing",
-        "Zijie Meng",
-        "Jiayi Yi",
-        "Jimin Xiao",
-        "Yixuan Qian",
-        "Yu Liu",
-        "Chaojie Mao",
-        "Zuozhu Liu"
+      "method_tags": [
+        "Graph Attention Network",
+        "BiLSTM",
+        "temporal attention"
       ],
-      "primary_category": "cs.CV",
-      "published": "2026-11-14",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-19121.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-19121-p2.jpg",
-        "assets/img/covers/arxiv-2611-19121-p3.jpg",
-        "assets/img/covers/arxiv-2611-19121-p4.jpg"
-      ],
-      "arxiv_id": "2611.19121",
-      "abs_url": "http://arxiv.org/abs/2611.19121v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.19121v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-19138",
-      "source": "arxiv",
-      "title": "SuperGlance: Driving at a Glance with a Vision-Language Model",
-      "title_zh": "SuperGlance：用视觉语言模型一瞥驾驶",
-      "tldr_zh": "SuperGlance利用VLM隐藏状态实现快速驾驶规划，比Qwen-Drive-1.0快六倍。",
-      "cover_zh": "一瞥即驾驶！VLM隐藏状态竟能直接开车，快六倍",
-      "abstract_zh": "自动驾驶正转向视觉-语言-动作模型（VLA）。它们通过逐步解码来回答和规划，每一步都需要一次前向传播，因此一个规划可能耗费超过一秒的 GPU 时间。具身 AI 通常将这种缓慢的推理系统 2 与快速行动的系统 1 配对。人类驾驶员一瞥即规划，用的是系统 1。更快的设计通常将系统 1 置于视觉语言模型（VLM）之外，放在一个不具备其能力的规划器中。然而，在 VLM 写出第一个 token 之前，它已将场景读入一个隐藏状态。我们表明，经过训练后，这个隐藏状态足以驾驶并回答关于模型所见的问题。SuperGlance 读取它，将仅解码器 VLM 转变为编码器风格的驾驶策略。其线性头对一组固定的 5,273 条候选轨迹进行评分。由于集合固定，奖励可离线计算，因此监督目标可以奖励加权，强化学习最大化精确的期望奖励。在策略训练之前和期间，多项选择训练通过一次前向传播保持 VLM 的视觉能力，因此策略仍能回答关于驾驶场景的问题。训练问题针对捷径构建。每个问题必须在两种选项顺序下都回答正确。为防止漂移，KL 项使每个阶段保持接近其起始模型。一次前向传播为 VLA 提供了一条更合理的通往系统 1 的路径。SuperGlance 在视觉多项选择问题上与基础 VLM 解码一样好。它规划仅需 84 毫秒 GPU 时间，比 Qwen-Drive-1.0 快六倍，并且在 NAVSIM、PAI-AV 和 WOD-E2E 上至少同样好。在 AlpaSim 闭环中，每起有责事故的公里数在高达 300 毫秒延迟下对两个规划器都保持，超过则下降。将 GPU 时间计为延迟，SuperGlance 对 Qwen-Drive-1.0 的领先从 2.8 倍增长到 3.9 倍。延迟 1.2 秒时，我们的模型在 Qwen-Drive-1.0 自身的 518 毫秒下低于它。",
-      "authors": [
-        "Jieyuan Pei",
-        "Xin Yan",
-        "Mingwei Xu"
-      ],
-      "authors_all": [
-        "Jieyuan Pei",
-        "Xin Yan",
-        "Mingwei Xu",
-        "Haiyi Zhang",
-        "Siyu Zou",
-        "Zhangyi Hu",
-        "Zhuoxuan Li",
-        "Yuguang Yang",
-        "Rongjunchen Zhang",
-        "Cheng Chi",
-        "Hui Xiong",
-        "Yan Wang"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-14",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-19138.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-19138-p2.jpg",
-        "assets/img/covers/arxiv-2611-19138-p3.jpg",
-        "assets/img/covers/arxiv-2611-19138-p4.jpg"
-      ],
-      "arxiv_id": "2611.19138",
-      "abs_url": "http://arxiv.org/abs/2611.19138v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.19138v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
       "platform": [],
       "sim_stack": [],
       "method_family": "",

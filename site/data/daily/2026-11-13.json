@@ -3,6 +3,84 @@
   "count": 33,
   "papers": [
     {
+      "id": "arxiv-2611-18305",
+      "source": "arxiv",
+      "title": "PROOF: Perceptive Robustness via Out-of-Distribution Fallback for Legged Locomotion",
+      "title_zh": "PROOF：基于分布外回退的腿足机器人感知鲁棒性",
+      "tldr_zh": "PROOF框架让腿足机器人在视觉退化时通过回退策略保持鲁棒运动。",
+      "cover_zh": "视觉被遮挡也不怕！这个框架让机器狗稳如老狗",
+      "abstract_zh": "基于视觉的感知运动已使腿足机器人能够在复杂环境中实现敏捷且地形感知的运动。然而，此类系统的可靠性严重依赖于视觉观测，而视觉观测本质上易受遮挡、反光表面和光照变化的影响，在感知条件退化时往往导致灾难性的运动失败。本文提出PROOF（基于分布外回退的感知鲁棒性腿足运动），一种能够在严重视觉干扰下实现鲁棒运动的感知运动框架。我们的方法采用两阶段教师-学生学习范式，显式建模感知可靠性：教师学习感知驱动和本体感受回退行为，而学生预测外感受特征并估计不确定性，在分布外输入下抑制这些特征。我们在配备RealSense D435深度相机的Unitree Go2四足机器人上进行了真实环境评估。在正常视觉条件下，我们的方法使机器人能够成功执行高动态跑酷动作，包括穿越大型间隙、高台和窄梁地形。在严重视觉退化情况下，如严重遮挡和强烈光照变化，机器人仍能保持稳定和鲁棒的运动性能。",
+      "authors": [
+        "Siyuan Wang",
+        "Dongjie Zhu",
+        "Jinxuan Lu"
+      ],
+      "authors_all": [
+        "Siyuan Wang",
+        "Dongjie Zhu",
+        "Jinxuan Lu",
+        "Wenjun Xu",
+        "Jiankun Wang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-13",
+      "channels": [
+        "locomotion"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ HKUST"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        },
+        {
+          "kind": "venue",
+          "label": "🎓 CoRL 2026"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-18305.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-18305-p2.jpg",
+        "assets/img/covers/arxiv-2611-18305-p3.jpg",
+        "assets/img/covers/arxiv-2611-18305-p4.jpg"
+      ],
+      "arxiv_id": "2611.18305",
+      "abs_url": "http://arxiv.org/abs/2611.18305v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.18305v1",
+      "venue": "CoRL 2026",
+      "venue_announced": "",
+      "score": 50,
+      "judge": {},
+      "institutions": [
+        "Southern University of Science and Technology",
+        "Pengcheng Lab",
+        "Tsinghua University",
+        "The Hong Kong University of Science and Technology (Guangzhou)"
+      ],
+      "method_tags": [
+        "Reinforcement Learning",
+        "teacher-student learning",
+        "perceptive locomotion"
+      ],
+      "platform": [
+        "Unitree Go2"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2611-18365",
       "source": "arxiv",
       "title": "Heavy Metal Acrobatics: Learning Dynamic Control for Skid-Steer Loaders",
@@ -54,8 +132,292 @@
       "venue_announced": "",
       "score": 37,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "John Deere"
+      ],
+      "method_tags": [
+        "RL",
+        "sim-to-real",
+        "动态控制"
+      ],
+      "platform": [
+        "John Deere 332G"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-18562",
+      "source": "arxiv",
+      "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
+      "title_zh": "在仿真中训练推理模型以原生使用真实机器人",
+      "tldr_zh": "开放权重27B模型通过仿真强化学习原生使用真实机器人，成功率显著提升。",
+      "cover_zh": "纯仿真训练｜这个27B模型竟能直接操控真实机器人！",
+      "abstract_zh": "机器人使用智能体（RUA）已成为通用机器人控制的一种有前景的方法。然而，迄今为止，只有 GPT-6 Astra 和 Claude Fable 5.2 等前沿专有模型取得了强劲性能，而开放权重模型的能力仍明显不足。我们表明，一个开放权重的 27B 推理模型可以通过强化学习训练，完全在仿真中且无需演示，就能原生使用真实机器人。与计算机使用智能体（CUA）类似，该模型观察环境，在思维链中推理，并生成下一个末端执行器位姿，无需任何外部框架。我们构建了面向智能体机器人的后训练引擎（PEAR），并使用它通过机器人使用强化学习（RURL）在大规模模拟机器人任务上训练模型，模仿前沿模型获得计算机使用能力的方式。我们发现，在仿真中获得的技能可以很好地泛化到训练任务之外：它们可以迁移到未见过的机器人、真实世界和新指令。在仿真中的 LIBERO 和 RoboDojo 上训练后，该模型在真实双臂机器人上的试验成功率达到 60%，而基础模型成功率为零。在 LIBERO 上，训练将成功率从 1.6% 提升到 74.4%，接近 GPT-6 Astra 和 GPT-6.1 Sol 在最大推理努力下的表现。与在演示上微调的视觉-语言-动作模型 $π_{0.5}$ 相比，我们的模型对任务本身的变化更加鲁棒。在 LIBERO-Pro 上，当在熟悉场景中分配新任务时，$π_{0.5}$ 仅在 0.75% 的回合中成功，而我们的模型成功率为 57.4%。最后，该模型保留了其通用能力，在九个推理、编码和视觉基准上均未出现可测量的性能下降。这些结果凸显了机器人使用强化学习作为基础模型后训练中一个有前景的组成部分。",
+      "authors": [
+        "Jiaming Tang",
+        "Zhuoyang Zhang",
+        "Junxian Guo"
+      ],
+      "authors_all": [
+        "Jiaming Tang",
+        "Zhuoyang Zhang",
+        "Junxian Guo",
+        "Fangzhou Zhao",
+        "Yilong Zhao",
+        "Zekai Li",
+        "Xingyang Li",
+        "Yuyang Zhao",
+        "Song Bian",
+        "Zhijian Liu",
+        "Song Han"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-13",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ NVIDIA"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Berkeley (BAIR)"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ UCSD"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-18562.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-18562-p2.jpg",
+        "assets/img/covers/arxiv-2611-18562-p3.jpg",
+        "assets/img/covers/arxiv-2611-18562-p4.jpg"
+      ],
+      "arxiv_id": "2611.18562",
+      "abs_url": "http://arxiv.org/abs/2611.18562v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.18562v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 37,
+      "judge": {},
+      "institutions": [
+        "MIT",
+        "UC Berkeley",
+        "UCSD",
+        "NVIDIA"
+      ],
+      "method_tags": [
+        "Reinforcement Learning",
+        "sim-to-real",
+        "chain-of-thought reasoning"
+      ],
+      "platform": [
+        "dual-arm YAM"
+      ],
+      "sim_stack": [
+        "Isaac Gym"
+      ],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-18176",
+      "source": "arxiv",
+      "title": "ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents",
+      "title_zh": "ESI：面向LLM-VLA智能体的具身自我改进飞轮",
+      "tldr_zh": "ESI通过环境交互自我改进，对齐LLM与VLA，在RoboDojo任务上超越混合智能体基线。",
+      "cover_zh": "LLM+VLA总翻车？这个飞轮让它们自己学会配合",
+      "abstract_zh": "独立预训练的语言模型和视觉-语言-动作（VLA）策略为具身智能体提供了互补的构建模块，但将它们连接起来并不能自动产生协调的行为。VLA可能生成与LLM意图子任务偏离的动作，并且在纠正后重新获得控制时，会撤销LLM恢复的有希望状态。我们引入了ESI（具身自我改进），一个利用环境交互来对齐推理和动作的自动化飞轮。ESI将模块化智能体作为后训练单元，反复优化引导LLM的提示、表达其意图的共享技能接口以及实现该意图的VLA参数，然后一起重新部署这些组件。我们的关键见解是，协作本身可以为改进此接口提供监督。LLM的子任务决策为策略应执行的内容提供语义监督，而其有效的纠正和随后的学生延续为恢复和交接提供动作级监督。学生也从自己的有效执行中学习，使得局部有用的经验即使在整体回合失败时也能做出贡献。在十个选定的RoboDojo任务上，ESI使用LLM-VLA智能体在不生成任务特定控制代码的情况下，实现了平均得分62.03和平均成功率49.41%。在这两个指标上，它都优于所有混合具身智能体的已发表参考结果，包括Agent+WAM系统GO-3 Nano Preview（得分47.27，成功率36.60%），以及所有比较的基于代码的方法。",
+      "authors": [
+        "Yundi Cai",
+        "Zihan Wang",
+        "Chenxi Han"
+      ],
+      "authors_all": [
+        "Yundi Cai",
+        "Zihan Wang",
+        "Chenxi Han",
+        "Yi Cheng",
+        "Houde Liu",
+        "Zilei Wang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-13",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ USTC"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-18176.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-18176-p2.jpg",
+        "assets/img/covers/arxiv-2611-18176-p3.jpg",
+        "assets/img/covers/arxiv-2611-18176-p4.jpg"
+      ],
+      "arxiv_id": "2611.18176",
+      "abs_url": "http://arxiv.org/abs/2611.18176v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.18176v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 34,
+      "judge": {},
+      "institutions": [
+        "University of Science and Technology of China",
+        "ZERITH Robotics",
+        "Tsinghua Shenzhen International Graduate School"
+      ],
+      "method_tags": [
+        "LLM-VLA",
+        "self-improvement",
+        "post-training"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-18253",
+      "source": "arxiv",
+      "title": "Pose-based Neural Clothing for Animated Characters",
+      "title_zh": "基于姿态的动画角色神经服装",
+      "tldr_zh": "提出基于姿态的神经服装方法，实时泛化到未见姿势。",
+      "cover_zh": "动画师福音！实时生成逼真服装褶皱，告别卡顿",
+      "abstract_zh": "传统的动画角色服装模拟由于模拟速度慢和参数调整繁琐，成为艺术家的耗时瓶颈。最近的数据驱动方法提供了一种强大的替代方案，能够从模拟数据集学习生成高质量变形。轻量级网络设计使数据驱动系统实现实时推理速度，显著改善艺术家的工作流程，他们可以在动画时交互式地摆姿势并看到高质量的褶皱和皱纹，从而提前做出创意决策。然而，现有的神经服装方法在基于真实人体模型（如SMPL）的数据集上展示了吸引人的结果，但在动画角色数据集上训练时，难以泛化到未见过的姿势。本文旨在设计神经网络和训练策略，以实时更好地泛化到未见姿势，从而实现交互式摆姿势应用。我们专注于面向生产的设置，其中模型针对准静态设置下的单件服装进行训练。技术上，我们通过首先训练变分自编码器（VAE）来利用平滑、表达力强的潜在空间。然后逐步训练VAE编码器，从重建过渡到姿态驱动预测。为了指导这种预测，我们以低维姿态参数和角色身体表面位移为条件。最后，我们引入了一种新颖的局部梯度直方图损失，减轻了重建损失的过度平滑效应。在生产级资产和公共数据集上的大量评估表明，我们的方法实时生成清晰、逼真的皱纹，平滑的大规模褶皱和时间一致性，为交互式摆姿势工作流程提供了稳健且易于集成的解决方案。",
+      "authors": [
+        "Julian N. Heidenreich",
+        "Vinicius C. Azevedo",
+        "Jakob Buhmann"
+      ],
+      "authors_all": [
+        "Julian N. Heidenreich",
+        "Vinicius C. Azevedo",
+        "Jakob Buhmann",
+        "Lento Manickathan",
+        "Arnold Moon",
+        "Paul Kanyuk",
+        "Amit H. Bermano",
+        "Jingwei Tang"
+      ],
+      "primary_category": "cs.GR",
+      "published": "2026-11-13",
+      "channels": [
+        "loco-manip-wbc"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ ETH (RSL)"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-18253.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-18253-p2.jpg",
+        "assets/img/covers/arxiv-2611-18253-p3.jpg",
+        "assets/img/covers/arxiv-2611-18253-p4.jpg"
+      ],
+      "arxiv_id": "2611.18253",
+      "abs_url": "http://arxiv.org/abs/2611.18253v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.18253v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "DisneyResearch|Studios",
+        "ETH Zürich",
+        "Pixar Animation Studios"
+      ],
+      "method_tags": [
+        "VAE",
+        "pose-driven prediction",
+        "local gradient histogram loss"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-18256",
+      "source": "arxiv",
+      "title": "Deep Bundle Adjustment",
+      "title_zh": "深度光束法平差",
+      "tldr_zh": "DeepBA 用图神经网络学习光束法平差，冷启动收敛，参数少且模块化。",
+      "cover_zh": "不用逐场景求解｜这个 GNN 把光束法平差学进了网络",
+      "abstract_zh": "我们提出 DeepBA（深度光束法平差），一种图神经网络（GNN），可从任意数量视图的 2D 匹配中恢复相机位姿、内参和场景结构。DeepBA 不是针对每个场景求解非线性最小二乘问题，而是将光束法平差摊销到一个学习到的图网络中，该网络从几何残差中迭代细化其估计。经典 SfM 以解析方式计算更新并需要仔细初始化，而 DeepBA 学习这些更新并从冷启动开始收敛。它使用尺度不变监督（真值旋转、平移方向、内参，以及重投影自一致性）进行训练，因此可以混合具有任意度量单位的数据集，而无需逐场景归一化。DeepBA 与匹配器解耦。在 2.04M 参数下，它在场景重建和大多数位姿指标上优于先前基于匹配的学习型 SfM，在中等精度阈值下与经典 SfM 具有竞争力，并且随着视图数量增长在墙钟时间上超越后者，同时以更高的模块化程度接近 VGGT（约 1.2B 参数）等单体图像到几何变换器。项目页面：https://cphjsn.github.io/deep-ba/",
+      "authors": [
+        "Pak Hong Chui",
+        "Hector Andrade-Loarca",
+        "Daniel Cremers"
+      ],
+      "authors_all": [
+        "Pak Hong Chui",
+        "Hector Andrade-Loarca",
+        "Daniel Cremers"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-11-13",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ TUM"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-18256.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-18256-p2.jpg",
+        "assets/img/covers/arxiv-2611-18256-p3.jpg",
+        "assets/img/covers/arxiv-2611-18256-p4.jpg"
+      ],
+      "arxiv_id": "2611.18256",
+      "abs_url": "http://arxiv.org/abs/2611.18256v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.18256v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "Technical University of Munich",
+        "Munich Center for Machine Learning (MCML)"
+      ],
+      "method_tags": [
+        "GNN",
+        "Bundle Adjustment",
+        "SfM"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -182,63 +544,14 @@
       "venue_announced": "",
       "score": 26,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-18305",
-      "source": "arxiv",
-      "title": "PROOF: Perceptive Robustness via Out-of-Distribution Fallback for Legged Locomotion",
-      "title_zh": "PROOF：基于分布外回退的腿足机器人感知鲁棒性",
-      "tldr_zh": "PROOF框架让腿足机器人在视觉退化时通过回退策略保持鲁棒运动。",
-      "cover_zh": "视觉被遮挡也不怕！这个框架让机器狗稳如老狗",
-      "abstract_zh": "基于视觉的感知运动已使腿足机器人能够在复杂环境中实现敏捷且地形感知的运动。然而，此类系统的可靠性严重依赖于视觉观测，而视觉观测本质上易受遮挡、反光表面和光照变化的影响，在感知条件退化时往往导致灾难性的运动失败。本文提出PROOF（基于分布外回退的感知鲁棒性腿足运动），一种能够在严重视觉干扰下实现鲁棒运动的感知运动框架。我们的方法采用两阶段教师-学生学习范式，显式建模感知可靠性：教师学习感知驱动和本体感受回退行为，而学生预测外感受特征并估计不确定性，在分布外输入下抑制这些特征。我们在配备RealSense D435深度相机的Unitree Go2四足机器人上进行了真实环境评估。在正常视觉条件下，我们的方法使机器人能够成功执行高动态跑酷动作，包括穿越大型间隙、高台和窄梁地形。在严重视觉退化情况下，如严重遮挡和强烈光照变化，机器人仍能保持稳定和鲁棒的运动性能。",
-      "authors": [
-        "Siyuan Wang",
-        "Dongjie Zhu",
-        "Jinxuan Lu"
+      "institutions": [
+        "miHoYo Honkai AI R&D Team"
       ],
-      "authors_all": [
-        "Siyuan Wang",
-        "Dongjie Zhu",
-        "Jinxuan Lu",
-        "Wenjun Xu",
-        "Jiankun Wang"
+      "method_tags": [
+        "VLA",
+        "multi-turn reinforcement learning",
+        "long-horizon"
       ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-13",
-      "channels": [
-        "locomotion"
-      ],
-      "badges": [
-        {
-          "kind": "venue",
-          "label": "🎓 CoRL 2026"
-        }
-      ],
-      "cover_image": "assets/img/covers/arxiv-2611-18305.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-18305-p2.jpg",
-        "assets/img/covers/arxiv-2611-18305-p3.jpg",
-        "assets/img/covers/arxiv-2611-18305-p4.jpg"
-      ],
-      "arxiv_id": "2611.18305",
-      "abs_url": "http://arxiv.org/abs/2611.18305v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.18305v1",
-      "venue": "CoRL 2026",
-      "venue_announced": "",
-      "score": 25,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -463,8 +776,15 @@
       "venue_announced": "",
       "score": 20,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Witsense AI",
+        "University of Huddersfield"
+      ],
+      "method_tags": [
+        "VLA",
+        "world-action models",
+        "survey"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -511,8 +831,15 @@
       "venue_announced": "",
       "score": 20,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "VGG, University of Oxford",
+        "The Podium Institute for Sports Medicine and Technology, University of Oxford"
+      ],
+      "method_tags": [
+        "physics simulation",
+        "uncertainty-aware loss",
+        "human mesh recovery"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -567,12 +894,24 @@
       "venue_announced": "",
       "score": 20,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
+      "institutions": [
+        "Amazon",
+        "Rice University",
+        "University of Maryland",
+        "The University of Texas at Austin"
+      ],
+      "method_tags": [
+        "Tactile-Driven Motor Adaptation",
+        "sim-to-real",
+        "whole-body control"
+      ],
+      "platform": [
+        "Unitree G1",
+        "BrainCo Revo2"
+      ],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -720,12 +1059,18 @@
       "venue_announced": "",
       "score": 17,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University of Illinois Chicago"
+      ],
+      "method_tags": [
+        "VLM",
+        "MPC",
+        "real-to-sim"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -775,9 +1120,20 @@
       "venue_announced": "",
       "score": 16,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
+      "institutions": [
+        "Universität Bremen",
+        "University of North Texas",
+        "Toyota Motor North America",
+        "Budapest University of Technology and Economics"
+      ],
+      "method_tags": [
+        "Self-play",
+        "PPO",
+        "Domain Randomization"
+      ],
+      "platform": [
+        "Unitree G1"
+      ],
       "sim_stack": [],
       "method_family": "",
       "real_robot": "",
@@ -872,8 +1228,14 @@
       "venue_announced": "",
       "score": 15,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University of Miami"
+      ],
+      "method_tags": [
+        "Violation-of-Expectation",
+        "Video World Models",
+        "Localized Evaluation"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1076,113 +1438,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2611-18562",
-      "source": "arxiv",
-      "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
-      "title_zh": "在仿真中训练推理模型以原生使用真实机器人",
-      "tldr_zh": "开放权重27B模型通过仿真强化学习原生使用真实机器人，成功率显著提升。",
-      "cover_zh": "纯仿真训练｜这个27B模型竟能直接操控真实机器人！",
-      "abstract_zh": "机器人使用智能体（RUA）已成为通用机器人控制的一种有前景的方法。然而，迄今为止，只有 GPT-6 Astra 和 Claude Fable 5.2 等前沿专有模型取得了强劲性能，而开放权重模型的能力仍明显不足。我们表明，一个开放权重的 27B 推理模型可以通过强化学习训练，完全在仿真中且无需演示，就能原生使用真实机器人。与计算机使用智能体（CUA）类似，该模型观察环境，在思维链中推理，并生成下一个末端执行器位姿，无需任何外部框架。我们构建了面向智能体机器人的后训练引擎（PEAR），并使用它通过机器人使用强化学习（RURL）在大规模模拟机器人任务上训练模型，模仿前沿模型获得计算机使用能力的方式。我们发现，在仿真中获得的技能可以很好地泛化到训练任务之外：它们可以迁移到未见过的机器人、真实世界和新指令。在仿真中的 LIBERO 和 RoboDojo 上训练后，该模型在真实双臂机器人上的试验成功率达到 60%，而基础模型成功率为零。在 LIBERO 上，训练将成功率从 1.6% 提升到 74.4%，接近 GPT-6 Astra 和 GPT-6.1 Sol 在最大推理努力下的表现。与在演示上微调的视觉-语言-动作模型 $π_{0.5}$ 相比，我们的模型对任务本身的变化更加鲁棒。在 LIBERO-Pro 上，当在熟悉场景中分配新任务时，$π_{0.5}$ 仅在 0.75% 的回合中成功，而我们的模型成功率为 57.4%。最后，该模型保留了其通用能力，在九个推理、编码和视觉基准上均未出现可测量的性能下降。这些结果凸显了机器人使用强化学习作为基础模型后训练中一个有前景的组成部分。",
-      "authors": [
-        "Jiaming Tang",
-        "Zhuoyang Zhang",
-        "Junxian Guo"
-      ],
-      "authors_all": [
-        "Jiaming Tang",
-        "Zhuoyang Zhang",
-        "Junxian Guo",
-        "Fangzhou Zhao",
-        "Yilong Zhao",
-        "Zekai Li",
-        "Xingyang Li",
-        "Yuyang Zhao",
-        "Song Bian",
-        "Zhijian Liu",
-        "Song Han"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-13",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-18562.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-18562-p2.jpg",
-        "assets/img/covers/arxiv-2611-18562-p3.jpg",
-        "assets/img/covers/arxiv-2611-18562-p4.jpg"
-      ],
-      "arxiv_id": "2611.18562",
-      "abs_url": "http://arxiv.org/abs/2611.18562v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.18562v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 12,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-18176",
-      "source": "arxiv",
-      "title": "ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents",
-      "title_zh": "ESI：面向LLM-VLA智能体的具身自我改进飞轮",
-      "tldr_zh": "ESI通过环境交互自我改进，对齐LLM与VLA，在RoboDojo任务上超越混合智能体基线。",
-      "cover_zh": "LLM+VLA总翻车？这个飞轮让它们自己学会配合",
-      "abstract_zh": "独立预训练的语言模型和视觉-语言-动作（VLA）策略为具身智能体提供了互补的构建模块，但将它们连接起来并不能自动产生协调的行为。VLA可能生成与LLM意图子任务偏离的动作，并且在纠正后重新获得控制时，会撤销LLM恢复的有希望状态。我们引入了ESI（具身自我改进），一个利用环境交互来对齐推理和动作的自动化飞轮。ESI将模块化智能体作为后训练单元，反复优化引导LLM的提示、表达其意图的共享技能接口以及实现该意图的VLA参数，然后一起重新部署这些组件。我们的关键见解是，协作本身可以为改进此接口提供监督。LLM的子任务决策为策略应执行的内容提供语义监督，而其有效的纠正和随后的学生延续为恢复和交接提供动作级监督。学生也从自己的有效执行中学习，使得局部有用的经验即使在整体回合失败时也能做出贡献。在十个选定的RoboDojo任务上，ESI使用LLM-VLA智能体在不生成任务特定控制代码的情况下，实现了平均得分62.03和平均成功率49.41%。在这两个指标上，它都优于所有混合具身智能体的已发表参考结果，包括Agent+WAM系统GO-3 Nano Preview（得分47.27，成功率36.60%），以及所有比较的基于代码的方法。",
-      "authors": [
-        "Yundi Cai",
-        "Zihan Wang",
-        "Chenxi Han"
-      ],
-      "authors_all": [
-        "Yundi Cai",
-        "Zihan Wang",
-        "Chenxi Han",
-        "Yi Cheng",
-        "Houde Liu",
-        "Zilei Wang"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-13",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-18176.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-18176-p2.jpg",
-        "assets/img/covers/arxiv-2611-18176-p3.jpg",
-        "assets/img/covers/arxiv-2611-18176-p4.jpg"
-      ],
-      "arxiv_id": "2611.18176",
-      "abs_url": "http://arxiv.org/abs/2611.18176v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.18176v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 9,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2611-18393",
       "source": "arxiv",
       "title": "WeatherDreamer: Learning a World Model from Multimodal Earth Observations",
@@ -1221,8 +1476,14 @@
       "venue_announced": "",
       "score": 9,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Zeus AI, Inc."
+      ],
+      "method_tags": [
+        "World Model",
+        "data assimilation",
+        "observation-to-observation"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1275,12 +1536,21 @@
       "venue_announced": "",
       "score": 9,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
+      "institutions": [
+        "Lawrence Livermore National Laboratory",
+        "University of Nottingham"
+      ],
+      "method_tags": [
+        "Teleoperation",
+        "Human-in-the-Loop Control",
+        "Fault Recovery"
+      ],
+      "platform": [
+        "UR3e"
+      ],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1324,8 +1594,17 @@
       "venue_announced": "",
       "score": 9,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Sorbonne Université",
+        "CNRS",
+        "ISIR",
+        "Institut universitaire de France (IUF)"
+      ],
+      "method_tags": [
+        "Parameter Merging",
+        "Task Vector",
+        "Singular Value Decomposition"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1374,7 +1653,11 @@
       "score": 9,
       "judge": {},
       "institutions": [],
-      "method_tags": [],
+      "method_tags": [
+        "Reinforcement Learning",
+        "Human Demonstrations",
+        "Point-Cloud Grasping"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1417,8 +1700,14 @@
       "venue_announced": "",
       "score": 9,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Robotics & AI Institute"
+      ],
+      "method_tags": [
+        "disclosure intervention",
+        "behavioral science",
+        "teleoperation"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1564,109 +1853,15 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-18253",
-      "source": "arxiv",
-      "title": "Pose-based Neural Clothing for Animated Characters",
-      "title_zh": "基于姿态的动画角色神经服装",
-      "tldr_zh": "提出基于姿态的神经服装方法，实时泛化到未见姿势。",
-      "cover_zh": "动画师福音！实时生成逼真服装褶皱，告别卡顿",
-      "abstract_zh": "传统的动画角色服装模拟由于模拟速度慢和参数调整繁琐，成为艺术家的耗时瓶颈。最近的数据驱动方法提供了一种强大的替代方案，能够从模拟数据集学习生成高质量变形。轻量级网络设计使数据驱动系统实现实时推理速度，显著改善艺术家的工作流程，他们可以在动画时交互式地摆姿势并看到高质量的褶皱和皱纹，从而提前做出创意决策。然而，现有的神经服装方法在基于真实人体模型（如SMPL）的数据集上展示了吸引人的结果，但在动画角色数据集上训练时，难以泛化到未见过的姿势。本文旨在设计神经网络和训练策略，以实时更好地泛化到未见姿势，从而实现交互式摆姿势应用。我们专注于面向生产的设置，其中模型针对准静态设置下的单件服装进行训练。技术上，我们通过首先训练变分自编码器（VAE）来利用平滑、表达力强的潜在空间。然后逐步训练VAE编码器，从重建过渡到姿态驱动预测。为了指导这种预测，我们以低维姿态参数和角色身体表面位移为条件。最后，我们引入了一种新颖的局部梯度直方图损失，减轻了重建损失的过度平滑效应。在生产级资产和公共数据集上的大量评估表明，我们的方法实时生成清晰、逼真的皱纹，平滑的大规模褶皱和时间一致性，为交互式摆姿势工作流程提供了稳健且易于集成的解决方案。",
-      "authors": [
-        "Julian N. Heidenreich",
-        "Vinicius C. Azevedo",
-        "Jakob Buhmann"
+      "institutions": [
+        "St. Petersburg State University",
+        "Braude College"
       ],
-      "authors_all": [
-        "Julian N. Heidenreich",
-        "Vinicius C. Azevedo",
-        "Jakob Buhmann",
-        "Lento Manickathan",
-        "Arnold Moon",
-        "Paul Kanyuk",
-        "Amit H. Bermano",
-        "Jingwei Tang"
+      "method_tags": [
+        "knowledge distillation",
+        "quantization",
+        "self-supervised learning"
       ],
-      "primary_category": "cs.GR",
-      "published": "2026-11-13",
-      "channels": [
-        "loco-manip-wbc"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-18253.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-18253-p2.jpg",
-        "assets/img/covers/arxiv-2611-18253-p3.jpg",
-        "assets/img/covers/arxiv-2611-18253-p4.jpg"
-      ],
-      "arxiv_id": "2611.18253",
-      "abs_url": "http://arxiv.org/abs/2611.18253v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.18253v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2611-18256",
-      "source": "arxiv",
-      "title": "Deep Bundle Adjustment",
-      "title_zh": "深度光束法平差",
-      "tldr_zh": "DeepBA 用图神经网络学习光束法平差，冷启动收敛，参数少且模块化。",
-      "cover_zh": "不用逐场景求解｜这个 GNN 把光束法平差学进了网络",
-      "abstract_zh": "我们提出 DeepBA（深度光束法平差），一种图神经网络（GNN），可从任意数量视图的 2D 匹配中恢复相机位姿、内参和场景结构。DeepBA 不是针对每个场景求解非线性最小二乘问题，而是将光束法平差摊销到一个学习到的图网络中，该网络从几何残差中迭代细化其估计。经典 SfM 以解析方式计算更新并需要仔细初始化，而 DeepBA 学习这些更新并从冷启动开始收敛。它使用尺度不变监督（真值旋转、平移方向、内参，以及重投影自一致性）进行训练，因此可以混合具有任意度量单位的数据集，而无需逐场景归一化。DeepBA 与匹配器解耦。在 2.04M 参数下，它在场景重建和大多数位姿指标上优于先前基于匹配的学习型 SfM，在中等精度阈值下与经典 SfM 具有竞争力，并且随着视图数量增长在墙钟时间上超越后者，同时以更高的模块化程度接近 VGGT（约 1.2B 参数）等单体图像到几何变换器。项目页面：https://cphjsn.github.io/deep-ba/",
-      "authors": [
-        "Pak Hong Chui",
-        "Hector Andrade-Loarca",
-        "Daniel Cremers"
-      ],
-      "authors_all": [
-        "Pak Hong Chui",
-        "Hector Andrade-Loarca",
-        "Daniel Cremers"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-11-13",
-      "channels": [
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2611-18256.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2611-18256-p2.jpg",
-        "assets/img/covers/arxiv-2611-18256-p3.jpg",
-        "assets/img/covers/arxiv-2611-18256-p4.jpg"
-      ],
-      "arxiv_id": "2611.18256",
-      "abs_url": "http://arxiv.org/abs/2611.18256v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.18256v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1711,8 +1906,14 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University of Missouri"
+      ],
+      "method_tags": [
+        "Diffusion Transformer",
+        "adaLN",
+        "Role Separation"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
