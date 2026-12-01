@@ -1,0 +1,108 @@
+{
+  "id": "arxiv-2611-41603",
+  "source": "arxiv",
+  "title": "Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models",
+  "title_zh": "每权重两比特，每任务一演示：VLA 模型的数据高效 W2A4 量化",
+  "abstract": "Vision-language-action (VLA) models carry a multi-billion-parameter language backbone onto the robot, where scarce, costly on-board memory limits deployment. Quantizing the backbone to 2-bit weights and 4-bit activations (W2A4) attacks this footprint but breaks closed-loop control: on LIBERO, the strongest W2A4-adapted post-training baseline reaches 36.50% mean success versus 97.33% for BF16 OpenVLA-OFT. We show that W2A4 VLAs can be recovered cheaply and run efficiently. Our method calibrates groupwise clipping, learns low-rank corrections through 2-bit requantization, and aligns actions with a frozen W4A4 teacher; the corrections fold exactly into the W2 codes. Using one demonstration per task, 0.12% of the fine-tuning observations, and 13.9 hours on a single RTX 3090, W2A4 OpenVLA-OFT reaches 74.67% success, rising to 79.00% with two demonstrations per task and 86.33% with four in calibration. For deployment, an unoptimized W2A4 path with a separate LoRA branch runs $3.7\\times$ slower than BF16 because of repeated dequantization; folding the corrections, our packed runtime, and fused CUDA kernels make it $3.3\\times$ faster, within 12% of BF16 latency, while cutting peak memory from 15.83 to 4.99 GB. Code and model weights will be released at https://github.com/Qiuxu00/TwoBitOneDemo.",
+  "abstract_zh": "视觉-语言-动作（VLA）模型将数十亿参数的语言骨干网络带到机器人上，而稀缺且昂贵的板载内存限制了部署。将骨干网络量化为 2 比特权重和 4 比特激活（W2A4）可以解决内存占用问题，但会破坏闭环控制：在 LIBERO 上，最强的 W2A4 适配后训练基线达到 36.50% 的平均成功率，而 BF16 OpenVLA-OFT 为 97.33%。我们表明，W2A4 VLA 可以低成本恢复并高效运行。我们的方法校准分组裁剪，通过 2 比特再量化学习低秩修正，并与冻结的 W4A4 教师对齐动作；修正项精确折叠到 W2 编码中。每个任务仅使用一个演示、0.12% 的微调观测数据，在单张 RTX 3090 上训练 13.9 小时，W2A4 OpenVLA-OFT 达到 74.67% 的成功率，每个任务两个演示时升至 79.00%，四个演示时达到 86.33%。在部署方面，带有单独 LoRA 分支的未优化 W2A4 路径由于重复反量化比 BF16 慢 3.7 倍；折叠修正项后，我们的打包运行时和融合 CUDA 内核使其速度提高 3.3 倍，延迟在 BF16 的 12% 以内，同时将峰值内存从 15.83 GB 降至 4.99 GB。代码和模型权重将在 https://github.com/Qiuxu00/TwoBitOneDemo 发布。",
+  "tldr_zh": "W2A4量化VLA模型，每任务一演示即可恢复性能并高效部署。",
+  "cover_zh": "2比特量化差点毁掉VLA？每任务一个演示就救回来了",
+  "authors": [
+    {
+      "name": "Xuhong Qiu",
+      "affiliation": ""
+    },
+    {
+      "name": "Zhuoyu Wu",
+      "affiliation": ""
+    },
+    {
+      "name": "Qiawei Zheng",
+      "affiliation": ""
+    },
+    {
+      "name": "Wenhui Ou",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO"
+  ],
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "arxiv_id": "2611.41603",
+  "pdf_url": "https://arxiv.org/pdf/2611.41603v1",
+  "abs_url": "http://arxiv.org/abs/2611.41603v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2611-41603.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2611-41603-p2.jpg",
+    "assets/img/covers/arxiv-2611-41603-p3.jpg",
+    "assets/img/covers/arxiv-2611-41603-p4.jpg"
+  ],
+  "channels": [
+    "manipulation"
+  ],
+  "badges": [
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 7,
+  "source_tags": [],
+  "score": 33,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 12,
+      "hint": "频道关键词命中 4 个（vision-language-action、vla model、openvla、libero）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 1 天前"
+    },
+    {
+      "id": "github_repo",
+      "label": "附带开源仓库",
+      "points": 8,
+      "hint": "摘要里出现 github.com / huggingface.co 链接"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 7 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "manipulation",
+    "reason": "VLA模型W2A4量化与数据高效恢复，面向真机部署，算法贡献明确，属操作VLA方向。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "Southeast University",
+    "Monash University",
+    "Hong Kong University of Science & Technology"
+  ],
+  "method_tags": [
+    "Quantization",
+    "VLA",
+    "Low-rank correction"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

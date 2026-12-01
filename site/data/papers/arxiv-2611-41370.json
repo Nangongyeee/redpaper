@@ -1,0 +1,106 @@
+{
+  "id": "arxiv-2611-41370",
+  "source": "arxiv",
+  "title": "Multi-Modal Trajectory Optimization via Training-Free Reverse Diffusion",
+  "title_zh": "通过无训练反向扩散的多模态轨迹优化",
+  "abstract": "Trajectory optimization is fundamental to robotics and model predictive control (MPC), but in contact-rich or nonconvex settings, it often behaves as a local method whose outcome is dominated by initialization. Moreover, many tasks are intrinsically multi-modal, admitting several qualitatively distinct high-quality solution families that single-trajectory optimizers or unimodal sampling distributions tend to miss. We propose Multi-Modal Trajectory Optimization via Diffusion (MToD), a training-free framework that casts trajectory optimization as sampling from a Boltzmann distribution over control sequences and solves it using a denoising-style reverse diffusion process. Rather than learning a denoiser or differentiating through dynamics, MToD estimates diffusion scores via Monte Carlo importance weighting from physics-simulator rollouts, enabling coarse-to-fine global exploration while naturally preserving multiple modes. Building on this sampler, MToD warm-started MPC decouples offline multi-modal discovery from online execution: diverse candidate trajectories are generated and refined offline, compact mode sets are extracted for warm starts, and a lightweight tracker selects and tracks the modes in closed loop. We evaluate the methods on a numerical benchmark, a torque-limited pendulum swing-up, and a high-dimensional humanoid standup task. Across all three settings, our methods consistently discover multiple qualitatively distinct trajectory modes and achieve lower closed-loop cost than representative baselines.",
+  "abstract_zh": "轨迹优化是机器人和模型预测控制（MPC）的基础，但在接触丰富或非凸环境中，它通常表现为一种局部方法，其结果主要由初始化决定。此外，许多任务本质上是多模态的，存在多个性质不同的高质量解族，而单轨迹优化器或单峰采样分布往往会遗漏这些解。我们提出了基于扩散的多模态轨迹优化（MToD），这是一个无需训练的框架，将轨迹优化视为从控制序列上的玻尔兹曼分布中采样，并使用去噪风格的逆向扩散过程求解。MToD 不学习去噪器或通过动力学求导，而是通过物理模拟器展开的蒙特卡洛重要性加权来估计扩散分数，从而实现从粗到细的全局探索，同时自然保留多个模态。基于此采样器，MToD 热启动 MPC 将离线多模态发现与在线执行解耦：离线生成并细化多样化的候选轨迹，提取紧凑的模态集用于热启动，轻量级跟踪器在闭环中选择并跟踪这些模态。我们在数值基准、扭矩受限的单摆起摆和高维人形机器人站立任务上评估了这些方法。在所有三种设置中，我们的方法一致地发现了多个性质不同的轨迹模态，并实现了比代表性基线更低的闭环成本。",
+  "tldr_zh": "提出无训练扩散框架MToD，实现多模态轨迹优化，闭环成本更低。",
+  "cover_zh": "无需训练！这个扩散框架竟能发现多个轨迹模态",
+  "authors": [
+    {
+      "name": "Tianyu Liu",
+      "affiliation": ""
+    },
+    {
+      "name": "Wen Yang",
+      "affiliation": ""
+    },
+    {
+      "name": "Haoran Ding",
+      "affiliation": ""
+    },
+    {
+      "name": "Yoshihiko Nakamura",
+      "affiliation": ""
+    },
+    {
+      "name": "Anqing Duan",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO"
+  ],
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "arxiv_id": "2611.41370",
+  "pdf_url": "https://arxiv.org/pdf/2611.41370v1",
+  "abs_url": "http://arxiv.org/abs/2611.41370v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2611-41370.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2611-41370-p2.jpg",
+    "assets/img/covers/arxiv-2611-41370-p3.jpg",
+    "assets/img/covers/arxiv-2611-41370-p4.jpg"
+  ],
+  "channels": [
+    "manipulation"
+  ],
+  "badges": [
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 9,
+  "source_tags": [],
+  "score": 16,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 3,
+      "hint": "频道关键词命中 1 个（contact-rich）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 1 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 9 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "loco-manip-wbc",
+    "reason": "无训练扩散轨迹优化，用于人形机器人起身与MPC，属全身控制与轨迹优化方向",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)"
+  ],
+  "method_tags": [
+    "Diffusion",
+    "MPC",
+    "Trajectory Optimization"
+  ],
+  "platform": [
+    "Unitree G1"
+  ],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

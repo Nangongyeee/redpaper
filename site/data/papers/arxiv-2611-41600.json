@@ -1,0 +1,108 @@
+{
+  "id": "arxiv-2611-41600",
+  "source": "arxiv",
+  "title": "FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion",
+  "title_zh": "FlowStride：少步流匹配策略用于蒸馏多步态人形机器人运动",
+  "abstract": "Humanoid robots often come with several locomotion controllers, and distilling them offline into a single policy is attractive. The pooled data are multimodal, however, because different experts respond to the same observation with different gaits. Diffusion policies can represent this multimodality, but they need tens of sequential network evaluations per control step, and their stochastic sampling can switch gaits from one step to the next. We present FlowStride, a conditional flow-matching policy for bipedal locomotion that maps a proprioceptive history to short chunks of joint-position targets with a few Euler steps of a deterministic ODE. Its velocity field is parameterised through a denoiser, and a warm-started receding-horizon variant reuses the shifted previous chunk. We prove three properties. A single cold-start Euler step collapses to behaviour cloning. With fixed noise the policy is a Lipschitz feedback law, whereas fresh-noise samplers have an action-jitter floor. The distributional error of warm-starting is bounded in Wasserstein distance. We evaluate on a multi-gait distillation task on the Unitree G1 in MuJoCo, in which a fast and a slow gait expert are pooled into 500,000 offline samples without the signal that distinguishes them. With four network evaluations(14.6x fewer floating-point operations than a 60-step DDPM policy), FlowStride walks in all flat-ground episodes, including at held-out and extrapolated speeds. It tracks velocity best among the learned policies, reproduces both gaits, and switches gait 3.1x less often within an episode than DDPM. Behaviour cloning falls in 18% of the episodes and collapses mostly onto one gait. Under severe unseen perturbations, all distilled policies fail where the experts partially succeed, a limitation we analyse.",
+  "abstract_zh": "人形机器人通常配备多个运动控制器，将它们离线蒸馏成单一策略具有吸引力。然而，汇总的数据是多模态的，因为不同专家对相同观测以不同步态响应。扩散策略可以表示这种多模态性，但每个控制步需要数十次顺序网络评估，并且其随机采样可能导致步态在步与步之间切换。我们提出 FlowStride，一种用于双足运动的条件流匹配策略，它通过确定性 ODE 的少量欧拉步将本体感觉历史映射到短段关节位置目标。其速度场通过去噪器参数化，并且一种热启动的滚动时域变体重用移位后的前一段。我们证明了三个性质：单个冷启动欧拉步退化为行为克隆；固定噪声下策略是 Lipschitz 反馈律，而新鲜噪声采样器存在动作抖动下限；热启动的分布误差在 Wasserstein 距离下有界。我们在 MuJoCo 中的 Unitree G1 上的多步态蒸馏任务上评估，其中快速和慢速步态专家被汇总成 500,000 个离线样本，且没有区分它们的信号。通过四次网络评估（比 60 步 DDPM 策略少 14.6 倍浮点运算），FlowStride 在所有平地场景中行走，包括在保留和推断速度下。它在学习策略中速度跟踪最佳，重现两种步态，并且在一个场景内切换步态的频率比 DDPM 低 3.1 倍。行为克隆在 18% 的场景中失败，并且主要坍缩到一种步态。在严重的未见扰动下，所有蒸馏策略都失败，而专家部分成功，我们分析了这一局限性。",
+  "tldr_zh": "提出FlowStride少步流匹配策略，高效蒸馏多步态人形运动。",
+  "cover_zh": "四次网络评估就能走！这个新策略还能自动切换步态",
+  "authors": [
+    {
+      "name": "Savio Williams",
+      "affiliation": ""
+    },
+    {
+      "name": "Siddhanth Ramesh",
+      "affiliation": ""
+    },
+    {
+      "name": "Daan Visser",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO",
+    "cs.AI"
+  ],
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "arxiv_id": "2611.41600",
+  "pdf_url": "https://arxiv.org/pdf/2611.41600v1",
+  "abs_url": "http://arxiv.org/abs/2611.41600v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2611-41600.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2611-41600-p2.jpg",
+    "assets/img/covers/arxiv-2611-41600-p3.jpg",
+    "assets/img/covers/arxiv-2611-41600-p4.jpg"
+  ],
+  "channels": [
+    "loco-manip-wbc",
+    "locomotion"
+  ],
+  "badges": [
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 10,
+  "source_tags": [],
+  "score": 30,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 12,
+      "hint": "频道关键词命中 6 个（humanoid loco、humanoid robot、unitree g1、locomotion）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 1 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 10 页"
+    },
+    {
+      "id": "cross_channel",
+      "label": "跨多个方向",
+      "points": 5,
+      "hint": "同时命中 2 个频道"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "locomotion",
+    "reason": "提出少步流匹配策略蒸馏多步态人形运动，理论分析与G1仿真实验扎实，对运动控制有参考价值。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "University of Twente"
+  ],
+  "method_tags": [
+    "Flow Matching",
+    "Distillation",
+    "Behavior Cloning"
+  ],
+  "platform": [
+    "Unitree G1"
+  ],
+  "sim_stack": [
+    "MuJoCo"
+  ],
+  "method_family": "",
+  "real_robot": "",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

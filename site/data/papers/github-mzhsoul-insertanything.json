@@ -1,0 +1,80 @@
+{
+  "id": "github-mzhsoul-insertanything",
+  "source": "github",
+  "title": "mzhsoul/InsertAnything",
+  "title_zh": "mzhsoul/InsertAnything",
+  "abstract": "Force-conditioned reinforcement learning for contact-rich precision insertion in Isaac Lab.\n\n# InsertAnything [ ](https://developer.nvidia.com/isaac/sim) [ ](https://github.com/isaac-sim/IsaacLab) [ ](https://www.python.org/) [ ](LICENSE) [ ](https://arxiv.org/abs/2609.24511) [ ](https://huggingface.co/tOMRmA/InsertAnything-checkpoints) InsertAnything is an Isaac Lab project for force-conditioned, contact-rich peg-in-hole insertion in simulation and on a real Franka robot. It targets tight-clearance precision insertion, including Tol. IV settings with nominal clearance down to 0.02 mm. The repository provides: - Isaac Lab direct-RL environments for five fixed single-hole geometries. - RL-Games training and evaluation scripts. - Three-axis bilateral fingertip force feedback, reward shaping, and force logging. - Stable force-conditioned training with force-signal smoothing and state-independent policy standard deviation. - Real-robot closed-loop deployment utilities for calibrated Franka experiments. - Validated single-hole checkpoints hosted on Hugging Face. The codebase accompanies the paper: **[InsertAnything: Generalizable Contact-Rich Precision Insertion from Simulation to Reality](https://arxiv.org/abs/2609.24511)** **Framework overview (Fig. 1 in the paper).** Robot setup, standard geometries and clearances, simulation training, and force-conditioned real-world deployment. **Decoupled gated reward (Fig. 2 in the paper).** Planar error, yaw error, and vertical error are represented separately. As alignment improves, gating increases the reward for approaching the final insertion target. **Stable force-feedback learning (Fig. 3 in the paper).** Exponential-moving-average force smoothing and a state-independent policy standard deviation stabilize force-conditioned policy learning. ## Highlights - **Simulation-trained, real-robot deployed.** Policies are trained in Isaac Lab and deployed on a real Franka robot through calibrated target poses and deployable robot observations. - **Force-conditioned insertion.** A compact three-axis force signal supports loc",
+  "abstract_zh": "面向接触密集的精密插入任务，本文提出力条件强化学习方法，并在 Isaac Lab 仿真与真实 Franka 机器人上实现部署。该方法针对紧公差精密插入，包括标称间隙低至 0.02 mm 的 Tol. IV 设置。项目提供五个固定单孔几何的 Isaac Lab 直接强化学习环境、RL-Games 训练与评估脚本、三轴双侧指尖力反馈、奖励塑形与力日志记录、通过力信号平滑与状态无关策略标准差实现的稳定力条件训练、用于校准 Franka 实验的真机闭环部署工具，以及托管于 Hugging Face 的已验证单孔检查点。配套论文为《InsertAnything: Generalizable Contact-Rich Precision Insertion from Simulation to Reality》。框架概览（论文图1）展示了机器人设置、标准几何与间隙、仿真训练以及力条件真机部署。解耦门控奖励（论文图2）分别表示平面误差、偏航误差和垂直误差；随着对齐改善，门控增加接近最终插入目标的奖励。稳定力反馈学习（论文图3）采用指数移动平均力平滑与状态无关策略标准差来稳定力条件策略学习。亮点包括：仿真训练、真机部署——策略在 Isaac Lab 中训练，并通过校准目标位姿与可部署机器人观测部署到真实 Franka 机器人；力条件插入——紧凑的三轴力信号支持定位。",
+  "tldr_zh": "力条件强化学习实现紧公差精密插入，仿真训练后部署到真实 Franka 机器人。",
+  "cover_zh": "0.02mm 间隙也能插？仿真训练直接上真机",
+  "authors": [
+    {
+      "name": "mzhsoul",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "",
+  "categories": [],
+  "published": "",
+  "updated": "2026-11-26",
+  "arxiv_id": "",
+  "pdf_url": "",
+  "abs_url": "https://github.com/mzhsoul/InsertAnything",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "",
+  "preview_pages": [],
+  "channels": [
+    "sim2real"
+  ],
+  "badges": [],
+  "related_links": [],
+  "page_count": 0,
+  "source_tags": [
+    "github",
+    "paper_companion"
+  ],
+  "score": 30,
+  "score_breakdown": [
+    {
+      "id": "github_stars",
+      "label": "GitHub 热度",
+      "points": 30,
+      "hint": "⭐ 30"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "medium",
+    "primary_channel": "sim2real",
+    "reason": "Isaac Lab力条件接触插入算法，含真机Franka部署，属sim2real落地系统，有论文支撑",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [],
+  "method_tags": [
+    "Sim2Real"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {
+    "owner": "mzhsoul",
+    "repo": "InsertAnything",
+    "stars": 30,
+    "language": "Python",
+    "pushed_at": "2026-11-26",
+    "created_at": "2026-02-24",
+    "topics": [
+      "isaac-lab",
+      "peg-in-hole",
+      "reinforcement-learning",
+      "robotics",
+      "sim-to-real",
+      "tactile-sensing"
+    ],
+    "archived": false
+  }
+}

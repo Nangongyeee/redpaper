@@ -1,0 +1,80 @@
+{
+  "id": "github-lose4578-concertina",
+  "source": "github",
+  "title": "lose4578/Concertina",
+  "title_zh": "lose4578/Concertina",
+  "abstract": "Concertina: Embodying Manipulation and Cognition in One Diffusion Vision-Language Model\n\nConcertina Embodying Manipulation and Cognition in One Diffusion Vision-Language Model Concertina is an *embodied vision-language model* (eVLM). Instead of attaching an external action mechanism to a vision-language model (an action tokenizer or a separate action expert), it places continuous trajectory representation, blockwise generation and physical-coordinate supervision directly on the computation path of one shared diffusion vision-language backbone ([Bard-VL](https://huggingface.co/fudan-generative-ai/Bard-VL-B4-Mask-4B-Instruct)). This repository contains the model, the training pipeline with the paper's pretraining and fine-tuning configurations, the released checkpoints, and the CALVIN (ABC -> D) and LIBERO evaluations. It is a [LeRobot](https://github.com/huggingface/lerobot) policy plugin: LeRobot is used unmodified, at a pinned commit. ## Highlights - **One continuous latent action token per control timestep**, in the hidden space of the shared backbone. Small position-wise encoder and decoder projections are the only action-specific modules: no action tokenizer, codec or external action expert. - **Blockwise topology.** Actions are generated in blocks that are causal across blocks and bidirectional within a block, by the same corrupt-and-reconstruct operator that the backbone uses for multimodal pretraining. - **Packed teacher forcing.** All action blocks of a sample are supervised in one forward pass, directly in physical action coordinates, with a probability-valued gripper objective. - **Risk-guided blockwise decoding.** Blocks are decoded over a key-value cache; a light token-risk head ranks proposals, and optional refinement rounds remask and re-predict low-confidence actions with the same backbone. ## Results | Benchmark | Paper | This release, released checkpoint | |---|---|---| | LIBERO (Spatial / Object / Goal / Long, 4 x 500 episodes) | **98.15%** (99.0 / 100.0 / 98.8 / 94.8) | 97.80% (99.4 / 100.0 / 98.2 / 93.6) | | CALVIN ABC -> D, average",
+  "abstract_zh": "Concertina 是一个具身视觉语言模型（eVLM）。它没有在视觉语言模型上附加外部动作机制（如动作分词器或单独的动作专家），而是将连续轨迹表示、分块生成和物理坐标监督直接放在一个共享扩散视觉语言骨干网络（Bard-VL）的计算路径上。该仓库包含模型、带有论文预训练和微调配置的训练流程、已发布的检查点，以及 CALVIN (ABC -> D) 和 LIBERO 的评估。它是一个 LeRobot 策略插件：LeRobot 未经修改，使用固定提交。亮点包括：每个控制时间步在共享骨干的隐藏空间中有一个连续潜在动作令牌，仅需小型位置编码器和解码器投影作为动作特定模块；分块拓扑，动作按块生成，块间因果、块内双向，使用与骨干多模态预训练相同的损坏-重建算子；打包教师强制，样本的所有动作块在一次前向传播中直接以物理动作坐标监督，并使用概率值夹爪目标；风险引导的分块解码，块在键值缓存上解码，轻量令牌风险头对提案排序，可选细化轮次用同一骨干重新掩码并重新预测低置信度动作。结果：LIBERO 上发布检查点达到 97.80%（论文 98.15%），CALVIN ABC -> D 平均结果见原文。",
+  "tldr_zh": "Concertina 将连续动作生成直接融入扩散视觉语言骨干，无需外部动作模块。",
+  "cover_zh": "动作生成不用外挂模块？这个扩散VLM把操作和认知全包了",
+  "authors": [
+    {
+      "name": "lose4578",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "",
+  "categories": [],
+  "published": "",
+  "updated": "2026-11-23",
+  "arxiv_id": "",
+  "pdf_url": "",
+  "abs_url": "https://github.com/lose4578/Concertina",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "",
+  "preview_pages": [],
+  "channels": [
+    "manipulation"
+  ],
+  "badges": [],
+  "related_links": [],
+  "page_count": 0,
+  "source_tags": [
+    "github",
+    "paper_companion"
+  ],
+  "score": 10,
+  "score_breakdown": [
+    {
+      "id": "github_stars",
+      "label": "GitHub 热度",
+      "points": 10,
+      "hint": "⭐ 3"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "manipulation",
+    "reason": "官方发布的扩散式VLA模型，含训练流程、权重及LIBERO/CALVIN评测，属操作VLA方向。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [],
+  "method_tags": [
+    "操作"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {
+    "owner": "lose4578",
+    "repo": "Concertina",
+    "stars": 3,
+    "language": "Python",
+    "pushed_at": "2026-11-23",
+    "created_at": "2026-11-02",
+    "topics": [
+      "diffusion-models",
+      "embodied-ai",
+      "lerobot",
+      "robot-manipulation",
+      "vision-language-model",
+      "vla"
+    ],
+    "archived": false
+  }
+}
