@@ -1,0 +1,88 @@
+{
+  "id": "arxiv-2611-38538",
+  "source": "arxiv",
+  "title": "Hold Before You Step: The Information Requirement of In-Place Push Recovery on Force-Sensorless Humanoids",
+  "title_zh": "先稳住再迈步：无力度传感器人形机器人原地推恢复的信息需求",
+  "abstract": "In-place push recovery preserves a humanoid's task stance. Without force/torque sensors, the controller must decide whether to hold using a delayed and noisy estimate, but how much delay and error it can tolerate is unclear. We measure this information requirement on a simulated Unitree G1 by feeding a fixed hold-or-step controller the true push force, delayed and corrupted. In boundary tests, the initial loss of holdable force agreed with the pendulum rate of about 3.7 % per 10 ms; actuation delay drew on the same budget, and slow errors of 30 N were tolerated while 20 N errors on the push's time scale were not. The requirement guides an estimate that resolves the pelvis inertial measurement unit through the floating-base model, retains the joint accelerations and needs no upper-body torques; for three of four estimators, hold-entry latency predicted the normalised holdable force within 0.02 (registered tolerance 0.08). The resulting controller met its pre-registered recovery criterion against a stepping baseline with 49 % fewer steps and, on holdable pushes that both controllers recovered from, 96 % less base displacement. On the real G1, the estimate followed a load cell by 29 ms, against 57 ms for a momentum observer, and with steps disabled, the largest lateral push held per block had a median of 69 N with the hold layer, whereas without it no block held a push (12 blocks each). Disturbance estimates for balance should therefore be judged by the recovery they preserve.",
+  "abstract_zh": "原地推恢复保持人形机器人的任务姿态。在没有力/力矩传感器的情况下，控制器必须使用延迟且带噪声的估计来决定是否保持，但其能容忍多少延迟和误差尚不清楚。我们在模拟的Unitree G1上测量了这一信息需求，将真实的推力延迟和破坏后输入给固定的保持或迈步控制器。在边界测试中，初始可保持力的损失与摆速率约每10毫秒3.7%一致；驱动延迟也消耗同一预算，30 N的慢误差可被容忍，而推力时间尺度上的20 N误差则不行。该需求指导了一种估计方法，它通过浮动基模型解析骨盆惯性测量单元，保留关节加速度且无需上身力矩；对于四个估计器中的三个，保持进入延迟预测归一化可保持力的误差在0.02以内（注册容差0.08）。所得控制器针对迈步基线满足了预注册的恢复标准，步数减少49%，并且在两个控制器都能恢复的可保持推力上，基座位移减少96%。在真实的G1上，该估计跟随称重传感器的延迟为29毫秒，而动量观测器为57毫秒；在禁用迈步的情况下，每个区块中保持层能保持的最大侧向推力的中位数为69 N，而没有保持层时没有一个区块能保持推力（各12个区块）。因此，平衡的扰动估计应以其所保持的恢复能力来评判。",
+  "tldr_zh": "无力度传感器人形机器人原地推恢复的信息需求及估计方法。",
+  "cover_zh": "没有力传感器也能稳？这个估计方法让机器人抗推能力飙升",
+  "authors": [
+    {
+      "name": "Jeonghyeon Kim",
+      "affiliation": ""
+    },
+    {
+      "name": "Jaesang Kim",
+      "affiliation": ""
+    },
+    {
+      "name": "Shinsuk Park",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO"
+  ],
+  "published": "2026-11-28",
+  "updated": "2026-11-28",
+  "arxiv_id": "2611.38538",
+  "pdf_url": "https://arxiv.org/pdf/2611.38538v1",
+  "abs_url": "http://arxiv.org/abs/2611.38538v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2611-38538.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2611-38538-p2.jpg",
+    "assets/img/covers/arxiv-2611-38538-p3.jpg",
+    "assets/img/covers/arxiv-2611-38538-p4.jpg"
+  ],
+  "channels": [
+    "loco-manip-wbc"
+  ],
+  "badges": [],
+  "related_links": [],
+  "page_count": 8,
+  "source_tags": [],
+  "score": 9,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 6,
+      "hint": "频道关键词命中 2 个（humanoids、unitree g1）"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 8 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "loco-manip-wbc",
+    "reason": "人形G1无传感器推力恢复，全身平衡控制，真机验证，方法新颖",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "Korea University",
+    "University College London"
+  ],
+  "method_tags": [
+    "push recovery",
+    "disturbance estimation",
+    "model predictive control"
+  ],
+  "platform": [
+    "Unitree G1"
+  ],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "yes",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

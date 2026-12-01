@@ -1,0 +1,100 @@
+{
+  "id": "arxiv-2611-38624",
+  "source": "arxiv",
+  "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
+  "title_zh": "GC-Motion：基于粒度感知条件与接触引导解码的流式文本到动作生成",
+  "abstract": "Streaming text-to-motion generates continuous motion from instructions that arrive one at a time, without access to future prompts. Training such a model should assign each piece of text to the motion it describes, yet many motion datasets caption entire clips without marking where each action begins and ends. We present GC-Motion, a streaming text-to-motion framework that learns from annotations of different temporal granularity. Its granularity-aware conditioning uses temporally aligned descriptions to supervise token-level diffusion forcing, while clip- and class-level captions train the same generator through whole-window denoising. A generated motion can still exhibit foot sliding when root displacement and local pose are decoded separately. Our contact-guided decoder uses predicted foot contacts and foot kinematics to adjust the horizontal root displacement before each block is emitted. Experiments show that granularity-aware conditioning reduces heading drift when incorporating additional motion data with mixed annotations. With the generator and latents fixed, contact-guided decoding lowers median stance-ankle speed from 5.08 to 1.44 cm/s. Compared with four streaming baselines, GC-Motion scores higher on text matching, smoothness, and physics while meeting our real-time targets. We further demonstrate real-time onboard generation on a full-size humanoid robot.",
+  "abstract_zh": "流式文本到动作生成根据逐个到达的指令生成连续动作，且无法获取未来提示。训练此类模型时，应将每段文本分配给其描述的动作，然而许多动作数据集对整个片段进行标注，并未标明每个动作的起止位置。我们提出 GC-Motion，一个能从不同时间粒度标注中学习的流式文本到动作生成框架。其粒度感知条件利用时间对齐的描述来监督 token 级扩散强制，而片段级和类别级描述则通过全窗口去噪训练同一生成器。当根位移和局部姿态分别解码时，生成的动作仍可能出现脚部滑动。我们的接触引导解码器利用预测的脚部接触和脚部运动学，在输出每个块之前调整水平根位移。实验表明，在整合带有混合标注的额外动作数据时，粒度感知条件减少了航向漂移。在生成器和潜在变量固定的情况下，接触引导解码将支撑脚踝速度中位数从 5.08 cm/s 降低到 1.44 cm/s。与四个流式基线相比，GC-Motion 在文本匹配、平滑度和物理合理性方面得分更高，同时满足我们的实时性目标。我们进一步在全尺寸人形机器人上展示了实时板载生成。",
+  "tldr_zh": "GC-Motion 利用多粒度标注和接触引导解码，实现实时流式文本到动作生成。",
+  "cover_zh": "脚滑难题有救了！这个框架让流式生成动作更稳更准",
+  "authors": [
+    {
+      "name": "Leo Fung",
+      "affiliation": ""
+    },
+    {
+      "name": "Jamie",
+      "affiliation": ""
+    },
+    {
+      "name": "Jack Yu",
+      "affiliation": ""
+    },
+    {
+      "name": "Zhao Wang",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO"
+  ],
+  "published": "2026-11-28",
+  "updated": "2026-11-28",
+  "arxiv_id": "2611.38624",
+  "pdf_url": "https://arxiv.org/pdf/2611.38624v1",
+  "abs_url": "http://arxiv.org/abs/2611.38624v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2611-38624.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2611-38624-p2.jpg",
+    "assets/img/covers/arxiv-2611-38624-p3.jpg",
+    "assets/img/covers/arxiv-2611-38624-p4.jpg"
+  ],
+  "channels": [
+    "loco-manip-wbc"
+  ],
+  "badges": [
+    {
+      "kind": "lab",
+      "label": "⭐ Limx Dynamics"
+    }
+  ],
+  "related_links": [],
+  "page_count": 10,
+  "source_tags": [],
+  "score": 31,
+  "score_breakdown": [
+    {
+      "id": "famous_lab",
+      "label": "顶尖实验室出品",
+      "points": 25,
+      "hint": "命中 “Limx Dynamics” 关键词"
+    },
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 3,
+      "hint": "频道关键词命中 1 个（humanoid robot）"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 10 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "medium",
+    "primary_channel": "loco-manip-wbc",
+    "reason": "流式文本生成全身动作，含接触引导解码并在全尺寸人形上实时部署，与动作生成/人形控制相关。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "LimX Dynamics"
+  ],
+  "method_tags": [
+    "Diffusion",
+    "Streaming Text-to-Motion",
+    "Contact-Guided Decoding"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "yes",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

@@ -1,6 +1,6 @@
 {
   "date": "2026-11-24",
-  "count": 51,
+  "count": 52,
   "papers": [
     {
       "id": "arxiv-2611-32654",
@@ -2551,6 +2551,70 @@
       "demo_videos": [],
       "github": {},
       "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-32113",
+      "source": "arxiv_discover",
+      "title": "PhysRF-WorldJEPA: Transforming Heterogeneous Large Language Models into Manifold-Decoupled Millimeter-Wave Radar World Models",
+      "title_zh": "PhysRF-WorldJEPA：将异构大语言模型转化为流形解耦的毫米波雷达世界模型",
+      "tldr_zh": "解耦流形预测与语言对齐，提升雷达检索与物理状态预测。",
+      "cover_zh": "雷达数据当文本？难怪检索崩！这个解耦架构让物理预测稳了",
+      "abstract_zh": "将大语言模型（LLM）适配到毫米波雷达，可实现隐私保护、全天候的物理场景理解，穿透黑暗、烟雾和墙壁。然而，标准指令微调将连续雷达流视为静态类文本标记，导致近乎随机的全局雷达-文本检索以及在传感器中断下严重的物理漂移。相反，将成对对比损失（如 SigLIP）直接耦合到共享主干可改善检索，但会注入 $O(B^2)$ 排斥梯度，破坏连续坐标流形（$R^2 < 0$）。我们提出 PhysRF-WorldJEPA，一种流形解耦的联合嵌入预测架构（JEPA），将连续电磁状态预测与跨模态语言对齐分离。一个无衰减的 1.0x 时钟锚和并行双尺度 RF 编码器馈入一个精简的约 3% LoRA LLM，该 LLM 使用两步状态空间 EMA-JEPA（去噪 -> 推演）和样本轴 Batch-VICReg 训练以预测 +3.0 秒的物理状态；然后一个停止梯度的对齐头将冻结的提示状态映射到文本超球面上，并带有假阴性掩码。在包含 4,541 个窗口的三域套件（77/60.25/60 GHz）上，与 10 个基线相比，冻结物理主干并仅训练解耦头将 R->T R@10 从 5.95% 提升至 15.01%，并将 MedRank 从 107.0 改善至 60.0，同时保持相同的物理读出：3.37 度（$R^2=+0.961$）中断 +3.0 秒躯干倾斜，1.89 米（$R^2=+0.679$；RF 前端为 1.19 米/+0.863）杂乱无人机高度，2.04 米（$R^2=+0.461$）穿墙 NLOS 距离，0.9976 虚拟 RIS 不变性，以及 100% 跌倒召回。在五个 0.5B-1.8B LLM 家族（15 个零开销模型）上，World-JEPA 在 10/10 次运行中改善了检索和 75% 丢弃补全，并在 4/5（Span-Euc）、2/5（Scatter）和 5/5（每家族最佳）中改善了中断倾斜，优于 SFT。",
+      "authors": [
+        "Yicheng Huang",
+        "Feng Ke",
+        "Linhan Chen"
+      ],
+      "authors_all": [
+        "Yicheng Huang",
+        "Feng Ke",
+        "Linhan Chen",
+        "Ziyi Jiang",
+        "Xiu Yin Zhang"
+      ],
+      "primary_category": "",
+      "published": "2026-11-24",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-32113.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-32113-p2.jpg",
+        "assets/img/covers/arxiv-2611-32113-p3.jpg",
+        "assets/img/covers/arxiv-2611-32113-p4.jpg"
+      ],
+      "arxiv_id": "2611.32113",
+      "abs_url": "http://arxiv.org/abs/2611.32113v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.32113v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 15,
+      "judge": {
+        "relevant": true,
+        "research_value": "medium",
+        "primary_channel": "world-model",
+        "reason": "JEPA世界模型用于毫米波雷达物理状态预测，属world-model范畴，但非机器人本体控制，参考价值中等。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "South China University of Technology"
+      ],
+      "method_tags": [
+        "JEPA",
+        "LoRA",
+        "world model"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "llm_discover"
+      ]
     },
     {
       "id": "arxiv-2611-32564",

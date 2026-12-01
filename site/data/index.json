@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T00:05:39.073160+00:00",
-  "count": 5404,
+  "generated_at": "2026-12-01T02:48:43.728392+00:00",
+  "count": 5427,
   "papers": [
     {
       "id": "arxiv-2508-17600",
@@ -11050,6 +11050,89 @@
         "Multi-Critic RL",
         "contact-guided exploration",
         "non-prehensile locomanipulation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-40349",
+      "source": "arxiv",
+      "title": "TouchBridge: Tactile-Conditioned Human-to-Robot Transfer for Dexterous Manipulation",
+      "title_zh": "TouchBridge：触觉条件化的人到机器人迁移用于灵巧操作",
+      "tldr_zh": "TouchBridge 利用触觉条件化重定向，将人类演示高效转换为机器人训练数据。",
+      "cover_zh": "人类演示直接变机器人训练数据？触觉对齐让迁移无需仿真！",
+      "abstract_zh": "人类演示为灵巧机器人操作提供了高效且可扩展的数据来源，但传感和手部形态的差异使得接触丰富的交互迁移变得复杂。我们提出 TouchBridge，一个软硬件协同设计的人到机器人数据转换框架。可穿戴人类演示接口和相应的机器人接口在视觉和指尖触觉传感上建立了跨本体的对应关系。我们引入 Tac-Retarget，一种触觉条件化的重定向方法，利用测量到的接触来对齐指尖接触斑块，并保持其在手内和手间的空间关系。与物体感知或基于仿真的迁移流程不同，Tac-Retarget 无需物体网格、物体姿态估计或物理仿真即可进行重定向，从而能够直接且可扩展地将人类演示转换为机器人域训练数据。结合视觉合成和相机锚定的动作转换，TouchBridge 生成机器人域演示，用于微调预训练的视觉-语言-动作（VLA）模型。在四个真实世界的接触丰富任务中，仅使用 TouchBridge 转换的人类演示微调的策略平均成功率达到 72.5%，而使用同等数量的遥操作机器人演示为 77.5%，同时人类演示收集速度快 7.0 倍。在相同的策略和训练设置下，Tac-Retarget 分别比 DexPilot 和 UniDex 高出 25.0 和 42.5 个百分点。",
+      "authors": [
+        "Haozhe Zhang",
+        "Gu Zhang",
+        "Zirui Zou"
+      ],
+      "authors_all": [
+        "Haozhe Zhang",
+        "Gu Zhang",
+        "Zirui Zou",
+        "Yuzheng Chen",
+        "Jinlong Wu",
+        "Zixuan Hu",
+        "Jianke Zhang",
+        "Yucheng Hu",
+        "Zhecheng Yuan",
+        "Huazhe Xu"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-29",
+      "channels": [
+        "manipulation",
+        "teleop",
+        "loco-manip-wbc"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ ZJU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ NTU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Huazhe Xu"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-40349.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-40349-p2.jpg",
+        "assets/img/covers/arxiv-2610-40349-p3.jpg",
+        "assets/img/covers/arxiv-2610-40349-p4.jpg"
+      ],
+      "arxiv_id": "2610.40349",
+      "abs_url": "http://arxiv.org/abs/2610.40349v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.40349v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 65,
+      "judge": {},
+      "institutions": [
+        "Tsinghua University",
+        "Zhejiang University",
+        "Nanyang Technological University",
+        "Hunan University"
+      ],
+      "method_tags": [
+        "动作重定向",
+        "VLA",
+        "跨本体迁移"
       ],
       "platform": [],
       "sim_stack": [],
@@ -22896,6 +22979,77 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2610-40532",
+      "source": "arxiv",
+      "title": "BURGER: Benchmarking and Understanding Robotic Generalization via Embodied Drawing",
+      "title_zh": "BURGER：通过具身绘画基准测试和理解机器人泛化能力",
+      "tldr_zh": "提出机器人绘画基准BURGER，评估VLA模型泛化能力。",
+      "cover_zh": "机器人也能画画？这个基准让VLA模型现出原形！",
+      "abstract_zh": "视觉-语言-动作（VLA）模型在训练数据规模扩大时，能多有效地学习多样化的语言条件行为？研究这个问题需要大量多样的机器人数据集，而在物理机器人上收集这些数据仍然成本高昂。我们推出了 BURGER，一个语言条件的机器人绘画基准，具有可扩展的、提示驱动的流程，用于在仿真和真实世界中生成连续的绘画轨迹。在 BURGER 中，智能体从同一张空白画布开始，控制机械臂绘制语言指定的物体或空间构图，而每条指令都允许开放式的多种有效绘画和笔画顺序。我们使用涵盖 282 个绘画任务的 28,200 个模拟演示，评估了五个代表性 VLA 模型在数据规模、语言接地和多模态行为方面的表现。BURGER 支持对语言接地、空间构图和动作生成的细粒度分析，揭示了不同 VLA 模型之间不同的失败模式。我们的实验表明，一些 VLA 模型可以从更大的任务多样性和演示规模中受益，捕捉多模态绘画行为，并泛化到熟悉物体的未见组合。最后，我们在 Franka Panda 机械臂上部署了训练好的策略，展示了在人类干预下进行反应式绘画的能力。项目主页和代码见 https://siyingzhao.github.io/BURGER/。",
+      "authors": [
+        "Xiangyu Xu",
+        "Bangshuai Peng",
+        "Ziyi Liu"
+      ],
+      "authors_all": [
+        "Xiangyu Xu",
+        "Bangshuai Peng",
+        "Ziyi Liu",
+        "Mengjie Zhao",
+        "Chenhao Lu",
+        "Zhengyang Fan",
+        "Huazhe Xu",
+        "Kaizhe Hu"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-29",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Huazhe Xu"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-40532.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-40532-p2.jpg",
+        "assets/img/covers/arxiv-2610-40532-p3.jpg",
+        "assets/img/covers/arxiv-2610-40532-p4.jpg"
+      ],
+      "arxiv_id": "2610.40532",
+      "abs_url": "http://arxiv.org/abs/2610.40532v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.40532v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 54,
+      "judge": {},
+      "institutions": [
+        "Tsinghua University",
+        "Shanghai Qizhi Institute"
+      ],
+      "method_tags": [
+        "VLA",
+        "language-conditioned",
+        "benchmark"
+      ],
+      "platform": [
+        "Franka Panda"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2611-06905",
       "source": "arxiv",
       "title": "Reinforcement Learning Enables Scaling Generalist Robot Policy Improvement",
@@ -28859,6 +29013,80 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2611-38518",
+      "source": "arxiv",
+      "title": "Vision Pretraining for Efficient Online Reinforcement Learning",
+      "title_zh": "面向高效在线强化学习的视觉预训练",
+      "tldr_zh": "提出VRP预训练方法，显著提升在线强化学习的样本效率。",
+      "cover_zh": "预训练表征竟不如随机初始化？新方法VRP让在线RL样本效率飙升",
+      "abstract_zh": "视觉表征在基于视觉的在线强化学习（RL）的样本效率中起着核心作用，然而当前方法大多从通用视觉模型或模仿学习中初始化编码器。我们发现这些预训练表征并不能可靠地帮助在线RL：它们通常与随机初始化的编码器表现相似甚至更差。在这项工作中，我们提出了价值表征预训练（VRP），一种用于在线RL的视觉表征预训练方法。VRP将TD学习与动作对比损失相结合，以学习能够捕捉任务进度以及每个动作如何改变预期未来回报的表征，这是critic在微调期间所需的信息。在离策略算法EXPO下，VRP在3个robomimic和15个RLBench任务上将样本效率比随机初始化编码器提高了2.08倍，而使用模仿学习、时间对比学习或DINOv2等非RL预训练方法预训练的编码器几乎没有或没有提供改进。在在策略算法PPO下，VRP在robomimic上也达到了最高的平均成功率，从随机初始化的86.4%提高到96.8%。网站：https://khhung-906.github.io/vrp/",
+      "authors": [
+        "Kuo-Han Hung",
+        "Perry Dong",
+        "Dorsa Sadigh"
+      ],
+      "authors_all": [
+        "Kuo-Han Hung",
+        "Perry Dong",
+        "Dorsa Sadigh",
+        "Chelsea Finn"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-11-28",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Stanford"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Chelsea Finn"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Dorsa Sadigh"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-38518.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38518-p2.jpg",
+        "assets/img/covers/arxiv-2611-38518-p3.jpg",
+        "assets/img/covers/arxiv-2611-38518-p4.jpg"
+      ],
+      "arxiv_id": "2611.38518",
+      "abs_url": "http://arxiv.org/abs/2611.38518v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38518v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 51,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "面向视觉在线RL的表征预训练，在robomimic/RLBench操作任务上显著提升样本效率，方法新颖。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Stanford University"
+      ],
+      "method_tags": [
+        "TD learning",
+        "action-contrastive loss",
+        "online RL"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "github-aravindr93-hand-dapg",
       "source": "github",
       "title": "aravindr93/hand_dapg",
@@ -32079,8 +32307,8 @@
       "source": "video_youtube",
       "title": "Atlas on a Roll | Classical Motor Controls and Whole-Body RL | Boston Dynamics",
       "title_zh": "Atlas 滚动前进 | 经典电机控制与全身强化学习 | Boston Dynamics",
-      "tldr_zh": "Boston Dynamics 为 Atlas 加轮子，测试全身强化学习控制器与真实执行器的协同。",
-      "cover_zh": "给 Atlas 装上轮子？实测全身 RL 控制器极限性能",
+      "tldr_zh": "Boston Dynamics 为 Atlas 加轮子，测试全身强化学习控制器与真实执行器的配合。",
+      "cover_zh": "给 Atlas 装上轮子？实测全身 RL 控制器极限",
       "abstract_zh": "现实世界中的机器人会面临我们无法总是预料或在实验室中重现的挑战和条件，因此我们必须发挥创造力来突破极限。为 Atlas 添加轮子是一个测试平台，用于观察学习到的全身控制器如何与真实执行器协同工作，并在其性能包络的边缘运行。了解更多关于我们如何测试系统以确保可靠性的信息：https://bostondynamics.com/blog/atlas-on-a-roll/ 加入我们的团队：https://bostondynamics.com/careers/",
       "authors": [],
       "authors_all": [],
@@ -37363,8 +37591,8 @@
       "title": "VGGT-$Ω$",
       "title_zh": "VGGT-$\\Omega$",
       "tldr_zh": "VGGT-$\\Omega$ 通过架构简化与寄存器注意力，大幅提升重建精度与效率。",
-      "cover_zh": "训练内存仅需前身30%！VGGT-$\\Omega$ 重建精度反超77%",
-      "abstract_zh": "近期，诸如 VGGT 的前馈重建模型已被证明能与传统的基于优化的重建器竞争，同时还能提供对其他任务有用的几何感知特征。在此，我们展示这些模型的质量随模型和数据规模可预测地扩展。为此，我们引入了 VGGT-$\\Omega$，它在静态和动态场景下均显著提升了重建精度、效率和能力。为了能够以前所未有的规模训练该模型，我们引入了提高训练效率的架构改动、支持动态场景的高质量数据标注流程以及自监督学习协议。我们通过使用带有多个任务监督的单一密集预测头并移除昂贵的高分辨率卷积层来简化 VGGT 的架构。我们还使用寄存器将场景信息聚合为紧凑表示，并引入寄存器注意力，将帧间信息交换限制在这些寄存器上，部分替代全局注意力。这样，在训练期间，VGGT-$\\Omega$ 仅使用其前身约 30% 的 GPU 内存，使我们能够使用比先前工作多 15 倍的监督数据进行训练，并利用大量未标注视频数据。VGGT-$\\Omega$ 在多个基准上对静态和动态场景的重建取得了强劲结果，例如，在 Sintel 上将先前最佳相机估计精度提高了 77%。我们还表明，学习到的寄存器可以改进视觉-语言-动作模型并支持与语言的对齐，这表明重建可以成为空间理解的一个强大且可扩展的代理任务。项目页面：http://vggt-omega.github.io/",
+      "cover_zh": "仅用三成显存｜这个重建模型竟让相机估计精度飙升",
+      "abstract_zh": "近期，诸如 VGGT 的前馈重建模型已被证明能与传统的基于优化的重建器竞争，同时还能提供对其他任务有用的几何感知特征。在此，我们展示这些模型的质量随模型和数据规模可预测地扩展。为此，我们引入了 VGGT-$\\Omega$，它在静态和动态场景中显著提升了重建精度、效率和能力。为了能够以前所未有的规模训练此模型，我们引入了提高训练效率的架构改动、支持动态场景的高质量数据标注流程以及自监督学习协议。我们通过使用单个密集预测头进行多任务监督并移除昂贵的高分辨率卷积层来简化 VGGT 的架构。我们还使用寄存器将场景信息聚合成紧凑表示，并引入寄存器注意力，将帧间信息交换限制在这些寄存器上，部分替代全局注意力。这样，在训练期间，VGGT-$\\Omega$ 仅使用其前身约 30% 的 GPU 内存，使我们能够使用比先前工作多 15 倍的监督数据进行训练，并利用大量未标记视频数据。VGGT-$\\Omega$ 在多个基准上对静态和动态场景的重建取得了强劲结果，例如，在 Sintel 上将先前最佳相机估计精度提高了 77%。我们还表明，学习到的寄存器可以改进视觉-语言-动作模型并支持与语言的对齐，表明重建可以成为空间理解的一个强大且可扩展的代理任务。项目页面：http://vggt-omega.github.io/",
       "authors": [
         "Jianyuan Wang",
         "Minghao Chen",
@@ -52438,6 +52666,77 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2610-40373",
+      "source": "arxiv",
+      "title": "HiFOR: Hierarchical Foresight with Action-Guided World Grounding for Vision-Language-Action Model",
+      "title_zh": "HiFOR：面向视觉-语言-动作模型的动作引导世界接地分层预见",
+      "tldr_zh": "HiFOR通过分层预见与动作引导检索提升VLA模型操作性能。",
+      "cover_zh": "机器人操作新突破｜分层预见让动作生成更精准",
+      "abstract_zh": "视觉-语言-动作（VLA）模型通过整合视觉感知、语言理解和动作生成，在机器人操作中展现出广阔前景。近期进展进一步引入未来预测，以增强对环境动态和任务进程的理解。然而，现有方法往往将短期动态与长期任务目标分开建模，并且直接将预测的未来纳入动作策略，而未充分考虑其与当前动作需求的相关性。为解决这些局限，我们提出 HiFOR，一种带有动作引导世界检索的分层预见框架。具体而言，分层预见预测通过分层依赖掩码（HDM）联合预测短期状态演化、语义里程碑和最终目标状态，建立跨时间范围的依赖关系。基于这些预测，结构感知潜在世界建模沿时间范围、视角和空间维度组织未来潜在表示，以促进细粒度检索。此外，动作引导因子化世界检索在去噪过程中根据演化的动作表示，从结构化潜在世界中自适应地检索相关未来信息，为动作生成提供针对性指导。在两个仿真基准和六个真实世界机器人操作任务上的大量实验证明了我们方法的有效性。",
+      "authors": [
+        "Rongxing Ding",
+        "Hongyu Qu",
+        "Kehong Wu"
+      ],
+      "authors_all": [
+        "Rongxing Ding",
+        "Hongyu Qu",
+        "Kehong Wu",
+        "Xudong Wang",
+        "Fan Zhang",
+        "Xinguang Xiang",
+        "Xiangbo Shu"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-10-29",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ NUS"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-40373.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-40373-p2.jpg",
+        "assets/img/covers/arxiv-2610-40373-p3.jpg",
+        "assets/img/covers/arxiv-2610-40373-p4.jpg"
+      ],
+      "arxiv_id": "2610.40373",
+      "abs_url": "http://arxiv.org/abs/2610.40373v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.40373v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "Nanjing University of Science and Technology",
+        "National University of Singapore",
+        "Shenyang Institute of Automation, Chinese Academy of Sciences",
+        "The Chinese University of Hong Kong"
+      ],
+      "method_tags": [
+        "VLA",
+        "world model",
+        "future prediction"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-41028",
       "source": "arxiv",
       "title": "Contact Imitation Interface: Transferring Dexterous Skills by Showing How Contact Unfolds",
@@ -58087,8 +58386,8 @@
       "primary_category": "cs.RO",
       "published": "2026-11-27",
       "channels": [
-        "loco-manip-wbc",
         "manipulation",
+        "loco-manip-wbc",
         "locomotion"
       ],
       "badges": [
@@ -58168,9 +58467,9 @@
       "primary_category": "cs.RO",
       "published": "2026-11-27",
       "channels": [
-        "loco-manip-wbc",
         "manipulation",
-        "teleop"
+        "teleop",
+        "loco-manip-wbc"
       ],
       "badges": [
         {
@@ -58219,6 +58518,149 @@
       "sim_stack": [],
       "method_family": "",
       "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38542",
+      "source": "arxiv",
+      "title": "Yuheng: Toward Universal Progress Modeling through In-Context Learning and Semantic Alignment",
+      "title_zh": "Yuheng：通过上下文学习与语义对齐实现通用进度建模",
+      "tldr_zh": "Yuheng 通过上下文学习与语义对齐实现通用进度建模，在基准上超越先前方法。",
+      "cover_zh": "进度估计不再靠猜｜Yuheng 让失败轨迹也诚实",
+      "abstract_zh": "可泛化的任务进度估计对于具身策略优化、执行监控和机器人数据管理至关重要。然而，主流的奖励与进度模型依赖于成功演示中的已用时间和无锚定的语言指令，导致中间里程碑校准错误，并在停滞或失败的轨迹上幻觉出上升的进度，尽管它们是在大规模语料上训练的。在本技术报告中，我们介绍了 Yuheng，一个基于上下文参考尺度锚定和校准语义进度对齐的通用进度建模框架。给定一个任务指令和来自单个演示的带有自定义进度锚点的有序关键帧，Yuheng 通过因果多模态自注意力和共享双线性尺度头，将任意查询观测定位到参考尺度上，而无需在新任务上重新训练。Yuheng 在一个紧凑的、带有评分标准注释的语料库上训练，该语料库涵盖成功、次优和失败的执行，它在语义进度空间而非已用时间中对齐状态，忠实捕捉停滞、重试和回退。在 Yuheng Bench 上——我们具有平衡结果分布的分布外基准——Yuheng-27B 创造了新的开源模型最优性能，以大幅优势超越先前专门的奖励模型，同时所需训练轨迹少一个数量级，并超越了专有的 GPT-6-Astra；我们紧凑的 Yuheng-4B 同样超越了所有先前的开源基线，包括在相同 4B 骨干上的 Robometer-4B。除了强大的基准校准之外，Yuheng 还解锁了可操控的里程碑尺度、跨轨迹的语义对齐，以及从人类视频到夹爪和灵巧手的跨具身零样本迁移，用于下游机器人学习。交互式演示、代码和模型权重可在项目网站和 GitHub 仓库上获取。",
+      "authors": [
+        "Zihao Liu",
+        "Chunfeng Wang",
+        "Xinpan Meng"
+      ],
+      "authors_all": [
+        "Zihao Liu",
+        "Chunfeng Wang",
+        "Xinpan Meng",
+        "Siyi Lang",
+        "Yifan Bai",
+        "Xinyuan Chang",
+        "Zhiheng Ma"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-28",
+      "channels": [
+        "manipulation",
+        "sim2real"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ NWPU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-38542.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38542-p2.jpg",
+        "assets/img/covers/arxiv-2611-38542-p3.jpg",
+        "assets/img/covers/arxiv-2611-38542-p4.jpg"
+      ],
+      "arxiv_id": "2611.38542",
+      "abs_url": "http://arxiv.org/abs/2611.38542v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38542v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "通用任务进度建模框架，用于策略精炼与数据筛选，属具身操作基础模型，科研价值高。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Primotion",
+        "Northwestern Polytechnical University",
+        "RWTH Aachen University",
+        "Institute of Automation, Chinese Academy of Sciences"
+      ],
+      "method_tags": [
+        "in-context learning",
+        "semantic alignment",
+        "progress modeling"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38630",
+      "source": "arxiv",
+      "title": "FMP: Flow-Matching Motion Prior for Humanoid Control",
+      "title_zh": "FMP：用于人形控制的流匹配运动先验",
+      "tldr_zh": "提出流匹配运动先验，用人体数据引导人形机器人学习自然且任务适配的动作。",
+      "cover_zh": "人形机器人打网球｜一个策略学会正反手，全靠这个运动先验",
+      "abstract_zh": "全身人形技能通常由结果定义奖励，但这样的奖励并不决定导致该结果的中间运动。例如，网球回球可以根据球的落点来奖励，而助跑、挥拍准备和随挥动作则未指定。我们的目标是利用人体运动数据提供一个运动先验，明确引导策略在每个时刻做出既自然又适合任务的动作。我们提出了流匹配运动先验（FMP），一种通过将机器人运动投影到预训练流匹配模型的数据流形上，获得显式的、以任务为条件的参考，从而指导策略训练的运动先验。与运动跟踪不同，无需选择或时间对齐片段；与对抗和分数匹配先验不同，奖励具有显式参考，因此可以逐项检查、调整，并限制在身体部位上。我们在仿真和真实的 Unitree G1 人形机器人上，对运动、风格化运动、搬箱和网球任务评估了 FMP。在网球任务中，使用任务条件先验训练的单一策略学会了正手和反手击球，而无条件先验或仅任务奖励均无法实现这一点。所有策略无需微调即可迁移到机器人，且在部署时既不使用参考运动也不使用先验。",
+      "authors": [
+        "Jin Cheng",
+        "Fatemeh Zargarbashi",
+        "Yijiang Huang"
+      ],
+      "authors_all": [
+        "Jin Cheng",
+        "Fatemeh Zargarbashi",
+        "Yijiang Huang",
+        "Taerim Yoon",
+        "Stelian Coros"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-28",
+      "channels": [
+        "loco-manip-wbc",
+        "locomotion"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ ETH (RSL)"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-38630.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38630-p2.jpg",
+        "assets/img/covers/arxiv-2611-38630-p3.jpg",
+        "assets/img/covers/arxiv-2611-38630-p4.jpg"
+      ],
+      "arxiv_id": "2611.38630",
+      "abs_url": "http://arxiv.org/abs/2611.38630v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38630v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "loco-manip-wbc",
+        "reason": "提出流匹配运动先验引导人形全身控制，在Unitree G1上实现网球等任务，方法新颖且实验扎实。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "ETH Zurich"
+      ],
+      "method_tags": [
+        "Flow Matching",
+        "Reinforcement Learning",
+        "Motion Prior"
+      ],
+      "platform": [
+        "Unitree G1"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -60848,9 +61290,9 @@
       "source": "video_youtube",
       "title": "Whirlybird | Atlas | Boston Dynamics",
       "title_zh": "Whirlybird | Atlas | Boston Dynamics",
-      "tldr_zh": "Atlas 机器人展示旋转与全新动作",
-      "cover_zh": "Atlas 转圈还解锁新动作？这平衡感绝了",
-      "abstract_zh": "Atlas 转了个圈，还尝试了一些新动作",
+      "tldr_zh": "波士顿动力Atlas机器人展示旋转和新动作。",
+      "cover_zh": "Atlas又整新活！旋转跳跃尝试新动作",
+      "abstract_zh": "Atlas 旋转起来，尝试了一些新动作。",
       "authors": [],
       "authors_all": [],
       "primary_category": "video",
@@ -66410,6 +66852,71 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2610-40285",
+      "source": "arxiv",
+      "title": "MUSBRIC: LEGO-Compatible Pneumatic Muscle Bricks for Reconfigurable Musculoskeletal Robots",
+      "title_zh": "MUSBRIC：兼容乐高积木的气动肌肉模块，用于可重构肌肉骨骼机器人",
+      "tldr_zh": "乐高兼容气动肌肉模块实现可重构肌肉骨骼机器人。",
+      "cover_zh": "乐高+气动肌肉？这个模块让机器人随意重构！",
+      "abstract_zh": "肌肉骨骼机器人将柔性执行器与关节骨骼相结合，但探索不同构型往往需要反复制造。我们提出 MUSBRIC，一个模块化硬件平台及配套的基于 MuJoCo 的仿真器，用于可重构肌肉骨骼机器人。兼容乐高的端盖将纤维增强伸展型气动人工肌肉转变为可重复使用、即插即用的肌肉模块，可直接连接标准乐高组件。实验识别的执行器行为支持相应的肌肉骨骼仿真。肘关节原型验证了负载相关的屈伸运动，表明滑轮引导布线可实现可逆运动，机械限位可稳定伸直姿态。机械手展示了柔性抓取和多关节构建。在 15 种腿部构型上进行的硬件与仿真匹配扫描展示了附着几何的系统性探索，而由四条腿组装的四足机器人展示了行走能力。这些演示共同涵盖了单一可重构系统内的机构分析、构型探索和功能机器人构建。硬件设计和仿真代码将很快开源，以促进复现和进一步开发。",
+      "authors": [
+        "Qiyao Wang",
+        "Yinglei Zhu",
+        "Liang Zhou"
+      ],
+      "authors_all": [
+        "Qiyao Wang",
+        "Yinglei Zhu",
+        "Liang Zhou",
+        "Wenzhe Gong",
+        "Xin-Jun Liu",
+        "Huichan Zhao"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-29",
+      "channels": [
+        "manipulation",
+        "locomotion"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-40285.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-40285-p2.jpg",
+        "assets/img/covers/arxiv-2610-40285-p3.jpg",
+        "assets/img/covers/arxiv-2610-40285-p4.jpg"
+      ],
+      "arxiv_id": "2610.40285",
+      "abs_url": "http://arxiv.org/abs/2610.40285v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.40285v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 42,
+      "judge": {},
+      "institutions": [
+        "Tsinghua University"
+      ],
+      "method_tags": [
+        "modular hardware platform",
+        "musculoskeletal simulation",
+        "pneumatic artificial muscle"
+      ],
+      "platform": [],
+      "sim_stack": [
+        "MuJoCo"
+      ],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-41009",
       "source": "arxiv",
       "title": "STAR: Steering Action Representations during Inference",
@@ -68562,6 +69069,73 @@
       ],
       "method_family": "",
       "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38427",
+      "source": "arxiv",
+      "title": "Temporally Abstract Bisimulation in Learned World Models",
+      "title_zh": "学习世界模型中的时间抽象双模拟",
+      "tldr_zh": "提出时间抽象双模拟框架，证明技能与状态抽象协同，并实现联合学习。",
+      "cover_zh": "技能越长，状态越简？这个双模拟框架让规划器扔掉冗余信息",
+      "abstract_zh": "能够通过技能构建环境时间抽象表示的智能体，在长时程规划中表现更优。类似地，将高维观测过滤为控制相关状态抽象的智能体，通过丢弃干扰信息可以更高效地规划。现有方法大多孤立地探索这两种抽象形式。我们发现两者之间存在协同关系：当智能体在技能上进行规划时，更激进的状态抽象成为可能，因为技能可以吸收低层控制细节，因此规划器的状态无需编码这些细节。我们用时间抽象双模拟（TAB）形式化这种关系，TAB是技能诱导的半MDP上的双模拟。在该框架下，我们证明时间抽象与状态抽象具有协同性，组合技能可以减少抽象状态所需的信息。此外，我们引入一个变分目标，其最优解诱导TAB，同时联合学习抽象状态、技能以及时间和状态抽象的世界模型。在D4RL的离线导航基准上，我们表明规划器抽象状态必须携带的信息随技能长度增加而减少，因为低层身体状态细节被丢弃。在OGBench的导航和操作基准上，我们的方法直接在学习到的抽象状态和技能上进行规划，使用稀疏奖励，无需价值函数或图。在六个无模型基线中，它取得了第二好的平均排名，并在所有环境中优于最近一种基于模型方法的无图规划器。",
+      "authors": [
+        "William Huang",
+        "Benjamin Freed",
+        "Howie Choset"
+      ],
+      "authors_all": [
+        "William Huang",
+        "Benjamin Freed",
+        "Howie Choset"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-11-28",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ CMU RI"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-38427.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38427-p2.jpg",
+        "assets/img/covers/arxiv-2611-38427-p3.jpg",
+        "assets/img/covers/arxiv-2611-38427-p4.jpg"
+      ],
+      "arxiv_id": "2611.38427",
+      "abs_url": "http://arxiv.org/abs/2611.38427v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38427v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 42,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "world-model",
+        "reason": "学习世界模型中的时序抽象双模拟，联合学习技能与抽象状态，属世界模型方法创新。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Yale University",
+        "Carnegie Mellon University"
+      ],
+      "method_tags": [
+        "World Model",
+        "temporal abstraction",
+        "state abstraction"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -81382,68 +81956,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-40349",
-      "source": "arxiv",
-      "title": "TouchBridge: Tactile-Conditioned Human-to-Robot Transfer for Dexterous Manipulation",
-      "title_zh": "TouchBridge：触觉条件化的人到机器人迁移用于灵巧操作",
-      "tldr_zh": "TouchBridge 利用触觉条件化重定向，将人类演示高效转换为机器人训练数据。",
-      "cover_zh": "人类演示直接变机器人训练数据？触觉对齐让迁移无需仿真！",
-      "abstract_zh": "人类演示为灵巧机器人操作提供了高效且可扩展的数据来源，但传感和手部形态的差异使得接触丰富的交互迁移变得复杂。我们提出 TouchBridge，一个软硬件协同设计的人到机器人数据转换框架。可穿戴人类演示接口和相应的机器人接口在视觉和指尖触觉传感上建立了跨本体的对应关系。我们引入 Tac-Retarget，一种触觉条件化的重定向方法，利用测量到的接触来对齐指尖接触斑块，并保持其在手内和手间的空间关系。与物体感知或基于仿真的迁移流程不同，Tac-Retarget 无需物体网格、物体姿态估计或物理仿真即可进行重定向，从而能够直接且可扩展地将人类演示转换为机器人域训练数据。结合视觉合成和相机锚定的动作转换，TouchBridge 生成机器人域演示，用于微调预训练的视觉-语言-动作（VLA）模型。在四个真实世界的接触丰富任务中，仅使用 TouchBridge 转换的人类演示微调的策略平均成功率达到 72.5%，而使用同等数量的遥操作机器人演示为 77.5%，同时人类演示收集速度快 7.0 倍。在相同的策略和训练设置下，Tac-Retarget 分别比 DexPilot 和 UniDex 高出 25.0 和 42.5 个百分点。",
-      "authors": [
-        "Haozhe Zhang",
-        "Gu Zhang",
-        "Zirui Zou"
-      ],
-      "authors_all": [
-        "Haozhe Zhang",
-        "Gu Zhang",
-        "Zirui Zou",
-        "Yuzheng Chen",
-        "Jinlong Wu",
-        "Zixuan Hu",
-        "Jianke Zhang",
-        "Yucheng Hu",
-        "Zhecheng Yuan",
-        "Huazhe Xu"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-29",
-      "channels": [
-        "manipulation",
-        "teleop",
-        "loco-manip-wbc"
-      ],
-      "badges": [
-        {
-          "kind": "lab",
-          "label": "⭐ Huazhe Xu"
-        }
-      ],
-      "cover_image": "assets/img/covers/arxiv-2610-40349.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-40349-p2.jpg",
-        "assets/img/covers/arxiv-2610-40349-p3.jpg",
-        "assets/img/covers/arxiv-2610-40349-p4.jpg"
-      ],
-      "arxiv_id": "2610.40349",
-      "abs_url": "http://arxiv.org/abs/2610.40349v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.40349v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 40,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2610-42146",
       "source": "arxiv",
       "title": "Hierarchical World Models with Implicit Dynamics",
@@ -82596,6 +83108,87 @@
       "demo_videos": [],
       "github": {},
       "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-20273",
+      "source": "arxiv_discover",
+      "title": "DexFormer 2.0: Towards a Cross-Embodiment Foundation Policy for Dexterous Grasping",
+      "title_zh": "DexFormer 2.0：面向灵巧抓取的跨具身基础策略",
+      "tldr_zh": "DexFormer 2.0 用单一策略实现跨具身灵巧抓取，在未见臂手对上达到51%成功率。",
+      "cover_zh": "一个策略搞定所有机械臂手？未见组合也能抓！",
+      "abstract_zh": "灵巧抓取策略通常针对单一机械臂与单一机械手配对训练。每新增一个配对就需要独立策略，策略数量随臂和手的增加而增长。我们探究单一策略能否控制多种臂-手组合，并泛化到未见过的配对和手。难点在于机器人的关节数量、布局和动力学各异，其观测与动作缺乏通用接口。我们提出 DexFormer 2.0，一个用于跨具身灵巧抓取的单一强化学习策略。它将每个机器人映射到带有效性掩码的规范关节接口，通过受运动学树偏置的注意力编码每个关节的形态，并利用 Transformer-XL 记忆从近期交互中推断具身相关动力学。在四种臂和六种手的 18 种组合上训练后，该策略在已见组合上达到 89% 的稳定成功率，在六个未见的臂-手对上达到 51%，优于 GRU 和 DexFormer 1.0 基线。无需微调，它还能用四种新手型抓取，并通过重定向用于平行夹爪。消融实验表明，记忆、运动学树偏置和更广泛的配对覆盖均对迁移至关重要。在物理 Flexiv 臂上，蒸馏学生策略从仿真零样本迁移至两种手（包括一个未见配对）。项目网站：https://davidlxu.github.io/dexformer2-web/。",
+      "authors": [
+        "Lixin Xu",
+        "Ke Zhang",
+        "Xinyu Liu"
+      ],
+      "authors_all": [
+        "Lixin Xu",
+        "Ke Zhang",
+        "Xinyu Liu",
+        "Jie Tan",
+        "Senming Tan",
+        "Jiaju Yin",
+        "Yating Feng",
+        "Xiaoyi Lin",
+        "Xiyue Dong",
+        "Renjing Xu"
+      ],
+      "primary_category": "",
+      "published": "2026-11-15",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ HKUST"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-20273.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-20273-p2.jpg",
+        "assets/img/covers/arxiv-2611-20273-p3.jpg",
+        "assets/img/covers/arxiv-2611-20273-p4.jpg"
+      ],
+      "arxiv_id": "2611.20273",
+      "abs_url": "http://arxiv.org/abs/2611.20273v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.20273v2",
+      "venue": "",
+      "venue_announced": "",
+      "score": 40,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "跨本体灵巧抓取基础策略，统一关节接口+注意力+记忆，真机零样本迁移，操作方向参考价值高。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "HKUST(GZ)",
+        "BrainCo",
+        "Chongqing University",
+        "Wuhan University"
+      ],
+      "method_tags": [
+        "Reinforcement Learning",
+        "cross-embodiment",
+        "dexterous grasping"
+      ],
+      "platform": [
+        "Flexiv arm",
+        "Revo3",
+        "LEAP"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "llm_discover"
+      ]
     },
     {
       "id": "arxiv-2611-21059",
@@ -84370,6 +84963,243 @@
         "AGIBOT G1",
         "AGIBOT G2",
         "WUJI-1 dexterous hand"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38170",
+      "source": "arxiv",
+      "title": "RT$^2$C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation",
+      "title_zh": "RT$^2$C：在实时分块中闭合触觉反馈回路以实现灵巧操作",
+      "tldr_zh": "RT$^2$C通过轻量触觉模块和反馈重放，在动作块内闭合触觉反馈回路。",
+      "cover_zh": "灵巧操作新突破｜触觉反馈实时闭环，动作块边界不再卡顿",
+      "abstract_zh": "灵巧操作需要快速、持续地适应变化的接触力，然而当前具有分块执行的视觉-语言-动作（VLA）模型难以在动作块内响应触觉反馈。当将逐步触觉细化引入异步实时分块（RTC）时，执行的动作可能偏离用于调节传入计划的固定动作前缀，从而在块边界处产生不连续的风险。我们提出RT$^2$C，它为冻结的主干网络配备了一个轻量级的反射触觉模块（RTM），以在动作块内部和跨动作块闭合触觉反馈回路。主干网络异步生成干净的动作计划。然后，RTM对每个计划进行轻度重新加噪，并在每个控制步骤中，基于缓存的视觉-语言特征以及最新的触觉和本体感觉反馈，对即将执行的动作的滑动窗口进行去噪。当新计划到达时，反馈重放机制确保传入的块继承其在主干推理期间错过的触觉修正，并无缝接管。在十个真实世界双臂灵巧任务上的评估证明，RT$^2$C在接触敏感操作上取得了显著增益。消融实验证实了新鲜触觉反馈和反馈重放的价值，以及与其他主干网络的兼容性。",
+      "authors": [
+        "Xingyu Ji",
+        "Tutian Tang",
+        "Wanli Xing"
+      ],
+      "authors_all": [
+        "Xingyu Ji",
+        "Tutian Tang",
+        "Wanli Xing",
+        "Wensi Huang",
+        "Cewu Lu",
+        "Kaifeng Zhang",
+        "Qiaojun Yu"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-27",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 上海 AI Lab"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ SJTU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ USTC"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-38170.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38170-p2.jpg",
+        "assets/img/covers/arxiv-2611-38170-p3.jpg",
+        "assets/img/covers/arxiv-2611-38170-p4.jpg"
+      ],
+      "arxiv_id": "2611.38170",
+      "abs_url": "http://arxiv.org/abs/2611.38170v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38170v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 40,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "灵巧手操作中触觉反馈闭环的实时分块方法，属操作VLA范畴，算法新颖且真机验证。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Shanghai Jiao Tong University",
+        "Sharpa",
+        "Shanghai Artificial Intelligence Laboratory",
+        "University of Science and Technology of China"
+      ],
+      "method_tags": [
+        "VLA",
+        "tactile feedback",
+        "action chunking"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38172",
+      "source": "arxiv",
+      "title": "Focus4Dex: Action-Guided Visual Information Selection and Utilization for Dexterous Manipulation",
+      "title_zh": "Focus4Dex：面向灵巧操作的动作引导视觉信息选择与利用",
+      "tldr_zh": "Focus4Dex通过动作引导的视觉区域选择与调制，提升灵巧操作成功率。",
+      "cover_zh": "灵巧操作新思路｜让机器人自己学会“看哪里”再动手",
+      "abstract_zh": "近期机器人硬件和基础模型的进展使得包括工具使用和可变形物体操作在内的复杂灵巧技能成为可能。然而，现有方法大多研究此类接触密集任务中的触觉和力反馈，细粒度视觉感知仍很大程度上未被充分探索。本文提出Focus4Dex，将任务关键的视觉发现与局部动作条件相结合，以解决精确灵巧操作中的“关注何处”和“如何操作”问题。我们的流程包含三个组件：（1）动作敏感视觉区域（AVR）发现，通过局部视觉扰动离线识别教师AVR；（2）在线AVR定位模块，由这些教师AVR监督，无需在线扰动即可实时预测AVR；（3）动作条件视觉调制，结合局部视觉特征和区域几何，通过门控自适应RMS归一化（AdaRMS）调制动作专家，同时保留全局场景表示。在涵盖工具使用和可变形物体操作的四个真实世界任务上评估，Focus4Dex达到50.5%的平均成功率，比最强基线高出12.5个百分点。全面的消融实验进一步验证了我们条件设计的有效性。",
+      "authors": [
+        "Wensi Huang",
+        "Yangkun Zhu",
+        "Tutian Tang"
+      ],
+      "authors_all": [
+        "Wensi Huang",
+        "Yangkun Zhu",
+        "Tutian Tang",
+        "Wanli Xing",
+        "Xingyu Ji",
+        "Yang Li",
+        "Feng Zhao",
+        "Kaifeng Zhang",
+        "Qiaojun Yu",
+        "Weinan Zhang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-27",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 上海 AI Lab"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ SJTU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ USTC"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-38172.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38172-p2.jpg",
+        "assets/img/covers/arxiv-2611-38172-p3.jpg",
+        "assets/img/covers/arxiv-2611-38172-p4.jpg"
+      ],
+      "arxiv_id": "2611.38172",
+      "abs_url": "http://arxiv.org/abs/2611.38172v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38172v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 40,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "灵巧操作中视觉聚焦与动作条件调制，真机四任务验证，属操作方向有价值工作",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "University of Science and Technology of China",
+        "Sharpa",
+        "Shanghai Artificial Intelligence Laboratory",
+        "Shanghai Jiao Tong University"
+      ],
+      "method_tags": [
+        "视觉运动控制",
+        "灵巧操作",
+        "动作条件化视觉调制"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38471",
+      "source": "arxiv",
+      "title": "Tiny Dreamer: Lightweight World Models for RGB UAV Control",
+      "title_zh": "Tiny Dreamer：用于RGB无人机控制的轻量级世界模型",
+      "tldr_zh": "轻量级世界模型Tiny Dreamer通过动态路由和执行器条件想象，降低无人机控制计算并提升跟踪性能。",
+      "cover_zh": "无人机控制新突破｜轻量世界模型让计算直降三成",
+      "abstract_zh": "基于视觉的无人机控制需要在有限的机载计算预算内进行时序推理，而执行器失配使得动作结果的预测变得复杂。我们提出Tiny Dreamer，一个轻量级世界模型框架，旨在减少在线计算并改善执行器变化下的策略学习。动态路由网络（DRNet）通过低秩通道混合自适应激活方向、局部和频谱分支，而因果Transformer则总结RGB和指令历史。执行器条件想象（ACI）将少步潜在生成器以推力增益、响应滞后和指令延迟为条件，在每次想象推演中保持执行器域固定。我们使用世界模型的想象推演来训练演员和评论家。在飞行过程中，视觉编码器和因果Transformer处理RGB和指令历史，演员向低级飞行控制器发出指令，后者稳定无人机。实验表明，路由减少了活跃计算和推理延迟，同时保持了有竞争力的控制性能。执行器条件化改善了长期预测，并在评估的偏移下减少了跟踪误差，在物理无人机上展示了零样本轨迹跟踪。相对于全分支执行，动态路由将活跃计算减少了32.1%，P95推理延迟减少了13.9%，而调度ACI相对于无条件执行器随机化，将P450上的零样本跟踪RMSE减少了17.0%。",
+      "authors": [
+        "Mengzhao Li",
+        "Zijing Zhang",
+        "Ruixin Wang"
+      ],
+      "authors_all": [
+        "Mengzhao Li",
+        "Zijing Zhang",
+        "Ruixin Wang",
+        "Muhan Lyu",
+        "Jifeng Hu",
+        "Jinwu Gao",
+        "Huajun Chen",
+        "Yi Chang",
+        "Hechang Chen"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-28",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ ZJU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-38471.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38471-p2.jpg",
+        "assets/img/covers/arxiv-2611-38471-p3.jpg",
+        "assets/img/covers/arxiv-2611-38471-p4.jpg"
+      ],
+      "arxiv_id": "2611.38471",
+      "abs_url": "http://arxiv.org/abs/2611.38471v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38471v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 40,
+      "judge": {
+        "relevant": true,
+        "research_value": "medium",
+        "primary_channel": "world-model",
+        "reason": "轻量世界模型用于无人机控制，含latent imagination与actor-critic训练，属world-model范畴，方法有参考价值。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Jilin University",
+        "Zhejiang University"
+      ],
+      "method_tags": [
+        "World Model",
+        "Model-based RL",
+        "Actuator Conditioning"
+      ],
+      "platform": [
+        "P450"
       ],
       "sim_stack": [],
       "method_family": "",
@@ -95480,6 +96310,138 @@
       ]
     },
     {
+      "id": "arxiv-2610-40607",
+      "source": "arxiv",
+      "title": "Fight World Model: Customizable Combat through Visual Interaction Proxies",
+      "title_zh": "战斗世界模型：通过视觉交互代理实现可定制的战斗",
+      "tldr_zh": "提出FWM，分离规则执行与渲染，实现可定制战斗。",
+      "cover_zh": "游戏世界模型还能这么玩？规则执行与渲染分离，战斗更真实！",
+      "abstract_zh": "一个可玩、可编程的游戏世界必须保持持久状态、执行可执行规则并支持可扩展的游戏机制。现有的视频世界模型能够生成看似合理的战斗，但难以保持受击反应和生命值更新与游戏规则一致。我们引入了战斗世界模型（FWM），它将受规则约束的战斗执行与视频渲染分离。一个可执行引擎维护状态并解决交互。一个确定性编译器将这些结果和尝试动作编码为空间和时间对齐的交互代理。该代理通过战斗者身份和时间对齐动作与技能窗口、短暂受击反应和持久生命值。这些线索可以单独控制，以在修改规则下渲染交互。身份绑定的参考在角色切换时保持角色外观。我们在FightWorld语料库上训练FWM，该语料库涵盖52种技能效果、187种角色外观变体和15个竞技场。无需重新训练渲染器，FWM支持伤害缩放、有限命中免疫、生命偷取和多阶段技能机制，超越原生游戏。它还允许角色和竞技场定制。实验证明了FWM的有效性，在动作保真度、受击反应、生命状态一致性和角色外观保持方面优于现有的游戏世界模型。我们的项目可在https://fight-world-model.github.io获取。",
+      "authors": [
+        "Jiahua Li",
+        "Zixu John",
+        "Tom Zhong"
+      ],
+      "authors_all": [
+        "Jiahua Li",
+        "Zixu John",
+        "Tom Zhong",
+        "Fuping Wu",
+        "Tianhao Xu",
+        "Ruicheng Zhang",
+        "Jun Zhou",
+        "Zunnan Xu"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-10-29",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-40607.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-40607-p2.jpg",
+        "assets/img/covers/arxiv-2610-40607-p3.jpg",
+        "assets/img/covers/arxiv-2610-40607-p4.jpg"
+      ],
+      "arxiv_id": "2610.40607",
+      "abs_url": "http://arxiv.org/abs/2610.40607v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.40607v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 37,
+      "judge": {},
+      "institutions": [
+        "University of Oxford",
+        "Independent Researcher",
+        "Imperial College London",
+        "Tsinghua University"
+      ],
+      "method_tags": [
+        "World Model",
+        "video generation",
+        "interaction proxy"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-40799",
+      "source": "arxiv",
+      "title": "CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents",
+      "title_zh": "CaPtain：训练代码即策略机器人智能体的后训练流水线",
+      "tldr_zh": "CaPtain 通过后训练将小型 VLM 变为代码即策略机器人智能体，在多个基准上超越前沿模型。",
+      "cover_zh": "小模型也能玩转机器人？这个流水线让代码即策略智能体逆袭！",
+      "abstract_zh": "在编程、网页和工具使用任务中，语言模型智能体现在通常采用相同的训练配方：先通过监督微调（SFT）学习接口，再通过多轮强化学习（RL）掌握它。代码即策略（CaP）将机器人操作表述为相同的形式，即策略针对机器人 API 编写代码并读取结果，因此同样的配方应该适用。然而，现有的 CaP 智能体回避了训练：它们要么提示封闭的前沿模型，要么将操作委托给预训练的视觉-语言-动作模型（VLA）和高级技能，而小型开放视觉-语言模型（VLM）则完全失败。我们提出了 CaPtain，一个开放的后训练流水线，将小型开放 VLM 转变为有能力的 CaP 智能体，在测试时无需 VLA、前沿模型或特权状态。CaPtain 在 CaPtain-Harness 中训练和部署策略，该框架在仿真和真实硬件上暴露低级感知、几何和受保护的运动原语。我们首先通过在 GPT-6 Astra 生成的合成轨迹上进行 SFT 来对齐基础模型，然后应用多轮 RL。多轮 RL 必须从单个回合结束的结果中，为数十个智能体请求分配信用，这些请求的物理效果通常在后几轮才显现。因此，我们引入了一个物理评论家，它读取策略从未见过的特权模拟器状态，并根据每个请求改变预测成功概率的程度来分配信用。从 Qwen3.5-4B（零样本 0%）开始，CaPtain-4B 在 SFT 后在留出的 LIBERO 上达到 55.4% 的成功率，在 RL 后达到 73.8%。在 LIBERO-PRO 上，它达到 78.5%，超过几个前沿模型智能体，并且其 RL 增益在三个扰动套件中持续存在（+17.6 到 +21.2 点）。在没有目标域训练的情况下，它在 SimplerEnv WidowX 上达到 83.3%，在 CaP-Bench 上超过前沿模型，并在仅仿真适应后运行在真实机器人上。我们发布了所有代码、数据和模型权重。",
+      "authors": [
+        "Yijia Fan",
+        "Xilin He",
+        "Yilei Jiang"
+      ],
+      "authors_all": [
+        "Yijia Fan",
+        "Xilin He",
+        "Yilei Jiang",
+        "Dongming Wu",
+        "Jiaxu Wang",
+        "Xiangyu Yue"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-29",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-40799.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-40799-p2.jpg",
+        "assets/img/covers/arxiv-2610-40799-p3.jpg",
+        "assets/img/covers/arxiv-2610-40799-p4.jpg"
+      ],
+      "arxiv_id": "2610.40799",
+      "abs_url": "http://arxiv.org/abs/2610.40799v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.40799v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 37,
+      "judge": {},
+      "institutions": [
+        "MMLab, The Chinese University of Hong Kong",
+        "NovaXBot"
+      ],
+      "method_tags": [
+        "Code-as-Policy",
+        "SFT",
+        "Multi-turn RL"
+      ],
+      "platform": [],
+      "sim_stack": [
+        "RoboTwin 2.0"
+      ],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-41857",
       "source": "arxiv",
       "title": "When the Simulator Fails, Not the Policy: Auditing Contact Artifacts in Simulated Robot Benchmarks",
@@ -97721,6 +98683,82 @@
         "VLA",
         "3D object pose",
         "visual grounding"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38435",
+      "source": "arxiv",
+      "title": "ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies",
+      "title_zh": "ReflexMem：面向智能体视觉-语言-动作策略的快速、可验证记忆",
+      "tldr_zh": "ReflexMem为VLA策略提供快速可验证记忆，真实任务全成功。",
+      "cover_zh": "机器人记忆新思路｜写入快如闪电，读取只在变化时",
+      "abstract_zh": "视觉-语言-动作（VLA）策略基于当前观测行动，但许多操作任务依赖于不再可见的事实：灯闪烁了几次、哪个箱子放着物体、上一次放置是否成功。现有的记忆增强VLA要么将视觉历史压缩为策略必须学会解码的token，要么让视觉-语言模型（VLM）每次决策时写入一次记忆，这可能错过调用之间的短暂事件，并可能记录指令而非实际发生的情况。我们的关键见解是：写入记忆和读取记忆有不同的要求：写入必须快速且可验证，而读取仅在记忆变化时才需要推理。为此，我们提出ReflexMem，一种用于智能体VLA系统的记忆层，其中语言级规划器引导VLA策略。轻量级感知程序在CPU上处理观测流并检测候选事件；验证器确认由机器人引起的事件，然后将其写入显式、人类可读的任务状态；当此状态变化时（而非每次决策时）调用子目标写入器，将下一步的简短指令传递给架构未变的VLA策略。以$π_{0.5}$作为策略，ReflexMem在两个真实机器人任务上完成了60/60次试验，在豆子舀取任务上是最强基线的两倍，并在RoboMME上使用智能体编写的运动例程达到92.9%，与真实记忆相差约三个百分点，在RMBench的单事实任务上达到88.0%。写入路径每相机帧仅需0.16毫秒，比VLM调用低几个数量级。",
+      "authors": [
+        "Jike Zhong",
+        "Yuxiang Lai",
+        "Ke Wang"
+      ],
+      "authors_all": [
+        "Jike Zhong",
+        "Yuxiang Lai",
+        "Ke Wang",
+        "Ming Li",
+        "Qianzhong Chen",
+        "Xi Xiao",
+        "Ethan Y. Don",
+        "Arpita Chowdhury",
+        "Shao-Yuan Lo",
+        "Konstantinos Psounis",
+        "Zheda Mai"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-28",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Stanford"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-38435.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38435-p2.jpg",
+        "assets/img/covers/arxiv-2611-38435-p3.jpg",
+        "assets/img/covers/arxiv-2611-38435-p4.jpg"
+      ],
+      "arxiv_id": "2611.38435",
+      "abs_url": "http://arxiv.org/abs/2611.38435v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38435v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 37,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "面向VLA策略的显式记忆层，真机操作任务验证，方法新颖且性能强，对操作VLA研究有较高参考价值。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "University of Southern California",
+        "Emory University",
+        "Stanford University",
+        "University of Florida"
+      ],
+      "method_tags": [
+        "VLA",
+        "memory layer",
+        "event verification"
       ],
       "platform": [],
       "sim_stack": [],
@@ -101220,9 +102258,9 @@
       "source": "arxiv",
       "title": "HappyWorld-Bench",
       "title_zh": "HappyWorld-Bench",
-      "tldr_zh": "提出HappyWorld-Bench基准，评估世界模型在交互中的可靠性，揭示视频、空间和具身模型均存在一致性差距。",
+      "tldr_zh": "提出 HappyWorld-Bench 基准，评估世界模型在交互中的可靠性，揭示一致性差距。",
       "cover_zh": "世界模型真的可靠吗？新基准揭示交互中的一致性危机",
-      "abstract_zh": "评估世界模型需要同时衡量其生成世界的质量，以及在探索、交互和修改下的一致性与响应性。我们提出 HappyWorld-Bench，一个全面的基准，用于评估生成的世界在智能体与之交互时是否保持可靠。我们的设计基于六种世界能力（W1-W6）的分层能力框架，从生成式构建到统一世界建模，并在三个独立的评估轨道上实例化：视频世界模型、空间世界模型和具身世界模型。HappyWorld-Bench 包含 1,138 个视频提示、300 个空间场景和 254 个具身测试用例。在所有三个轨道上，我们构建并运行 HappyWorld-Arena 来组织人类 A/B 比较并得出模型级别的 Elo 评分，这补充了新设计的捕捉行为正确性的自动化指标。我们在这一统一框架下评估了 14 个视频世界模型、9 个空间系统和 8 个具身候选模型。结果揭示了所有三个轨道上仍存在的可靠性差距：视频模型在扩展推演和重访期间表现出一致性下降，空间模型最多达到 70.14% 的放置准确率和 73.33% 的编辑执行率，而具身模型难以在多步动作中保持状态，并难以对改变的动作条件和物理规则做出精确响应。这些发现强调，评估世界模型不仅需要视觉质量，还需要状态一致性及其对动作和干预响应的正确性。",
+      "abstract_zh": "评估世界模型需要同时考察其生成世界的质量，以及在探索、交互和修改下的一致性与响应性。我们提出 HappyWorld-Bench，一个全面的基准，用于评估生成的世界在智能体与之交互时是否保持可靠。我们的设计基于六种世界能力（W1-W6）的分层能力框架，从生成式构建到统一世界建模，并在三个独立的评估轨道上实例化：视频世界模型、空间世界模型和具身世界模型。HappyWorld-Bench 包含 1,138 个视频提示、300 个空间场景和 254 个具身测试用例。在所有三个轨道上，我们构建并运行 HappyWorld-Arena 来组织人类 A/B 比较并得出模型级 Elo 评分，这补充了新设计的捕捉行为正确性的自动化指标。我们在这一统一框架下评估了 14 个视频世界模型、9 个空间系统和 8 个具身候选模型。结果揭示了所有三个轨道上仍存在的可靠性差距：视频模型在扩展推演和重访期间表现出一致性下降，空间模型最多达到 70.14% 的放置准确率和 73.33% 的编辑执行率，而具身模型难以在多步动作中保持状态，并难以对改变的动作条件和物理规则做出精确响应。这些发现强调，评估世界模型不仅需要视觉质量，还需要状态一致性及其对动作和干预响应的正确性。",
       "authors": [
         "Zhiqi Bai",
         "Junai Cai",
@@ -102524,6 +103562,75 @@
           "url": "https://www.youtube.com/watch?v=VKDYR6OSkK4"
         }
       ],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38281",
+      "source": "arxiv",
+      "title": "Dex-S0: A Hand-Object Interaction Controller to Map Coarse Behaviors into Fine-Grained Actions",
+      "title_zh": "Dex-S0：将粗粒度行为映射为细粒度动作的手-物交互控制器",
+      "tldr_zh": "Dex-S0 将粗粒度行为先验转化为精确的灵巧手部动作。",
+      "cover_zh": "高层模型只会粗动作？Dex-S0 让手指精细操作喷雾瓶",
+      "abstract_zh": "尽管智能体模型在生成粗粒度机器人行为方面表现出色，但其直接应用于灵巧操作时，因缺乏精度和物理基础而受到瓶颈。这些高层模型成功规划宏观意图（例如朝向目标移动），但难以解决任务执行所需的细粒度交互，例如协调单个手指来操作喷雾瓶。我们提出 Dex-S0，一个局部手-物交互控制器，旨在将粗粒度行为先验转化为精确的灵巧动作。Dex-S0 被构造为下游局部策略，以通用策略提供的语义技能标签和粗粒度运动轨迹作为输入。通过本体感觉反馈和局部手腕深度观测对这些命令进行基础化，Dex-S0 动态地将粗粒度轨迹适应为解决任务所需的多指动作序列。我们在灵巧的模拟和真实世界任务上评估了 Dex-S0。项目页面：https://dexs0.com",
+      "authors": [
+        "Anas Houssaini",
+        "Francois Hogan",
+        "Kenneth Shaw"
+      ],
+      "authors_all": [
+        "Anas Houssaini",
+        "Francois Hogan",
+        "Kenneth Shaw",
+        "Mustafa Mukadam",
+        "Nur Muhammad Mahi Shafiullah",
+        "Homanga Bharadhwaj",
+        "Jitendra Malik",
+        "Julen Urain"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-27",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Jitendra Malik"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-38281.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38281-p2.jpg",
+        "assets/img/covers/arxiv-2611-38281-p3.jpg",
+        "assets/img/covers/arxiv-2611-38281-p4.jpg"
+      ],
+      "arxiv_id": "2611.38281",
+      "abs_url": "http://arxiv.org/abs/2611.38281v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38281v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 35,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "灵巧手精细操作控制器，将粗粒度行为映射为多指动作，真机+仿真验证，操作方向有参考价值。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Amazon FAR"
+      ],
+      "method_tags": [
+        "dexterous manipulation",
+        "hand-object interaction controller"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
       "github": {},
       "source_tags": []
     },
@@ -109108,6 +110215,72 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2610-40614",
+      "source": "arxiv",
+      "title": "L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory",
+      "title_zh": "L3G-World：基于潜在3D高斯记忆的实时无限世界生成",
+      "tldr_zh": "提出潜在3D高斯记忆，实现实时无限世界生成。",
+      "cover_zh": "实时无限世界生成！记忆随场景增长，不再随流变长",
+      "abstract_zh": "交互式世界模型根据用户动作生成视觉内容，但要在实时长时程探索中保持空间一致性仍具挑战。现有方法依赖时间上下文或显式3D记忆，二者均因记忆随生成流长度增长而难以扩展。此外，显式3D记忆通过重新编码RGB渲染来条件化潜在视频生成器，无法实现实时生成。本文提出潜在3D高斯记忆（L3G），结合前馈重建的效率与紧凑、可快速渲染的场景表示。基于该记忆，我们提出L3G-World，其中记忆更新器与视频扩散Transformer（DiT）自回归交替生成空间一致的世界。记忆更新器在新观测区域生成高斯并细化现有高斯，使记忆随场景范围而非流长度增长。每个高斯还存储VAE潜在特征，允许记忆直接渲染到DiT的潜在空间而无需VAE重新编码。实验表明，L3G-World实现了最先进的生成质量和长时程空间一致性，与最高效的先前3D记忆基线相比，3D基元减少高达38.6倍，记忆更新快3.2倍，记忆渲染快359倍，从而以9 FPS实现实时世界生成。",
+      "authors": [
+        "Jinhyeok Choi",
+        "JoungBin Lee",
+        "Jongmin Lee"
+      ],
+      "authors_all": [
+        "Jinhyeok Choi",
+        "JoungBin Lee",
+        "Jongmin Lee",
+        "Minkyeong Jeon",
+        "Jiyoung Kim",
+        "Kaeun Han",
+        "Yoonjin Yoon",
+        "Seungryong Kim"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-10-29",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ KAIST"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-40614.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-40614-p2.jpg",
+        "assets/img/covers/arxiv-2610-40614-p3.jpg",
+        "assets/img/covers/arxiv-2610-40614-p4.jpg"
+      ],
+      "arxiv_id": "2610.40614",
+      "abs_url": "http://arxiv.org/abs/2610.40614v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.40614v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 34,
+      "judge": {},
+      "institutions": [
+        "KAIST AI",
+        "Ewha Womans University",
+        "KAIST Urban AI Institute"
+      ],
+      "method_tags": [
+        "3D Gaussian Splatting",
+        "Video Diffusion Transformer",
+        "Autoregressive Generation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-41021",
       "source": "arxiv",
       "title": "CuPIQP: A Batched and Differentiable QP Solver on GPUs for Robot Learning and Control",
@@ -113031,6 +114204,152 @@
       "sim_stack": [],
       "method_family": "",
       "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38517",
+      "source": "arxiv",
+      "title": "Sharing Corrections across Tasks: A Study of Generalizable Action Editing for Pretrained Robot Policies",
+      "title_zh": "跨任务共享修正：预训练机器人策略的可泛化动作编辑研究",
+      "tldr_zh": "共享动作编辑器可泛化到未见任务，提升成功率且损害可控。",
+      "cover_zh": "一个编辑器搞定所有任务？机器人策略编辑竟能跨任务迁移！",
+      "abstract_zh": "动作编辑方法通过在线强化学习对冻结的机器人策略进行精炼，通常一次只针对一个任务。我们测试了单个共享编辑器能否迁移到编辑器未见的任务上，这些任务上基础策略经过微调但未训练编辑器。在 LIBERO-130 上，根据三种方案在 112 个源任务上训练的编辑器，在未更新这些任务的情况下，将平均留出成功率从 23.3% 提高到 50.0-57.6%。每个基础-编辑器回合对的结果分为挽救、保持、损害或仍然失败，增益为挽救减去损害。挽救随源任务广度增加而增长，损害则下降，而六个 16 任务方案的源任务排名并未延续到留出任务上。增益集中在基础策略很少解决的任务上，损害则集中在它至少解决一半时间的任务上。损害随修正幅度变化：软惩罚方案损害 4.9-6.2% 的留出回合，而输出边界方案为 10.2%，在推理时减半修正可降低损害。固定的源均值修正几乎匹配有界编辑器，但比软惩罚编辑器低 12.0-18.1 个百分点，后者依赖实时上下文。在单任务适应中，预训练在每个方案下都将批评家损失减半；离线源回放在加性软惩罚下将保留的源成功率提高一倍以上，而不降低目标成功率，而有界方案仍低于基线。在使用不同的基础策略和模拟器（RoboTwin）时，一个四任务编辑器重复了两任务 LIBERO 编辑器的窄源模式：它将源任务成功率从 74.6% 提高到 84.1%，并在其他 12 个任务上降低。我们的异步系统 ReSOP 在 167 GPU 小时内训练了 112 任务的有界编辑器。",
+      "authors": [
+        "Guangyu Huang",
+        "Ye Lin",
+        "Mingyu Liu"
+      ],
+      "authors_all": [
+        "Guangyu Huang",
+        "Ye Lin",
+        "Mingyu Liu",
+        "Yue Hu",
+        "Haokai Zhang",
+        "Jinze Lu",
+        "Hengyu Zhao",
+        "Liyang Li",
+        "Jing Liu",
+        "Hao Chen",
+        "Chunhua Shen"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-28",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ ZJU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-38517.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38517-p2.jpg",
+        "assets/img/covers/arxiv-2611-38517-p3.jpg",
+        "assets/img/covers/arxiv-2611-38517-p4.jpg"
+      ],
+      "arxiv_id": "2611.38517",
+      "abs_url": "http://arxiv.org/abs/2611.38517v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38517v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 34,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "研究预训练机器人策略的动作编辑泛化，在LIBERO和RoboTwin上验证，属操作策略改进，有算法新意。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Zhejiang University",
+        "Zhongguancun Academy",
+        "Lanzhou University",
+        "Institute of Automation, Chinese Academy of Sciences"
+      ],
+      "method_tags": [
+        "online RL",
+        "action editing"
+      ],
+      "platform": [],
+      "sim_stack": [
+        "LIBERO",
+        "RoboTwin"
+      ],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38632",
+      "source": "arxiv",
+      "title": "Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision",
+      "title_zh": "代码作为触觉监督者：用演示先验和触觉监督为机器人智能体提供基础",
+      "tldr_zh": "CaTS框架利用演示先验和触觉监督，提升机器人接触丰富操作的成功率。",
+      "cover_zh": "机器人老在接触任务上翻车？这个框架用触觉监督直接稳了",
+      "abstract_zh": "智能体机器人系统能够合成可执行的代码即策略程序，并根据反馈进行修正。它们在仿真中的成功依赖于准确的状态信息和低成本的试错。然而，这些智能体在现实世界中接触丰富的操作任务中会失败，因为这些优势难以保证。关键物理状态难以观测，且物理试错成本高昂。为解决这些挑战，我们提出了代码作为触觉监督者（CaTS），一个利用演示先验和触觉监督为机器人智能体提供基础的智能体框架。在规划阶段，CaTS分析单次人类RGB-D演示，以恢复操作阶段、运动意图和关键接触关系。利用基于物理的触觉模式作为先验，智能体根据演示衍生的任务上下文合成阶段特定的监督器。然后，CaTS将机器人阶段计划和合成的监督器编译成本地可执行程序。在执行阶段，原始触觉观测被编码为接触模式，由合成的监督器评估，以监控接触条件、驱动有界调整并触发阶段转换。程序在本地运行，无需进一步调用基础模型。在六个真实机器人和二十个仿真任务中，CaTS的平均成功率优于所有评估的基线。进一步的评估展示了跨传感器迁移和高效的本地执行。总之，这些结果突出了CaTS在为机器人智能体提供现实世界接触丰富操作基础方面的有效性。",
+      "authors": [
+        "Zhuoran Li",
+        "Yizhe Wu",
+        "Rui Li"
+      ],
+      "authors_all": [
+        "Zhuoran Li",
+        "Yizhe Wu",
+        "Rui Li",
+        "Hao Ma",
+        "Yi Ma"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-28",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-38632.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38632-p2.jpg",
+        "assets/img/covers/arxiv-2611-38632-p3.jpg",
+        "assets/img/covers/arxiv-2611-38632-p4.jpg"
+      ],
+      "arxiv_id": "2611.38632",
+      "abs_url": "http://arxiv.org/abs/2611.38632v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38632v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 34,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "触觉监督+演示先验的接触丰富操作框架，真机验证，属操作方向高价值工作",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "The University of Hong Kong",
+        "ViTai Robotics"
+      ],
+      "method_tags": [
+        "Code-as-Policy",
+        "触觉监督",
+        "演示先验"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -120084,6 +121403,423 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2610-40333",
+      "source": "arxiv",
+      "title": "RFW-A: Agentic Procedural Generation of 400K Articulated Assets over 500 Categories",
+      "title_zh": "RFW-A：智能体程序化生成40万个关节资产，覆盖500个类别",
+      "tldr_zh": "RFW-A结合智能体与程序化生成，低成本构建40万关节资产。",
+      "cover_zh": "智能体+程序化生成｜40万关节资产低成本量产，零样本迁移真机",
+      "abstract_zh": "高质量的关节资产对于具身感知、仿真和操作至关重要，但大规模构建它们仍然困难。手动标注和程序化建模需要大量人力。最近的智能体系统通过程序合成自动化资产生成，但每遇到新资产都要重复昂贵的推理和精炼过程。我们的关键观察是，同一类别内的资产尽管结构和外观有变化，但可以共享构建逻辑。因此，智能体合成和程序化生成是互补的：智能体可以构建可重用的程序，而程序化执行则能在多个样本间复用这些逻辑。我们提出RFW-A，将两者结合成一种新的关节资产生成范式。从现有的关节程序出发，RFW-A将可重用组件及其依赖关系组织成类别级生成器。智能体在采样的配置和运动状态上测试并精炼这些生成器。一旦构建并验证完成，生成器通过程序化执行产生多样化的资产，无需进一步调用模型或支付token费用。生成器编写的估计API成本平均为10.62美元，在200个资产上摊销为每个资产0.05美元，而采样的逐资产智能体合成基线为1.24美元。使用RFW-A，我们构建了RFW-A-400K，包含超过40万个可直接用于仿真的关节资产，覆盖500多个类别。实验表明，这些资产具有高结构和运动学有效性，并在物理模拟器中稳定执行。除了资产有效性外，使用RFW-A-400K训练还能提升在已见和未见类别上的部件级关节估计，而在仿真中通过检索和程序编辑资产训练的策略能够零样本迁移到真实关节物体上。",
+      "authors": [
+        "Yuanbo Lyu",
+        "Changjian Pan",
+        "Saining Zhang"
+      ],
+      "authors_all": [
+        "Yuanbo Lyu",
+        "Changjian Pan",
+        "Saining Zhang",
+        "Yi Yang",
+        "Peishuo Li",
+        "Zhiheng Li",
+        "Jialu Liu",
+        "Junhao Chen",
+        "Jiawei Weng",
+        "Yupeng Gao",
+        "Weiqing Xiao",
+        "Wenyi Li",
+        "Jiarui Guo",
+        "Rui Zhang",
+        "Jingrun Du",
+        "Weiyi Lin",
+        "Zenan Meng",
+        "Hu Wei",
+        "Lin Qu",
+        "Zongzheng Zhang",
+        "Hao Zhao",
+        "Chaojian Li"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-10-29",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ 北大"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ NTU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ 阿里"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-40333.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-40333-p2.jpg",
+        "assets/img/covers/arxiv-2610-40333-p3.jpg",
+        "assets/img/covers/arxiv-2610-40333-p4.jpg"
+      ],
+      "arxiv_id": "2610.40333",
+      "abs_url": "http://arxiv.org/abs/2610.40333v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.40333v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "Alibaba Group",
+        "Tsinghua University",
+        "Peking University",
+        "Nanyang Technological University"
+      ],
+      "method_tags": [
+        "Agentic Synthesis",
+        "Procedural Generation",
+        "Articulated Asset Generation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-40453",
+      "source": "arxiv",
+      "title": "PhysInsert: Physically Plausible Object Insertion with Geometric Priors and Bidirectional Object-Scene Interactions",
+      "title_zh": "PhysInsert：基于几何先验与双向对象-场景交互的物理合理对象插入",
+      "tldr_zh": "PhysInsert 框架通过几何先验和双向交互实现物理合理的对象插入。",
+      "cover_zh": "对象插入总穿帮？PhysInsert 让光照姿态全自动适配！",
+      "abstract_zh": "我们提出 PhysInsert，一个用于物理合理参考对象插入的框架，能够联合适应对象及其周围场景。现有方法通常依赖掩码输入、基于生成的配对或视角变化有限的训练对，导致姿态与光照适应以及双向对象-场景交互的约束不足。我们构建了 Insert World 数据集，包含严格对齐的 Blender 渲染反事实对以及跨视角和光照条件的对象参考。基于这些数据，几何引导适应模块在目标场景特征监督下，将 VGGT 几何流与图像和文本流耦合，以引导空间一致的插入。互补的 2D 对象-场景空间监督联合监督对象占用和环境变化，同时通过图像-文本注意力将空间指令定位到对象区域。我们引入了 PhysInsert-Bench，包含专门的跨环境和跨视角案例，要求超越外观复制的光照和姿态适应。在 PhysInsert-Bench 和 DreamBooth 上的实验表明图像保真度有所提升；用户研究进一步显示更准确的放置以及改进的光照整合、透视和姿态合理性。",
+      "authors": [
+        "Yue Gong",
+        "Le Zhang",
+        "Rui Chen"
+      ],
+      "authors_all": [
+        "Yue Gong",
+        "Le Zhang",
+        "Rui Chen",
+        "Song Chang",
+        "Xiaochao Qu",
+        "Luoqi Liu",
+        "Ting Liu",
+        "Yebin Liu"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-10-29",
+      "channels": [
+        "loco-manip-wbc"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Beihang (BUAA)"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-40453.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-40453-p2.jpg",
+        "assets/img/covers/arxiv-2610-40453-p3.jpg",
+        "assets/img/covers/arxiv-2610-40453-p4.jpg"
+      ],
+      "arxiv_id": "2610.40453",
+      "abs_url": "http://arxiv.org/abs/2610.40453v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.40453v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "Beihang University",
+        "MT Lab, Meitu Inc.",
+        "Tsinghua University"
+      ],
+      "method_tags": [
+        "Geometry-Guided Adaptation",
+        "VGGT geometry stream",
+        "image-text attention"
+      ],
+      "platform": [],
+      "sim_stack": [
+        "Blender"
+      ],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-40503",
+      "source": "arxiv",
+      "title": "Algebraic World Model: From Exploration to Proofs",
+      "title_zh": "代数世界模型：从探索到证明",
+      "tldr_zh": "AWM将环境交互转化为形式化数学模型，在Lean中证明不可达性并泛化预测。",
+      "cover_zh": "AI自己造数学理论？｜在不可能关卡上给出形式化证明",
+      "abstract_zh": "AI在数学领域取得了显著进展，能够在Lean中生成机器可验证的证明来解决挑战性问题，但通常依赖于预定义的数学定义和形式化规范。这引发了一个自然的问题：它能否对未知世界进行严格推理？我们引入了代数世界模型（AWM），这是一个将陌生环境中的交互转化为支持形式化推理的显式数学模型的框架。AWM探索环境并开发可执行的Python假设，不断根据观察结果测试和修正这些假设。然后，它将这些假设结构化为类型化对象和共享规则，通过范畴论引导的变换简化其结构，并在Lean 4中形式化所得模型以证明可达性和不可能性。AWM能够形式化证明一个目标不可达，甚至超越已探索的轨迹。在两个不可能的游戏关卡上，它构建了封闭的、内核检查的Lean证明，排除了所有六次运行中的每一个合法获胜序列，而配备编码工具的Claude Opus 5.5和GPT-6 Astra在十二次基线运行中均未产生任何证明。AWM的六个初始边界中有四个是正确的，而Opus 5.5为一个，GPT-6 Astra为零；仅给定存在更便宜获胜方式的反馈，AWM修正其规则并构建新证明，达到六分之六的正确边界。此外，AWM产生可解释的数学模型，其规则可以逐步检查和测试。在所有25个公开的ARC-AGI-3游戏中，这些模型使Lean能够重放所有183个关卡的获胜轨迹，并泛化到观察到的游戏之外，预测未见过的转换并检测游戏机制的变化。使用Claude Opus 5，AWM以99.9分通过所有关卡，而其认证的获胜轨迹仅使用人类基线43%的动作。",
+      "authors": [
+        "Guancheng Pan",
+        "Qixin Tan",
+        "Yang Yuan"
+      ],
+      "authors_all": [
+        "Guancheng Pan",
+        "Qixin Tan",
+        "Yang Yuan",
+        "Andrew Chi-Chih Yao"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-10-29",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ ZJU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-40503.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-40503-p2.jpg",
+        "assets/img/covers/arxiv-2610-40503-p3.jpg",
+        "assets/img/covers/arxiv-2610-40503-p4.jpg"
+      ],
+      "arxiv_id": "2610.40503",
+      "abs_url": "http://arxiv.org/abs/2610.40503v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.40503v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "Zhejiang University",
+        "Tsinghua University",
+        "Shanghai QiZhi Institute"
+      ],
+      "method_tags": [
+        "World Model",
+        "Lean 4 形式化证明",
+        "category-theory-guided transformations"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-40565",
+      "source": "arxiv",
+      "title": "Gym-Anything for Robotics: Scaling physical simulations with digital agents",
+      "title_zh": "Gym-Anything for Robotics：用数字智能体扩展物理模拟",
+      "tldr_zh": "编码智能体自动创建机器人模拟，前沿模型测试平均奖励仅0.06。",
+      "cover_zh": "前沿模型全军覆没？这个模拟基准平均奖励只有0.06！",
+      "abstract_zh": "逼真、快速的机器人模拟能够支持具身AI模型的大规模训练，并迁移到真实世界。然而，尽管经过数十年的进展，现有的模拟仅覆盖了狭窄范围的真实世界任务和物理现象。核心瓶颈在于，创建更好的模拟需要大量专家努力，因此无法扩展。为解决这一问题，我们推出了Gym-Anything for Robotics，一个由编码智能体创建逼真机器人模拟的框架。我们的核心洞见是，模拟创建是一项编码智能体任务，因此编码智能体的改进直接转化为更丰富、更忠实的模拟。我们基于美国GDP数据选择模拟，以覆盖有经济价值的物理工作，定义了什么是好的模拟和好的任务，并开发了一个对抗性创建-审计循环，根据这些定义检查每个模拟和任务。利用这一流程，我们构建了RoboWorld，包含25个模拟，以及25个测试和175个训练RL环境，难度各异。即使是最好的前沿模型也在每个RoboWorld测试任务上失败，平均奖励仅为0.06。基于RoboWorld，我们引入了多种新方法帮助前沿模型提升，包括跨重复尝试的上下文学习、读取模拟器状态并在上下文中教导学生的特权教师、从模型自身特权经验中自辅助学习，以及生成跨多样场景演示以训练视觉-语言-动作模型（VLA，如$π_{0.5}$）的代码策略。每种方法都显著提升了性能。我们发布了流程、RL环境和基准以促进未来研究。代码和数据见https://gym-anything.github.io/robotics",
+      "authors": [
+        "Pranjal Aggarwal",
+        "Sean Welleck"
+      ],
+      "authors_all": [
+        "Pranjal Aggarwal",
+        "Sean Welleck"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-29",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ CMU RI"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-40565.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-40565-p2.jpg",
+        "assets/img/covers/arxiv-2610-40565-p3.jpg",
+        "assets/img/covers/arxiv-2610-40565-p4.jpg"
+      ],
+      "arxiv_id": "2610.40565",
+      "abs_url": "http://arxiv.org/abs/2610.40565v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.40565v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "Carnegie Mellon University"
+      ],
+      "method_tags": [
+        "coding agents",
+        "RL environments",
+        "VLA"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-40632",
+      "source": "arxiv",
+      "title": "SymAnt: Grounding Long-Horizon Action Anticipation with Adaptable Symbolic Priors",
+      "title_zh": "SymAnt：基于可适应符号先验的长时程动作预测",
+      "tldr_zh": "SymAnt结合符号先验与神经网络，从短观察中高效预测长时程动作。",
+      "cover_zh": "短观察也能预测长动作？符号先验让模型更懂你！",
+      "abstract_zh": "随着机器人和智能系统日益与人类互动，它们必须仅从短暂的观察中预测未来的长序列动作。纯神经网络模型通常需要大量观察来预测未来动作，且难以解释和调整，而符号先验提供了一种结构化的替代方案。为此，我们提出了SymAnt，一种新颖的神经符号方法，它将神经网络的表达力与场景图和知识图的结构化推理相结合。给定一段短视频，SymAnt对两个图进行联合搜索以构建符号上下文，从而能够对空间关系、对象属性、可供性和相关动作进行统一推理。该符号上下文作为迭代细化过程的先验，逐步生成并改进未来动作序列。通过将预测建立在符号上下文基础上，SymAnt以参数高效的方式从短观察窗口预测长时程动作，同时允许用户直接编辑底层知识以调整预测，而无需进一步训练。通过实验，我们展示了SymAnt的有效性，特别是在仅提供短观察上下文时，在五个多样化数据集上：Breakfast、50 Salads、EPIC-KITCHENS、EGTEA Gaze+和Assembly101。",
+      "authors": [
+        "Fnu Aryan",
+        "Yaqi Xie",
+        "Joseph Campbell"
+      ],
+      "authors_all": [
+        "Fnu Aryan",
+        "Yaqi Xie",
+        "Joseph Campbell",
+        "Woojun Kim",
+        "Kwonjoon Lee",
+        "Hossein Nourkhiz Mahjoub",
+        "Ehsan Moradi-Pari",
+        "Katia Sycara",
+        "Simon Stepputtis"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-29",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ CMU RI"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-40632.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-40632-p2.jpg",
+        "assets/img/covers/arxiv-2610-40632-p3.jpg",
+        "assets/img/covers/arxiv-2610-40632-p4.jpg"
+      ],
+      "arxiv_id": "2610.40632",
+      "abs_url": "http://arxiv.org/abs/2610.40632v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.40632v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "Carnegie Mellon University",
+        "Honda Research Institute USA, Inc.",
+        "Purdue University",
+        "Virginia Tech"
+      ],
+      "method_tags": [
+        "neuro-symbolic",
+        "long-horizon",
+        "action anticipation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-40832",
+      "source": "arxiv",
+      "title": "EgoHSI3R: Online 4D Hand-Scene Interaction Reconstruction from Egocentric Video",
+      "title_zh": "EgoHSI3R：从第一人称视频在线重建4D手-场景交互",
+      "tldr_zh": "EgoHSI3R：在线联合重建手、相机与场景的4D交互。",
+      "cover_zh": "第一人称视频秒变4D手物交互｜在线重建无需逐序列优化",
+      "abstract_zh": "第一人称视频为具身学习提供了丰富的手-场景交互数据源，这需要在一个共享的3D世界中一致地恢复手、相机和场景。现有方法要么关注相机坐标系下的手，要么关注世界空间中的手部轨迹，而没有联合恢复场景点图和交互信息。因此，从这些专门预测中构建完整重建通常需要逐序列优化。我们提出EgoHSI3R，一个统一的、前馈的框架，用于从第一人称单目视频在线重建4D手-场景交互。为了联合恢复这些组件，它维护一个循环场景表示，随时间累积几何证据，并提供共享的世界空间和尺度。我们引入以手为中心的提示，融合预训练的手部先验和局部场景上下文，同时MANO顶点查询关注场景特征以预测密集的逐顶点接触。这些设计使得单个网络能够联合估计相机运动、密集场景几何、世界空间中的双侧MANO手以及逐顶点手部接触。尽管以因果方式运行，EgoHSI3R在评估方法中于ARCTIC上实现了最低的世界空间手部关节误差，同时比现有的世界空间手部重建流程推理更快，并具有竞争力的相机和场景重建精度。",
+      "authors": [
+        "Mingzhi Pei",
+        "Zhangchen Ye",
+        "Ruoqu Chen"
+      ],
+      "authors_all": [
+        "Mingzhi Pei",
+        "Zhangchen Ye",
+        "Ruoqu Chen",
+        "Liu Cao",
+        "Mengdi Xu"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-10-29",
+      "channels": [
+        "loco-manip-wbc"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-40832.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-40832-p2.jpg",
+        "assets/img/covers/arxiv-2610-40832-p3.jpg",
+        "assets/img/covers/arxiv-2610-40832-p4.jpg"
+      ],
+      "arxiv_id": "2610.40832",
+      "abs_url": "http://arxiv.org/abs/2610.40832v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.40832v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "Tsinghua University"
+      ],
+      "method_tags": [
+        "feed-forward reconstruction",
+        "hand-scene interaction",
+        "MANO"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-40922",
       "source": "arxiv",
       "title": "Confidence-Modulated Safety Filtering for End-to-End Policies",
@@ -125290,6 +127026,72 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2611-38624",
+      "source": "arxiv",
+      "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
+      "title_zh": "GC-Motion：基于粒度感知条件与接触引导解码的流式文本到动作生成",
+      "tldr_zh": "GC-Motion 利用多粒度标注和接触引导解码，实现实时流式文本到动作生成。",
+      "cover_zh": "脚滑难题有救了！这个框架让流式生成动作更稳更准",
+      "abstract_zh": "流式文本到动作生成根据逐个到达的指令生成连续动作，且无法获取未来提示。训练此类模型时，应将每段文本分配给其描述的动作，然而许多动作数据集对整个片段进行标注，并未标明每个动作的起止位置。我们提出 GC-Motion，一个能从不同时间粒度标注中学习的流式文本到动作生成框架。其粒度感知条件利用时间对齐的描述来监督 token 级扩散强制，而片段级和类别级描述则通过全窗口去噪训练同一生成器。当根位移和局部姿态分别解码时，生成的动作仍可能出现脚部滑动。我们的接触引导解码器利用预测的脚部接触和脚部运动学，在输出每个块之前调整水平根位移。实验表明，在整合带有混合标注的额外动作数据时，粒度感知条件减少了航向漂移。在生成器和潜在变量固定的情况下，接触引导解码将支撑脚踝速度中位数从 5.08 cm/s 降低到 1.44 cm/s。与四个流式基线相比，GC-Motion 在文本匹配、平滑度和物理合理性方面得分更高，同时满足我们的实时性目标。我们进一步在全尺寸人形机器人上展示了实时板载生成。",
+      "authors": [
+        "Leo Fung",
+        "Jamie",
+        "Jack Yu"
+      ],
+      "authors_all": [
+        "Leo Fung",
+        "Jamie",
+        "Jack Yu",
+        "Zhao Wang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-28",
+      "channels": [
+        "loco-manip-wbc"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Limx Dynamics"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-38624.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38624-p2.jpg",
+        "assets/img/covers/arxiv-2611-38624-p3.jpg",
+        "assets/img/covers/arxiv-2611-38624-p4.jpg"
+      ],
+      "arxiv_id": "2611.38624",
+      "abs_url": "http://arxiv.org/abs/2611.38624v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38624v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {
+        "relevant": true,
+        "research_value": "medium",
+        "primary_channel": "loco-manip-wbc",
+        "reason": "流式文本生成全身动作，含接触引导解码并在全尺寸人形上实时部署，与动作生成/人形控制相关。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "LimX Dynamics"
+      ],
+      "method_tags": [
+        "Diffusion",
+        "Streaming Text-to-Motion",
+        "Contact-Guided Decoding"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "openreview-Oce2215aJE",
       "source": "openreview",
       "title": "Body Transformer: Leveraging Robot Embodiment for Policy Learning",
@@ -130251,12 +132053,19 @@
       "venue_announced": "",
       "score": 30,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Analog Devices, Inc.",
+        "EdgeAI Robotics"
+      ],
+      "method_tags": [
+        "Imitation Learning",
+        "Vision-Language-Action",
+        "Dexterous Manipulation"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -131955,64 +133764,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-40532",
-      "source": "arxiv",
-      "title": "BURGER: Benchmarking and Understanding Robotic Generalization via Embodied Drawing",
-      "title_zh": "BURGER：通过具身绘画基准测试和理解机器人泛化能力",
-      "tldr_zh": "提出机器人绘画基准BURGER，评估VLA模型泛化能力。",
-      "cover_zh": "机器人也能画画？这个基准让VLA模型现出原形！",
-      "abstract_zh": "视觉-语言-动作（VLA）模型在训练数据规模扩大时，能多有效地学习多样化的语言条件行为？研究这个问题需要大量多样的机器人数据集，而在物理机器人上收集这些数据仍然成本高昂。我们推出了 BURGER，一个语言条件的机器人绘画基准，具有可扩展的、提示驱动的流程，用于在仿真和真实世界中生成连续的绘画轨迹。在 BURGER 中，智能体从同一张空白画布开始，控制机械臂绘制语言指定的物体或空间构图，而每条指令都允许开放式的多种有效绘画和笔画顺序。我们使用涵盖 282 个绘画任务的 28,200 个模拟演示，评估了五个代表性 VLA 模型在数据规模、语言接地和多模态行为方面的表现。BURGER 支持对语言接地、空间构图和动作生成的细粒度分析，揭示了不同 VLA 模型之间不同的失败模式。我们的实验表明，一些 VLA 模型可以从更大的任务多样性和演示规模中受益，捕捉多模态绘画行为，并泛化到熟悉物体的未见组合。最后，我们在 Franka Panda 机械臂上部署了训练好的策略，展示了在人类干预下进行反应式绘画的能力。项目主页和代码见 https://siyingzhao.github.io/BURGER/。",
-      "authors": [
-        "Xiangyu Xu",
-        "Bangshuai Peng",
-        "Ziyi Liu"
-      ],
-      "authors_all": [
-        "Xiangyu Xu",
-        "Bangshuai Peng",
-        "Ziyi Liu",
-        "Mengjie Zhao",
-        "Chenhao Lu",
-        "Zhengyang Fan",
-        "Huazhe Xu",
-        "Kaizhe Hu"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-29",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [
-        {
-          "kind": "lab",
-          "label": "⭐ Huazhe Xu"
-        }
-      ],
-      "cover_image": "assets/img/covers/arxiv-2610-40532.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-40532-p2.jpg",
-        "assets/img/covers/arxiv-2610-40532-p3.jpg",
-        "assets/img/covers/arxiv-2610-40532-p4.jpg"
-      ],
-      "arxiv_id": "2610.40532",
-      "abs_url": "http://arxiv.org/abs/2610.40532v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.40532v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 29,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2611-06817",
       "source": "arxiv",
       "title": "Open-HumanScale: An Open Recipe for Scaling Human and Robot Experience for Embodied Foundation Models",
@@ -132272,10 +134023,10 @@
       "id": "vid-youtube-QfGNLCojRvM",
       "source": "video_youtube",
       "title": "Unitree Embodied Avatar V3.0 Guardian",
-      "title_zh": "Unitree Embodied Avatar V3.0 Guardian",
-      "tldr_zh": "Unitree发布Embodied Avatar V3.0 Guardian，支持全身遥操作，同步率99.8%，延迟80毫秒。",
-      "cover_zh": "同步率99.8%！Unitree新遥操作让机器人实时同步",
-      "abstract_zh": "最大同步率99.8%，最小端到端延迟80毫秒。除了全自主模式外，机器人的实时全身遥操作一直是全球关注的重要领域。它能够实现复杂的远程操作、数据收集等任务。请安全友好地使用此功能。",
+      "title_zh": "宇树具身智能分身 V3.0 守护者",
+      "tldr_zh": "宇树发布具身分身 V3.0，支持全身遥操作与全自主模式。",
+      "cover_zh": "机器人分身来了｜同步率拉满，远程操作像亲临现场",
+      "abstract_zh": "最高同步率达 99.8%，最低端到端延迟为 80 ms。除全自主模式外，机器人的实时全身遥操作也一直是全球关注的重要方向，它能够支持复杂的远程操作、数据采集等任务。请安全、友好地使用这一功能。",
       "authors": [],
       "authors_all": [],
       "primary_category": "video",
@@ -154293,8 +156044,14 @@
       "venue_announced": "",
       "score": 22,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Nanjing University"
+      ],
+      "method_tags": [
+        "Imitation Learning",
+        "VLA",
+        "Fine-grained manipulation"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -188931,63 +190688,24 @@
       "venue_announced": "",
       "score": 20,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-40373",
-      "source": "arxiv",
-      "title": "HiFOR: Hierarchical Foresight with Action-Guided World Grounding for Vision-Language-Action Model",
-      "title_zh": "HiFOR：面向视觉-语言-动作模型的动作引导世界接地分层预见",
-      "tldr_zh": "HiFOR通过分层预见与动作引导检索提升VLA模型操作性能。",
-      "cover_zh": "机器人操作新突破｜分层预见让动作生成更精准",
-      "abstract_zh": "视觉-语言-动作（VLA）模型通过整合视觉感知、语言理解和动作生成，在机器人操作中展现出广阔前景。近期进展进一步引入未来预测，以增强对环境动态和任务进程的理解。然而，现有方法往往将短期动态与长期任务目标分开建模，并且直接将预测的未来纳入动作策略，而未充分考虑其与当前动作需求的相关性。为解决这些局限，我们提出 HiFOR，一种带有动作引导世界检索的分层预见框架。具体而言，分层预见预测通过分层依赖掩码（HDM）联合预测短期状态演化、语义里程碑和最终目标状态，建立跨时间范围的依赖关系。基于这些预测，结构感知潜在世界建模沿时间范围、视角和空间维度组织未来潜在表示，以促进细粒度检索。此外，动作引导因子化世界检索在去噪过程中根据演化的动作表示，从结构化潜在世界中自适应地检索相关未来信息，为动作生成提供针对性指导。在两个仿真基准和六个真实世界机器人操作任务上的大量实验证明了我们方法的有效性。",
-      "authors": [
-        "Rongxing Ding",
-        "Hongyu Qu",
-        "Kehong Wu"
+      "institutions": [
+        "Wrocław University of Science and Technology",
+        "Machinekind",
+        "Koło Naukowe Solvro"
       ],
-      "authors_all": [
-        "Rongxing Ding",
-        "Hongyu Qu",
-        "Kehong Wu",
-        "Xudong Wang",
-        "Fan Zhang",
-        "Xinguang Xiang",
-        "Xiangbo Shu"
+      "method_tags": [
+        "Unsupervised Environment Design",
+        "PPO",
+        "Domain Randomization"
       ],
-      "primary_category": "cs.CV",
-      "published": "2026-10-29",
-      "channels": [
-        "manipulation",
-        "world-model"
+      "platform": [
+        "W01-TEK",
+        "Unitree Go1",
+        "Unitree Go2"
       ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-40373.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-40373-p2.jpg",
-        "assets/img/covers/arxiv-2610-40373-p3.jpg",
-        "assets/img/covers/arxiv-2610-40373-p4.jpg"
+      "sim_stack": [
+        "MuJoCo MJX"
       ],
-      "arxiv_id": "2610.40373",
-      "abs_url": "http://arxiv.org/abs/2610.40373v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.40373v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
       "method_family": "",
       "real_robot": "",
       "training_summary": "",
@@ -189039,12 +190757,18 @@
       "venue_announced": "",
       "score": 20,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University of Washington"
+      ],
+      "method_tags": [
+        "Imitation Learning",
+        "Tactile Sensing",
+        "Tool-Centric Manipulation"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -193706,6 +195430,69 @@
       "sim_stack": [],
       "method_family": "",
       "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38331",
+      "source": "arxiv",
+      "title": "AnSER: Learning Ankle and Stepping Exploitation for Robust Humanoid Control based on Reduced-Order Representations",
+      "title_zh": "AnSER：基于降阶表示学习踝关节与踏步利用的鲁棒人形控制",
+      "tldr_zh": "AnSER 统一脚步规划与全身控制，利用 GRF 减少踏步，实现鲁棒人形运动。",
+      "cover_zh": "人形机器人新突破｜能少走一步就少走一步，稳得自然",
+      "abstract_zh": "本文提出 AnSER，一种端到端强化学习（RL）框架，用于鲁棒的双足运动，在单一策略中统一了脚步规划与全身控制。该策略联合预测踏步参数（包括脚部位置和时机）以及腿关节目标位置。这些踏步参数用于生成期望的脚部和发散运动分量（DCM）轨迹，而关节级 PD 控制器跟踪生成的运动，形成统一的运动流水线。为了引导策略学习，我们使用踝关节恢复条件（ARC），这是一种从 DCM 和压力中心（CoP）动力学推导出的解析准则，用于识别可通过 CoP 调制恢复的扰动。ARC 鼓励策略尽可能利用地面反作用力（GRF）进行平衡控制，并仅在需要踏步时调整脚部位置和时机。此外，AnSER 通过将 DCM 端点纳入奖励塑造来优化脚步规划，促进快速恢复和收敛到期望运动。进一步，AnSER 使用降阶表示作为机器人状态，包括机器人的腿部和质心（CoM）量。通过仅用腿关节调节机器人的 CoM，AnSER 自然允许任意上半身运动，而无需任务特定训练。大量仿真和硬件实验表明，AnSER 通过利用 GRF 减少不必要的踏步，实现了自然且鲁棒的运动，同时在具有挑战性的扰动下优于纯基于模型和端到端学习的基线。",
+      "authors": [
+        "Yashuai Yan",
+        "Tobias Egle",
+        "Christian Ott"
+      ],
+      "authors_all": [
+        "Yashuai Yan",
+        "Tobias Egle",
+        "Christian Ott",
+        "Dongheui Lee"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-27",
+      "channels": [
+        "loco-manip-wbc",
+        "locomotion"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-38331.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38331-p2.jpg",
+        "assets/img/covers/arxiv-2611-38331-p3.jpg",
+        "assets/img/covers/arxiv-2611-38331-p4.jpg"
+      ],
+      "arxiv_id": "2611.38331",
+      "abs_url": "http://arxiv.org/abs/2611.38331v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38331v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 20,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "locomotion",
+        "reason": "提出统一落脚规划与全身控制的RL双足运动框架，含降阶表示与ARC准则，仿真与真机验证，对足式控制有参考价值。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "TU Wien",
+        "DLR"
+      ],
+      "method_tags": [
+        "Reinforcement Learning",
+        "Whole-body Control",
+        "Footstep Planning"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -212060,58 +213847,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-40285",
-      "source": "arxiv",
-      "title": "MUSBRIC: LEGO-Compatible Pneumatic Muscle Bricks for Reconfigurable Musculoskeletal Robots",
-      "title_zh": "MUSBRIC：兼容乐高积木的气动肌肉模块，用于可重构肌肉骨骼机器人",
-      "tldr_zh": "乐高兼容气动肌肉模块实现可重构肌肉骨骼机器人。",
-      "cover_zh": "乐高+气动肌肉？这个模块让机器人随意重构！",
-      "abstract_zh": "肌肉骨骼机器人将柔性执行器与关节骨骼相结合，但探索不同构型往往需要反复制造。我们提出 MUSBRIC，一个模块化硬件平台及配套的基于 MuJoCo 的仿真器，用于可重构肌肉骨骼机器人。兼容乐高的端盖将纤维增强伸展型气动人工肌肉转变为可重复使用、即插即用的肌肉模块，可直接连接标准乐高组件。实验识别的执行器行为支持相应的肌肉骨骼仿真。肘关节原型验证了负载相关的屈伸运动，表明滑轮引导布线可实现可逆运动，机械限位可稳定伸直姿态。机械手展示了柔性抓取和多关节构建。在 15 种腿部构型上进行的硬件与仿真匹配扫描展示了附着几何的系统性探索，而由四条腿组装的四足机器人展示了行走能力。这些演示共同涵盖了单一可重构系统内的机构分析、构型探索和功能机器人构建。硬件设计和仿真代码将很快开源，以促进复现和进一步开发。",
-      "authors": [
-        "Qiyao Wang",
-        "Yinglei Zhu",
-        "Liang Zhou"
-      ],
-      "authors_all": [
-        "Qiyao Wang",
-        "Yinglei Zhu",
-        "Liang Zhou",
-        "Wenzhe Gong",
-        "Xin-Jun Liu",
-        "Huichan Zhao"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-29",
-      "channels": [
-        "manipulation",
-        "locomotion"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-40285.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-40285-p2.jpg",
-        "assets/img/covers/arxiv-2610-40285-p3.jpg",
-        "assets/img/covers/arxiv-2610-40285-p4.jpg"
-      ],
-      "arxiv_id": "2610.40285",
-      "abs_url": "http://arxiv.org/abs/2610.40285v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.40285v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 17,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2610-40356",
       "source": "arxiv",
       "title": "JEDI: Joint-Embedding Demonstration Compression for In-Context Imitation Learning",
@@ -212151,12 +213886,20 @@
       "venue_announced": "",
       "score": 17,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "New York University Tandon School of Engineering",
+        "NYUAD Center for Artificial Intelligence and Robotics (CAIR)",
+        "Embodied AI and Robotics (AIR) Lab, New York University Abu Dhabi"
+      ],
+      "method_tags": [
+        "In-Context Imitation Learning",
+        "Demonstration Compression",
+        "Flow Matching"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -222399,8 +224142,15 @@
       "venue_announced": "",
       "score": 16,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University of Cambridge",
+        "Polymathic AI"
+      ],
+      "method_tags": [
+        "sim-to-real",
+        "catastrophic forgetting",
+        "replay"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -223192,6 +224942,78 @@
         "Physics-Informed Neural Networks",
         "Policy Iteration",
         "Differential Games"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38430",
+      "source": "arxiv",
+      "title": "SafeCasa: A Benchmark Dataset for Physical Safety in Household Robotic Manipulation",
+      "title_zh": "SafeCasa：家庭机器人操作中物理安全的基准数据集",
+      "tldr_zh": "SafeCasa 数据集区分任务成功与物理安全，用于评估机器人操作安全推理。",
+      "cover_zh": "任务成功≠安全！这个数据集让机器人学会识别危险行为",
+      "abstract_zh": "机器人操作策略通常以任务成功率为评估标准，但任务成功并不一定意味着执行安全。机器人可能完成指定任务，却表现出物理上不安全的行为，例如掉落或意外碰撞。为弥补这一空白，我们推出了 SafeCasa，一个用于家庭机器人操作中视觉安全推理的基准数据集。SafeCasa 通过四种轨迹类别明确区分任务结果与物理安全：安全成功、安全失败、不安全成功和不安全失败。该数据集涵盖与掉落和碰撞相关的危险，并提供细粒度标注。利用 SafeCasa，我们评估了预训练的视觉语言模型，并对其进行微调，以从多视角轨迹观测中预测安全结果并定位不安全事件的发生。实验表明，与零样本推理相比，使用 SafeCasa 进行微调能提升不安全行为检测和发生定位的性能。然而，在 Policy-Rollout 测试集上仍存在的差距表明，物理安全推理依然具有挑战性，这使 SafeCasa 成为评估安全感知具身基础模型的有用基准。",
+      "authors": [
+        "Yunsu Kim",
+        "Harim Lee",
+        "Sehoon Park"
+      ],
+      "authors_all": [
+        "Yunsu Kim",
+        "Harim Lee",
+        "Sehoon Park",
+        "Doyoung Kim",
+        "Alexander W. Olson",
+        "Tanmana Sadhu",
+        "Ali Pesaranghader"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-28",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "venue",
+          "label": "🎓 RSS 2026"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-38430.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38430-p2.jpg",
+        "assets/img/covers/arxiv-2611-38430-p3.jpg",
+        "assets/img/covers/arxiv-2611-38430-p4.jpg"
+      ],
+      "arxiv_id": "2611.38430",
+      "abs_url": "http://arxiv.org/abs/2611.38430v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38430v1",
+      "venue": "RSS 2026",
+      "venue_announced": "",
+      "score": 16,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "家庭操作物理安全基准数据集，含细粒度标注与VLM评测，对安全感知策略研究有参考价值。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Sungkyunkwan University",
+        "Hanyang University",
+        "Sogang University",
+        "University of Toronto"
+      ],
+      "method_tags": [
+        "vision-language models",
+        "fine-tuning",
+        "safety reasoning"
       ],
       "platform": [],
       "sim_stack": [],
@@ -237140,8 +238962,15 @@
       "venue_announced": "",
       "score": 15,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Helmholtz Munich",
+        "Munich Center for Machine Learning (MCML)"
+      ],
+      "method_tags": [
+        "World Model",
+        "latent dynamics learning",
+        "neural ODE"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -239310,6 +241139,70 @@
       ],
       "github": {},
       "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-32113",
+      "source": "arxiv_discover",
+      "title": "PhysRF-WorldJEPA: Transforming Heterogeneous Large Language Models into Manifold-Decoupled Millimeter-Wave Radar World Models",
+      "title_zh": "PhysRF-WorldJEPA：将异构大语言模型转化为流形解耦的毫米波雷达世界模型",
+      "tldr_zh": "解耦流形预测与语言对齐，提升雷达检索与物理状态预测。",
+      "cover_zh": "雷达数据当文本？难怪检索崩！这个解耦架构让物理预测稳了",
+      "abstract_zh": "将大语言模型（LLM）适配到毫米波雷达，可实现隐私保护、全天候的物理场景理解，穿透黑暗、烟雾和墙壁。然而，标准指令微调将连续雷达流视为静态类文本标记，导致近乎随机的全局雷达-文本检索以及在传感器中断下严重的物理漂移。相反，将成对对比损失（如 SigLIP）直接耦合到共享主干可改善检索，但会注入 $O(B^2)$ 排斥梯度，破坏连续坐标流形（$R^2 < 0$）。我们提出 PhysRF-WorldJEPA，一种流形解耦的联合嵌入预测架构（JEPA），将连续电磁状态预测与跨模态语言对齐分离。一个无衰减的 1.0x 时钟锚和并行双尺度 RF 编码器馈入一个精简的约 3% LoRA LLM，该 LLM 使用两步状态空间 EMA-JEPA（去噪 -> 推演）和样本轴 Batch-VICReg 训练以预测 +3.0 秒的物理状态；然后一个停止梯度的对齐头将冻结的提示状态映射到文本超球面上，并带有假阴性掩码。在包含 4,541 个窗口的三域套件（77/60.25/60 GHz）上，与 10 个基线相比，冻结物理主干并仅训练解耦头将 R->T R@10 从 5.95% 提升至 15.01%，并将 MedRank 从 107.0 改善至 60.0，同时保持相同的物理读出：3.37 度（$R^2=+0.961$）中断 +3.0 秒躯干倾斜，1.89 米（$R^2=+0.679$；RF 前端为 1.19 米/+0.863）杂乱无人机高度，2.04 米（$R^2=+0.461$）穿墙 NLOS 距离，0.9976 虚拟 RIS 不变性，以及 100% 跌倒召回。在五个 0.5B-1.8B LLM 家族（15 个零开销模型）上，World-JEPA 在 10/10 次运行中改善了检索和 75% 丢弃补全，并在 4/5（Span-Euc）、2/5（Scatter）和 5/5（每家族最佳）中改善了中断倾斜，优于 SFT。",
+      "authors": [
+        "Yicheng Huang",
+        "Feng Ke",
+        "Linhan Chen"
+      ],
+      "authors_all": [
+        "Yicheng Huang",
+        "Feng Ke",
+        "Linhan Chen",
+        "Ziyi Jiang",
+        "Xiu Yin Zhang"
+      ],
+      "primary_category": "",
+      "published": "2026-11-24",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-32113.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-32113-p2.jpg",
+        "assets/img/covers/arxiv-2611-32113-p3.jpg",
+        "assets/img/covers/arxiv-2611-32113-p4.jpg"
+      ],
+      "arxiv_id": "2611.32113",
+      "abs_url": "http://arxiv.org/abs/2611.32113v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.32113v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 15,
+      "judge": {
+        "relevant": true,
+        "research_value": "medium",
+        "primary_channel": "world-model",
+        "reason": "JEPA世界模型用于毫米波雷达物理状态预测，属world-model范畴，但非机器人本体控制，参考价值中等。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "South China University of Technology"
+      ],
+      "method_tags": [
+        "JEPA",
+        "LoRA",
+        "world model"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "llm_discover"
+      ]
     },
     {
       "id": "arxiv-2611-32564",
@@ -271068,61 +272961,16 @@
       "venue_announced": "",
       "score": 12,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-40607",
-      "source": "arxiv",
-      "title": "Fight World Model: Customizable Combat through Visual Interaction Proxies",
-      "title_zh": "战斗世界模型：通过视觉交互代理实现可定制的战斗",
-      "tldr_zh": "提出FWM，分离规则执行与渲染，实现可定制战斗。",
-      "cover_zh": "游戏世界模型还能这么玩？规则执行与渲染分离，战斗更真实！",
-      "abstract_zh": "一个可玩、可编程的游戏世界必须保持持久状态、执行可执行规则并支持可扩展的游戏机制。现有的视频世界模型能够生成看似合理的战斗，但难以保持受击反应和生命值更新与游戏规则一致。我们引入了战斗世界模型（FWM），它将受规则约束的战斗执行与视频渲染分离。一个可执行引擎维护状态并解决交互。一个确定性编译器将这些结果和尝试动作编码为空间和时间对齐的交互代理。该代理通过战斗者身份和时间对齐动作与技能窗口、短暂受击反应和持久生命值。这些线索可以单独控制，以在修改规则下渲染交互。身份绑定的参考在角色切换时保持角色外观。我们在FightWorld语料库上训练FWM，该语料库涵盖52种技能效果、187种角色外观变体和15个竞技场。无需重新训练渲染器，FWM支持伤害缩放、有限命中免疫、生命偷取和多阶段技能机制，超越原生游戏。它还允许角色和竞技场定制。实验证明了FWM的有效性，在动作保真度、受击反应、生命状态一致性和角色外观保持方面优于现有的游戏世界模型。我们的项目可在https://fight-world-model.github.io获取。",
-      "authors": [
-        "Jiahua Li",
-        "Zixu John",
-        "Tom Zhong"
+      "institutions": [
+        "Tencent",
+        "NUS",
+        "NTU"
       ],
-      "authors_all": [
-        "Jiahua Li",
-        "Zixu John",
-        "Tom Zhong",
-        "Fuping Wu",
-        "Tianhao Xu",
-        "Ruicheng Zhang",
-        "Jun Zhou",
-        "Zunnan Xu"
+      "method_tags": [
+        "Agentic Control",
+        "Video Generation",
+        "Structured Proxy"
       ],
-      "primary_category": "cs.CV",
-      "published": "2026-10-29",
-      "channels": [
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-40607.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-40607-p2.jpg",
-        "assets/img/covers/arxiv-2610-40607-p3.jpg",
-        "assets/img/covers/arxiv-2610-40607-p4.jpg"
-      ],
-      "arxiv_id": "2610.40607",
-      "abs_url": "http://arxiv.org/abs/2610.40607v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.40607v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 12,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -271178,61 +273026,20 @@
       "venue_announced": "",
       "score": 12,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-40799",
-      "source": "arxiv",
-      "title": "CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents",
-      "title_zh": "CaPtain：训练代码即策略机器人智能体的后训练流水线",
-      "tldr_zh": "CaPtain 通过后训练将小型 VLM 变为代码即策略机器人智能体，在多个基准上超越前沿模型。",
-      "cover_zh": "小模型也能玩转机器人？这个流水线让代码即策略智能体逆袭！",
-      "abstract_zh": "在编程、网页和工具使用任务中，语言模型智能体现在通常采用相同的训练配方：先通过监督微调（SFT）学习接口，再通过多轮强化学习（RL）掌握它。代码即策略（CaP）将机器人操作表述为相同的形式，即策略针对机器人 API 编写代码并读取结果，因此同样的配方应该适用。然而，现有的 CaP 智能体回避了训练：它们要么提示封闭的前沿模型，要么将操作委托给预训练的视觉-语言-动作模型（VLA）和高级技能，而小型开放视觉-语言模型（VLM）则完全失败。我们提出了 CaPtain，一个开放的后训练流水线，将小型开放 VLM 转变为有能力的 CaP 智能体，在测试时无需 VLA、前沿模型或特权状态。CaPtain 在 CaPtain-Harness 中训练和部署策略，该框架在仿真和真实硬件上暴露低级感知、几何和受保护的运动原语。我们首先通过在 GPT-6 Astra 生成的合成轨迹上进行 SFT 来对齐基础模型，然后应用多轮 RL。多轮 RL 必须从单个回合结束的结果中，为数十个智能体请求分配信用，这些请求的物理效果通常在后几轮才显现。因此，我们引入了一个物理评论家，它读取策略从未见过的特权模拟器状态，并根据每个请求改变预测成功概率的程度来分配信用。从 Qwen3.5-4B（零样本 0%）开始，CaPtain-4B 在 SFT 后在留出的 LIBERO 上达到 55.4% 的成功率，在 RL 后达到 73.8%。在 LIBERO-PRO 上，它达到 78.5%，超过几个前沿模型智能体，并且其 RL 增益在三个扰动套件中持续存在（+17.6 到 +21.2 点）。在没有目标域训练的情况下，它在 SimplerEnv WidowX 上达到 83.3%，在 CaP-Bench 上超过前沿模型，并在仅仿真适应后运行在真实机器人上。我们发布了所有代码、数据和模型权重。",
-      "authors": [
-        "Yijia Fan",
-        "Xilin He",
-        "Yilei Jiang"
+      "institutions": [
+        "Joy Future Academy"
       ],
-      "authors_all": [
-        "Yijia Fan",
-        "Xilin He",
-        "Yilei Jiang",
-        "Dongming Wu",
-        "Jiaxu Wang",
-        "Xiangyu Yue"
+      "method_tags": [
+        "World Action Model",
+        "video-to-action bridge",
+        "joint flow matching"
       ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-29",
-      "channels": [
-        "manipulation"
+      "platform": [
+        "GR1"
       ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-40799.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-40799-p2.jpg",
-        "assets/img/covers/arxiv-2610-40799-p3.jpg",
-        "assets/img/covers/arxiv-2610-40799-p4.jpg"
+      "sim_stack": [
+        "RoboTwin 2.0"
       ],
-      "arxiv_id": "2610.40799",
-      "abs_url": "http://arxiv.org/abs/2610.40799v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.40799v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 12,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
       "method_family": "",
       "real_robot": "",
       "training_summary": "",
@@ -273948,6 +275755,75 @@
         "persistent latent world",
         "cooperative planning",
         "generative planning"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38361",
+      "source": "arxiv",
+      "title": "WorldEdge: Persistent Task-Driven World Expansion",
+      "title_zh": "WorldEdge：持久任务驱动的世界扩展",
+      "tldr_zh": "WorldEdge框架实现持久任务驱动的3D世界扩展，保留历史并高效生成任务。",
+      "cover_zh": "任务驱动世界扩展｜碰撞率仅0.53%！",
+      "abstract_zh": "近期3D生成技术的进展已能创建多样且可交互的环境，但大多数方法专注于构建孤立场景，而非随任务演化的持久世界。支持此类世界需要在保留现有结构和过去交互结果的同时，适应新的任务需求。我们提出WorldEdge，一个用于持久任务驱动世界扩展的框架，它将任务生成、世界构建和可选的执行反馈耦合起来。给定当前世界及其交互历史，WorldEdge生成可行的任务，指导添加与任务相关的物体、经过验证的布局和铰接结构的连通房间。每次扩展都保留现有几何形状、物体身份和交互状态，而执行反馈可以为后续任务提供信息。我们构建了一个包含480个场景和3,581个任务的任务数据集。实验表明，在任务条件环境生成、历史依赖任务生成和布局有效性方面，WorldEdge优于现有方法。WorldEdge在符号化下一任务生成中达到98.9%的产出率，生成布局中物体碰撞率仅为0.53%。WorldEdge进一步为评估机器人策略和视频世界模型提供持久交互环境，推动了随连续任务和交互而增长的3D世界构建。我们的代码和数据即将公开。",
+      "authors": [
+        "Liantian Shan",
+        "Runyi Yang",
+        "Yang Zhang"
+      ],
+      "authors_all": [
+        "Liantian Shan",
+        "Runyi Yang",
+        "Yang Zhang",
+        "Chuling Li",
+        "Yuqi Lin",
+        "Jialin Yu",
+        "Zhenyu Zhang",
+        "Danda Pani Paudel",
+        "Mengyue Yang"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-11-27",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-38361.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38361-p2.jpg",
+        "assets/img/covers/arxiv-2611-38361-p3.jpg",
+        "assets/img/covers/arxiv-2611-38361-p4.jpg"
+      ],
+      "arxiv_id": "2611.38361",
+      "abs_url": "http://arxiv.org/abs/2611.38361v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38361v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 12,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "world-model",
+        "reason": "持久化任务驱动3D世界扩展，明确用于评估机器人策略与视频世界模型，属世界模型方向。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "University of Bristol",
+        "INSAIT, Sofia University \"St. Kliment Ohridski\"",
+        "University of Nottingham",
+        "University of Bath"
+      ],
+      "method_tags": [
+        "task-driven world generation",
+        "3D scene generation",
+        "LLM"
       ],
       "platform": [],
       "sim_stack": [],
@@ -294021,8 +295897,14 @@
       "venue_announced": "",
       "score": 9,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University of Osnabrück"
+      ],
+      "method_tags": [
+        "self-supervised learning",
+        "JEPA",
+        "cross-participant generalization"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -294067,8 +295949,14 @@
       "venue_announced": "",
       "score": 9,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Tongji University"
+      ],
+      "method_tags": [
+        "World Model",
+        "cross-embodiment",
+        "action generation"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -294115,12 +296003,20 @@
       "venue_announced": "",
       "score": 9,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
+      "institutions": [
+        "University of Maryland, College Park"
+      ],
+      "method_tags": [
+        "Diffusion Policy",
+        "long-horizon",
+        "contact-rich manipulation"
+      ],
+      "platform": [
+        "Franka Emika"
+      ],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -294166,65 +296062,20 @@
       "venue_announced": "",
       "score": 9,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University of Zaragoza",
+        "University of Bologna",
+        "Clermont Auvergne INP"
+      ],
+      "method_tags": [
+        "shape servoing",
+        "deformation Jacobian estimation",
+        "model-free control"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-40614",
-      "source": "arxiv",
-      "title": "L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory",
-      "title_zh": "L3G-World：基于潜在3D高斯记忆的实时无限世界生成",
-      "tldr_zh": "提出潜在3D高斯记忆，实现实时无限世界生成。",
-      "cover_zh": "实时无限世界生成！记忆随场景增长，不再随流变长",
-      "abstract_zh": "交互式世界模型根据用户动作生成视觉内容，但要在实时长时程探索中保持空间一致性仍具挑战。现有方法依赖时间上下文或显式3D记忆，二者均因记忆随生成流长度增长而难以扩展。此外，显式3D记忆通过重新编码RGB渲染来条件化潜在视频生成器，无法实现实时生成。本文提出潜在3D高斯记忆（L3G），结合前馈重建的效率与紧凑、可快速渲染的场景表示。基于该记忆，我们提出L3G-World，其中记忆更新器与视频扩散Transformer（DiT）自回归交替生成空间一致的世界。记忆更新器在新观测区域生成高斯并细化现有高斯，使记忆随场景范围而非流长度增长。每个高斯还存储VAE潜在特征，允许记忆直接渲染到DiT的潜在空间而无需VAE重新编码。实验表明，L3G-World实现了最先进的生成质量和长时程空间一致性，与最高效的先前3D记忆基线相比，3D基元减少高达38.6倍，记忆更新快3.2倍，记忆渲染快359倍，从而以9 FPS实现实时世界生成。",
-      "authors": [
-        "Jinhyeok Choi",
-        "JoungBin Lee",
-        "Jongmin Lee"
-      ],
-      "authors_all": [
-        "Jinhyeok Choi",
-        "JoungBin Lee",
-        "Jongmin Lee",
-        "Minkyeong Jeon",
-        "Jiyoung Kim",
-        "Kaeun Han",
-        "Yoonjin Yoon",
-        "Seungryong Kim"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-10-29",
-      "channels": [
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-40614.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-40614-p2.jpg",
-        "assets/img/covers/arxiv-2610-40614-p3.jpg",
-        "assets/img/covers/arxiv-2610-40614-p4.jpg"
-      ],
-      "arxiv_id": "2610.40614",
-      "abs_url": "http://arxiv.org/abs/2610.40614v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.40614v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 9,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
+      "real_robot": "no",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -297972,6 +299823,131 @@
       ],
       "method_family": "",
       "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38492",
+      "source": "arxiv",
+      "title": "Multitask Adaptation of World Model with Capabilities Retention",
+      "title_zh": "世界模型的多任务适应与能力保持",
+      "tldr_zh": "MACR框架让多任务世界模型适应新任务时保持旧能力。",
+      "cover_zh": "世界模型也能持续学习？新框架适应新任务不忘旧技能",
+      "abstract_zh": "近期世界建模的进展使得通用智能体能够在单一模型中学习跨具身形态的多样任务，这为连续控制的基础模型指明了道路。然而，同时对所有期望任务进行联合训练并不总是可行的，因为有限资源限制了在给定时间内对收集数据和仿真环境的访问。因此，一个重要目标是使训练好的多任务智能体适应新可访问的任务，同时保持其现有能力。我们提出MACR，即多任务世界模型适应与能力保持（Multitask world model Adaptation with Capability Retention）的缩写，这是一个将预训练多任务世界模型同时适应多个连续控制任务的框架。给定一段简短的探测轨迹，我们的框架从训练好的世界模型中检索任务相关的动力学表示来初始化适应，使智能体能够高效地学习多个新任务。我们通过联合优化新任务学习和能力保持来适应世界模型权重。因子化参数化将适应后的权重表示为固定预训练基的现有或新学习的组合，而全面的组件级蒸馏使用存储的范例来正则化模型在以前学习任务条件下的功能行为。在不同连续控制任务上的实验表明，我们的方法在学习新任务的同时保持了先前学习任务的性能，并优于一系列现有基线。这些结果支持MACR作为扩展多任务世界模型能力的一种有前景的方法。",
+      "authors": [
+        "Zeyu Shen",
+        "Zheyuan Zhang",
+        "Yifan Yin"
+      ],
+      "authors_all": [
+        "Zeyu Shen",
+        "Zheyuan Zhang",
+        "Yifan Yin",
+        "Jennie Si"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-11-28",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-38492.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38492-p2.jpg",
+        "assets/img/covers/arxiv-2611-38492-p3.jpg",
+        "assets/img/covers/arxiv-2611-38492-p4.jpg"
+      ],
+      "arxiv_id": "2611.38492",
+      "abs_url": "http://arxiv.org/abs/2611.38492v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38492v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 9,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "world-model",
+        "reason": "多任务世界模型持续学习与能力保持，属世界模型方向，方法有参考价值",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Johns Hopkins University",
+        "Arizona State University"
+      ],
+      "method_tags": [
+        "World Model",
+        "Distillation",
+        "Multitask Adaptation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38538",
+      "source": "arxiv",
+      "title": "Hold Before You Step: The Information Requirement of In-Place Push Recovery on Force-Sensorless Humanoids",
+      "title_zh": "先稳住再迈步：无力度传感器人形机器人原地推恢复的信息需求",
+      "tldr_zh": "无力度传感器人形机器人原地推恢复的信息需求及估计方法。",
+      "cover_zh": "没有力传感器也能稳？这个估计方法让机器人抗推能力飙升",
+      "abstract_zh": "原地推恢复保持人形机器人的任务姿态。在没有力/力矩传感器的情况下，控制器必须使用延迟且带噪声的估计来决定是否保持，但其能容忍多少延迟和误差尚不清楚。我们在模拟的Unitree G1上测量了这一信息需求，将真实的推力延迟和破坏后输入给固定的保持或迈步控制器。在边界测试中，初始可保持力的损失与摆速率约每10毫秒3.7%一致；驱动延迟也消耗同一预算，30 N的慢误差可被容忍，而推力时间尺度上的20 N误差则不行。该需求指导了一种估计方法，它通过浮动基模型解析骨盆惯性测量单元，保留关节加速度且无需上身力矩；对于四个估计器中的三个，保持进入延迟预测归一化可保持力的误差在0.02以内（注册容差0.08）。所得控制器针对迈步基线满足了预注册的恢复标准，步数减少49%，并且在两个控制器都能恢复的可保持推力上，基座位移减少96%。在真实的G1上，该估计跟随称重传感器的延迟为29毫秒，而动量观测器为57毫秒；在禁用迈步的情况下，每个区块中保持层能保持的最大侧向推力的中位数为69 N，而没有保持层时没有一个区块能保持推力（各12个区块）。因此，平衡的扰动估计应以其所保持的恢复能力来评判。",
+      "authors": [
+        "Jeonghyeon Kim",
+        "Jaesang Kim",
+        "Shinsuk Park"
+      ],
+      "authors_all": [
+        "Jeonghyeon Kim",
+        "Jaesang Kim",
+        "Shinsuk Park"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-28",
+      "channels": [
+        "loco-manip-wbc"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-38538.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38538-p2.jpg",
+        "assets/img/covers/arxiv-2611-38538-p3.jpg",
+        "assets/img/covers/arxiv-2611-38538-p4.jpg"
+      ],
+      "arxiv_id": "2611.38538",
+      "abs_url": "http://arxiv.org/abs/2611.38538v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38538v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 9,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "loco-manip-wbc",
+        "reason": "人形G1无传感器推力恢复，全身平衡控制，真机验证，方法新颖",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Korea University",
+        "University College London"
+      ],
+      "method_tags": [
+        "push recovery",
+        "disturbance estimation",
+        "model predictive control"
+      ],
+      "platform": [
+        "Unitree G1"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -322367,126 +324343,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-40333",
-      "source": "arxiv",
-      "title": "RFW-A: Agentic Procedural Generation of 400K Articulated Assets over 500 Categories",
-      "title_zh": "RFW-A：智能体程序化生成40万个关节资产，覆盖500个类别",
-      "tldr_zh": "RFW-A结合智能体与程序化生成，低成本构建40万关节资产。",
-      "cover_zh": "智能体+程序化生成｜40万关节资产低成本量产，零样本迁移真机",
-      "abstract_zh": "高质量的关节资产对于具身感知、仿真和操作至关重要，但大规模构建它们仍然困难。手动标注和程序化建模需要大量人力。最近的智能体系统通过程序合成自动化资产生成，但每遇到新资产都要重复昂贵的推理和精炼过程。我们的关键观察是，同一类别内的资产尽管结构和外观有变化，但可以共享构建逻辑。因此，智能体合成和程序化生成是互补的：智能体可以构建可重用的程序，而程序化执行则能在多个样本间复用这些逻辑。我们提出RFW-A，将两者结合成一种新的关节资产生成范式。从现有的关节程序出发，RFW-A将可重用组件及其依赖关系组织成类别级生成器。智能体在采样的配置和运动状态上测试并精炼这些生成器。一旦构建并验证完成，生成器通过程序化执行产生多样化的资产，无需进一步调用模型或支付token费用。生成器编写的估计API成本平均为10.62美元，在200个资产上摊销为每个资产0.05美元，而采样的逐资产智能体合成基线为1.24美元。使用RFW-A，我们构建了RFW-A-400K，包含超过40万个可直接用于仿真的关节资产，覆盖500多个类别。实验表明，这些资产具有高结构和运动学有效性，并在物理模拟器中稳定执行。除了资产有效性外，使用RFW-A-400K训练还能提升在已见和未见类别上的部件级关节估计，而在仿真中通过检索和程序编辑资产训练的策略能够零样本迁移到真实关节物体上。",
-      "authors": [
-        "Yuanbo Lyu",
-        "Changjian Pan",
-        "Saining Zhang"
-      ],
-      "authors_all": [
-        "Yuanbo Lyu",
-        "Changjian Pan",
-        "Saining Zhang",
-        "Yi Yang",
-        "Peishuo Li",
-        "Zhiheng Li",
-        "Jialu Liu",
-        "Junhao Chen",
-        "Jiawei Weng",
-        "Yupeng Gao",
-        "Weiqing Xiao",
-        "Wenyi Li",
-        "Jiarui Guo",
-        "Rui Zhang",
-        "Jingrun Du",
-        "Weiyi Lin",
-        "Zenan Meng",
-        "Hu Wei",
-        "Lin Qu",
-        "Zongzheng Zhang",
-        "Hao Zhao",
-        "Chaojian Li"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-10-29",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-40333.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-40333-p2.jpg",
-        "assets/img/covers/arxiv-2610-40333-p3.jpg",
-        "assets/img/covers/arxiv-2610-40333-p4.jpg"
-      ],
-      "arxiv_id": "2610.40333",
-      "abs_url": "http://arxiv.org/abs/2610.40333v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.40333v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-40453",
-      "source": "arxiv",
-      "title": "PhysInsert: Physically Plausible Object Insertion with Geometric Priors and Bidirectional Object-Scene Interactions",
-      "title_zh": "PhysInsert：基于几何先验与双向对象-场景交互的物理合理对象插入",
-      "tldr_zh": "PhysInsert 框架通过几何先验和双向交互实现物理合理的对象插入。",
-      "cover_zh": "对象插入总穿帮？PhysInsert 让光照姿态全自动适配！",
-      "abstract_zh": "我们提出 PhysInsert，一个用于物理合理参考对象插入的框架，能够联合适应对象及其周围场景。现有方法通常依赖掩码输入、基于生成的配对或视角变化有限的训练对，导致姿态与光照适应以及双向对象-场景交互的约束不足。我们构建了 Insert World 数据集，包含严格对齐的 Blender 渲染反事实对以及跨视角和光照条件的对象参考。基于这些数据，几何引导适应模块在目标场景特征监督下，将 VGGT 几何流与图像和文本流耦合，以引导空间一致的插入。互补的 2D 对象-场景空间监督联合监督对象占用和环境变化，同时通过图像-文本注意力将空间指令定位到对象区域。我们引入了 PhysInsert-Bench，包含专门的跨环境和跨视角案例，要求超越外观复制的光照和姿态适应。在 PhysInsert-Bench 和 DreamBooth 上的实验表明图像保真度有所提升；用户研究进一步显示更准确的放置以及改进的光照整合、透视和姿态合理性。",
-      "authors": [
-        "Yue Gong",
-        "Le Zhang",
-        "Rui Chen"
-      ],
-      "authors_all": [
-        "Yue Gong",
-        "Le Zhang",
-        "Rui Chen",
-        "Song Chang",
-        "Xiaochao Qu",
-        "Luoqi Liu",
-        "Ting Liu",
-        "Yebin Liu"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-10-29",
-      "channels": [
-        "loco-manip-wbc"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-40453.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-40453-p2.jpg",
-        "assets/img/covers/arxiv-2610-40453-p3.jpg",
-        "assets/img/covers/arxiv-2610-40453-p4.jpg"
-      ],
-      "arxiv_id": "2610.40453",
-      "abs_url": "http://arxiv.org/abs/2610.40453v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.40453v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2610-40467",
       "source": "arxiv",
       "title": "InfantNet: A Large Scale Dataset for Infant Body Pose and Shape Estimation",
@@ -322536,8 +324392,17 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Johns Hopkins University",
+        "Sony Corporation of America",
+        "University of Washington",
+        "CISPA Helmholtz Center for Information Security"
+      ],
+      "method_tags": [
+        "3D pose and shape estimation",
+        "2D keypoint detection",
+        "fine-tuning"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -322582,107 +324447,19 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "National Institute of Advanced Industrial Science and Technology (AIST)",
+        "Nagoya Institute of Technology"
+      ],
+      "method_tags": [
+        "系统可控性分析",
+        "设计优化",
+        "接触式运动"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-40503",
-      "source": "arxiv",
-      "title": "Algebraic World Model: From Exploration to Proofs",
-      "title_zh": "代数世界模型：从探索到证明",
-      "tldr_zh": "AWM将环境交互转化为形式化数学模型，在Lean中证明不可达性并泛化预测。",
-      "cover_zh": "AI自己造数学理论？｜在不可能关卡上给出形式化证明",
-      "abstract_zh": "AI在数学领域取得了显著进展，能够在Lean中生成机器可验证的证明来解决挑战性问题，但通常依赖于预定义的数学定义和形式化规范。这引发了一个自然的问题：它能否对未知世界进行严格推理？我们引入了代数世界模型（AWM），这是一个将陌生环境中的交互转化为支持形式化推理的显式数学模型的框架。AWM探索环境并开发可执行的Python假设，不断根据观察结果测试和修正这些假设。然后，它将这些假设结构化为类型化对象和共享规则，通过范畴论引导的变换简化其结构，并在Lean 4中形式化所得模型以证明可达性和不可能性。AWM能够形式化证明一个目标不可达，甚至超越已探索的轨迹。在两个不可能的游戏关卡上，它构建了封闭的、内核检查的Lean证明，排除了所有六次运行中的每一个合法获胜序列，而配备编码工具的Claude Opus 5.5和GPT-6 Astra在十二次基线运行中均未产生任何证明。AWM的六个初始边界中有四个是正确的，而Opus 5.5为一个，GPT-6 Astra为零；仅给定存在更便宜获胜方式的反馈，AWM修正其规则并构建新证明，达到六分之六的正确边界。此外，AWM产生可解释的数学模型，其规则可以逐步检查和测试。在所有25个公开的ARC-AGI-3游戏中，这些模型使Lean能够重放所有183个关卡的获胜轨迹，并泛化到观察到的游戏之外，预测未见过的转换并检测游戏机制的变化。使用Claude Opus 5，AWM以99.9分通过所有关卡，而其认证的获胜轨迹仅使用人类基线43%的动作。",
-      "authors": [
-        "Guancheng Pan",
-        "Qixin Tan",
-        "Yang Yuan"
-      ],
-      "authors_all": [
-        "Guancheng Pan",
-        "Qixin Tan",
-        "Yang Yuan",
-        "Andrew Chi-Chih Yao"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-10-29",
-      "channels": [
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-40503.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-40503-p2.jpg",
-        "assets/img/covers/arxiv-2610-40503-p3.jpg",
-        "assets/img/covers/arxiv-2610-40503-p4.jpg"
-      ],
-      "arxiv_id": "2610.40503",
-      "abs_url": "http://arxiv.org/abs/2610.40503v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.40503v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-40565",
-      "source": "arxiv",
-      "title": "Gym-Anything for Robotics: Scaling physical simulations with digital agents",
-      "title_zh": "Gym-Anything for Robotics：用数字智能体扩展物理模拟",
-      "tldr_zh": "编码智能体自动创建机器人模拟，前沿模型测试平均奖励仅0.06。",
-      "cover_zh": "前沿模型全军覆没？这个模拟基准平均奖励只有0.06！",
-      "abstract_zh": "逼真、快速的机器人模拟能够支持具身AI模型的大规模训练，并迁移到真实世界。然而，尽管经过数十年的进展，现有的模拟仅覆盖了狭窄范围的真实世界任务和物理现象。核心瓶颈在于，创建更好的模拟需要大量专家努力，因此无法扩展。为解决这一问题，我们推出了Gym-Anything for Robotics，一个由编码智能体创建逼真机器人模拟的框架。我们的核心洞见是，模拟创建是一项编码智能体任务，因此编码智能体的改进直接转化为更丰富、更忠实的模拟。我们基于美国GDP数据选择模拟，以覆盖有经济价值的物理工作，定义了什么是好的模拟和好的任务，并开发了一个对抗性创建-审计循环，根据这些定义检查每个模拟和任务。利用这一流程，我们构建了RoboWorld，包含25个模拟，以及25个测试和175个训练RL环境，难度各异。即使是最好的前沿模型也在每个RoboWorld测试任务上失败，平均奖励仅为0.06。基于RoboWorld，我们引入了多种新方法帮助前沿模型提升，包括跨重复尝试的上下文学习、读取模拟器状态并在上下文中教导学生的特权教师、从模型自身特权经验中自辅助学习，以及生成跨多样场景演示以训练视觉-语言-动作模型（VLA，如$π_{0.5}$）的代码策略。每种方法都显著提升了性能。我们发布了流程、RL环境和基准以促进未来研究。代码和数据见https://gym-anything.github.io/robotics",
-      "authors": [
-        "Pranjal Aggarwal",
-        "Sean Welleck"
-      ],
-      "authors_all": [
-        "Pranjal Aggarwal",
-        "Sean Welleck"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-29",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-40565.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-40565-p2.jpg",
-        "assets/img/covers/arxiv-2610-40565-p3.jpg",
-        "assets/img/covers/arxiv-2610-40565-p4.jpg"
-      ],
-      "arxiv_id": "2610.40565",
-      "abs_url": "http://arxiv.org/abs/2610.40565v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.40565v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
+      "real_robot": "no",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -322721,112 +324498,14 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-40632",
-      "source": "arxiv",
-      "title": "SymAnt: Grounding Long-Horizon Action Anticipation with Adaptable Symbolic Priors",
-      "title_zh": "SymAnt：基于可适应符号先验的长时程动作预测",
-      "tldr_zh": "SymAnt结合符号先验与神经网络，从短观察中高效预测长时程动作。",
-      "cover_zh": "短观察也能预测长动作？符号先验让模型更懂你！",
-      "abstract_zh": "随着机器人和智能系统日益与人类互动，它们必须仅从短暂的观察中预测未来的长序列动作。纯神经网络模型通常需要大量观察来预测未来动作，且难以解释和调整，而符号先验提供了一种结构化的替代方案。为此，我们提出了SymAnt，一种新颖的神经符号方法，它将神经网络的表达力与场景图和知识图的结构化推理相结合。给定一段短视频，SymAnt对两个图进行联合搜索以构建符号上下文，从而能够对空间关系、对象属性、可供性和相关动作进行统一推理。该符号上下文作为迭代细化过程的先验，逐步生成并改进未来动作序列。通过将预测建立在符号上下文基础上，SymAnt以参数高效的方式从短观察窗口预测长时程动作，同时允许用户直接编辑底层知识以调整预测，而无需进一步训练。通过实验，我们展示了SymAnt的有效性，特别是在仅提供短观察上下文时，在五个多样化数据集上：Breakfast、50 Salads、EPIC-KITCHENS、EGTEA Gaze+和Assembly101。",
-      "authors": [
-        "Fnu Aryan",
-        "Yaqi Xie",
-        "Joseph Campbell"
+      "institutions": [
+        "North East University Bangladesh"
       ],
-      "authors_all": [
-        "Fnu Aryan",
-        "Yaqi Xie",
-        "Joseph Campbell",
-        "Woojun Kim",
-        "Kwonjoon Lee",
-        "Hossein Nourkhiz Mahjoub",
-        "Ehsan Moradi-Pari",
-        "Katia Sycara",
-        "Simon Stepputtis"
+      "method_tags": [
+        "Self-Supervised Learning",
+        "SimCLR",
+        "Segmentation Quality Assurance"
       ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-29",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-40632.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-40632-p2.jpg",
-        "assets/img/covers/arxiv-2610-40632-p3.jpg",
-        "assets/img/covers/arxiv-2610-40632-p4.jpg"
-      ],
-      "arxiv_id": "2610.40632",
-      "abs_url": "http://arxiv.org/abs/2610.40632v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.40632v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-40832",
-      "source": "arxiv",
-      "title": "EgoHSI3R: Online 4D Hand-Scene Interaction Reconstruction from Egocentric Video",
-      "title_zh": "EgoHSI3R：从第一人称视频在线重建4D手-场景交互",
-      "tldr_zh": "EgoHSI3R：在线联合重建手、相机与场景的4D交互。",
-      "cover_zh": "第一人称视频秒变4D手物交互｜在线重建无需逐序列优化",
-      "abstract_zh": "第一人称视频为具身学习提供了丰富的手-场景交互数据源，这需要在一个共享的3D世界中一致地恢复手、相机和场景。现有方法要么关注相机坐标系下的手，要么关注世界空间中的手部轨迹，而没有联合恢复场景点图和交互信息。因此，从这些专门预测中构建完整重建通常需要逐序列优化。我们提出EgoHSI3R，一个统一的、前馈的框架，用于从第一人称单目视频在线重建4D手-场景交互。为了联合恢复这些组件，它维护一个循环场景表示，随时间累积几何证据，并提供共享的世界空间和尺度。我们引入以手为中心的提示，融合预训练的手部先验和局部场景上下文，同时MANO顶点查询关注场景特征以预测密集的逐顶点接触。这些设计使得单个网络能够联合估计相机运动、密集场景几何、世界空间中的双侧MANO手以及逐顶点手部接触。尽管以因果方式运行，EgoHSI3R在评估方法中于ARCTIC上实现了最低的世界空间手部关节误差，同时比现有的世界空间手部重建流程推理更快，并具有竞争力的相机和场景重建精度。",
-      "authors": [
-        "Mingzhi Pei",
-        "Zhangchen Ye",
-        "Ruoqu Chen"
-      ],
-      "authors_all": [
-        "Mingzhi Pei",
-        "Zhangchen Ye",
-        "Ruoqu Chen",
-        "Liu Cao",
-        "Mengdi Xu"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-10-29",
-      "channels": [
-        "loco-manip-wbc"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-40832.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-40832-p2.jpg",
-        "assets/img/covers/arxiv-2610-40832-p3.jpg",
-        "assets/img/covers/arxiv-2610-40832-p4.jpg"
-      ],
-      "arxiv_id": "2610.40832",
-      "abs_url": "http://arxiv.org/abs/2610.40832v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.40832v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -322877,8 +324556,17 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Dartmouth College",
+        "Geisel School of Medicine at Dartmouth",
+        "Dartmouth Hitchcock Medical Center",
+        "Yale School of Medicine"
+      ],
+      "method_tags": [
+        "Atlas-weighted loss",
+        "nnU-Net",
+        "Ensemble"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -330159,6 +331847,272 @@
       ],
       "method_family": "",
       "real_robot": "no",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38184",
+      "source": "arxiv",
+      "title": "Same Scene, Different Story: Evaluating Robot Perception Across Scene Phases in the Wild",
+      "title_zh": "同一场景，不同故事：评估野外场景阶段中的机器人感知",
+      "tldr_zh": "提出新基准评估机器人感知模型在场景阶段变化下的鲁棒性。",
+      "cover_zh": "同一场景不同故事？机器人感知模型排名大洗牌！",
+      "abstract_zh": "机器人越来越多地直接使用现成的感知模型，而这些模型的错误会传播到后续动作中。然而，这些模型是按任务在各自的排行榜上排名的，而不是在机器人改变同一场景的过程中进行评估。我们提出了 coolname{}（Robot Perception X）：包含100个真实世界场景，使用商用RGB-D传感器在操作前、中、后捕获，并加上自我中心视角，为六个感知任务提供共享的真值。两个诊断指标——阶段鲁棒性 Φ 和最差阶段质量 𝒥_min——将每个模型置于统一尺度上。在49个模型和65次零样本评估中，正确的模型取决于任务和场景条件：深度和跟踪显示出显著的阶段效应（p<0.001），排名随提示模式和输入模态而变化，且没有评估同时达到 𝒥_min≥0.75 和 Φ≥0.86。coolname{} 能 pinpoint 每个模型在哪些阶段和场景难度层级上表现不佳；数据集和工具包已公开。项目页面见 https://irvlutd.github.io/RPX",
+      "authors": [
+        "Jishnu Jaykumar P",
+        "Itay Kadosh",
+        "Narendhiran Vijayakumar"
+      ],
+      "authors_all": [
+        "Jishnu Jaykumar P",
+        "Itay Kadosh",
+        "Narendhiran Vijayakumar",
+        "Srinanditha Kamath",
+        "Sai Haneesh Allu",
+        "Govind Tyagi Rangappa",
+        "Animesh Maheshwari",
+        "Jikai Wang",
+        "Yu Xiang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-27",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-38184.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38184-p2.jpg",
+        "assets/img/covers/arxiv-2611-38184-p3.jpg",
+        "assets/img/covers/arxiv-2611-38184-p4.jpg"
+      ],
+      "arxiv_id": "2611.38184",
+      "abs_url": "http://arxiv.org/abs/2611.38184v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38184v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 6,
+      "judge": {
+        "relevant": true,
+        "research_value": "medium",
+        "primary_channel": "manipulation",
+        "reason": "真实场景机器人感知基准，跨操作阶段评估49个模型，含数据集与工具，对操作感知选型有参考价值。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "UT Dallas",
+        "UF",
+        "IIIT Hyderabad",
+        "UT Austin"
+      ],
+      "method_tags": [
+        "benchmark",
+        "zero-shot evaluation",
+        "perception"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [
+        {
+          "kind": "mp4",
+          "url": "https://irvlutd.github.io/RPX/assets/videos/showcase.mp4",
+          "embed_url": "https://irvlutd.github.io/RPX/assets/videos/showcase.mp4",
+          "title": "RPX — Same Scene, Different Story: Evaluating Robot Perception Across Scene Phases in the Wild | IRVL UT Dallas",
+          "source": "project_page"
+        }
+      ],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38195",
+      "source": "arxiv",
+      "title": "Contingency Planning with Latent World Models under Irreversible Outcomes",
+      "title_zh": "不可逆结果下基于潜在世界模型的应急规划",
+      "tldr_zh": "提出CoLaP，用潜在世界模型在不可逆结果下进行应急规划，平均成功率最高。",
+      "cover_zh": "一次推演定生死？新规划器让不可逆失败代价高昂",
+      "abstract_zh": "潜在世界模型通过在紧凑的潜在空间中预测动作结果来进行规划。然而，这些规划器通常通过一次确定性推演及其与目标的潜在距离来评判一个计划。当环境是随机的且某些结果是不可逆时，这种方法就会失败。推演会平均可能的结果并隐藏风险，距离忽略了目标是否仍然可达，而固定的动作序列无法对新观测做出反应。为了解决这个问题，我们引入了应急潜在规划（CoLaP）。CoLaP 保持世界模型冻结，并从无奖励的离线数据中训练。它为每个计划采样多个未来，用学习到的非对称到达时间进行评分，使不可逆失败代价高昂，并让计划根据智能体将观察到的内容进行分支。我们在九个随机导航、到达和操作任务上评估了 CoLaP，它取得了最高的平均成功率。",
+      "authors": [
+        "Abdul Monaf Chowdhury",
+        "Syed Nazmus Sakib",
+        "Ahanaf Hasan Ariq"
+      ],
+      "authors_all": [
+        "Abdul Monaf Chowdhury",
+        "Syed Nazmus Sakib",
+        "Ahanaf Hasan Ariq",
+        "Chandak Chakma",
+        "Nafiul Haque",
+        "Shifat E Arman",
+        "Md Mehedi Hasan"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-11-27",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-38195.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38195-p2.jpg",
+        "assets/img/covers/arxiv-2611-38195-p3.jpg",
+        "assets/img/covers/arxiv-2611-38195-p4.jpg"
+      ],
+      "arxiv_id": "2611.38195",
+      "abs_url": "http://arxiv.org/abs/2611.38195v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38195v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 6,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "world-model",
+        "reason": "基于潜空间世界模型的应急规划，处理不可逆风险，属世界模型规划前沿，参考价值高。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "University of Dhaka",
+        "Daffodil International School",
+        "University of Oxford"
+      ],
+      "method_tags": [
+        "Latent World Model",
+        "Contingency Planning",
+        "Offline Learning"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38321",
+      "source": "arxiv",
+      "title": "Learned Differentiable Physics for Planning with and Designing Deformable-manipulation Tools",
+      "title_zh": "学习可微物理用于可变形物体操作工具的设计与规划",
+      "tldr_zh": "学习可微GNN动力学模型，用于可变形物体操作工具的设计与规划。",
+      "cover_zh": "机器人自己设计工具？可微物理模型让规划更准更高效",
+      "abstract_zh": "基于模型的规划需要能够在广泛场景配置下保持准确的动力学模型。对于可变形物体操作等问题，解析方法往往不够准确，而基于学习的技术在训练分布之外进行预测时常常出现幻觉。本文提出一种直接从机器人传感器数据学习动力学模型的方法，其精度足以支持设计和利用工具进行可变形物体操作的任务。我们的技术使用图神经网络（GNN），在来自真实机器人的RGB-D观测数据上训练，涵盖九种工具和三种不同的交互模式。我们为GNN引入了一种特征参数化方法，通过构造方式提供旋转和粒子密度不变性，并表明这对于泛化到新工具和新操作轨迹至关重要。在所有九种工具上训练后，我们的模型在“分布内”和“分布外”设置下均优于最先进的机器学习基线。我们的模型也比拟合相同数据的可微物质点法更准确，且每次规划器查询的成本低一个数量级。最后，其可微性允许我们使用基于梯度的优化进行高自由度规划。给定目标面团形状，我们的模型可以设计一个工具来实现该形状（以操作轨迹为条件），或者为最多4个夹爪生成操作轨迹以匹配目标形状。项目页面：https://anon-paper-sub.github.io/diffphys-tools/",
+      "authors": [
+        "Nielsen Cugito",
+        "Kelsey R. Allen"
+      ],
+      "authors_all": [
+        "Nielsen Cugito",
+        "Kelsey R. Allen"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-27",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-38321.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38321-p2.jpg",
+        "assets/img/covers/arxiv-2611-38321-p3.jpg",
+        "assets/img/covers/arxiv-2611-38321-p4.jpg"
+      ],
+      "arxiv_id": "2611.38321",
+      "abs_url": "http://arxiv.org/abs/2611.38321v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38321v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 6,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "可变形物体操作的可微物理学习模型，用于工具设计与轨迹规划，方法新颖且真机验证。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "University of British Columbia",
+        "Vector Institute"
+      ],
+      "method_tags": [
+        "Graph Neural Network",
+        "Differentiable Physics",
+        "Model-based Planning"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38496",
+      "source": "arxiv",
+      "title": "BFA-WAM: Bridging Future Motion and Robot Action Generation",
+      "title_zh": "BFA-WAM：连接未来运动与机器人动作生成",
+      "tldr_zh": "BFA-WAM 融合未来运动监督与世界条件调制，提升机器人动作生成。",
+      "cover_zh": "机器人动作生成新思路｜未来运动监督+世界条件调制，性能更强",
+      "abstract_zh": "世界动作模型（WAMs）利用预测性世界表示来指导机器人动作生成。然而，面向外观的预测仅间接监督运动，而逐词注意力并未明确将世界信息转化为动作层更新的共享调制。我们提出 BFA-WAM，一个将显式未来运动监督与世界条件动作细化相结合的框架。RGB-光流融合（RFF）使动作查询能够同时关注当前 RGB 特征和光流监督的未来特征，将预期位移与可见物体及其空间上下文联系起来。世界模型联合学习未来 RGB 和光流预测，并增加一步光流重建目标，在部署时使用的输入条件下监督未来运动特征。作为逐词特征检索的补充，世界条件调制（WCM）使用独立的观察和运动分支来总结观察到的 RGB 和未来光流特征。这些总结产生逐层的偏移、缩放和门控，在动作位置间共享，使动作细化以观察场景和预期运动为条件。在推理时，单次世界模型前向传递同时提供注意力缓存和调制残差，这些在动作去噪过程中被重用，而无需解码未来帧或在线估计光流。在多个基准上的大量实验证明了 BFA-WAM 的强大性能。代码可在 https://bfa-wam.github.io/ 获取。",
+      "authors": [
+        "Fengyuan Liu",
+        "Fu Rong",
+        "Shaoyu Chen"
+      ],
+      "authors_all": [
+        "Fengyuan Liu",
+        "Fu Rong",
+        "Shaoyu Chen",
+        "Hui Sun",
+        "Qian Zhang",
+        "Lefei Zhang"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-11-28",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-38496.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38496-p2.jpg",
+        "assets/img/covers/arxiv-2611-38496-p3.jpg",
+        "assets/img/covers/arxiv-2611-38496-p4.jpg"
+      ],
+      "arxiv_id": "2611.38496",
+      "abs_url": "http://arxiv.org/abs/2611.38496v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38496v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 6,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "world-model",
+        "reason": "世界动作模型，用未来运动与光流预测引导动作生成，属 world-model 与 manipulation 交叉，方法有新意。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Wuhan University",
+        "Horizon Robotics"
+      ],
+      "method_tags": [
+        "World Action Model",
+        "RGB-flow fusion",
+        "World-conditioned modulation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
       "training_summary": "",
       "demo_videos": [],
       "github": {},

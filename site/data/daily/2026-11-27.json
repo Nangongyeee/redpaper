@@ -1,6 +1,6 @@
 {
   "date": "2026-11-27",
-  "count": 27,
+  "count": 35,
   "papers": [
     {
       "id": "arxiv-2611-37735",
@@ -189,8 +189,8 @@
       "primary_category": "cs.RO",
       "published": "2026-11-27",
       "channels": [
-        "loco-manip-wbc",
         "manipulation",
+        "loco-manip-wbc",
         "locomotion"
       ],
       "badges": [
@@ -270,9 +270,9 @@
       "primary_category": "cs.RO",
       "published": "2026-11-27",
       "channels": [
-        "loco-manip-wbc",
         "manipulation",
-        "teleop"
+        "teleop",
+        "loco-manip-wbc"
       ],
       "badges": [
         {
@@ -738,6 +738,169 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2611-38170",
+      "source": "arxiv",
+      "title": "RT$^2$C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation",
+      "title_zh": "RT$^2$C：在实时分块中闭合触觉反馈回路以实现灵巧操作",
+      "tldr_zh": "RT$^2$C通过轻量触觉模块和反馈重放，在动作块内闭合触觉反馈回路。",
+      "cover_zh": "灵巧操作新突破｜触觉反馈实时闭环，动作块边界不再卡顿",
+      "abstract_zh": "灵巧操作需要快速、持续地适应变化的接触力，然而当前具有分块执行的视觉-语言-动作（VLA）模型难以在动作块内响应触觉反馈。当将逐步触觉细化引入异步实时分块（RTC）时，执行的动作可能偏离用于调节传入计划的固定动作前缀，从而在块边界处产生不连续的风险。我们提出RT$^2$C，它为冻结的主干网络配备了一个轻量级的反射触觉模块（RTM），以在动作块内部和跨动作块闭合触觉反馈回路。主干网络异步生成干净的动作计划。然后，RTM对每个计划进行轻度重新加噪，并在每个控制步骤中，基于缓存的视觉-语言特征以及最新的触觉和本体感觉反馈，对即将执行的动作的滑动窗口进行去噪。当新计划到达时，反馈重放机制确保传入的块继承其在主干推理期间错过的触觉修正，并无缝接管。在十个真实世界双臂灵巧任务上的评估证明，RT$^2$C在接触敏感操作上取得了显著增益。消融实验证实了新鲜触觉反馈和反馈重放的价值，以及与其他主干网络的兼容性。",
+      "authors": [
+        "Xingyu Ji",
+        "Tutian Tang",
+        "Wanli Xing"
+      ],
+      "authors_all": [
+        "Xingyu Ji",
+        "Tutian Tang",
+        "Wanli Xing",
+        "Wensi Huang",
+        "Cewu Lu",
+        "Kaifeng Zhang",
+        "Qiaojun Yu"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-27",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 上海 AI Lab"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ SJTU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ USTC"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-38170.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38170-p2.jpg",
+        "assets/img/covers/arxiv-2611-38170-p3.jpg",
+        "assets/img/covers/arxiv-2611-38170-p4.jpg"
+      ],
+      "arxiv_id": "2611.38170",
+      "abs_url": "http://arxiv.org/abs/2611.38170v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38170v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 40,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "灵巧手操作中触觉反馈闭环的实时分块方法，属操作VLA范畴，算法新颖且真机验证。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Shanghai Jiao Tong University",
+        "Sharpa",
+        "Shanghai Artificial Intelligence Laboratory",
+        "University of Science and Technology of China"
+      ],
+      "method_tags": [
+        "VLA",
+        "tactile feedback",
+        "action chunking"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38172",
+      "source": "arxiv",
+      "title": "Focus4Dex: Action-Guided Visual Information Selection and Utilization for Dexterous Manipulation",
+      "title_zh": "Focus4Dex：面向灵巧操作的动作引导视觉信息选择与利用",
+      "tldr_zh": "Focus4Dex通过动作引导的视觉区域选择与调制，提升灵巧操作成功率。",
+      "cover_zh": "灵巧操作新思路｜让机器人自己学会“看哪里”再动手",
+      "abstract_zh": "近期机器人硬件和基础模型的进展使得包括工具使用和可变形物体操作在内的复杂灵巧技能成为可能。然而，现有方法大多研究此类接触密集任务中的触觉和力反馈，细粒度视觉感知仍很大程度上未被充分探索。本文提出Focus4Dex，将任务关键的视觉发现与局部动作条件相结合，以解决精确灵巧操作中的“关注何处”和“如何操作”问题。我们的流程包含三个组件：（1）动作敏感视觉区域（AVR）发现，通过局部视觉扰动离线识别教师AVR；（2）在线AVR定位模块，由这些教师AVR监督，无需在线扰动即可实时预测AVR；（3）动作条件视觉调制，结合局部视觉特征和区域几何，通过门控自适应RMS归一化（AdaRMS）调制动作专家，同时保留全局场景表示。在涵盖工具使用和可变形物体操作的四个真实世界任务上评估，Focus4Dex达到50.5%的平均成功率，比最强基线高出12.5个百分点。全面的消融实验进一步验证了我们条件设计的有效性。",
+      "authors": [
+        "Wensi Huang",
+        "Yangkun Zhu",
+        "Tutian Tang"
+      ],
+      "authors_all": [
+        "Wensi Huang",
+        "Yangkun Zhu",
+        "Tutian Tang",
+        "Wanli Xing",
+        "Xingyu Ji",
+        "Yang Li",
+        "Feng Zhao",
+        "Kaifeng Zhang",
+        "Qiaojun Yu",
+        "Weinan Zhang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-27",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 上海 AI Lab"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ SJTU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ USTC"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-38172.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38172-p2.jpg",
+        "assets/img/covers/arxiv-2611-38172-p3.jpg",
+        "assets/img/covers/arxiv-2611-38172-p4.jpg"
+      ],
+      "arxiv_id": "2611.38172",
+      "abs_url": "http://arxiv.org/abs/2611.38172v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38172v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 40,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "灵巧操作中视觉聚焦与动作条件调制，真机四任务验证，属操作方向有价值工作",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "University of Science and Technology of China",
+        "Sharpa",
+        "Shanghai Artificial Intelligence Laboratory",
+        "Shanghai Jiao Tong University"
+      ],
+      "method_tags": [
+        "视觉运动控制",
+        "灵巧操作",
+        "动作条件化视觉调制"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2611-37830",
       "source": "arxiv",
       "title": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
@@ -872,6 +1035,75 @@
         "world-action model",
         "shared training",
         "corrective training"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38281",
+      "source": "arxiv",
+      "title": "Dex-S0: A Hand-Object Interaction Controller to Map Coarse Behaviors into Fine-Grained Actions",
+      "title_zh": "Dex-S0：将粗粒度行为映射为细粒度动作的手-物交互控制器",
+      "tldr_zh": "Dex-S0 将粗粒度行为先验转化为精确的灵巧手部动作。",
+      "cover_zh": "高层模型只会粗动作？Dex-S0 让手指精细操作喷雾瓶",
+      "abstract_zh": "尽管智能体模型在生成粗粒度机器人行为方面表现出色，但其直接应用于灵巧操作时，因缺乏精度和物理基础而受到瓶颈。这些高层模型成功规划宏观意图（例如朝向目标移动），但难以解决任务执行所需的细粒度交互，例如协调单个手指来操作喷雾瓶。我们提出 Dex-S0，一个局部手-物交互控制器，旨在将粗粒度行为先验转化为精确的灵巧动作。Dex-S0 被构造为下游局部策略，以通用策略提供的语义技能标签和粗粒度运动轨迹作为输入。通过本体感觉反馈和局部手腕深度观测对这些命令进行基础化，Dex-S0 动态地将粗粒度轨迹适应为解决任务所需的多指动作序列。我们在灵巧的模拟和真实世界任务上评估了 Dex-S0。项目页面：https://dexs0.com",
+      "authors": [
+        "Anas Houssaini",
+        "Francois Hogan",
+        "Kenneth Shaw"
+      ],
+      "authors_all": [
+        "Anas Houssaini",
+        "Francois Hogan",
+        "Kenneth Shaw",
+        "Mustafa Mukadam",
+        "Nur Muhammad Mahi Shafiullah",
+        "Homanga Bharadhwaj",
+        "Jitendra Malik",
+        "Julen Urain"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-27",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Jitendra Malik"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-38281.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38281-p2.jpg",
+        "assets/img/covers/arxiv-2611-38281-p3.jpg",
+        "assets/img/covers/arxiv-2611-38281-p4.jpg"
+      ],
+      "arxiv_id": "2611.38281",
+      "abs_url": "http://arxiv.org/abs/2611.38281v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38281v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 35,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "灵巧手精细操作控制器，将粗粒度行为映射为多指动作，真机+仿真验证，操作方向有参考价值。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Amazon FAR"
+      ],
+      "method_tags": [
+        "dexterous manipulation",
+        "hand-object interaction controller"
       ],
       "platform": [],
       "sim_stack": [],
@@ -1109,10 +1341,10 @@
       "id": "vid-youtube-QfGNLCojRvM",
       "source": "video_youtube",
       "title": "Unitree Embodied Avatar V3.0 Guardian",
-      "title_zh": "Unitree Embodied Avatar V3.0 Guardian",
-      "tldr_zh": "Unitree发布Embodied Avatar V3.0 Guardian，支持全身遥操作，同步率99.8%，延迟80毫秒。",
-      "cover_zh": "同步率99.8%！Unitree新遥操作让机器人实时同步",
-      "abstract_zh": "最大同步率99.8%，最小端到端延迟80毫秒。除了全自主模式外，机器人的实时全身遥操作一直是全球关注的重要领域。它能够实现复杂的远程操作、数据收集等任务。请安全友好地使用此功能。",
+      "title_zh": "宇树具身智能分身 V3.0 守护者",
+      "tldr_zh": "宇树发布具身分身 V3.0，支持全身遥操作与全自主模式。",
+      "cover_zh": "机器人分身来了｜同步率拉满，远程操作像亲临现场",
+      "abstract_zh": "最高同步率达 99.8%，最低端到端延迟为 80 ms。除全自主模式外，机器人的实时全身遥操作也一直是全球关注的重要方向，它能够支持复杂的远程操作、数据采集等任务。请安全、友好地使用这一功能。",
       "authors": [],
       "authors_all": [],
       "primary_category": "video",
@@ -1541,6 +1773,69 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2611-38331",
+      "source": "arxiv",
+      "title": "AnSER: Learning Ankle and Stepping Exploitation for Robust Humanoid Control based on Reduced-Order Representations",
+      "title_zh": "AnSER：基于降阶表示学习踝关节与踏步利用的鲁棒人形控制",
+      "tldr_zh": "AnSER 统一脚步规划与全身控制，利用 GRF 减少踏步，实现鲁棒人形运动。",
+      "cover_zh": "人形机器人新突破｜能少走一步就少走一步，稳得自然",
+      "abstract_zh": "本文提出 AnSER，一种端到端强化学习（RL）框架，用于鲁棒的双足运动，在单一策略中统一了脚步规划与全身控制。该策略联合预测踏步参数（包括脚部位置和时机）以及腿关节目标位置。这些踏步参数用于生成期望的脚部和发散运动分量（DCM）轨迹，而关节级 PD 控制器跟踪生成的运动，形成统一的运动流水线。为了引导策略学习，我们使用踝关节恢复条件（ARC），这是一种从 DCM 和压力中心（CoP）动力学推导出的解析准则，用于识别可通过 CoP 调制恢复的扰动。ARC 鼓励策略尽可能利用地面反作用力（GRF）进行平衡控制，并仅在需要踏步时调整脚部位置和时机。此外，AnSER 通过将 DCM 端点纳入奖励塑造来优化脚步规划，促进快速恢复和收敛到期望运动。进一步，AnSER 使用降阶表示作为机器人状态，包括机器人的腿部和质心（CoM）量。通过仅用腿关节调节机器人的 CoM，AnSER 自然允许任意上半身运动，而无需任务特定训练。大量仿真和硬件实验表明，AnSER 通过利用 GRF 减少不必要的踏步，实现了自然且鲁棒的运动，同时在具有挑战性的扰动下优于纯基于模型和端到端学习的基线。",
+      "authors": [
+        "Yashuai Yan",
+        "Tobias Egle",
+        "Christian Ott"
+      ],
+      "authors_all": [
+        "Yashuai Yan",
+        "Tobias Egle",
+        "Christian Ott",
+        "Dongheui Lee"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-27",
+      "channels": [
+        "loco-manip-wbc",
+        "locomotion"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-38331.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38331-p2.jpg",
+        "assets/img/covers/arxiv-2611-38331-p3.jpg",
+        "assets/img/covers/arxiv-2611-38331-p4.jpg"
+      ],
+      "arxiv_id": "2611.38331",
+      "abs_url": "http://arxiv.org/abs/2611.38331v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38331v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 20,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "locomotion",
+        "reason": "提出统一落脚规划与全身控制的RL双足运动框架，含降阶表示与ARC准则，仿真与真机验证，对足式控制有参考价值。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "TU Wien",
+        "DLR"
+      ],
+      "method_tags": [
+        "Reinforcement Learning",
+        "Whole-body Control",
+        "Footstep Planning"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "vid-bilibili-BV1i91xzwEKv",
       "source": "video_bilibili",
       "title": "宇树 身外化身V3.0 守护",
@@ -1795,6 +2090,75 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2611-38361",
+      "source": "arxiv",
+      "title": "WorldEdge: Persistent Task-Driven World Expansion",
+      "title_zh": "WorldEdge：持久任务驱动的世界扩展",
+      "tldr_zh": "WorldEdge框架实现持久任务驱动的3D世界扩展，保留历史并高效生成任务。",
+      "cover_zh": "任务驱动世界扩展｜碰撞率仅0.53%！",
+      "abstract_zh": "近期3D生成技术的进展已能创建多样且可交互的环境，但大多数方法专注于构建孤立场景，而非随任务演化的持久世界。支持此类世界需要在保留现有结构和过去交互结果的同时，适应新的任务需求。我们提出WorldEdge，一个用于持久任务驱动世界扩展的框架，它将任务生成、世界构建和可选的执行反馈耦合起来。给定当前世界及其交互历史，WorldEdge生成可行的任务，指导添加与任务相关的物体、经过验证的布局和铰接结构的连通房间。每次扩展都保留现有几何形状、物体身份和交互状态，而执行反馈可以为后续任务提供信息。我们构建了一个包含480个场景和3,581个任务的任务数据集。实验表明，在任务条件环境生成、历史依赖任务生成和布局有效性方面，WorldEdge优于现有方法。WorldEdge在符号化下一任务生成中达到98.9%的产出率，生成布局中物体碰撞率仅为0.53%。WorldEdge进一步为评估机器人策略和视频世界模型提供持久交互环境，推动了随连续任务和交互而增长的3D世界构建。我们的代码和数据即将公开。",
+      "authors": [
+        "Liantian Shan",
+        "Runyi Yang",
+        "Yang Zhang"
+      ],
+      "authors_all": [
+        "Liantian Shan",
+        "Runyi Yang",
+        "Yang Zhang",
+        "Chuling Li",
+        "Yuqi Lin",
+        "Jialin Yu",
+        "Zhenyu Zhang",
+        "Danda Pani Paudel",
+        "Mengyue Yang"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-11-27",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-38361.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38361-p2.jpg",
+        "assets/img/covers/arxiv-2611-38361-p3.jpg",
+        "assets/img/covers/arxiv-2611-38361-p4.jpg"
+      ],
+      "arxiv_id": "2611.38361",
+      "abs_url": "http://arxiv.org/abs/2611.38361v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38361v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 12,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "world-model",
+        "reason": "持久化任务驱动3D世界扩展，明确用于评估机器人策略与视频世界模型，属世界模型方向。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "University of Bristol",
+        "INSAIT, Sofia University \"St. Kliment Ohridski\"",
+        "University of Nottingham",
+        "University of Bath"
+      ],
+      "method_tags": [
+        "task-driven world generation",
+        "3D scene generation",
+        "LLM"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2611-37954",
       "source": "arxiv",
       "title": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
@@ -1906,6 +2270,208 @@
       ],
       "method_family": "",
       "real_robot": "no",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38184",
+      "source": "arxiv",
+      "title": "Same Scene, Different Story: Evaluating Robot Perception Across Scene Phases in the Wild",
+      "title_zh": "同一场景，不同故事：评估野外场景阶段中的机器人感知",
+      "tldr_zh": "提出新基准评估机器人感知模型在场景阶段变化下的鲁棒性。",
+      "cover_zh": "同一场景不同故事？机器人感知模型排名大洗牌！",
+      "abstract_zh": "机器人越来越多地直接使用现成的感知模型，而这些模型的错误会传播到后续动作中。然而，这些模型是按任务在各自的排行榜上排名的，而不是在机器人改变同一场景的过程中进行评估。我们提出了 coolname{}（Robot Perception X）：包含100个真实世界场景，使用商用RGB-D传感器在操作前、中、后捕获，并加上自我中心视角，为六个感知任务提供共享的真值。两个诊断指标——阶段鲁棒性 Φ 和最差阶段质量 𝒥_min——将每个模型置于统一尺度上。在49个模型和65次零样本评估中，正确的模型取决于任务和场景条件：深度和跟踪显示出显著的阶段效应（p<0.001），排名随提示模式和输入模态而变化，且没有评估同时达到 𝒥_min≥0.75 和 Φ≥0.86。coolname{} 能 pinpoint 每个模型在哪些阶段和场景难度层级上表现不佳；数据集和工具包已公开。项目页面见 https://irvlutd.github.io/RPX",
+      "authors": [
+        "Jishnu Jaykumar P",
+        "Itay Kadosh",
+        "Narendhiran Vijayakumar"
+      ],
+      "authors_all": [
+        "Jishnu Jaykumar P",
+        "Itay Kadosh",
+        "Narendhiran Vijayakumar",
+        "Srinanditha Kamath",
+        "Sai Haneesh Allu",
+        "Govind Tyagi Rangappa",
+        "Animesh Maheshwari",
+        "Jikai Wang",
+        "Yu Xiang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-27",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-38184.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38184-p2.jpg",
+        "assets/img/covers/arxiv-2611-38184-p3.jpg",
+        "assets/img/covers/arxiv-2611-38184-p4.jpg"
+      ],
+      "arxiv_id": "2611.38184",
+      "abs_url": "http://arxiv.org/abs/2611.38184v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38184v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 6,
+      "judge": {
+        "relevant": true,
+        "research_value": "medium",
+        "primary_channel": "manipulation",
+        "reason": "真实场景机器人感知基准，跨操作阶段评估49个模型，含数据集与工具，对操作感知选型有参考价值。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "UT Dallas",
+        "UF",
+        "IIIT Hyderabad",
+        "UT Austin"
+      ],
+      "method_tags": [
+        "benchmark",
+        "zero-shot evaluation",
+        "perception"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [
+        {
+          "kind": "mp4",
+          "url": "https://irvlutd.github.io/RPX/assets/videos/showcase.mp4",
+          "embed_url": "https://irvlutd.github.io/RPX/assets/videos/showcase.mp4",
+          "title": "RPX — Same Scene, Different Story: Evaluating Robot Perception Across Scene Phases in the Wild | IRVL UT Dallas",
+          "source": "project_page"
+        }
+      ],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38195",
+      "source": "arxiv",
+      "title": "Contingency Planning with Latent World Models under Irreversible Outcomes",
+      "title_zh": "不可逆结果下基于潜在世界模型的应急规划",
+      "tldr_zh": "提出CoLaP，用潜在世界模型在不可逆结果下进行应急规划，平均成功率最高。",
+      "cover_zh": "一次推演定生死？新规划器让不可逆失败代价高昂",
+      "abstract_zh": "潜在世界模型通过在紧凑的潜在空间中预测动作结果来进行规划。然而，这些规划器通常通过一次确定性推演及其与目标的潜在距离来评判一个计划。当环境是随机的且某些结果是不可逆时，这种方法就会失败。推演会平均可能的结果并隐藏风险，距离忽略了目标是否仍然可达，而固定的动作序列无法对新观测做出反应。为了解决这个问题，我们引入了应急潜在规划（CoLaP）。CoLaP 保持世界模型冻结，并从无奖励的离线数据中训练。它为每个计划采样多个未来，用学习到的非对称到达时间进行评分，使不可逆失败代价高昂，并让计划根据智能体将观察到的内容进行分支。我们在九个随机导航、到达和操作任务上评估了 CoLaP，它取得了最高的平均成功率。",
+      "authors": [
+        "Abdul Monaf Chowdhury",
+        "Syed Nazmus Sakib",
+        "Ahanaf Hasan Ariq"
+      ],
+      "authors_all": [
+        "Abdul Monaf Chowdhury",
+        "Syed Nazmus Sakib",
+        "Ahanaf Hasan Ariq",
+        "Chandak Chakma",
+        "Nafiul Haque",
+        "Shifat E Arman",
+        "Md Mehedi Hasan"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-11-27",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-38195.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38195-p2.jpg",
+        "assets/img/covers/arxiv-2611-38195-p3.jpg",
+        "assets/img/covers/arxiv-2611-38195-p4.jpg"
+      ],
+      "arxiv_id": "2611.38195",
+      "abs_url": "http://arxiv.org/abs/2611.38195v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38195v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 6,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "world-model",
+        "reason": "基于潜空间世界模型的应急规划，处理不可逆风险，属世界模型规划前沿，参考价值高。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "University of Dhaka",
+        "Daffodil International School",
+        "University of Oxford"
+      ],
+      "method_tags": [
+        "Latent World Model",
+        "Contingency Planning",
+        "Offline Learning"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2611-38321",
+      "source": "arxiv",
+      "title": "Learned Differentiable Physics for Planning with and Designing Deformable-manipulation Tools",
+      "title_zh": "学习可微物理用于可变形物体操作工具的设计与规划",
+      "tldr_zh": "学习可微GNN动力学模型，用于可变形物体操作工具的设计与规划。",
+      "cover_zh": "机器人自己设计工具？可微物理模型让规划更准更高效",
+      "abstract_zh": "基于模型的规划需要能够在广泛场景配置下保持准确的动力学模型。对于可变形物体操作等问题，解析方法往往不够准确，而基于学习的技术在训练分布之外进行预测时常常出现幻觉。本文提出一种直接从机器人传感器数据学习动力学模型的方法，其精度足以支持设计和利用工具进行可变形物体操作的任务。我们的技术使用图神经网络（GNN），在来自真实机器人的RGB-D观测数据上训练，涵盖九种工具和三种不同的交互模式。我们为GNN引入了一种特征参数化方法，通过构造方式提供旋转和粒子密度不变性，并表明这对于泛化到新工具和新操作轨迹至关重要。在所有九种工具上训练后，我们的模型在“分布内”和“分布外”设置下均优于最先进的机器学习基线。我们的模型也比拟合相同数据的可微物质点法更准确，且每次规划器查询的成本低一个数量级。最后，其可微性允许我们使用基于梯度的优化进行高自由度规划。给定目标面团形状，我们的模型可以设计一个工具来实现该形状（以操作轨迹为条件），或者为最多4个夹爪生成操作轨迹以匹配目标形状。项目页面：https://anon-paper-sub.github.io/diffphys-tools/",
+      "authors": [
+        "Nielsen Cugito",
+        "Kelsey R. Allen"
+      ],
+      "authors_all": [
+        "Nielsen Cugito",
+        "Kelsey R. Allen"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-27",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2611-38321.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-38321-p2.jpg",
+        "assets/img/covers/arxiv-2611-38321-p3.jpg",
+        "assets/img/covers/arxiv-2611-38321-p4.jpg"
+      ],
+      "arxiv_id": "2611.38321",
+      "abs_url": "http://arxiv.org/abs/2611.38321v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38321v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 6,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "可变形物体操作的可微物理学习模型，用于工具设计与轨迹规划，方法新颖且真机验证。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "University of British Columbia",
+        "Vector Institute"
+      ],
+      "method_tags": [
+        "Graph Neural Network",
+        "Differentiable Physics",
+        "Model-based Planning"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},

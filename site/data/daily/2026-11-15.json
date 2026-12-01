@@ -1,6 +1,6 @@
 {
   "date": "2026-11-15",
-  "count": 2,
+  "count": 3,
   "papers": [
     {
       "id": "arxiv-2611-19771",
@@ -160,6 +160,87 @@
           "source": "project_page"
         }
       ],
+      "github": {},
+      "source_tags": [
+        "llm_discover"
+      ]
+    },
+    {
+      "id": "arxiv-2611-20273",
+      "source": "arxiv_discover",
+      "title": "DexFormer 2.0: Towards a Cross-Embodiment Foundation Policy for Dexterous Grasping",
+      "title_zh": "DexFormer 2.0：面向灵巧抓取的跨具身基础策略",
+      "tldr_zh": "DexFormer 2.0 用单一策略实现跨具身灵巧抓取，在未见臂手对上达到51%成功率。",
+      "cover_zh": "一个策略搞定所有机械臂手？未见组合也能抓！",
+      "abstract_zh": "灵巧抓取策略通常针对单一机械臂与单一机械手配对训练。每新增一个配对就需要独立策略，策略数量随臂和手的增加而增长。我们探究单一策略能否控制多种臂-手组合，并泛化到未见过的配对和手。难点在于机器人的关节数量、布局和动力学各异，其观测与动作缺乏通用接口。我们提出 DexFormer 2.0，一个用于跨具身灵巧抓取的单一强化学习策略。它将每个机器人映射到带有效性掩码的规范关节接口，通过受运动学树偏置的注意力编码每个关节的形态，并利用 Transformer-XL 记忆从近期交互中推断具身相关动力学。在四种臂和六种手的 18 种组合上训练后，该策略在已见组合上达到 89% 的稳定成功率，在六个未见的臂-手对上达到 51%，优于 GRU 和 DexFormer 1.0 基线。无需微调，它还能用四种新手型抓取，并通过重定向用于平行夹爪。消融实验表明，记忆、运动学树偏置和更广泛的配对覆盖均对迁移至关重要。在物理 Flexiv 臂上，蒸馏学生策略从仿真零样本迁移至两种手（包括一个未见配对）。项目网站：https://davidlxu.github.io/dexformer2-web/。",
+      "authors": [
+        "Lixin Xu",
+        "Ke Zhang",
+        "Xinyu Liu"
+      ],
+      "authors_all": [
+        "Lixin Xu",
+        "Ke Zhang",
+        "Xinyu Liu",
+        "Jie Tan",
+        "Senming Tan",
+        "Jiaju Yin",
+        "Yating Feng",
+        "Xiaoyi Lin",
+        "Xiyue Dong",
+        "Renjing Xu"
+      ],
+      "primary_category": "",
+      "published": "2026-11-15",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ HKUST"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2611-20273.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2611-20273-p2.jpg",
+        "assets/img/covers/arxiv-2611-20273-p3.jpg",
+        "assets/img/covers/arxiv-2611-20273-p4.jpg"
+      ],
+      "arxiv_id": "2611.20273",
+      "abs_url": "http://arxiv.org/abs/2611.20273v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.20273v2",
+      "venue": "",
+      "venue_announced": "",
+      "score": 40,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "跨本体灵巧抓取基础策略，统一关节接口+注意力+记忆，真机零样本迁移，操作方向参考价值高。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "HKUST(GZ)",
+        "BrainCo",
+        "Chongqing University",
+        "Wuhan University"
+      ],
+      "method_tags": [
+        "Reinforcement Learning",
+        "cross-embodiment",
+        "dexterous grasping"
+      ],
+      "platform": [
+        "Flexiv arm",
+        "Revo3",
+        "LEAP"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
       "github": {},
       "source_tags": [
         "llm_discover"

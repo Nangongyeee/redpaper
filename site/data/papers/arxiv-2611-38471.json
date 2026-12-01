@@ -1,0 +1,123 @@
+{
+  "id": "arxiv-2611-38471",
+  "source": "arxiv",
+  "title": "Tiny Dreamer: Lightweight World Models for RGB UAV Control",
+  "title_zh": "Tiny Dreamer：用于RGB无人机控制的轻量级世界模型",
+  "abstract": "Vision-based UAV control requires temporal reasoning within limited onboard computing budgets, while actuator mismatch complicates the prediction of action outcomes. We present Tiny Dreamer, a lightweight world-model framework designed to reduce online computation and improve policy learning under actuator variation. A Dynamic Routing Network (DRNet) adaptively activates directional, local, and spectral branches with low-rank channel mixing, while a causal Transformer summarizes RGB and command history. Actuator-Conditioned Imagination (ACI) conditions a few-step latent generator on thrust gain, response lag, and command delay, keeping the actuator domain fixed throughout each imagined rollout. We use imagined rollouts from the world model to train the actor and critic. During flight, the visual encoder and causal Transformer process RGB and command history, and the actor issues commands to the low-level flight controller, which stabilizes the UAV. Experiments show that routing reduces active computation and inference latency while retaining competitive control performance. Actuator conditioning improves long-horizon prediction and reduces tracking error under the evaluated shifts, with zero-shot trajectory tracking demonstrated on a physical UAV. Dynamic routing reduces active computation by 32.1% and P95 inference latency by 13.9% relative to all-branch execution, and scheduled ACI reduces zero-shot tracking RMSE on the P450 by 17.0% relative to unconditioned actuator randomization.",
+  "abstract_zh": "基于视觉的无人机控制需要在有限的机载计算预算内进行时序推理，而执行器失配使得动作结果的预测变得复杂。我们提出Tiny Dreamer，一个轻量级世界模型框架，旨在减少在线计算并改善执行器变化下的策略学习。动态路由网络（DRNet）通过低秩通道混合自适应激活方向、局部和频谱分支，而因果Transformer则总结RGB和指令历史。执行器条件想象（ACI）将少步潜在生成器以推力增益、响应滞后和指令延迟为条件，在每次想象推演中保持执行器域固定。我们使用世界模型的想象推演来训练演员和评论家。在飞行过程中，视觉编码器和因果Transformer处理RGB和指令历史，演员向低级飞行控制器发出指令，后者稳定无人机。实验表明，路由减少了活跃计算和推理延迟，同时保持了有竞争力的控制性能。执行器条件化改善了长期预测，并在评估的偏移下减少了跟踪误差，在物理无人机上展示了零样本轨迹跟踪。相对于全分支执行，动态路由将活跃计算减少了32.1%，P95推理延迟减少了13.9%，而调度ACI相对于无条件执行器随机化，将P450上的零样本跟踪RMSE减少了17.0%。",
+  "tldr_zh": "轻量级世界模型Tiny Dreamer通过动态路由和执行器条件想象，降低无人机控制计算并提升跟踪性能。",
+  "cover_zh": "无人机控制新突破｜轻量世界模型让计算直降三成",
+  "authors": [
+    {
+      "name": "Mengzhao Li",
+      "affiliation": ""
+    },
+    {
+      "name": "Zijing Zhang",
+      "affiliation": ""
+    },
+    {
+      "name": "Ruixin Wang",
+      "affiliation": ""
+    },
+    {
+      "name": "Muhan Lyu",
+      "affiliation": ""
+    },
+    {
+      "name": "Jifeng Hu",
+      "affiliation": ""
+    },
+    {
+      "name": "Jinwu Gao",
+      "affiliation": ""
+    },
+    {
+      "name": "Huajun Chen",
+      "affiliation": ""
+    },
+    {
+      "name": "Yi Chang",
+      "affiliation": ""
+    },
+    {
+      "name": "Hechang Chen",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO"
+  ],
+  "published": "2026-11-28",
+  "updated": "2026-11-28",
+  "arxiv_id": "2611.38471",
+  "pdf_url": "https://arxiv.org/pdf/2611.38471v1",
+  "abs_url": "http://arxiv.org/abs/2611.38471v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2611-38471.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2611-38471-p2.jpg",
+    "assets/img/covers/arxiv-2611-38471-p3.jpg",
+    "assets/img/covers/arxiv-2611-38471-p4.jpg"
+  ],
+  "channels": [
+    "world-model"
+  ],
+  "badges": [
+    {
+      "kind": "lab",
+      "label": "⭐ ZJU"
+    }
+  ],
+  "related_links": [],
+  "page_count": 11,
+  "source_tags": [],
+  "score": 40,
+  "score_breakdown": [
+    {
+      "id": "famous_lab",
+      "label": "顶尖实验室出品",
+      "points": 25,
+      "hint": "命中 “ZJU” 关键词"
+    },
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 12,
+      "hint": "频道关键词命中 4 个（world model、world models、dreamer、long-horizon prediction）"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 11 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "medium",
+    "primary_channel": "world-model",
+    "reason": "轻量世界模型用于无人机控制，含latent imagination与actor-critic训练，属world-model范畴，方法有参考价值。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "Jilin University",
+    "Zhejiang University"
+  ],
+  "method_tags": [
+    "World Model",
+    "Model-based RL",
+    "Actuator Conditioning"
+  ],
+  "platform": [
+    "P450"
+  ],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "yes",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}
