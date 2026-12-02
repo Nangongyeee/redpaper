@@ -3,6 +3,215 @@
   "count": 37,
   "papers": [
     {
+      "id": "arxiv-2610-32966",
+      "source": "arxiv",
+      "title": "ViT-H: Generative Video-To-Humanoid Control with Motion Tracking Feedback",
+      "title_zh": "ViT-H：基于运动跟踪反馈的生成式视频到人形机器人控制",
+      "tldr_zh": "ViT-H 用扩散模型从视频直接生成人形机器人运动，并用跟踪反馈优化可执行性。",
+      "cover_zh": "跳过重建重定向！ViT-H 用扩散模型直接生成人形动作，跟踪反馈让可执行性飙升",
+      "abstract_zh": "从单目人类视频中学习人形机器人控制，为获取多样化的全身行为提供了一种可扩展的途径。然而，现有的重建-重定向-跟踪流水线由于各中间阶段独立优化，在系统级可扩展性上受限，且无法利用下游跟踪反馈直接优化参考运动的可执行性。我们提出 ViT-H，一个遵循生成-跟踪范式的视频到人形机器人控制框架。ViT-H 利用扩散模型直接从视频生成人形机器人参考运动，绕过人类运动重建和重定向，并利用运动跟踪结果通过直接偏好优化对生成器进行后训练。我们进一步引入一种自回归变体，实现延迟低于 400 毫秒的实时人形机器人视频遥操作。在 Unitree G1 上的大量实验表明，ViT-H 在运动质量和可执行性上均优于最先进的重建-重定向-跟踪流水线。我们进一步表明，ViT-H 随模型规模以及预训练和后训练数据规模的良好扩展，并且运动跟踪反馈在不同运动跟踪器上持续提升可执行性。",
+      "authors": [
+        "Zimo He",
+        "Tianyi Bian",
+        "Zizhong Yang"
+      ],
+      "authors_all": [
+        "Zimo He",
+        "Tianyi Bian",
+        "Zizhong Yang",
+        "Hongjie Li",
+        "Nan Jiang",
+        "Jieming Cui",
+        "Baoxiong Jia",
+        "Yizhou Wang",
+        "Siyuan Huang",
+        "Yixin Zhu"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-23",
+      "channels": [
+        "loco-manip-wbc",
+        "teleop"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 北大"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Siyuan Huang"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-32966.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-32966-p2.jpg",
+        "assets/img/covers/arxiv-2610-32966-p3.jpg",
+        "assets/img/covers/arxiv-2610-32966-p4.jpg"
+      ],
+      "arxiv_id": "2610.32966",
+      "abs_url": "http://arxiv.org/abs/2610.32966v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.32966v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 65,
+      "judge": {},
+      "institutions": [
+        "Peking University",
+        "Beijing Institute for General Artificial Intelligence",
+        "State Key Lab of General AI",
+        "Embodied Intelligence Lab, PKU-Wuhan Institute for AI"
+      ],
+      "method_tags": [
+        "Diffusion Policy",
+        "Direct Preference Optimization",
+        "Motion Tracking"
+      ],
+      "platform": [
+        "Unitree G1"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-32969",
+      "source": "arxiv",
+      "title": "DexPort: A Hand-Held Skill Interface for Dexterous Hand Data Collection",
+      "title_zh": "DexPort：一种用于灵巧手数据收集的手持技能接口",
+      "tldr_zh": "DexPort手持接口用少量技能收集灵巧手演示，无需机器人即可训练策略。",
+      "cover_zh": "不用机器人也能采数据？这个手持接口让灵巧手技能直接复制！",
+      "abstract_zh": "收集高质量演示仍然是学习灵巧操作的核心瓶颈。遥操作记录可执行的机器人动作，但需要完整的机器人设置，并将协调多个手指关节的负担放在操作员身上。人类演示更容易收集，但其运动必须被估计并重定向到机器人，且不直接提供机器人动作。在本文中，我们介绍了DexPort，一种用于高自由度机器人手的便携式数据收集接口。它在收集和部署时使用相同的手部硬件，避免了手部具身差距，并记录命令的关节目标和测量的关节状态。我们的关键观察是，少量技能可以支持广泛的灵巧任务。在收集过程中，操作员移动手持接口来指定机器人手腕运动，并选择或调整协调手指运动的技能。这消除了独立控制每个关节的需要，同时保留了精确抓取和手内操作等行为。我们在多个真实世界任务和非结构化环境中收集演示，无需机器人手臂。然后，我们使用行为克隆直接在记录的手腕运动和手部命令上训练视觉运动策略，无需技能标签。我们在4个任务上进行评估：多样物体的拾取和放置、使用手内工具的拧螺丝、需要同时抓取和拉动的抽屉存放，以及双臂扫描任务。我们使用便携式设备在实验室和野外环境中收集了超过2,500个演示。在我们的任务中，使用记录的机器人命令而不是状态时，我们看到了从11%到64%的改进，而使用野外数据时任务成功率从36%到78%的改进。",
+      "authors": [
+        "Amber Xie",
+        "Jiawei Fu",
+        "Xiaofeng Guo"
+      ],
+      "authors_all": [
+        "Amber Xie",
+        "Jiawei Fu",
+        "Xiaofeng Guo",
+        "Carmelo Sferrazza",
+        "Guanya Shi",
+        "Haozhi Qi"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-23",
+      "channels": [
+        "manipulation",
+        "teleop"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Stanford"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Guanya Shi"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-32969.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-32969-p2.jpg",
+        "assets/img/covers/arxiv-2610-32969-p3.jpg",
+        "assets/img/covers/arxiv-2610-32969-p4.jpg"
+      ],
+      "arxiv_id": "2610.32969",
+      "abs_url": "http://arxiv.org/abs/2610.32969v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.32969v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 65,
+      "judge": {},
+      "institutions": [
+        "Amazon FAR (Frontier AI & Robotics)",
+        "Stanford University",
+        "UC San Diego"
+      ],
+      "method_tags": [
+        "Behavior Cloning",
+        "Visuomotor Policy",
+        "Dexterous Manipulation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-32977",
+      "source": "arxiv",
+      "title": "UniAction: Unified Action Conditioning for World Models",
+      "title_zh": "UniAction：面向世界模型的统一动作条件化框架",
+      "tldr_zh": "UniAction统一异质动作条件化，联合训练超越专家模型。",
+      "cover_zh": "异质动作也能统一建模？联合训练竟反超专家模型！",
+      "abstract_zh": "用于条件化世界模型的动作具有高度异质性，因此现有的动作条件化世界模型通常针对单一动作类型构建，导致本就有限的动作标注数据被分散到不同模型中。我们提出 UniAction，一个统一的动作条件化框架，将任意动作表示为稀疏的动作元素集合，每个元素具有离散的语义身份和连续的时空定位坐标。通过将这些坐标直接映射到预训练视频模型的原生位置空间，UniAction 使异质动作能够在相同的时空结构内条件化共享的世界模型。我们进一步引入基数校准注意力，以解决不同动作表示粒度带来的偏差。我们在四种代表性动作形式（力、相机控制、手部姿态和机器人姿态）上评估 UniAction。UniAction 在动作跟随方面优于其他条件化方案，且单一联合训练模型超越了针对特定动作的专家模型，表明异质动作数据受益于统一模型和联合训练。",
+      "authors": [
+        "Bowen Xue",
+        "Zizhang Li",
+        "Hong-Xing Yu"
+      ],
+      "authors_all": [
+        "Bowen Xue",
+        "Zizhang Li",
+        "Hong-Xing Yu",
+        "Jiajun Wu"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-10-23",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Stanford"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Jiajun Wu"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-32977.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-32977-p2.jpg",
+        "assets/img/covers/arxiv-2610-32977-p3.jpg",
+        "assets/img/covers/arxiv-2610-32977-p4.jpg"
+      ],
+      "arxiv_id": "2610.32977",
+      "abs_url": "http://arxiv.org/abs/2610.32977v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.32977v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 57,
+      "judge": {},
+      "institutions": [
+        "Stanford University"
+      ],
+      "method_tags": [
+        "World Model",
+        "action conditioning",
+        "video generation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-32381",
       "source": "arxiv_discover",
       "title": "UniWorld: A Unified World Model for Real-Time Visual World Simulation",
@@ -81,296 +290,28 @@
       ]
     },
     {
-      "id": "vid-bilibili-BV1vynb6tEcf",
-      "source": "video_bilibili",
-      "title": "作为智元「AI WAVE」七连发第二弹，一站式全流程具身智能作业平台 Genie Studio 2.0 正式对外发布。",
-      "title_zh": "作为智元「AI WAVE」七连发第二弹，一站式全流程具身智能作业平台 Genie Studio 2.0 正式对外发布。",
-      "tldr_zh": "平台由三大核心模块组成：Flywheel 具身模型迭代开发平台、Agent 模块化作业编排平台、Monitor 多机舰队",
-      "cover_zh": "平台由三大核心模块组成：Flywheel 具身模型迭代开发平台、Agent 模块化作业编排平台、Monitor 多机舰队",
-      "abstract_zh": "平台由三大核心模块组成：Flywheel 具身模型迭代开发平台、Agent 模块化作业编排平台、Monitor 多机舰队运维平台，完整覆盖「采‑训‑测‑推‑编‑管」全生命周期，补齐机器人从模型能力到真实上岗的关键短板，最快 7 天即可完成全新作业场景从 0 到 1 的部署验证。",
-      "authors": [],
-      "authors_all": [],
-      "primary_category": "video",
-      "published": "2026-10-23",
-      "channels": [
-        "loco-manip-wbc"
-      ],
-      "badges": [
-        {
-          "kind": "lab",
-          "label": "⭐ AgiBot"
-        }
-      ],
-      "cover_image": "",
-      "preview_pages": [],
-      "arxiv_id": "",
-      "abs_url": "https://www.bilibili.com/video/BV1vynb6tEcf",
-      "pdf_url": "",
-      "venue": "",
-      "venue_announced": "",
-      "score": 46,
-      "judge": {},
-      "institutions": [
-        "智元AGIBOT"
-      ],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [
-        {
-          "kind": "bilibili",
-          "url": "https://www.bilibili.com/video/BV1vynb6tEcf",
-          "embed_url": "https://player.bilibili.com/player.html?bvid=BV1vynb6tEcf&high_quality=1&autoplay=0",
-          "title": "作为智元「AI WAVE」七连发第二弹，一站式全流程具身智能作业平台 Genie Studio 2.0 正式对外发布。",
-          "source": "channel"
-        }
-      ],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "vid-bilibili-BV162nx6bEfx",
-      "source": "video_bilibili",
-      "title": "智元远征A3 x 成都宽窄巷子：2026 年8月25日‑10月22日，远征 A3 落地成都宽窄巷子核心游览区",
-      "title_zh": "智元远征A3 x 成都宽窄巷子：2026 年8月25日‑10月22日，远征 A3 落地成都宽窄巷子核心游览区",
-      "tldr_zh": "连续稳定运营 59 天。累计人机交互成功29022次，主动迎宾3365次，设备在线总时长737小时，系统可用率99%以上",
-      "cover_zh": "连续稳定运营 59 天。累计人机交互成功29022次，主动迎宾3365次，设备在线总时长737小时，系统可用率99%以上",
-      "abstract_zh": "连续稳定运营 59 天。累计人机交互成功29022次，主动迎宾3365次，设备在线总时长737小时，系统可用率99%以上，承接超70%常规咨询，成为景区智慧文旅特色打卡点。",
-      "authors": [],
-      "authors_all": [],
-      "primary_category": "video",
-      "published": "2026-10-23",
-      "channels": [
-        "loco-manip-wbc"
-      ],
-      "badges": [
-        {
-          "kind": "lab",
-          "label": "⭐ AgiBot"
-        }
-      ],
-      "cover_image": "",
-      "preview_pages": [],
-      "arxiv_id": "",
-      "abs_url": "https://www.bilibili.com/video/BV162nx6bEfx",
-      "pdf_url": "",
-      "venue": "",
-      "venue_announced": "",
-      "score": 43,
-      "judge": {},
-      "institutions": [
-        "智元AGIBOT"
-      ],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [
-        {
-          "kind": "bilibili",
-          "url": "https://www.bilibili.com/video/BV162nx6bEfx",
-          "embed_url": "https://player.bilibili.com/player.html?bvid=BV162nx6bEfx&high_quality=1&autoplay=0",
-          "title": "智元远征A3 x 成都宽窄巷子：2026 年8月25日‑10月22日，远征 A3 落地成都宽窄巷子核心游览区",
-          "source": "channel"
-        }
-      ],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "vid-bilibili-BV1Qan86sEpz",
-      "source": "video_bilibili",
-      "title": "全球约70个国家的伙伴齐聚2026世界物理AI大会",
-      "title_zh": "全球约70个国家的伙伴齐聚2026世界物理AI大会",
-      "tldr_zh": "10月22日，2026世界物理AI大会暨宇树合作伙伴生态大会圆满举行。这是宇树UNITREE注册成立十周年之际的一次集中",
-      "cover_zh": "10月22日，2026世界物理AI大会暨宇树合作伙伴生态大会圆满举行。这是宇树UNITREE注册成立十周年之际的一次集中",
-      "abstract_zh": "10月22日，2026世界物理AI大会暨宇树合作伙伴生态大会圆满举行。这是宇树UNITREE注册成立十周年之际的一次集中呈现，也是物理AI从技术概念走向产业协作的一次同场检验。",
-      "authors": [],
-      "authors_all": [],
-      "primary_category": "video",
-      "published": "2026-10-23",
-      "channels": [
-        "locomotion"
-      ],
-      "badges": [
-        {
-          "kind": "lab",
-          "label": "⭐ Unitree"
-        }
-      ],
-      "cover_image": "",
-      "preview_pages": [],
-      "arxiv_id": "",
-      "abs_url": "https://www.bilibili.com/video/BV1Qan86sEpz",
-      "pdf_url": "",
-      "venue": "",
-      "venue_announced": "",
-      "score": 43,
-      "judge": {},
-      "institutions": [
-        "宇树科技"
-      ],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [
-        {
-          "kind": "bilibili",
-          "url": "https://www.bilibili.com/video/BV1Qan86sEpz",
-          "embed_url": "https://player.bilibili.com/player.html?bvid=BV1Qan86sEpz&high_quality=1&autoplay=0",
-          "title": "全球约70个国家的伙伴齐聚2026世界物理AI大会",
-          "source": "channel"
-        }
-      ],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-32966",
+      "id": "arxiv-2610-32657",
       "source": "arxiv",
-      "title": "ViT-H: Generative Video-To-Humanoid Control with Motion Tracking Feedback",
-      "title_zh": "ViT-H：基于运动跟踪反馈的生成式视频到人形机器人控制",
-      "tldr_zh": "ViT-H 用扩散模型从视频直接生成人形机器人运动，并用跟踪反馈优化可执行性。",
-      "cover_zh": "跳过重建重定向！ViT-H 用扩散模型直接生成人形动作，跟踪反馈让可执行性飙升",
-      "abstract_zh": "从单目人类视频中学习人形机器人控制，为获取多样化的全身行为提供了一种可扩展的途径。然而，现有的重建-重定向-跟踪流水线由于各中间阶段独立优化，在系统级可扩展性上受限，且无法利用下游跟踪反馈直接优化参考运动的可执行性。我们提出 ViT-H，一个遵循生成-跟踪范式的视频到人形机器人控制框架。ViT-H 利用扩散模型直接从视频生成人形机器人参考运动，绕过人类运动重建和重定向，并利用运动跟踪结果通过直接偏好优化对生成器进行后训练。我们进一步引入一种自回归变体，实现延迟低于 400 毫秒的实时人形机器人视频遥操作。在 Unitree G1 上的大量实验表明，ViT-H 在运动质量和可执行性上均优于最先进的重建-重定向-跟踪流水线。我们进一步表明，ViT-H 随模型规模以及预训练和后训练数据规模的良好扩展，并且运动跟踪反馈在不同运动跟踪器上持续提升可执行性。",
+      "title": "DT-JEPA: Learning to Predict Future Representations for Decision-Making",
+      "title_zh": "DT-JEPA：学习预测未来表示以进行决策",
+      "tldr_zh": "DT-JEPA用JEPA在潜在空间预测未来表示，提升离线RL泛化。",
+      "cover_zh": "决策Transformer新突破｜不靠奖励也能预训练，离线RL泛化更强",
+      "abstract_zh": "决策Transformer（DT）通过以预期未来回报和历史轨迹为条件生成动作，在各种离线强化学习（RL）任务中表现出强大性能。然而，将预期未来回报作为条件并不能完整描述未来，因为具有不同状态转移和行为的轨迹可能共享相似的回报。此外，预期未来回报本质上依赖于任务特定的奖励函数，这使得策略学习依赖于奖励标注数据集，并限制了其向具有相似但未见奖励的任务的可扩展性。最近，联合嵌入预测架构（JEPA）作为一种基于自监督学习的世界模型范式崭露头角，它在潜在空间中学习未来动态的预测表示，而不是在原始空间中重建未来状态。受JEPA启发，我们提出DT-JEPA，一个离线预训练和在线微调框架，从无奖励的离线轨迹中学习通用知识，并实现对未见任务的出色适应。我们设计了一种新颖的概率预测器来建模潜在空间中未来表示的条件分布，而不是预测单个确定性未来嵌入，从而同时捕捉预测信息和未来动态的不确定性。理论上，我们证明：1）JEPA目标旨在最大化历史表示与未来轨迹之间互信息的变分下界；2）预测性未来条件策略学习允许一个具有O(N^{-1/4})估计项的有限样本性能界。在D4RL基准上的实验表明，DT-JEPA在不同离线RL任务中实现高效适应，优于传统的基于DT的方法和其他离线RL方法。",
       "authors": [
-        "Zimo He",
-        "Tianyi Bian",
-        "Zizhong Yang"
+        "Changxu Ni",
+        "Yiyang Ni",
+        "Jun Li"
       ],
       "authors_all": [
-        "Zimo He",
-        "Tianyi Bian",
-        "Zizhong Yang",
-        "Hongjie Li",
-        "Nan Jiang",
-        "Jieming Cui",
-        "Baoxiong Jia",
-        "Yizhou Wang",
-        "Siyuan Huang",
-        "Yixin Zhu"
+        "Changxu Ni",
+        "Yiyang Ni",
+        "Jun Li",
+        "Feiran You",
+        "Hongyang Du",
+        "Haitao Zhao",
+        "Shi Jin"
       ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-23",
-      "channels": [
-        "loco-manip-wbc",
-        "teleop"
-      ],
-      "badges": [
-        {
-          "kind": "lab",
-          "label": "⭐ Siyuan Huang"
-        }
-      ],
-      "cover_image": "assets/img/covers/arxiv-2610-32966.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-32966-p2.jpg",
-        "assets/img/covers/arxiv-2610-32966-p3.jpg",
-        "assets/img/covers/arxiv-2610-32966-p4.jpg"
-      ],
-      "arxiv_id": "2610.32966",
-      "abs_url": "http://arxiv.org/abs/2610.32966v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.32966v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 40,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-32969",
-      "source": "arxiv",
-      "title": "DexPort: A Hand-Held Skill Interface for Dexterous Hand Data Collection",
-      "title_zh": "DexPort：一种用于灵巧手数据收集的手持技能接口",
-      "tldr_zh": "DexPort手持接口用少量技能收集灵巧手演示，无需机器人即可训练策略。",
-      "cover_zh": "不用机器人也能采数据？这个手持接口让灵巧手技能直接复制！",
-      "abstract_zh": "收集高质量演示仍然是学习灵巧操作的核心瓶颈。遥操作记录可执行的机器人动作，但需要完整的机器人设置，并将协调多个手指关节的负担放在操作员身上。人类演示更容易收集，但其运动必须被估计并重定向到机器人，且不直接提供机器人动作。在本文中，我们介绍了DexPort，一种用于高自由度机器人手的便携式数据收集接口。它在收集和部署时使用相同的手部硬件，避免了手部具身差距，并记录命令的关节目标和测量的关节状态。我们的关键观察是，少量技能可以支持广泛的灵巧任务。在收集过程中，操作员移动手持接口来指定机器人手腕运动，并选择或调整协调手指运动的技能。这消除了独立控制每个关节的需要，同时保留了精确抓取和手内操作等行为。我们在多个真实世界任务和非结构化环境中收集演示，无需机器人手臂。然后，我们使用行为克隆直接在记录的手腕运动和手部命令上训练视觉运动策略，无需技能标签。我们在4个任务上进行评估：多样物体的拾取和放置、使用手内工具的拧螺丝、需要同时抓取和拉动的抽屉存放，以及双臂扫描任务。我们使用便携式设备在实验室和野外环境中收集了超过2,500个演示。在我们的任务中，使用记录的机器人命令而不是状态时，我们看到了从11%到64%的改进，而使用野外数据时任务成功率从36%到78%的改进。",
-      "authors": [
-        "Amber Xie",
-        "Jiawei Fu",
-        "Xiaofeng Guo"
-      ],
-      "authors_all": [
-        "Amber Xie",
-        "Jiawei Fu",
-        "Xiaofeng Guo",
-        "Carmelo Sferrazza",
-        "Guanya Shi",
-        "Haozhi Qi"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-23",
-      "channels": [
-        "manipulation",
-        "teleop"
-      ],
-      "badges": [
-        {
-          "kind": "lab",
-          "label": "⭐ Guanya Shi"
-        }
-      ],
-      "cover_image": "assets/img/covers/arxiv-2610-32969.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-32969-p2.jpg",
-        "assets/img/covers/arxiv-2610-32969-p3.jpg",
-        "assets/img/covers/arxiv-2610-32969-p4.jpg"
-      ],
-      "arxiv_id": "2610.32969",
-      "abs_url": "http://arxiv.org/abs/2610.32969v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.32969v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 40,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-32977",
-      "source": "arxiv",
-      "title": "UniAction: Unified Action Conditioning for World Models",
-      "title_zh": "UniAction：面向世界模型的统一动作条件化框架",
-      "tldr_zh": "UniAction统一异质动作条件化，联合训练超越专家模型。",
-      "cover_zh": "异质动作也能统一建模？联合训练竟反超专家模型！",
-      "abstract_zh": "用于条件化世界模型的动作具有高度异质性，因此现有的动作条件化世界模型通常针对单一动作类型构建，导致本就有限的动作标注数据被分散到不同模型中。我们提出 UniAction，一个统一的动作条件化框架，将任意动作表示为稀疏的动作元素集合，每个元素具有离散的语义身份和连续的时空定位坐标。通过将这些坐标直接映射到预训练视频模型的原生位置空间，UniAction 使异质动作能够在相同的时空结构内条件化共享的世界模型。我们进一步引入基数校准注意力，以解决不同动作表示粒度带来的偏差。我们在四种代表性动作形式（力、相机控制、手部姿态和机器人姿态）上评估 UniAction。UniAction 在动作跟随方面优于其他条件化方案，且单一联合训练模型超越了针对特定动作的专家模型，表明异质动作数据受益于统一模型和联合训练。",
-      "authors": [
-        "Bowen Xue",
-        "Zizhang Li",
-        "Hong-Xing Yu"
-      ],
-      "authors_all": [
-        "Bowen Xue",
-        "Zizhang Li",
-        "Hong-Xing Yu",
-        "Jiajun Wu"
-      ],
-      "primary_category": "cs.CV",
+      "primary_category": "cs.LG",
       "published": "2026-10-23",
       "channels": [
         "world-model"
@@ -378,24 +319,506 @@
       "badges": [
         {
           "kind": "lab",
-          "label": "⭐ Jiajun Wu"
+          "label": "⭐ HKU"
         }
       ],
-      "cover_image": "assets/img/covers/arxiv-2610-32977.jpg",
+      "cover_image": "assets/img/covers/arxiv-2610-32657.jpg",
       "preview_pages": [
-        "assets/img/covers/arxiv-2610-32977-p2.jpg",
-        "assets/img/covers/arxiv-2610-32977-p3.jpg",
-        "assets/img/covers/arxiv-2610-32977-p4.jpg"
+        "assets/img/covers/arxiv-2610-32657-p2.jpg",
+        "assets/img/covers/arxiv-2610-32657-p3.jpg",
+        "assets/img/covers/arxiv-2610-32657-p4.jpg"
       ],
-      "arxiv_id": "2610.32977",
-      "abs_url": "http://arxiv.org/abs/2610.32977v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.32977v1",
+      "arxiv_id": "2610.32657",
+      "abs_url": "http://arxiv.org/abs/2610.32657v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.32657v1",
       "venue": "",
       "venue_announced": "",
-      "score": 32,
+      "score": 40,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Southeast University",
+        "Jiangsu Second Normal University",
+        "The University of Hong Kong",
+        "National University of Defense Technology"
+      ],
+      "method_tags": [
+        "JEPA",
+        "offline RL",
+        "Decision Transformer"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-32554",
+      "source": "arxiv",
+      "title": "HGWM: Hierarchical Graph-Guided World Model for Zero-Shot Object Navigation via Graph Matching",
+      "title_zh": "HGWM：基于图匹配的分层图引导世界模型用于零样本物体导航",
+      "tldr_zh": "HGWM 用图匹配融合 LLM 先验与空间记忆，提升零样本物体导航成功率。",
+      "cover_zh": "LLM 先验+图匹配｜零样本导航成功率反超 WMNav",
+      "abstract_zh": "零样本物体导航要求具身智能体在保留先前观察证据的同时选择搜索方向。HGWM 将 LLM 生成的房间锚点先验与持久空间语义记忆相结合。粗阶段以 0-10 分为候选朝向分配视觉语义分数；细阶段衡量观察到的物体、房间上下文与目标先验之间的符号兼容性。阶段依赖融合将这些分数与 LLM 方向推荐结合，再进行局部动作选择。在 HM3D v0.1 上，所报告的 HGWM 配置达到 62.6% 成功率（SR）和 31.5% 路径长度加权成功率（SPL），而 WMNav 为 58.1% 和 31.2%。在 MP3D 上，对应值为 46.8% 和 17.9%，而对比方法为 45.4% 和 17.2%。结果表明成功率点估计更高，路径效率略有提升。在 HM3D v0.2 上，完整模型获得 74.4% SR 和 31.9% SPL。额外的组件消融使 SR 降低 0.9-2.3 个百分点，SPL 降低 0.6-1.5 点。这些是作者报告的聚合测量结果。配套实现通过了离线测试；回合级重跑记录不可用。评估仅限于模拟环境。",
+      "authors": [
+        "I-tak Ieong",
+        "Hao Tang"
+      ],
+      "authors_all": [
+        "I-tak Ieong",
+        "Hao Tang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-23",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ 北大"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-32554.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-32554-p2.jpg",
+        "assets/img/covers/arxiv-2610-32554-p3.jpg",
+        "assets/img/covers/arxiv-2610-32554-p4.jpg"
+      ],
+      "arxiv_id": "2610.32554",
+      "abs_url": "http://arxiv.org/abs/2610.32554v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.32554v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 39,
+      "judge": {},
+      "institutions": [
+        "Tsinghua University",
+        "Peking University"
+      ],
+      "method_tags": [
+        "LLM",
+        "graph matching",
+        "zero-shot object navigation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "no",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-32776",
+      "source": "arxiv",
+      "title": "Predictive Long-Horizon Progress Modeling with Action-Aware Quantification",
+      "title_zh": "预测性长时程进度建模与动作感知量化",
+      "tldr_zh": "提出动作感知量化与NimCritic，实现长时程机器人操作进度建模。",
+      "cover_zh": "机器人进度评估新突破｜NimCritic让长时程任务反馈更精准",
+      "abstract_zh": "定量且密集的任务进度反馈对于机器人操作中的数据整理、策略评估和强化学习至关重要。现有的进度标注通常依赖于主观人工判断的稀疏关键帧标记，限制了其可扩展性和跨任务一致性，尤其是在长时程操作中。为了克服这些挑战，我们提出了动作感知量化，一种统一的进度规范，通过视觉语言模型（VLM）将长时程轨迹分解为对象级子任务，并分配加权动作信用以捕捉细粒度的执行动态。利用VLM自动标注和人工校准，我们构建了一个800+小时的训练视频数据集和LOOM，一个包含19,618个人工校准评估帧的长时程进度基准。为了建模这些密集的进度动态，我们引入了NimCritic，一个通过联合视频-进度学习训练的预测性进度评论家。我们进一步结合了历史进度扰动以减轻序列漂移，并设计了一个对比视频-进度对齐目标，通过相互 grounding 中间视觉动态和去噪进度轨迹来桥接不对称的专家流。NimCritic在已建立的视频进度基准（VPB）和LOOM上匹配或超越了最先进的过程奖励模型（PRMs），在VPB上以约65%的终端成功准确率（TSA）超越了GVL（GPT-6-Sol）。在大规模RoboArena策略评估基准上，它还能以约97%的整体召回率检索出人类选择的成功轨迹。这些结果确立了动作感知量化作为机器人操作中密集进度反馈的可扩展基础。",
+      "authors": [
+        "Tianchi Xu",
+        "Yalin Zheng",
+        "Yangxin Zhu"
+      ],
+      "authors_all": [
+        "Tianchi Xu",
+        "Yalin Zheng",
+        "Yangxin Zhu",
+        "Ruonan Ren",
+        "Zheng Fu",
+        "Yunlong Wang",
+        "Yuanxin Zhong"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-23",
+      "channels": [
+        "loco-manip-wbc",
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ 北大"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-32776.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-32776-p2.jpg",
+        "assets/img/covers/arxiv-2610-32776-p3.jpg",
+        "assets/img/covers/arxiv-2610-32776-p4.jpg"
+      ],
+      "arxiv_id": "2610.32776",
+      "abs_url": "http://arxiv.org/abs/2610.32776v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.32776v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 39,
+      "judge": {},
+      "institutions": [
+        "RIMBOT",
+        "Tsinghua University",
+        "Peking University"
+      ],
+      "method_tags": [
+        "VLM",
+        "Video-Progress Learning",
+        "Process Reward Model"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-32965",
+      "source": "arxiv",
+      "title": "RynnUnify: Towards Unified Embodied Brain",
+      "title_zh": "RynnUnify：迈向统一具身大脑",
+      "tldr_zh": "RynnUnify 统一具身理解、视觉规划与机器人控制。",
+      "cover_zh": "16B 统一模型玩转具身智能｜理解、规划、控制全包了",
+      "abstract_zh": "我们提出 RynnUnify，一个 16B 的统一具身模型，通过交错的视频-语言推理将强大的具身理解与长时程视觉规划相结合。其能力涵盖空间推理、物理预测和定位，将物理世界的理解与跨连续子任务的视觉预期联系起来。基于这些能力，我们进一步通过强化学习开发了一个智能体扩展，以选择性地使用视频预测来推理未观察到的状态和交互结果。我们还开发了完整 RynnUnify 模型的世界-动作扩展，将其理解和预测能力转化为机器人控制。为了评估这些能力，我们引入了 Rynn-VP 和 Rynn-GEU，用于长时程视觉规划和预期推理。实验表明，RynnUnify 在评估的统一多模态模型中取得了最高的平均具身理解分数，并将 Rynn-VP 总体分数比 Cosmos 3 Nano 提高了 9.75 分。其智能体扩展将 Rynn-GEU 平均值比直接推理提高了 6.0 分，而世界-动作扩展在 20 个选定的复合 RoboCasa365 任务上取得了 51.5% 的成功率，在三个真实机器人任务上平均成功率为 46.7%。这些结果共同确立了 RynnUnify 作为具身理解、视觉规划和机器人控制的共享基础，向统一具身大脑迈出了一步。",
+      "authors": [
+        "Minghao Zhu",
+        "Bohan Hou",
+        "Kun Xiang"
+      ],
+      "authors_all": [
+        "Minghao Zhu",
+        "Bohan Hou",
+        "Kun Xiang",
+        "Zixuan Wang",
+        "Yinzhou Tang",
+        "Yifei Yang",
+        "Zhikai Wang",
+        "Tianyi Zhang",
+        "Kehan Li",
+        "Haoyu Zhao",
+        "Siteng Huang",
+        "Leigang Qu",
+        "Sicong Leng",
+        "Dongchi Huang",
+        "Mingxiu Chen",
+        "Shijian Lu",
+        "Yue Wang",
+        "Xiaodan Liang",
+        "Zhenyu Zeng",
+        "Deli Zhao",
+        "Chengju Liu",
+        "Jianfei Yang",
+        "Xin Li"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-23",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 阿里"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-32965.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-32965-p2.jpg",
+        "assets/img/covers/arxiv-2610-32965-p3.jpg",
+        "assets/img/covers/arxiv-2610-32965-p4.jpg"
+      ],
+      "arxiv_id": "2610.32965",
+      "abs_url": "http://arxiv.org/abs/2610.32965v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.32965v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 39,
+      "judge": {},
+      "institutions": [
+        "DAMO Academy, Alibaba Group",
+        "Hupan Lab"
+      ],
+      "method_tags": [
+        "reinforcement learning",
+        "video-language reasoning",
+        "world-action model"
+      ],
+      "platform": [
+        "Astribot S1"
+      ],
+      "sim_stack": [
+        "RoboCasa365"
+      ],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-32971",
+      "source": "arxiv",
+      "title": "RobustRLlib: A Unified Library and Benchmark for Robust Reinforcement Learning Algorithms",
+      "title_zh": "RobustRLlib：面向鲁棒强化学习算法的统一库与基准",
+      "tldr_zh": "RobustRLlib统一17种鲁棒RL算法，提供基准评估能力边界。",
+      "cover_zh": "鲁棒RL算法大乱斗｜这个库一次集齐17种，还告诉你谁更强",
+      "abstract_zh": "鲁棒强化学习（RL）对于可靠的实际部署至关重要，因为策略可能在各种变化和干扰下失效。现有的鲁棒RL算法提供了丰富的机制和原则，但两个主要障碍限制了它们更广泛的潜力：算法可重用性有限，以及经验能力边界不清晰。我们推出了RobustRLlib，一个以算法为中心的库和基准，旨在解决这两个挑战。它在统一接口下集成了17种代表性的鲁棒在线、离线和安全RL算法，显著提高了可重用性，并提供了一个增强的评估平台，涵盖多样化的现实世界变化以及先进的类人机器人和视觉-语言-动作任务。通过对273种扰动配置的系统评估，我们提供了当前鲁棒RL算法的最新能力图谱，揭示了它们仍然有效的领域以及持续存在重大鲁棒性差距的地方。作为一个开源、用户友好的平台，RobustRLlib提供了一个可复现且可扩展的代码库，用于将现有方法应用于新问题并开发新的鲁棒RL算法。",
+      "authors": [
+        "Xi Chen",
+        "Fengqi Hu",
+        "Zeyu Shen"
+      ],
+      "authors_all": [
+        "Xi Chen",
+        "Fengqi Hu",
+        "Zeyu Shen",
+        "Jiaying Xu",
+        "Shangding Gu",
+        "Pan Xu",
+        "Anqi Liu",
+        "Laixi Shi"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-10-23",
+      "channels": [
+        "manipulation",
+        "sim2real"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Berkeley (BAIR)"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ UCSD"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-32971.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-32971-p2.jpg",
+        "assets/img/covers/arxiv-2610-32971-p3.jpg",
+        "assets/img/covers/arxiv-2610-32971-p4.jpg"
+      ],
+      "arxiv_id": "2610.32971",
+      "abs_url": "http://arxiv.org/abs/2610.32971v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.32971v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 39,
+      "judge": {},
+      "institutions": [
+        "JHU",
+        "UCSD",
+        "UC Berkeley",
+        "Duke"
+      ],
+      "method_tags": [
+        "Robust RL",
+        "benchmark",
+        "sim-to-real"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-32978",
+      "source": "arxiv",
+      "title": "SceneBloom: Agentic Indoor Environment Generation with Realistic and Diverse Layouts for Embodied Learning",
+      "title_zh": "SceneBloom：面向具身学习的逼真多样布局的智能体室内环境生成",
+      "tldr_zh": "SceneBloom智能体框架生成逼真室内布局，无碰撞且提升导航策略泛化。",
+      "cover_zh": "终于不用手工搭场景｜这个智能体框架让仿真环境直接可用",
+      "abstract_zh": "训练可泛化的具身智能体需要逼真、多样且可直接用于仿真的室内环境。语言引导方法支持语义规划和物体级推理，但精确的空间定位仍然困难。视觉生成模型提供了关于合理布局的丰富先验，但其输出需要几何推理才能成为物理有效的3D场景。我们提出SceneBloom，一个智能体框架，将视觉布局采样与契约引导的3D编译相结合。分层采样器利用扩散先验在功能区内生成家具布局。编译器则利用从每个提案中提取的关系来指导几何拟合和局部姿态校正。在五种房间类型上，SceneBloom在比较方法中获得了最高的视觉质量和物理稳定性，并且是唯一没有检测到网格碰撞和越界物体的方法。其布局也比所有比较基线更接近真实房间的分布。在这些逼真场景中训练的物体导航策略在留出的真实扫描数据上比在等量真实训练扫描上训练的策略取得了更高的成功率。代码见 https://github.com/Tinaliu0123/scenebloom。",
+      "authors": [
+        "Yuhan Liu",
+        "Lianhui Qin",
+        "Shenji Wan"
+      ],
+      "authors_all": [
+        "Yuhan Liu",
+        "Lianhui Qin",
+        "Shenji Wan"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-10-23",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ UCSD"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-32978.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-32978-p2.jpg",
+        "assets/img/covers/arxiv-2610-32978-p3.jpg",
+        "assets/img/covers/arxiv-2610-32978-p4.jpg"
+      ],
+      "arxiv_id": "2610.32978",
+      "abs_url": "http://arxiv.org/abs/2610.32978v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.32978v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 39,
+      "judge": {},
+      "institutions": [
+        "New York University",
+        "University of California, San Diego"
+      ],
+      "method_tags": [
+        "Diffusion",
+        "Agentic Framework",
+        "3D Scene Generation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-32941",
+      "source": "arxiv",
+      "title": "If at First You Don't Succeed, Backtrack: Lightweight Recovery for Frozen VLAs",
+      "title_zh": "如果一开始不成功，就回溯：冻结VLA的轻量级恢复机制",
+      "tldr_zh": "轻量失败预测头让冻结VLA在失败前回溯重试，显著提升长时任务成功率。",
+      "cover_zh": "冻结VLA也能自救？失败前回溯重试，长时任务成功率飙升！",
+      "abstract_zh": "视觉-语言-动作（VLA）模型在机器人操作上表现良好，但一旦其自身动作导致进入训练数据几乎未覆盖的状态，就会变得脆弱。从此类失败中恢复通常需要恢复演示、策略重训练或推理时的单独模型。我们提出Backtrack，一种用于冻结VLA的轻量级失败检测与恢复机制，无需上述任何一项。一个小的失败预测头仅使用冻结策略的结果标记轨迹进行训练，读取VLA现有的内部表示来估计当前回合是否会失败。当预测的失败概率超过阈值时，控制器暂停策略，回溯机械臂最近完成的运动，并将控制权交还给未更改的策略，以便从较早的配置重试。该头仅增加策略参数量的0.48-0.88%。我们在LIBERO上使用三个VLA评估Backtrack，涵盖两个动作生成家族：使用流匹配动作专家的SmolVLA和π0.5，以及自回归的π0-FAST。在LIBERO-Long上（长时多步任务套件，也是所有三个策略最常失败的一个），Backtrack将每个策略的失败率降低19-48%，成功率提升高达7.4个百分点；在三个较短的套件上（控制成功率已达85-99%），效果较小。在MetaWorld上，使用SmolVLA测试的所有十二种控制器配置均优于无辅助策略。",
+      "authors": [
+        "Thomas Landeg",
+        "Thierry Tambe"
+      ],
+      "authors_all": [
+        "Thomas Landeg",
+        "Thierry Tambe"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-23",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Stanford"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ ETH (RSL)"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-32941.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-32941-p2.jpg",
+        "assets/img/covers/arxiv-2610-32941-p3.jpg",
+        "assets/img/covers/arxiv-2610-32941-p4.jpg"
+      ],
+      "arxiv_id": "2610.32941",
+      "abs_url": "http://arxiv.org/abs/2610.32941v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.32941v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 37,
+      "judge": {},
+      "institutions": [
+        "Stanford University",
+        "ETH Zurich"
+      ],
+      "method_tags": [
+        "VLA",
+        "failure detection",
+        "long-horizon"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-32926",
+      "source": "arxiv",
+      "title": "ZENO: Nonlinear filtering with Zakai Equation Neural Operators",
+      "title_zh": "ZENO：基于Zakai方程神经算子的非线性滤波",
+      "tldr_zh": "提出ZENO神经算子，用Zakai方程物理损失逼近滤波分布，实现参数学习与状态推断。",
+      "cover_zh": "用神经算子解Zakai方程？非线性滤波还能这么玩！",
+      "abstract_zh": "非线性滤波的状态推断与参数学习是科学机器学习的核心计算，在工程和神经科学中有多种应用。未归一化滤波分布由Zakai方程支配，这是一个随机偏微分方程（SPDE），结合了前向Kolmogorov算子（即Fokker-Planck方程）与观测似然更新。尽管这些高维SPDE通常无法解析求解且数值上难以处理，但算子学习和物理信息机器学习的进展使其变得可行。利用这些进展，我们引入了Zakai方程神经算子（ZENO），该模型针对基于Zakai方程的物理信息损失优化神经算子，以逼近潜在随机动力系统的精确未归一化滤波分布。我们在期望最大化（EM）框架中使用ZENO推断的后验分布进行参数学习和状态推断。我们在三个模拟随机动力系统（双井双稳态系统、范德波尔（VDP）振子和洛伦兹系统）上展示了ZENO准确推断后验分布并学习其对应SDE参数的能力，并将其性能与已有的潜在SDE推断和学习方法进行了比较。我们展示了ZENO从固定秀丽隐杆线虫的全脑成像数据集中恢复了先前观察到的代表向前和向后运动的极限环。ZENO是通过偏微分方程和算子理论视角解决非线性滤波和动力推断问题的一种新方法。",
+      "authors": [
+        "Aaditya Prasad",
+        "Steven W. Flavell",
+        "Brian DePasquale"
+      ],
+      "authors_all": [
+        "Aaditya Prasad",
+        "Steven W. Flavell",
+        "Brian DePasquale"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-10-23",
+      "channels": [
+        "locomotion"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ MIT CSAIL"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-32926.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-32926-p2.jpg",
+        "assets/img/covers/arxiv-2610-32926-p3.jpg",
+        "assets/img/covers/arxiv-2610-32926-p4.jpg"
+      ],
+      "arxiv_id": "2610.32926",
+      "abs_url": "http://arxiv.org/abs/2610.32926v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.32926v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "Massachusetts Institute of Technology",
+        "Howard Hughes Medical Institute",
+        "Boston University"
+      ],
+      "method_tags": [
+        "Neural Operator",
+        "Physics-Informed Learning",
+        "EM"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -519,6 +942,50 @@
       "source_tags": []
     },
     {
+      "id": "vid-bilibili-BV1vynb6tEcf",
+      "source": "video_bilibili",
+      "title": "作为智元「AI WAVE」七连发第二弹，一站式全流程具身智能作业平台 Genie Studio 2.0 正式对外发布。",
+      "title_zh": "作为智元「AI WAVE」七连发第二弹，一站式全流程具身智能作业平台 Genie Studio 2.0 正式对外发布。",
+      "tldr_zh": "平台由三大核心模块组成：Flywheel 具身模型迭代开发平台、Agent 模块化作业编排平台、Monitor 多机舰队",
+      "cover_zh": "平台由三大核心模块组成：Flywheel 具身模型迭代开发平台、Agent 模块化作业编排平台、Monitor 多机舰队",
+      "abstract_zh": "平台由三大核心模块组成：Flywheel 具身模型迭代开发平台、Agent 模块化作业编排平台、Monitor 多机舰队运维平台，完整覆盖「采‑训‑测‑推‑编‑管」全生命周期，补齐机器人从模型能力到真实上岗的关键短板，最快 7 天即可完成全新作业场景从 0 到 1 的部署验证。",
+      "authors": [],
+      "authors_all": [],
+      "primary_category": "video",
+      "published": "2026-10-23",
+      "channels": [
+        "loco-manip-wbc"
+      ],
+      "badges": [],
+      "cover_image": "",
+      "preview_pages": [],
+      "arxiv_id": "",
+      "abs_url": "https://www.bilibili.com/video/BV1vynb6tEcf",
+      "pdf_url": "",
+      "venue": "",
+      "venue_announced": "",
+      "score": 21,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [
+        {
+          "kind": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1vynb6tEcf",
+          "embed_url": "https://player.bilibili.com/player.html?bvid=BV1vynb6tEcf&high_quality=1&autoplay=0",
+          "title": "作为智元「AI WAVE」七连发第二弹，一站式全流程具身智能作业平台 Genie Studio 2.0 正式对外发布。",
+          "source": "channel"
+        }
+      ],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-32460",
       "source": "arxiv",
       "title": "CoCarry: Contact-Support-Structured Retargeting for Dual-Humanoid Cooperative Carrying",
@@ -618,12 +1085,17 @@
       "venue_announced": "",
       "score": 20,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Seoul National University"
+      ],
+      "method_tags": [
+        "VLA",
+        "最优控制"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -765,6 +1237,96 @@
       "source_tags": [
         "qbitai"
       ]
+    },
+    {
+      "id": "vid-bilibili-BV162nx6bEfx",
+      "source": "video_bilibili",
+      "title": "智元远征A3 x 成都宽窄巷子：2026 年8月25日‑10月22日，远征 A3 落地成都宽窄巷子核心游览区",
+      "title_zh": "智元远征A3 x 成都宽窄巷子：2026 年8月25日‑10月22日，远征 A3 落地成都宽窄巷子核心游览区",
+      "tldr_zh": "连续稳定运营 59 天。累计人机交互成功29022次，主动迎宾3365次，设备在线总时长737小时，系统可用率99%以上",
+      "cover_zh": "连续稳定运营 59 天。累计人机交互成功29022次，主动迎宾3365次，设备在线总时长737小时，系统可用率99%以上",
+      "abstract_zh": "连续稳定运营 59 天。累计人机交互成功29022次，主动迎宾3365次，设备在线总时长737小时，系统可用率99%以上，承接超70%常规咨询，成为景区智慧文旅特色打卡点。",
+      "authors": [],
+      "authors_all": [],
+      "primary_category": "video",
+      "published": "2026-10-23",
+      "channels": [
+        "loco-manip-wbc"
+      ],
+      "badges": [],
+      "cover_image": "",
+      "preview_pages": [],
+      "arxiv_id": "",
+      "abs_url": "https://www.bilibili.com/video/BV162nx6bEfx",
+      "pdf_url": "",
+      "venue": "",
+      "venue_announced": "",
+      "score": 18,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [
+        "远征 A3"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [
+        {
+          "kind": "bilibili",
+          "url": "https://www.bilibili.com/video/BV162nx6bEfx",
+          "embed_url": "https://player.bilibili.com/player.html?bvid=BV162nx6bEfx&high_quality=1&autoplay=0",
+          "title": "智元远征A3 x 成都宽窄巷子：2026 年8月25日‑10月22日，远征 A3 落地成都宽窄巷子核心游览区",
+          "source": "channel"
+        }
+      ],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "vid-bilibili-BV1Qan86sEpz",
+      "source": "video_bilibili",
+      "title": "全球约70个国家的伙伴齐聚2026世界物理AI大会",
+      "title_zh": "全球约70个国家的伙伴齐聚2026世界物理AI大会",
+      "tldr_zh": "10月22日，2026世界物理AI大会暨宇树合作伙伴生态大会圆满举行。这是宇树UNITREE注册成立十周年之际的一次集中",
+      "cover_zh": "10月22日，2026世界物理AI大会暨宇树合作伙伴生态大会圆满举行。这是宇树UNITREE注册成立十周年之际的一次集中",
+      "abstract_zh": "10月22日，2026世界物理AI大会暨宇树合作伙伴生态大会圆满举行。这是宇树UNITREE注册成立十周年之际的一次集中呈现，也是物理AI从技术概念走向产业协作的一次同场检验。",
+      "authors": [],
+      "authors_all": [],
+      "primary_category": "video",
+      "published": "2026-10-23",
+      "channels": [
+        "locomotion"
+      ],
+      "badges": [],
+      "cover_image": "",
+      "preview_pages": [],
+      "arxiv_id": "",
+      "abs_url": "https://www.bilibili.com/video/BV1Qan86sEpz",
+      "pdf_url": "",
+      "venue": "",
+      "venue_announced": "",
+      "score": 18,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [
+        {
+          "kind": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1Qan86sEpz",
+          "embed_url": "https://player.bilibili.com/player.html?bvid=BV1Qan86sEpz&high_quality=1&autoplay=0",
+          "title": "全球约70个国家的伙伴齐聚2026世界物理AI大会",
+          "source": "channel"
+        }
+      ],
+      "github": {},
+      "source_tags": []
     },
     {
       "id": "arxiv-2610-32271",
@@ -919,60 +1481,15 @@
       "venue_announced": "",
       "score": 16,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-32657",
-      "source": "arxiv",
-      "title": "DT-JEPA: Learning to Predict Future Representations for Decision-Making",
-      "title_zh": "DT-JEPA：学习预测未来表示以进行决策",
-      "tldr_zh": "DT-JEPA用JEPA在潜在空间预测未来表示，提升离线RL泛化。",
-      "cover_zh": "决策Transformer新突破｜不靠奖励也能预训练，离线RL泛化更强",
-      "abstract_zh": "决策Transformer（DT）通过以预期未来回报和历史轨迹为条件生成动作，在各种离线强化学习（RL）任务中表现出强大性能。然而，将预期未来回报作为条件并不能完整描述未来，因为具有不同状态转移和行为的轨迹可能共享相似的回报。此外，预期未来回报本质上依赖于任务特定的奖励函数，这使得策略学习依赖于奖励标注数据集，并限制了其向具有相似但未见奖励的任务的可扩展性。最近，联合嵌入预测架构（JEPA）作为一种基于自监督学习的世界模型范式崭露头角，它在潜在空间中学习未来动态的预测表示，而不是在原始空间中重建未来状态。受JEPA启发，我们提出DT-JEPA，一个离线预训练和在线微调框架，从无奖励的离线轨迹中学习通用知识，并实现对未见任务的出色适应。我们设计了一种新颖的概率预测器来建模潜在空间中未来表示的条件分布，而不是预测单个确定性未来嵌入，从而同时捕捉预测信息和未来动态的不确定性。理论上，我们证明：1）JEPA目标旨在最大化历史表示与未来轨迹之间互信息的变分下界；2）预测性未来条件策略学习允许一个具有O(N^{-1/4})估计项的有限样本性能界。在D4RL基准上的实验表明，DT-JEPA在不同离线RL任务中实现高效适应，优于传统的基于DT的方法和其他离线RL方法。",
-      "authors": [
-        "Changxu Ni",
-        "Yiyang Ni",
-        "Jun Li"
+      "institutions": [
+        "A*STAR, Singapore",
+        "Umeå University, Sweden"
       ],
-      "authors_all": [
-        "Changxu Ni",
-        "Yiyang Ni",
-        "Jun Li",
-        "Feiran You",
-        "Hongyang Du",
-        "Haitao Zhao",
-        "Shi Jin"
+      "method_tags": [
+        "Federated Learning",
+        "VLA",
+        "Human Correction"
       ],
-      "primary_category": "cs.LG",
-      "published": "2026-10-23",
-      "channels": [
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-32657.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-32657-p2.jpg",
-        "assets/img/covers/arxiv-2610-32657-p3.jpg",
-        "assets/img/covers/arxiv-2610-32657-p4.jpg"
-      ],
-      "arxiv_id": "2610.32657",
-      "abs_url": "http://arxiv.org/abs/2610.32657v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.32657v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 15,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1017,323 +1534,6 @@
       "venue": "",
       "venue_announced": "",
       "score": 14,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-32554",
-      "source": "arxiv",
-      "title": "HGWM: Hierarchical Graph-Guided World Model for Zero-Shot Object Navigation via Graph Matching",
-      "title_zh": "HGWM：基于图匹配的分层图引导世界模型用于零样本物体导航",
-      "tldr_zh": "HGWM 用图匹配融合 LLM 先验与空间记忆，提升零样本物体导航成功率。",
-      "cover_zh": "LLM 先验+图匹配｜零样本导航成功率反超 WMNav",
-      "abstract_zh": "零样本物体导航要求具身智能体在保留先前观察证据的同时选择搜索方向。HGWM 将 LLM 生成的房间锚点先验与持久空间语义记忆相结合。粗阶段以 0-10 分为候选朝向分配视觉语义分数；细阶段衡量观察到的物体、房间上下文与目标先验之间的符号兼容性。阶段依赖融合将这些分数与 LLM 方向推荐结合，再进行局部动作选择。在 HM3D v0.1 上，所报告的 HGWM 配置达到 62.6% 成功率（SR）和 31.5% 路径长度加权成功率（SPL），而 WMNav 为 58.1% 和 31.2%。在 MP3D 上，对应值为 46.8% 和 17.9%，而对比方法为 45.4% 和 17.2%。结果表明成功率点估计更高，路径效率略有提升。在 HM3D v0.2 上，完整模型获得 74.4% SR 和 31.9% SPL。额外的组件消融使 SR 降低 0.9-2.3 个百分点，SPL 降低 0.6-1.5 点。这些是作者报告的聚合测量结果。配套实现通过了离线测试；回合级重跑记录不可用。评估仅限于模拟环境。",
-      "authors": [
-        "I-tak Ieong",
-        "Hao Tang"
-      ],
-      "authors_all": [
-        "I-tak Ieong",
-        "Hao Tang"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-23",
-      "channels": [
-        "manipulation",
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-32554.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-32554-p2.jpg",
-        "assets/img/covers/arxiv-2610-32554-p3.jpg",
-        "assets/img/covers/arxiv-2610-32554-p4.jpg"
-      ],
-      "arxiv_id": "2610.32554",
-      "abs_url": "http://arxiv.org/abs/2610.32554v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.32554v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 14,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-32776",
-      "source": "arxiv",
-      "title": "Predictive Long-Horizon Progress Modeling with Action-Aware Quantification",
-      "title_zh": "预测性长时程进度建模与动作感知量化",
-      "tldr_zh": "提出动作感知量化与NimCritic，实现长时程机器人操作进度建模。",
-      "cover_zh": "机器人进度评估新突破｜NimCritic让长时程任务反馈更精准",
-      "abstract_zh": "定量且密集的任务进度反馈对于机器人操作中的数据整理、策略评估和强化学习至关重要。现有的进度标注通常依赖于主观人工判断的稀疏关键帧标记，限制了其可扩展性和跨任务一致性，尤其是在长时程操作中。为了克服这些挑战，我们提出了动作感知量化，一种统一的进度规范，通过视觉语言模型（VLM）将长时程轨迹分解为对象级子任务，并分配加权动作信用以捕捉细粒度的执行动态。利用VLM自动标注和人工校准，我们构建了一个800+小时的训练视频数据集和LOOM，一个包含19,618个人工校准评估帧的长时程进度基准。为了建模这些密集的进度动态，我们引入了NimCritic，一个通过联合视频-进度学习训练的预测性进度评论家。我们进一步结合了历史进度扰动以减轻序列漂移，并设计了一个对比视频-进度对齐目标，通过相互 grounding 中间视觉动态和去噪进度轨迹来桥接不对称的专家流。NimCritic在已建立的视频进度基准（VPB）和LOOM上匹配或超越了最先进的过程奖励模型（PRMs），在VPB上以约65%的终端成功准确率（TSA）超越了GVL（GPT-6-Sol）。在大规模RoboArena策略评估基准上，它还能以约97%的整体召回率检索出人类选择的成功轨迹。这些结果确立了动作感知量化作为机器人操作中密集进度反馈的可扩展基础。",
-      "authors": [
-        "Tianchi Xu",
-        "Yalin Zheng",
-        "Yangxin Zhu"
-      ],
-      "authors_all": [
-        "Tianchi Xu",
-        "Yalin Zheng",
-        "Yangxin Zhu",
-        "Ruonan Ren",
-        "Zheng Fu",
-        "Yunlong Wang",
-        "Yuanxin Zhong"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-23",
-      "channels": [
-        "loco-manip-wbc",
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-32776.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-32776-p2.jpg",
-        "assets/img/covers/arxiv-2610-32776-p3.jpg",
-        "assets/img/covers/arxiv-2610-32776-p4.jpg"
-      ],
-      "arxiv_id": "2610.32776",
-      "abs_url": "http://arxiv.org/abs/2610.32776v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.32776v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 14,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-32965",
-      "source": "arxiv",
-      "title": "RynnUnify: Towards Unified Embodied Brain",
-      "title_zh": "RynnUnify：迈向统一具身大脑",
-      "tldr_zh": "RynnUnify 统一具身理解、视觉规划与机器人控制。",
-      "cover_zh": "16B 统一模型玩转具身智能｜理解、规划、控制全包了",
-      "abstract_zh": "我们提出 RynnUnify，一个 16B 的统一具身模型，通过交错的视频-语言推理将强大的具身理解与长时程视觉规划相结合。其能力涵盖空间推理、物理预测和定位，将物理世界的理解与跨连续子任务的视觉预期联系起来。基于这些能力，我们进一步通过强化学习开发了一个智能体扩展，以选择性地使用视频预测来推理未观察到的状态和交互结果。我们还开发了完整 RynnUnify 模型的世界-动作扩展，将其理解和预测能力转化为机器人控制。为了评估这些能力，我们引入了 Rynn-VP 和 Rynn-GEU，用于长时程视觉规划和预期推理。实验表明，RynnUnify 在评估的统一多模态模型中取得了最高的平均具身理解分数，并将 Rynn-VP 总体分数比 Cosmos 3 Nano 提高了 9.75 分。其智能体扩展将 Rynn-GEU 平均值比直接推理提高了 6.0 分，而世界-动作扩展在 20 个选定的复合 RoboCasa365 任务上取得了 51.5% 的成功率，在三个真实机器人任务上平均成功率为 46.7%。这些结果共同确立了 RynnUnify 作为具身理解、视觉规划和机器人控制的共享基础，向统一具身大脑迈出了一步。",
-      "authors": [
-        "Minghao Zhu",
-        "Bohan Hou",
-        "Kun Xiang"
-      ],
-      "authors_all": [
-        "Minghao Zhu",
-        "Bohan Hou",
-        "Kun Xiang",
-        "Zixuan Wang",
-        "Yinzhou Tang",
-        "Yifei Yang",
-        "Zhikai Wang",
-        "Tianyi Zhang",
-        "Kehan Li",
-        "Haoyu Zhao",
-        "Siteng Huang",
-        "Leigang Qu",
-        "Sicong Leng",
-        "Dongchi Huang",
-        "Mingxiu Chen",
-        "Shijian Lu",
-        "Yue Wang",
-        "Xiaodan Liang",
-        "Zhenyu Zeng",
-        "Deli Zhao",
-        "Chengju Liu",
-        "Jianfei Yang",
-        "Xin Li"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-23",
-      "channels": [
-        "manipulation",
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-32965.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-32965-p2.jpg",
-        "assets/img/covers/arxiv-2610-32965-p3.jpg",
-        "assets/img/covers/arxiv-2610-32965-p4.jpg"
-      ],
-      "arxiv_id": "2610.32965",
-      "abs_url": "http://arxiv.org/abs/2610.32965v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.32965v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 14,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-32971",
-      "source": "arxiv",
-      "title": "RobustRLlib: A Unified Library and Benchmark for Robust Reinforcement Learning Algorithms",
-      "title_zh": "RobustRLlib：面向鲁棒强化学习算法的统一库与基准",
-      "tldr_zh": "RobustRLlib统一17种鲁棒RL算法，提供基准评估能力边界。",
-      "cover_zh": "鲁棒RL算法大乱斗｜这个库一次集齐17种，还告诉你谁更强",
-      "abstract_zh": "鲁棒强化学习（RL）对于可靠的实际部署至关重要，因为策略可能在各种变化和干扰下失效。现有的鲁棒RL算法提供了丰富的机制和原则，但两个主要障碍限制了它们更广泛的潜力：算法可重用性有限，以及经验能力边界不清晰。我们推出了RobustRLlib，一个以算法为中心的库和基准，旨在解决这两个挑战。它在统一接口下集成了17种代表性的鲁棒在线、离线和安全RL算法，显著提高了可重用性，并提供了一个增强的评估平台，涵盖多样化的现实世界变化以及先进的类人机器人和视觉-语言-动作任务。通过对273种扰动配置的系统评估，我们提供了当前鲁棒RL算法的最新能力图谱，揭示了它们仍然有效的领域以及持续存在重大鲁棒性差距的地方。作为一个开源、用户友好的平台，RobustRLlib提供了一个可复现且可扩展的代码库，用于将现有方法应用于新问题并开发新的鲁棒RL算法。",
-      "authors": [
-        "Xi Chen",
-        "Fengqi Hu",
-        "Zeyu Shen"
-      ],
-      "authors_all": [
-        "Xi Chen",
-        "Fengqi Hu",
-        "Zeyu Shen",
-        "Jiaying Xu",
-        "Shangding Gu",
-        "Pan Xu",
-        "Anqi Liu",
-        "Laixi Shi"
-      ],
-      "primary_category": "cs.LG",
-      "published": "2026-10-23",
-      "channels": [
-        "manipulation",
-        "sim2real"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-32971.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-32971-p2.jpg",
-        "assets/img/covers/arxiv-2610-32971-p3.jpg",
-        "assets/img/covers/arxiv-2610-32971-p4.jpg"
-      ],
-      "arxiv_id": "2610.32971",
-      "abs_url": "http://arxiv.org/abs/2610.32971v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.32971v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 14,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-32978",
-      "source": "arxiv",
-      "title": "SceneBloom: Agentic Indoor Environment Generation with Realistic and Diverse Layouts for Embodied Learning",
-      "title_zh": "SceneBloom：面向具身学习的逼真多样布局的智能体室内环境生成",
-      "tldr_zh": "SceneBloom智能体框架生成逼真室内布局，无碰撞且提升导航策略泛化。",
-      "cover_zh": "终于不用手工搭场景｜这个智能体框架让仿真环境直接可用",
-      "abstract_zh": "训练可泛化的具身智能体需要逼真、多样且可直接用于仿真的室内环境。语言引导方法支持语义规划和物体级推理，但精确的空间定位仍然困难。视觉生成模型提供了关于合理布局的丰富先验，但其输出需要几何推理才能成为物理有效的3D场景。我们提出SceneBloom，一个智能体框架，将视觉布局采样与契约引导的3D编译相结合。分层采样器利用扩散先验在功能区内生成家具布局。编译器则利用从每个提案中提取的关系来指导几何拟合和局部姿态校正。在五种房间类型上，SceneBloom在比较方法中获得了最高的视觉质量和物理稳定性，并且是唯一没有检测到网格碰撞和越界物体的方法。其布局也比所有比较基线更接近真实房间的分布。在这些逼真场景中训练的物体导航策略在留出的真实扫描数据上比在等量真实训练扫描上训练的策略取得了更高的成功率。代码见 https://github.com/Tinaliu0123/scenebloom。",
-      "authors": [
-        "Yuhan Liu",
-        "Lianhui Qin",
-        "Shenji Wan"
-      ],
-      "authors_all": [
-        "Yuhan Liu",
-        "Lianhui Qin",
-        "Shenji Wan"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-10-23",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-32978.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-32978-p2.jpg",
-        "assets/img/covers/arxiv-2610-32978-p3.jpg",
-        "assets/img/covers/arxiv-2610-32978-p4.jpg"
-      ],
-      "arxiv_id": "2610.32978",
-      "abs_url": "http://arxiv.org/abs/2610.32978v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.32978v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 14,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-32941",
-      "source": "arxiv",
-      "title": "If at First You Don't Succeed, Backtrack: Lightweight Recovery for Frozen VLAs",
-      "title_zh": "如果一开始不成功，就回溯：冻结VLA的轻量级恢复机制",
-      "tldr_zh": "轻量失败预测头让冻结VLA在失败前回溯重试，显著提升长时任务成功率。",
-      "cover_zh": "冻结VLA也能自救？失败前回溯重试，长时任务成功率飙升！",
-      "abstract_zh": "视觉-语言-动作（VLA）模型在机器人操作上表现良好，但一旦其自身动作导致进入训练数据几乎未覆盖的状态，就会变得脆弱。从此类失败中恢复通常需要恢复演示、策略重训练或推理时的单独模型。我们提出Backtrack，一种用于冻结VLA的轻量级失败检测与恢复机制，无需上述任何一项。一个小的失败预测头仅使用冻结策略的结果标记轨迹进行训练，读取VLA现有的内部表示来估计当前回合是否会失败。当预测的失败概率超过阈值时，控制器暂停策略，回溯机械臂最近完成的运动，并将控制权交还给未更改的策略，以便从较早的配置重试。该头仅增加策略参数量的0.48-0.88%。我们在LIBERO上使用三个VLA评估Backtrack，涵盖两个动作生成家族：使用流匹配动作专家的SmolVLA和π0.5，以及自回归的π0-FAST。在LIBERO-Long上（长时多步任务套件，也是所有三个策略最常失败的一个），Backtrack将每个策略的失败率降低19-48%，成功率提升高达7.4个百分点；在三个较短的套件上（控制成功率已达85-99%），效果较小。在MetaWorld上，使用SmolVLA测试的所有十二种控制器配置均优于无辅助策略。",
-      "authors": [
-        "Thomas Landeg",
-        "Thierry Tambe"
-      ],
-      "authors_all": [
-        "Thomas Landeg",
-        "Thierry Tambe"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-23",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-32941.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-32941-p2.jpg",
-        "assets/img/covers/arxiv-2610-32941-p3.jpg",
-        "assets/img/covers/arxiv-2610-32941-p4.jpg"
-      ],
-      "arxiv_id": "2610.32941",
-      "abs_url": "http://arxiv.org/abs/2610.32941v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.32941v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 12,
       "judge": {},
       "institutions": [],
       "method_tags": [],
@@ -1433,12 +1633,23 @@
       "venue_announced": "",
       "score": 9,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Université de Montréal",
+        "McGill University",
+        "Mila - Québec AI Institute",
+        "Polytechnique Montréal"
+      ],
+      "method_tags": [
+        "Regularised RL",
+        "sim-to-real",
+        "Soft MellowMax Actor-Critic"
+      ],
       "platform": [],
-      "sim_stack": [],
+      "sim_stack": [
+        "MuJoCo"
+      ],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1485,11 +1696,15 @@
       "score": 9,
       "judge": {},
       "institutions": [],
-      "method_tags": [],
+      "method_tags": [
+        "Imitation Learning",
+        "Reinforcement Learning",
+        "Whole-body Control"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "no",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1782,60 +1997,18 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Imperial College London"
+      ],
+      "method_tags": [
+        "World Model",
+        "Anomaly Detection",
+        "Dynamics Estimation"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-32926",
-      "source": "arxiv",
-      "title": "ZENO: Nonlinear filtering with Zakai Equation Neural Operators",
-      "title_zh": "ZENO：基于Zakai方程神经算子的非线性滤波",
-      "tldr_zh": "提出ZENO神经算子，用Zakai方程物理损失逼近滤波分布，实现参数学习与状态推断。",
-      "cover_zh": "用神经算子解Zakai方程？非线性滤波还能这么玩！",
-      "abstract_zh": "非线性滤波的状态推断与参数学习是科学机器学习的核心计算，在工程和神经科学中有多种应用。未归一化滤波分布由Zakai方程支配，这是一个随机偏微分方程（SPDE），结合了前向Kolmogorov算子（即Fokker-Planck方程）与观测似然更新。尽管这些高维SPDE通常无法解析求解且数值上难以处理，但算子学习和物理信息机器学习的进展使其变得可行。利用这些进展，我们引入了Zakai方程神经算子（ZENO），该模型针对基于Zakai方程的物理信息损失优化神经算子，以逼近潜在随机动力系统的精确未归一化滤波分布。我们在期望最大化（EM）框架中使用ZENO推断的后验分布进行参数学习和状态推断。我们在三个模拟随机动力系统（双井双稳态系统、范德波尔（VDP）振子和洛伦兹系统）上展示了ZENO准确推断后验分布并学习其对应SDE参数的能力，并将其性能与已有的潜在SDE推断和学习方法进行了比较。我们展示了ZENO从固定秀丽隐杆线虫的全脑成像数据集中恢复了先前观察到的代表向前和向后运动的极限环。ZENO是通过偏微分方程和算子理论视角解决非线性滤波和动力推断问题的一种新方法。",
-      "authors": [
-        "Aaditya Prasad",
-        "Steven W. Flavell",
-        "Brian DePasquale"
-      ],
-      "authors_all": [
-        "Aaditya Prasad",
-        "Steven W. Flavell",
-        "Brian DePasquale"
-      ],
-      "primary_category": "cs.LG",
-      "published": "2026-10-23",
-      "channels": [
-        "locomotion"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-32926.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-32926-p2.jpg",
-        "assets/img/covers/arxiv-2610-32926-p3.jpg",
-        "assets/img/covers/arxiv-2610-32926-p4.jpg"
-      ],
-      "arxiv_id": "2610.32926",
-      "abs_url": "http://arxiv.org/abs/2610.32926v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.32926v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1878,12 +2051,18 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University of Michigan, Ann Arbor"
+      ],
+      "method_tags": [
+        "Diffusion Policy",
+        "Imitation Learning",
+        "closed-loop control"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1924,8 +2103,14 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Arizona State University"
+      ],
+      "method_tags": [
+        "VLM",
+        "LoRA",
+        "多模态"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",

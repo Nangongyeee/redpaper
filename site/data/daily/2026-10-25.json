@@ -89,6 +89,87 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2610-34186",
+      "source": "arxiv_discover",
+      "title": "HuGe: Scaling Humanoid Generalist Vision-Language-Action Models with Egocentric Experience",
+      "title_zh": "HuGe：利用第一人称经验扩展人形通用视觉-语言-动作模型",
+      "tldr_zh": "HuGe利用第一人称人类数据预训练人形VLA，在仿真和真实任务中提升性能。",
+      "cover_zh": "人形机器人也能偷师人类？第一人称数据预训练让全身控制更丝滑",
+      "abstract_zh": "将视觉-语言-动作模型（VLA）扩展到人形机器人需要协调的全身控制和多样化的演示，而这些演示在真实场景中收集成本高昂。尽管第一人称人类演示提供了任务经验的补充来源，但视觉具身差异和缺失的机器人本体感觉使得向人形策略的迁移变得复杂。为了解决这些挑战，我们提出了 HuGe，一个基于超过 2,000 小时的第一人称人类和机器人数据预训练的人形通用 VLA 系列。具体来说，HuGe 采用三种现有的代表性 VLA 架构来预测预训练全身控制器的潜在运动令牌，以及手部控制信号。在此基础上，我们引入了一个三阶段训练流程，结合了第一人称预训练、人形适应和下游微调。为了促进跨具身迁移，我们在预训练期间通过模拟回放构建伪本体感觉状态，并在下游微调期间通过重新渲染修改第一人称观察中的手臂外观。通过这一流程，HuGe 在模拟基准 HumanoidArena 上达到了最先进水平。此外，在 Unitree G1 上的真实世界实验表明，用视觉适应的第一人称演示增强机器人演示显著提高了拾取-放置任务的成功率。",
+      "authors": [
+        "Yang Liu",
+        "Jiacheng Liu",
+        "Hengtao Li"
+      ],
+      "authors_all": [
+        "Yang Liu",
+        "Jiacheng Liu",
+        "Hengtao Li",
+        "Yuheng Huang",
+        "Zijian Yang",
+        "Ji Dai",
+        "Maoxin Wang",
+        "Yi Gao",
+        "Qishen Wang",
+        "Baohua Yin",
+        "Peiyang Li",
+        "Shuanghao Bai",
+        "Mingyang Sun",
+        "Pengxiang Ding",
+        "Jianqin Yin",
+        "Lixin Yang",
+        "Donglin Wang"
+      ],
+      "primary_category": "",
+      "published": "2026-10-25",
+      "channels": [
+        "loco-manip-wbc",
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ ZJU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-34186.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-34186-p2.jpg",
+        "assets/img/covers/arxiv-2610-34186-p3.jpg",
+        "assets/img/covers/arxiv-2610-34186-p4.jpg"
+      ],
+      "arxiv_id": "2610.34186",
+      "abs_url": "http://arxiv.org/abs/2610.34186v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.34186v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "Westlake University",
+        "Zhejiang University",
+        "Shanghai Innovation Institute",
+        "Hebei University of Technology"
+      ],
+      "method_tags": [
+        "VLA",
+        "whole-body control",
+        "egocentric pre-training"
+      ],
+      "platform": [
+        "Unitree G1"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "llm_discover"
+      ]
+    },
+    {
       "id": "arxiv-2610-34370",
       "source": "arxiv",
       "title": "ThinkLocoManip: A Whole-Body Control Agentic Harness for Legged Loco-Manipulation",
@@ -226,6 +307,79 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2610-34356",
+      "source": "arxiv",
+      "title": "RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions",
+      "title_zh": "RynnVLA-Latent：用3D接地潜在动作扩展机器人操作基础模型",
+      "tldr_zh": "从视频学习3D潜在动作，扩展机器人策略预训练。",
+      "cover_zh": "无需动作标签！这个框架用视频让机器人学会操作",
+      "abstract_zh": "扩展视觉-语言-动作（VLA）模型受限于稀缺的动作标注演示和不同机器人本体间不兼容的控制空间。我们提出RynnVLA-Latent，一个将异构交互视频转化为可扩展的机器人策略预训练监督的框架。其核心是RynnLAM，它从视觉转换中学习连续、3D接地的潜在动作，无需原生机器人控制。通过结合残差未来特征预测、相机补偿的3D流监督和相机运动解耦，RynnLAM鼓励表示捕捉与控制相关的运动，而非仅外观变化。我们将RynnLAM应用于30.1K小时的人类、机器人和模拟视频，生成745.52M个潜在动作描述符。然后，RynnVLA-Latent通过流匹配学习从视觉观察和语言预测潜在动作块，再将预训练骨干和动作专家适配到特定本体的机器人动作。得到的4B策略在LIBERO上达到98.8%的成功率，在无需基准特定适配的LIBERO-Plus上达到84.7%，在五个VLABench赛道平均成功率为51.9%，在RoboTwin 2.0双臂基准上平均成功率为88.6%。在灵巧手和移动夹爪平台的六个真实世界操作任务中，它也在比较方法中取得了最高的观测成功率。结合表示消融和数据扩展结果，这些发现展示了潜在动作监督在超越原生动作标注数据扩展机器人策略学习方面的潜力。",
+      "authors": [
+        "Haoyu Zhao",
+        "Xingyue Zhao",
+        "Zhian Su"
+      ],
+      "authors_all": [
+        "Haoyu Zhao",
+        "Xingyue Zhao",
+        "Zhian Su",
+        "Bohan Hou",
+        "Yinzhou Tang",
+        "Fengyi Wang",
+        "Kehan Li",
+        "Yuming Jiang",
+        "Siteng Huang",
+        "Xin Li",
+        "Zhenyu Zeng",
+        "Mingxiu Chen",
+        "Deli Zhao",
+        "Zhongyu Li"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-25",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 阿里"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-34356.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-34356-p2.jpg",
+        "assets/img/covers/arxiv-2610-34356-p3.jpg",
+        "assets/img/covers/arxiv-2610-34356-p4.jpg"
+      ],
+      "arxiv_id": "2610.34356",
+      "abs_url": "http://arxiv.org/abs/2610.34356v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.34356v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 40,
+      "judge": {},
+      "institutions": [
+        "DAMO Academy, Alibaba Group",
+        "Hong Kong Embodied AI Lab",
+        "CUHK",
+        "Hupan Lab"
+      ],
+      "method_tags": [
+        "VLA",
+        "latent action",
+        "flow matching"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-34561",
       "source": "arxiv",
       "title": "GRASP: Group-Adaptive Hybrid RL-SFT Post-Training for Medical VQA without Reasoning Annotations",
@@ -287,59 +441,128 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-34186",
-      "source": "arxiv_discover",
-      "title": "HuGe: Scaling Humanoid Generalist Vision-Language-Action Models with Egocentric Experience",
-      "title_zh": "HuGe：利用第一人称经验扩展人形通用视觉-语言-动作模型",
-      "tldr_zh": "HuGe利用第一人称人类数据预训练人形VLA，在仿真和真实任务中提升性能。",
-      "cover_zh": "人形机器人也能偷师人类？第一人称数据预训练让全身控制更丝滑",
-      "abstract_zh": "将视觉-语言-动作模型（VLA）扩展到人形机器人需要协调的全身控制和多样化的演示，而这些演示在真实场景中收集成本高昂。尽管第一人称人类演示提供了任务经验的补充来源，但视觉具身差异和缺失的机器人本体感觉使得向人形策略的迁移变得复杂。为了解决这些挑战，我们提出了 HuGe，一个基于超过 2,000 小时的第一人称人类和机器人数据预训练的人形通用 VLA 系列。具体来说，HuGe 采用三种现有的代表性 VLA 架构来预测预训练全身控制器的潜在运动令牌，以及手部控制信号。在此基础上，我们引入了一个三阶段训练流程，结合了第一人称预训练、人形适应和下游微调。为了促进跨具身迁移，我们在预训练期间通过模拟回放构建伪本体感觉状态，并在下游微调期间通过重新渲染修改第一人称观察中的手臂外观。通过这一流程，HuGe 在模拟基准 HumanoidArena 上达到了最先进水平。此外，在 Unitree G1 上的真实世界实验表明，用视觉适应的第一人称演示增强机器人演示显著提高了拾取-放置任务的成功率。",
+      "id": "arxiv-2610-34358",
+      "source": "arxiv",
+      "title": "EAST: Embodied AI Safety Testing via Systematic Fault Injection in Digital Twins",
+      "title_zh": "EAST：通过数字孪生中的系统性故障注入进行具身AI安全测试",
+      "tldr_zh": "EAST框架通过数字孪生故障注入系统测试具身AI安全，揭示成功任务中的违规风险。",
+      "cover_zh": "任务成功≠安全！EAST用故障注入挖出隐藏风险",
+      "abstract_zh": "任务成功不足以衡量具身人工智能（AI）的安全性，因为机器人可能在违反安全要求的情况下完成目标。现有评估往往强调性能和鲁棒性，但缺乏从记录的安全隐患到可执行、可验证测试的系统化路径。我们提出EAST（具身AI安全测试），一个数字孪生框架，将基于文献的安全证据转化为跨感知、指令、环境、动作和时序的故障注入测试。EAST结合了专家评审的安全故障分类法和八个可执行算子，并带有适用性和有效性约束。其三阶段工作流生成测试规范，在模拟执行期间验证故障实现，并利用模拟器状态证据独立评估安全挑战、违规、任务结果和行为特征。该框架保留执行轨迹和可重放记录，支持跨实验的归因和可重复性。我们在六个RoboTwin操作任务和两种策略架构（ACT和RDT）上，在匹配预算下与其他测试策略对比评估EAST。在五个比较活动中，EAST针对所有74个可允许的任务-策略-算子组合，并为63个获得有效证据，同时实现接近Random-Legal和Rule-Based的安全挑战暴露率。此外，82次有效的EAST执行在违反安全的情况下完成了任务，揭示了面向成功评估所掩盖的风险。这些发现支持超越任务完成指标的系统化、有效性感知、可重复的安全测试。",
       "authors": [
-        "Yang Liu",
-        "Jiacheng Liu",
-        "Hengtao Li"
+        "Yuhao Tian",
+        "Tao Li",
+        "Ling Zhou"
       ],
       "authors_all": [
-        "Yang Liu",
-        "Jiacheng Liu",
-        "Hengtao Li",
-        "Yuheng Huang",
-        "Zijian Yang",
-        "Ji Dai",
-        "Maoxin Wang",
-        "Yi Gao",
-        "Qishen Wang",
-        "Baohua Yin",
-        "Peiyang Li",
-        "Shuanghao Bai",
-        "Mingyang Sun",
-        "Pengxiang Ding",
-        "Jianqin Yin",
-        "Lixin Yang",
-        "Donglin Wang"
+        "Yuhao Tian",
+        "Tao Li",
+        "Ling Zhou",
+        "Dave Towey",
+        "Zhaoxin Fan",
+        "Wenjun Wu",
+        "Rubing Huang",
+        "Tsong Yueh Chen"
       ],
-      "primary_category": "",
+      "primary_category": "cs.SE",
       "published": "2026-10-25",
       "channels": [
-        "loco-manip-wbc",
         "manipulation"
       ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-34186.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-34186-p2.jpg",
-        "assets/img/covers/arxiv-2610-34186-p3.jpg",
-        "assets/img/covers/arxiv-2610-34186-p4.jpg"
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Beihang (BUAA)"
+        }
       ],
-      "arxiv_id": "2610.34186",
-      "abs_url": "http://arxiv.org/abs/2610.34186v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.34186v1",
+      "cover_image": "assets/img/covers/arxiv-2610-34358.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-34358-p2.jpg",
+        "assets/img/covers/arxiv-2610-34358-p3.jpg",
+        "assets/img/covers/arxiv-2610-34358-p4.jpg"
+      ],
+      "arxiv_id": "2610.34358",
+      "abs_url": "http://arxiv.org/abs/2610.34358v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.34358v1",
       "venue": "",
       "venue_announced": "",
-      "score": 20,
+      "score": 34,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Macau University of Science and Technology",
+        "Beihang University",
+        "University of Nottingham Ningbo China",
+        "Swinburne University of Technology"
+      ],
+      "method_tags": [
+        "Fault Injection",
+        "Digital Twin",
+        "Safety Testing"
+      ],
+      "platform": [],
+      "sim_stack": [
+        "RoboTwin"
+      ],
+      "method_family": "",
+      "real_robot": "no",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-34286",
+      "source": "arxiv",
+      "title": "ScheNav: Schematic-Guided Object Goal Navigation",
+      "title_zh": "ScheNav：示意图引导的物体目标导航",
+      "tldr_zh": "提出ScheNav框架，利用粗略示意图引导具身导航，提升成功率和路径效率。",
+      "cover_zh": "草图也能导航？这个框架让智能体看懂示意图找目标",
+      "abstract_zh": "物体目标导航要求具身智能体在复杂环境中定位并到达目标物体。人类常依赖低成本但信息丰富的示意图，如粗略草图或方向标注。我们开发了一个示意图引导的具身导航工作流，包含两个组件：训练数据生成流水线和 ScheNav，一个闭环导航框架。我们的轻量级数据生成流水线将2D平面图转化为导航训练环境，生成了 Furnished-RPLAN 数据集，包含超过33k个带家具布局，并配有导航片段和噪声可控的示意图。ScheNav 通过使用 SchemaField（一个学习到的空间模块）将粗略示意图引导转化为探索和停止决策，该模块融合引导与累积观测并预测空间值场。框架在探索过程中更新这些场，并采用基于轨迹的训练和跨帧一致性目标来支持跨变化视角的连贯引导。ScheNav 完全从模拟平面图中学习使用示意图引导，并将此能力迁移到未见过的具身环境。实验表明，在示意图、目标椭圆和指向方向下，导航成功率和路径效率得到提升，同时对测试的示意图扰动和遗漏具有容忍性。总之，这些结果表明粗略示意图引导是改善具身导航的一种实用方法。",
+      "authors": [
+        "Guichen Huang",
+        "Chenchen Jing",
+        "Che Sun"
+      ],
+      "authors_all": [
+        "Guichen Huang",
+        "Chenchen Jing",
+        "Che Sun",
+        "Yuwei Wu",
+        "Yunde Jia"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-25",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ ZJU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-34286.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-34286-p2.jpg",
+        "assets/img/covers/arxiv-2610-34286-p3.jpg",
+        "assets/img/covers/arxiv-2610-34286-p4.jpg"
+      ],
+      "arxiv_id": "2610.34286",
+      "abs_url": "http://arxiv.org/abs/2610.34286v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.34286v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "Beijing Institute of Technology",
+        "Shenzhen MSU-BIT University",
+        "Zhejiang University of Technology"
+      ],
+      "method_tags": [
+        "Object Goal Navigation",
+        "Schematic Guidance",
+        "Spatial Value Field"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -347,9 +570,7 @@
       "training_summary": "",
       "demo_videos": [],
       "github": {},
-      "source_tags": [
-        "llm_discover"
-      ]
+      "source_tags": []
     },
     {
       "id": "arxiv-2610-34280",
@@ -391,71 +612,19 @@
       "venue_announced": "",
       "score": 20,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Tianjin University",
+        "University of Bologna"
+      ],
+      "method_tags": [
+        "next-chunk prediction",
+        "action-driven anticipatory policy",
+        "VLA"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-34356",
-      "source": "arxiv",
-      "title": "RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions",
-      "title_zh": "RynnVLA-Latent：用3D接地潜在动作扩展机器人操作基础模型",
-      "tldr_zh": "从视频学习3D潜在动作，扩展机器人策略预训练。",
-      "cover_zh": "无需动作标签！这个框架用视频让机器人学会操作",
-      "abstract_zh": "扩展视觉-语言-动作（VLA）模型受限于稀缺的动作标注演示和不同机器人本体间不兼容的控制空间。我们提出RynnVLA-Latent，一个将异构交互视频转化为可扩展的机器人策略预训练监督的框架。其核心是RynnLAM，它从视觉转换中学习连续、3D接地的潜在动作，无需原生机器人控制。通过结合残差未来特征预测、相机补偿的3D流监督和相机运动解耦，RynnLAM鼓励表示捕捉与控制相关的运动，而非仅外观变化。我们将RynnLAM应用于30.1K小时的人类、机器人和模拟视频，生成745.52M个潜在动作描述符。然后，RynnVLA-Latent通过流匹配学习从视觉观察和语言预测潜在动作块，再将预训练骨干和动作专家适配到特定本体的机器人动作。得到的4B策略在LIBERO上达到98.8%的成功率，在无需基准特定适配的LIBERO-Plus上达到84.7%，在五个VLABench赛道平均成功率为51.9%，在RoboTwin 2.0双臂基准上平均成功率为88.6%。在灵巧手和移动夹爪平台的六个真实世界操作任务中，它也在比较方法中取得了最高的观测成功率。结合表示消融和数据扩展结果，这些发现展示了潜在动作监督在超越原生动作标注数据扩展机器人策略学习方面的潜力。",
-      "authors": [
-        "Haoyu Zhao",
-        "Xingyue Zhao",
-        "Zhian Su"
-      ],
-      "authors_all": [
-        "Haoyu Zhao",
-        "Xingyue Zhao",
-        "Zhian Su",
-        "Bohan Hou",
-        "Yinzhou Tang",
-        "Fengyi Wang",
-        "Kehan Li",
-        "Yuming Jiang",
-        "Siteng Huang",
-        "Xin Li",
-        "Zhenyu Zeng",
-        "Mingxiu Chen",
-        "Deli Zhao",
-        "Zhongyu Li"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-25",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-34356.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-34356-p2.jpg",
-        "assets/img/covers/arxiv-2610-34356-p3.jpg",
-        "assets/img/covers/arxiv-2610-34356-p4.jpg"
-      ],
-      "arxiv_id": "2610.34356",
-      "abs_url": "http://arxiv.org/abs/2610.34356v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.34356v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 15,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -572,59 +741,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-34358",
-      "source": "arxiv",
-      "title": "EAST: Embodied AI Safety Testing via Systematic Fault Injection in Digital Twins",
-      "title_zh": "EAST：通过数字孪生中的系统性故障注入进行具身AI安全测试",
-      "tldr_zh": "EAST框架通过数字孪生故障注入系统测试具身AI安全，揭示成功任务中的违规风险。",
-      "cover_zh": "任务成功≠安全！EAST用故障注入挖出隐藏风险",
-      "abstract_zh": "任务成功不足以衡量具身人工智能（AI）的安全性，因为机器人可能在违反安全要求的情况下完成目标。现有评估往往强调性能和鲁棒性，但缺乏从记录的安全隐患到可执行、可验证测试的系统化路径。我们提出EAST（具身AI安全测试），一个数字孪生框架，将基于文献的安全证据转化为跨感知、指令、环境、动作和时序的故障注入测试。EAST结合了专家评审的安全故障分类法和八个可执行算子，并带有适用性和有效性约束。其三阶段工作流生成测试规范，在模拟执行期间验证故障实现，并利用模拟器状态证据独立评估安全挑战、违规、任务结果和行为特征。该框架保留执行轨迹和可重放记录，支持跨实验的归因和可重复性。我们在六个RoboTwin操作任务和两种策略架构（ACT和RDT）上，在匹配预算下与其他测试策略对比评估EAST。在五个比较活动中，EAST针对所有74个可允许的任务-策略-算子组合，并为63个获得有效证据，同时实现接近Random-Legal和Rule-Based的安全挑战暴露率。此外，82次有效的EAST执行在违反安全的情况下完成了任务，揭示了面向成功评估所掩盖的风险。这些发现支持超越任务完成指标的系统化、有效性感知、可重复的安全测试。",
-      "authors": [
-        "Yuhao Tian",
-        "Tao Li",
-        "Ling Zhou"
-      ],
-      "authors_all": [
-        "Yuhao Tian",
-        "Tao Li",
-        "Ling Zhou",
-        "Dave Towey",
-        "Zhaoxin Fan",
-        "Wenjun Wu",
-        "Rubing Huang",
-        "Tsong Yueh Chen"
-      ],
-      "primary_category": "cs.SE",
-      "published": "2026-10-25",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-34358.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-34358-p2.jpg",
-        "assets/img/covers/arxiv-2610-34358-p3.jpg",
-        "assets/img/covers/arxiv-2610-34358-p4.jpg"
-      ],
-      "arxiv_id": "2610.34358",
-      "abs_url": "http://arxiv.org/abs/2610.34358v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.34358v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 9,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2610-34452",
       "source": "arxiv",
       "title": "AuRA: From Atoms to Bits through Autonomous Robot Interaction",
@@ -679,56 +795,6 @@
       "sim_stack": [],
       "method_family": "",
       "real_robot": "yes",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-34286",
-      "source": "arxiv",
-      "title": "ScheNav: Schematic-Guided Object Goal Navigation",
-      "title_zh": "ScheNav：示意图引导的物体目标导航",
-      "tldr_zh": "提出ScheNav框架，利用粗略示意图引导具身导航，提升成功率和路径效率。",
-      "cover_zh": "草图也能导航？这个框架让智能体看懂示意图找目标",
-      "abstract_zh": "物体目标导航要求具身智能体在复杂环境中定位并到达目标物体。人类常依赖低成本但信息丰富的示意图，如粗略草图或方向标注。我们开发了一个示意图引导的具身导航工作流，包含两个组件：训练数据生成流水线和 ScheNav，一个闭环导航框架。我们的轻量级数据生成流水线将2D平面图转化为导航训练环境，生成了 Furnished-RPLAN 数据集，包含超过33k个带家具布局，并配有导航片段和噪声可控的示意图。ScheNav 通过使用 SchemaField（一个学习到的空间模块）将粗略示意图引导转化为探索和停止决策，该模块融合引导与累积观测并预测空间值场。框架在探索过程中更新这些场，并采用基于轨迹的训练和跨帧一致性目标来支持跨变化视角的连贯引导。ScheNav 完全从模拟平面图中学习使用示意图引导，并将此能力迁移到未见过的具身环境。实验表明，在示意图、目标椭圆和指向方向下，导航成功率和路径效率得到提升，同时对测试的示意图扰动和遗漏具有容忍性。总之，这些结果表明粗略示意图引导是改善具身导航的一种实用方法。",
-      "authors": [
-        "Guichen Huang",
-        "Chenchen Jing",
-        "Che Sun"
-      ],
-      "authors_all": [
-        "Guichen Huang",
-        "Chenchen Jing",
-        "Che Sun",
-        "Yuwei Wu",
-        "Yunde Jia"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-25",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-34286.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-34286-p2.jpg",
-        "assets/img/covers/arxiv-2610-34286-p3.jpg",
-        "assets/img/covers/arxiv-2610-34286-p4.jpg"
-      ],
-      "arxiv_id": "2610.34286",
-      "abs_url": "http://arxiv.org/abs/2610.34286v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.34286v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
