@@ -3,6 +3,93 @@
   "count": 49,
   "papers": [
     {
+      "id": "arxiv-2610-35075",
+      "source": "arxiv",
+      "title": "Zero-HLM: Generalizable Humanoid Loco-Manipulation without Real Robot Data",
+      "title_zh": "Zero-HLM：无需真实机器人数据的可泛化人形移动操作",
+      "tldr_zh": "Zero-HLM 框架用仿真数据训练人形机器人，零样本迁移成功率超真实数据训练。",
+      "cover_zh": "不用真机数据！仿真训练的人形机器人零样本迁移成功率反超真实数据",
+      "abstract_zh": "学习可泛化的人形移动操作仍然受限于昂贵的真实世界演示。仿真提供了一种可扩展的替代方案，但需要视觉逼真、物理就绪的场景和可执行的整体运动。我们提出 Zero-HLM，一个从真实到仿真再到真实的框架，将智能手机捕获和模拟源演示转化为可扩展的人形移动操作训练数据。高斯引导的智能体真实到仿真重建对齐视觉和物理场景；运动-环境协同适应使用 rollout 反馈来修正整体参考和交互几何。我们生成了 4,800 个物理验证的演示，用于在三个 Unitree G1 任务上进行零样本迁移。仿真训练的 GR00T N1.7 实现了 66.7% 的平均全任务成功率，而真实数据训练为 46.7%。在泛化配置上，扩展的仿真训练将基础训练的真实数据策略的汇总成功率从 23% 提升到 69%，且无需额外的真实演示。项目页面：https://young-bit.github.io/zero-hlm/",
+      "authors": [
+        "Dianyi Yang",
+        "Mengya Liu",
+        "Zhumei Wang"
+      ],
+      "authors_all": [
+        "Dianyi Yang",
+        "Mengya Liu",
+        "Zhumei Wang",
+        "Yu Liu",
+        "Xiaochen Zhang",
+        "Yixuan Li",
+        "Le Ma",
+        "Yuhang Yang",
+        "Weiqi Huang",
+        "Wei Liang",
+        "Baoxiong Jia",
+        "Siyuan Huang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-26",
+      "channels": [
+        "manipulation",
+        "loco-manip-wbc",
+        "sim2real"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Siyuan Huang"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-35075.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-35075-p2.jpg",
+        "assets/img/covers/arxiv-2610-35075-p3.jpg",
+        "assets/img/covers/arxiv-2610-35075-p4.jpg"
+      ],
+      "arxiv_id": "2610.35075",
+      "abs_url": "http://arxiv.org/abs/2610.35075v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.35075v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 65,
+      "judge": {},
+      "institutions": [
+        "Beijing Institute of Technology",
+        "State Key Laboratory of General Artificial Intelligence, BIGAI",
+        "Tsinghua University",
+        "Delta Intelligence"
+      ],
+      "method_tags": [
+        "real-to-sim-to-real",
+        "Gaussian Splatting",
+        "loco-manipulation"
+      ],
+      "platform": [
+        "Unitree G1"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [
+        {
+          "embed_url": "https://www.youtube.com/embed/jkrRp13nhVU",
+          "kind": "youtube",
+          "source": "project_page",
+          "title": "Zero-HLM: Generalizable Humanoid Loco-Manipulation without Real Robot Data",
+          "url": "https://www.youtube.com/watch?v=jkrRp13nhVU"
+        }
+      ],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-35862",
       "source": "arxiv",
       "title": "Learning Force-Reactive Humanoid Loco-Manipulation",
@@ -215,6 +302,71 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2610-35066",
+      "source": "arxiv",
+      "title": "MemVLN: Streaming Episodic Memory for Vision-Language Navigation",
+      "title_zh": "MemVLN：面向视觉语言导航的流式情景记忆",
+      "tldr_zh": "提出流式情景记忆框架MemVLN，提升长时程视觉语言导航性能。",
+      "cover_zh": "记忆也能流式？MemVLN让导航智能体不再迷路",
+      "abstract_zh": "视觉语言导航（VLN）要求具身智能体在三维环境中遵循语言指令。对于基于VLM的流式智能体而言，在长时程导航中保持持久的情景记忆仍是一项挑战。我们提出MEMVLN，一种流式情景记忆框架，它维护一个有限的压缩感知特征库，这些特征带有时间步和动作导出的相对位姿标注，并通过交叉注意力生成紧凑的记忆令牌。我们将所提出的记忆与一个冻结的预训练几何编码器配对。为了学习记忆模块，我们设计了一个基于掩码的轨迹摘要任务，并采用多粒度子轨迹分解，鼓励仅从情景记忆中重建路线。在仅限于官方R2R/RxR轨迹的导航训练下，MEMVLN在标准VLN-CE基准的大多数报告指标上达到了最先进的性能。长时程分析进一步刻画了情景记忆何时有用。对于物理评估，我们在一个物理场景中收集了30个指令条件片段，使用24个作为后训练演示，并保留六个用于测试。在留出的片段上，MEMVLN将VLM基线的成功率从17%提升至40%，后训练进一步将其提升至47%。",
+      "authors": [
+        "Yan Wang",
+        "Jiangyong Huang",
+        "Baoxiong Jia"
+      ],
+      "authors_all": [
+        "Yan Wang",
+        "Jiangyong Huang",
+        "Baoxiong Jia",
+        "Siyuan Huang"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-10-26",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 北大"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Siyuan Huang"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-35066.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-35066-p2.jpg",
+        "assets/img/covers/arxiv-2610-35066-p3.jpg",
+        "assets/img/covers/arxiv-2610-35066-p4.jpg"
+      ],
+      "arxiv_id": "2610.35066",
+      "abs_url": "http://arxiv.org/abs/2610.35066v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.35066v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 51,
+      "judge": {},
+      "institutions": [
+        "State Key Laboratory of General Artificial Intelligence, BIGAI",
+        "Peking University"
+      ],
+      "method_tags": [
+        "Vision-Language Navigation",
+        "episodic memory",
+        "cross-attention"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-35730",
       "source": "arxiv",
       "title": "SPECOLA: A Tool for Specification Driven Robot Evaluation",
@@ -270,6 +422,78 @@
       ],
       "method_family": "",
       "real_robot": "no",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-35010",
+      "source": "arxiv",
+      "title": "JevVLA: Jev-Inspired Energy-Based Adaptation for Vision-Language-Action Policies",
+      "title_zh": "JevVLA：受Jev启发的基于能量的视觉-语言-动作策略自适应",
+      "tldr_zh": "JevVLA用轻量能量模型统一离散选择和连续控制，提升VLA策略成功率。",
+      "cover_zh": "冻结基础策略，只加8万参数｜这个能量模型让VLA决策双双提升",
+      "abstract_zh": "视觉-语言-动作（VLA）策略可以在离散候选动作中选择以完成抓取放置操作，或生成连续动作块用于运动控制。通过一种通用机制同时改进这两种决策形式，同时保留预训练策略的能力，是一个重要的自适应问题。受Jev结构化概率决策接口的启发，我们提出了JevVLA，一个用于VLA策略的轻量级基于能量的自适应框架。JevVLA通过建模动作提议的相对质量来实例化这一灵感：在基础策略冻结的情况下，它学习一个可微的标量能量函数，该函数以观测、任务上下文和动作为条件，并使用执行反馈、专家纠正或演示导出的偏好进行训练。JevVLA以两种方式使用这个单一的学习动作偏好函数：其值用于比较离散候选，而其动作梯度用于纠正连续动作或指导其生成。因此，候选选择和连续控制共享一个可训练的决策核心。每个基准测试使用独立训练的权重和固定的输入/输出编码，同时保留相同的核心网络，其可训练参数约为80,000个。在留出测试集上，JevVLA在MetaWorld MT50、VIMA、LanguageTable、LIBERO Plus和CLIPort上分别比各自匹配的基础策略控制提高了1.28、2.31、1.60、1.52和1.28个百分点的任务成功率。这些结果支持了受Jev启发的轻量级能量模型用于自适应离散动作选择和连续动作指导的可行性。JevVLA的实现将在https://github.com/ZJU4EmbodiedAI/JevVLA上开源。",
+      "authors": [
+        "Wei Wang",
+        "Wenqiao Zhang",
+        "Zheqi Lv"
+      ],
+      "authors_all": [
+        "Wei Wang",
+        "Wenqiao Zhang",
+        "Zheqi Lv",
+        "Zheng Dong",
+        "Yingjie Niu",
+        "Jiaqi Zhu",
+        "Jun Xiao",
+        "Chao Li",
+        "Yueting Zhuang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-26",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Cornell"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ ZJU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-35010.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-35010-p2.jpg",
+        "assets/img/covers/arxiv-2610-35010-p3.jpg",
+        "assets/img/covers/arxiv-2610-35010-p4.jpg"
+      ],
+      "arxiv_id": "2610.35010",
+      "abs_url": "http://arxiv.org/abs/2610.35010v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.35010v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 48,
+      "judge": {},
+      "institutions": [
+        "Zhejiang University",
+        "Cornell University",
+        "Universal Ubiquitous AI Co., Ltd.",
+        "Hangzhou DEEP Robotics Technology Co., Ltd."
+      ],
+      "method_tags": [
+        "Energy-Based Model",
+        "VLA",
+        "Action Selection"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -334,6 +558,168 @@
       "sim_stack": [],
       "method_family": "",
       "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-34650",
+      "source": "arxiv",
+      "title": "Dream to Assist: Intent-Conditioned World Models for Shared Vehicle Control",
+      "title_zh": "从梦想到辅助：面向共享车辆控制的意图条件世界模型",
+      "tldr_zh": "提出Dream2Assist框架，通过意图推理世界模型实现共享车辆控制，提升安全与对齐。",
+      "cover_zh": "共享控制还能这么玩？意图推理让辅助驾驶更懂你",
+      "abstract_zh": "共享控制场景中的辅助智能体面临双重挑战：既要主动行动以符合人类意图，又要保持可理解性，使人类能够实时理解并流畅响应。我们提出 Dream2Assist，一个基于模型的强化学习框架，用于紧密耦合的共享决策，以应对这两方面挑战。我们的方法扩展了循环状态空间世界模型，加入意图推理，使通过虚拟协同训练得到的辅助策略能够预测并支持离散的人类目标，而不取代人类自主性。除了计算框架，我们还描述了将基于世界模型的策略转化为安全、以人为本系统的完整部署流程，并以资源高效的方式实现。关键的是，我们通过策略筛选和奖励重构，在迭代的人机界面设计中解决了模拟到真实人类的差距。我们通过三项人类受试者研究和一项初步车载部署，在高速赛车（N=30）和具有更丰富意图结构的城市驾驶（N=10）两个定性不同的领域中验证了该框架。结果表明，意图条件化在扭矩对齐和碰撞率方面产生了可测量的改进。我们揭示了在安全关键、实时人机团队中部署基于学习的辅助智能体的关键设计见解和实践。",
+      "authors": [
+        "Jonathan DeCastro",
+        "Thomas Balch",
+        "Emily Sumner"
+      ],
+      "authors_all": [
+        "Jonathan DeCastro",
+        "Thomas Balch",
+        "Emily Sumner",
+        "Deepak Gopinath",
+        "Laporsha Dees",
+        "Patricio Reyes Gomez",
+        "Elliot Weiss",
+        "Megan Applegate-Kenton",
+        "Todd Rowell",
+        "John Leonard",
+        "Avinash Balachandran",
+        "Guy Rosman"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-26",
+      "channels": [
+        "world-model",
+        "sim2real"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Toyota TRI / RAI"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ MIT CSAIL"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-34650.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-34650-p2.jpg",
+        "assets/img/covers/arxiv-2610-34650-p3.jpg",
+        "assets/img/covers/arxiv-2610-34650-p4.jpg"
+      ],
+      "arxiv_id": "2610.34650",
+      "abs_url": "http://arxiv.org/abs/2610.34650v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.34650v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 42,
+      "judge": {},
+      "institutions": [
+        "Toyota Research Institute",
+        "Massachusetts Institute of Technology"
+      ],
+      "method_tags": [
+        "model-based RL",
+        "world model",
+        "intent inference"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-35385",
+      "source": "arxiv",
+      "title": "EmbodiedLab: Benchmarking Embodied Agents That Act to Know",
+      "title_zh": "EmbodiedLab：基准测试通过行动来认知的具身智能体",
+      "tldr_zh": "提出EmbodiedLab基准，测试机器人通过主动实验获取知识的能力。",
+      "cover_zh": "最强AI成功率不到一半？这个基准让机器人动手实验找答案",
+      "abstract_zh": "具身智能体被期望通过自主决定如何以及何时与周围环境交互来实现现实世界目标。对于许多此类目标，改变世界的物理状态是手段而非目的：智能体通过交互改变系统状态，观察反馈，并探索直到它要么自己实现目标（例如发现物理定律），要么了解目标需要什么；它通过行动来认知。操作基准止步于有目标状态给定的行动改变，科学发现基准评估认知但用符号动作或数值查询代替物理实验。我们引入了 EmbodiedLab，一个机器人必须通过行动来认知的基准。定量科学实验使这一设置可控：每个实例的系统参数都会重新采样，因此结果无法预先知道，但可以精确评分。在五个学科的30个实验和14个装置平台上，智能体接收目标和装置，选择自己的程序，并操作基于物理的模拟实验室，通过摄像头读取仪器。评估检查智能体认知的内容（基于回合中记录的读数）以及任务所需的物理状态；每个实验都验证为可解。我们评估了六个前沿模型在其开发者的编码智能体中，分别采用原生观察和控制、添加感知和运动规划、以及从最强智能体蒸馏的操作技能。在原生控制下，即使最强的智能体成功率也不到一半；对于每个智能体，大多数失败源于与装置的交互，而操作技能对较弱智能体的帮助大于感知和规划。基准及其评估代码可在 https://github.com/HexaFuture/EmbodiedLab 获取。",
+      "authors": [
+        "Hongcheng Gao",
+        "Zelin Zheng",
+        "Alex Zhou"
+      ],
+      "authors_all": [
+        "Hongcheng Gao",
+        "Zelin Zheng",
+        "Alex Zhou",
+        "Jay Zhu",
+        "Shijia Ge",
+        "Yazhe Wang",
+        "Xiping Li",
+        "Jianshu Zeng",
+        "Di Wu",
+        "Xuan Shangguan",
+        "Yexing Wan",
+        "Lingyu He",
+        "Yongli Wang",
+        "Xiaohan Yu",
+        "Zhiqi Jia",
+        "Yue Liu",
+        "Bryan Hooi",
+        "Yinpeng Dong",
+        "Wentao Zhang",
+        "Sihang Wu",
+        "Xiao He"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-26",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ 北大"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ NUS"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-35385.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-35385-p2.jpg",
+        "assets/img/covers/arxiv-2610-35385-p3.jpg",
+        "assets/img/covers/arxiv-2610-35385-p4.jpg"
+      ],
+      "arxiv_id": "2610.35385",
+      "abs_url": "http://arxiv.org/abs/2610.35385v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.35385v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 42,
+      "judge": {},
+      "institutions": [
+        "HexaFuture Inc.",
+        "Tsinghua University",
+        "National University of Singapore",
+        "Peking University"
+      ],
+      "method_tags": [
+        "manipulation skills distillation",
+        "perception and motion planning",
+        "embodied benchmark"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "no",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -417,74 +803,132 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-35075",
+      "id": "arxiv-2610-35051",
       "source": "arxiv",
-      "title": "Zero-HLM: Generalizable Humanoid Loco-Manipulation without Real Robot Data",
-      "title_zh": "Zero-HLM：无需真实机器人数据的可泛化人形移动操作",
-      "tldr_zh": "Zero-HLM 框架用仿真数据训练人形机器人，零样本迁移成功率超真实数据训练。",
-      "cover_zh": "不用真机数据！仿真训练的人形机器人零样本迁移成功率反超真实数据",
-      "abstract_zh": "学习可泛化的人形移动操作仍然受限于昂贵的真实世界演示。仿真提供了一种可扩展的替代方案，但需要视觉逼真、物理就绪的场景和可执行的整体运动。我们提出 Zero-HLM，一个从真实到仿真再到真实的框架，将智能手机捕获和模拟源演示转化为可扩展的人形移动操作训练数据。高斯引导的智能体真实到仿真重建对齐视觉和物理场景；运动-环境协同适应使用 rollout 反馈来修正整体参考和交互几何。我们生成了 4,800 个物理验证的演示，用于在三个 Unitree G1 任务上进行零样本迁移。仿真训练的 GR00T N1.7 实现了 66.7% 的平均全任务成功率，而真实数据训练为 46.7%。在泛化配置上，扩展的仿真训练将基础训练的真实数据策略的汇总成功率从 23% 提升到 69%，且无需额外的真实演示。项目页面：https://young-bit.github.io/zero-hlm/",
+      "title": "VISTA: Active Exploration for Self-Improvement in Embodied Agents",
+      "title_zh": "VISTA：具身智能体自我改进的主动探索",
+      "tldr_zh": "VISTA 通过主动探索环境迭代改进具身智能体框架，提升成功率与效率。",
+      "cover_zh": "别再静态反思了！VISTA 让智能体主动试错，成功率飙升",
+      "abstract_zh": "智能体具身智能在开放、动态的物理环境中起着基础性作用。近期研究揭示，具身系统不仅依赖预训练基础模型，还依赖执行框架（harness），而非将策略学习视为从指令到动作的端到端映射。先前方法大多将轨迹视为静态日志用于事后反思，产生的框架更新未通过后续具身交互进行自主测试与优化。为解决此问题，我们提出 VISTA，一个元智能体框架，将事后轨迹反思转化为主动自我探索以改进具身框架。具体而言，VISTA 维护一个记录所提出框架谱系的框架图，使元智能体能够检索先前假设、基于有效机制构建并避免重复探索失败方向。每次迭代从保留的框架版本及其执行证据开始。元智能体不是直接从这些历史轨迹中提交更新，而是在环境中主动探索：自主生成新轨迹、探查执行失败与恢复行为，并基于所得证据迭代修改框架。优化后的框架随后重新评估并加入框架图。我们在 LIBERO-Pro、RoboCasa 和 RoboTwin 基准上评估 VISTA。实验结果表明，VISTA 逐步提高任务成功率，且比静态反思更具轨迹效率，以更少的模拟器轨迹实现更高成功率。",
       "authors": [
-        "Dianyi Yang",
-        "Mengya Liu",
-        "Zhumei Wang"
+        "Zhang Zhang",
+        "Shengjun Zhang",
+        "Simin Huang"
       ],
       "authors_all": [
-        "Dianyi Yang",
-        "Mengya Liu",
-        "Zhumei Wang",
-        "Yu Liu",
-        "Xiaochen Zhang",
-        "Yixuan Li",
-        "Le Ma",
-        "Yuhang Yang",
-        "Weiqi Huang",
-        "Wei Liang",
-        "Baoxiong Jia",
-        "Siyuan Huang"
+        "Zhang Zhang",
+        "Shengjun Zhang",
+        "Simin Huang",
+        "Min Chen",
+        "Chong Xia",
+        "Xin Fei",
+        "Yueqi Duan"
       ],
       "primary_category": "cs.RO",
       "published": "2026-10-26",
       "channels": [
-        "manipulation",
-        "loco-manip-wbc",
-        "sim2real"
+        "manipulation"
       ],
       "badges": [
         {
           "kind": "lab",
-          "label": "⭐ Siyuan Huang"
+          "label": "⭐ 清华"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ NUS"
         }
       ],
-      "cover_image": "assets/img/covers/arxiv-2610-35075.jpg",
+      "cover_image": "assets/img/covers/arxiv-2610-35051.jpg",
       "preview_pages": [
-        "assets/img/covers/arxiv-2610-35075-p2.jpg",
-        "assets/img/covers/arxiv-2610-35075-p3.jpg",
-        "assets/img/covers/arxiv-2610-35075-p4.jpg"
+        "assets/img/covers/arxiv-2610-35051-p2.jpg",
+        "assets/img/covers/arxiv-2610-35051-p3.jpg",
+        "assets/img/covers/arxiv-2610-35051-p4.jpg"
       ],
-      "arxiv_id": "2610.35075",
-      "abs_url": "http://arxiv.org/abs/2610.35075v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.35075v1",
+      "arxiv_id": "2610.35051",
+      "abs_url": "http://arxiv.org/abs/2610.35051v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.35051v1",
       "venue": "",
       "venue_announced": "",
       "score": 40,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Tsinghua University",
+        "National University of Singapore"
+      ],
+      "method_tags": [
+        "active exploration",
+        "meta-agent",
+        "self-improvement"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
       "real_robot": "",
       "training_summary": "",
-      "demo_videos": [
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-35103",
+      "source": "arxiv",
+      "title": "The Language of Deformation: Semantic Failure Analysis as a Prerequisite for Dexterous Manipulation of Deformable Objects",
+      "title_zh": "变形的语言：语义故障分析作为可变形物体灵巧操作的前提",
+      "tldr_zh": "提出语义故障分析是可变形物体灵巧操作的关键前提。",
+      "cover_zh": "刚性物体操作已成熟？可变形物体还差这一步！",
+      "abstract_zh": "刚性物体的灵巧操作已经达到了成熟的水平，抓取稳定性、控制和规划策略在工业和物流中得到了成功应用。相比之下，操作可变形物体（线缆、塑料件、布料）仍然更具挑战性，因为刚性物体的方法没有考虑到它们额外的复杂性。本文指出语义故障分析是实现成熟的可变形物体操作的关键一步，并通过概念验证实验支持这一主张。与刚性物体操作不同——其目标在力平衡和滑动等标准下定义明确——可变形物体操作涉及更广泛的故障模式，这些模式源于材料、几何形状和行为差异。典型故障包括屈曲、塑性变形、压力变化和撕裂。这些多样且通常难以检测的事件需要不同的纠正策略，使得语义故障分析成为必要。我们定义了其关键组成部分和挑战，并展示了支持其作为研究方向潜力的实验结果。",
+      "authors": [
+        "Ignacio Cuiral-Zueco",
+        "David Hardman",
+        "Michele Pierallini"
+      ],
+      "authors_all": [
+        "Ignacio Cuiral-Zueco",
+        "David Hardman",
+        "Michele Pierallini",
+        "Erfan Shahriari"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-26",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
         {
-          "embed_url": "https://www.youtube.com/embed/jkrRp13nhVU",
-          "kind": "youtube",
-          "source": "project_page",
-          "title": "Zero-HLM: Generalizable Humanoid Loco-Manipulation without Real Robot Data",
-          "url": "https://www.youtube.com/watch?v=jkrRp13nhVU"
+          "kind": "lab",
+          "label": "⭐ Toyota TRI / RAI"
         }
       ],
+      "cover_image": "assets/img/covers/arxiv-2610-35103.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-35103-p2.jpg",
+        "assets/img/covers/arxiv-2610-35103-p3.jpg",
+        "assets/img/covers/arxiv-2610-35103-p4.jpg"
+      ],
+      "arxiv_id": "2610.35103",
+      "abs_url": "http://arxiv.org/abs/2610.35103v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.35103v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 40,
+      "judge": {},
+      "institutions": [
+        "Clermont Auvergne INP, Institut Pascal",
+        "University of Cambridge",
+        "Centro di Ricerca \"Enrico Piaggio\", Università di Pisa",
+        "RAI Institute"
+      ],
+      "method_tags": [
+        "semantic failure analysis",
+        "deformable object manipulation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
       "github": {},
       "source_tags": []
     },
@@ -571,6 +1015,135 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2610-34717",
+      "source": "arxiv",
+      "title": "VLA-HWBench: Where the Time Goes When VLA Models Run on Edge Hardware",
+      "title_zh": "VLA-HWBench：VLA 模型在边缘硬件上运行时时间花在哪里",
+      "tldr_zh": "VLA边缘推理基准揭示行动生成策略比模型大小更关键。",
+      "cover_zh": "VLA模型跑边缘硬件，时间到底花在哪？答案反直觉！",
+      "abstract_zh": "视觉-语言-动作（VLA）模型越来越多地运行在机器人搭载的边缘设备上，其推理延迟制约着闭环机器人控制。然而，如何设计 VLA 模型、推理软件和边缘硬件以使机器人实时运行 VLA 推理仍不清楚。大多数 VLA 模型仅报告任务成功率，而先前研究覆盖有限的行动生成策略，将推理至多划分为三个阶段，且缺乏对同一模型上推理优化的比较。我们在 NVIDIA Jetson AGX Thor 和 AMD Ryzen AI Max+ PRO 395 上对 18 个开源 VLA 模型在已发布和替代后端上进行基准测试，并进行了七阶段推理分解。我们的研究揭示三个洞见。第一，行动生成策略比模型大小更重要。它在 Jetson 的 19 个配置中占主导地位，Jetson 上延迟变化达 82 倍，AMD 上达 157 倍，而参数数量最多解释 15% 的延迟方差。在少量流匹配步骤中生成长动作块的模型能跟上控制，而逐令牌解码则不能。第二，核融合与 4 位权重帮助最大，使 π_{0.5} 和 GR00T N1.7 比使用 torch.compile 的 PyTorch 快 2.6–2.9 倍，但这仅存在于这两个模型且仅在 Jetson 上。优化还将时间转移到其缩短最少的阶段，因为 CPU 预处理在 GR00T N1.7 调用中从 12% 增长到 39%。第三，优化后，内存带宽仅限制 Jetson 上处理少量令牌的阶段，如去噪步骤，而软件限制所有其他阶段，从未融合内核到主机 CPU 上的串行预处理。总体而言，低延迟边缘 VLA 应使用少量行动生成迭代，推理软件应将核融合和低位权扩展到更多模型和平台，边缘硬件需要高内存带宽和快速主机 CPU。",
+      "authors": [
+        "Borui Xu",
+        "Hongshi Tan",
+        "Wenqi Jiang"
+      ],
+      "authors_all": [
+        "Borui Xu",
+        "Hongshi Tan",
+        "Wenqi Jiang",
+        "Bingsheng He",
+        "Ming Wu",
+        "Jason Zeng",
+        "Michael Heinrich"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-26",
+      "channels": [
+        "loco-manip-wbc",
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ NUS"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-34717.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-34717-p2.jpg",
+        "assets/img/covers/arxiv-2610-34717-p3.jpg",
+        "assets/img/covers/arxiv-2610-34717-p4.jpg"
+      ],
+      "arxiv_id": "2610.34717",
+      "abs_url": "http://arxiv.org/abs/2610.34717v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.34717v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 39,
+      "judge": {},
+      "institutions": [
+        "National University of Singapore",
+        "0G Labs"
+      ],
+      "method_tags": [
+        "VLA",
+        "benchmarking",
+        "inference optimization"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-34893",
+      "source": "arxiv",
+      "title": "MMGNet: Multi-Modal 6-DoF Grasp Synthesis for Cluttered Scenes",
+      "title_zh": "MMGNet：面向杂乱场景的多模态6自由度抓取合成",
+      "tldr_zh": "MMGNet通过分层图像特征注入和旋转抓取度建模，提升杂乱场景6自由度抓取性能。",
+      "cover_zh": "点云有噪声？RGB来救场！MMGNet抓取成功率反超AnyGrasp",
+      "abstract_zh": "抓取是机器人操作的基础能力。场景级6自由度抓取合成依赖点云获取度量几何信息，但真实世界的点云观测往往存在噪声、不完整且过度平滑。RGB图像提供物体区域、边界和外观线索，然而两个瓶颈限制了其在场景表示和局部抓取推理中的有效利用。我们提出MMGNet，一种多模态抓取合成网络，通过分层图像到3D特征注入和旋转抓取度建模来解决这些瓶颈。分层注入在3D表示形成过程中整合多尺度图像特征，而旋转抓取度在通过抓取阴影分组组织局部图像信息特征之前，联合预测抓取接近方向和平面内旋转。消融研究表明，这两个模块提供互补增益。MMGNet在GraspNet-1Billion数据集上使用RealSense相机达到60.34的平均AP，超越所有对比方法。在对抗性抓取物体的真实世界实验中，MMGNet相比AnyGrasp将抓取成功率提高了8.46个百分点。代码、模型和数据将在发表后发布。",
+      "authors": [
+        "Rui Cao",
+        "Jia-Hui Pan",
+        "Yichuan Li"
+      ],
+      "authors_all": [
+        "Rui Cao",
+        "Jia-Hui Pan",
+        "Yichuan Li",
+        "Yunfan Yu",
+        "Chi-Wing Fu",
+        "Jiangliu Wang",
+        "Yun-Hui Liu"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-26",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-34893.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-34893-p2.jpg",
+        "assets/img/covers/arxiv-2610-34893-p3.jpg",
+        "assets/img/covers/arxiv-2610-34893-p4.jpg"
+      ],
+      "arxiv_id": "2610.34893",
+      "abs_url": "http://arxiv.org/abs/2610.34893v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.34893v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 37,
+      "judge": {},
+      "institutions": [
+        "The Chinese University of Hong Kong",
+        "Shenzhen Technology University"
+      ],
+      "method_tags": [
+        "多模态融合",
+        "6-DoF grasp synthesis",
+        "graspness modeling"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-35604",
       "source": "arxiv",
       "title": "RoboDoctor: Training-Free Recursive Self-Improvement for Robot Policies",
@@ -628,6 +1201,134 @@
         "training-free",
         "VLA",
         "execution-time adaptation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-35044",
+      "source": "arxiv",
+      "title": "DriveUniTok: A Unified Multimodal Tokenizer for Driving World-Action Models",
+      "title_zh": "DriveUniTok：面向驾驶世界-动作模型的统一多模态分词器",
+      "tldr_zh": "统一多模态分词器提升驾驶世界模型预测与规划性能。",
+      "cover_zh": "驾驶世界模型还能这样统一？预测规划双提升！",
+      "abstract_zh": "世界模型正逐渐成为现实世界智能体策略学习的基础组件，使智能体能够在学习到的动态环境表示中预测未来世界状态并规划动作。然而，现有方法通常部分或独立地建模外观、由投影激光雷达深度表示的度量几何以及自车运动，忽略了这些模态是共享底层世界状态的不同投影这一事实。这种分离可能导致信息丢失和跨模态不一致，最终限制下游性能。受这种统一世界视角的启发，我们提出了DriveUniTok，一种用于驾驶世界-动作模型（WAM）的统一多模态分词器，将这些模态编码在一个单一的可解码连续潜在空间中。我们冻结DriveUniTok并调整预训练的扩散模型DriveUniWAM来预测未来的统一潜在表示；然后分词器将其解码为未来的外观、投影激光雷达深度和自车轨迹。在NAVSIM上的实验表明，与分离流替代方案相比，我们的统一设计以更低的下游计算成本实现了更好的未来预测和规划性能。通过强化学习后训练，DriveUniWAM达到了91.54的PDMS，在评估的基于WAM的规划器中达到了最先进的性能。",
+      "authors": [
+        "Jingbo Xu",
+        "Hanchao Leng",
+        "JiaHui Huang"
+      ],
+      "authors_all": [
+        "Jingbo Xu",
+        "Hanchao Leng",
+        "JiaHui Huang",
+        "Hanbing Li",
+        "Jingwei Zhao",
+        "Kuiyuan Yang",
+        "Chen Gao",
+        "Guang Chen",
+        "Hangjun Ye",
+        "Yong Li"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-10-26",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-35044.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-35044-p2.jpg",
+        "assets/img/covers/arxiv-2610-35044-p3.jpg",
+        "assets/img/covers/arxiv-2610-35044-p4.jpg"
+      ],
+      "arxiv_id": "2610.35044",
+      "abs_url": "http://arxiv.org/abs/2610.35044v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.35044v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 34,
+      "judge": {},
+      "institutions": [
+        "Tsinghua University",
+        "Xiaomi EV"
+      ],
+      "method_tags": [
+        "World Model",
+        "Diffusion Policy",
+        "Reinforcement Learning"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-35058",
+      "source": "arxiv",
+      "title": "3D-Force Estimation for Dual-arm Manipulation of Deformable Linear Objects via Factor Graphs",
+      "title_zh": "基于因子图的双臂操作可变形线性物体三维力估计",
+      "tldr_zh": "因子图法仅用单一传感信息估计DLO三维力并重建形状。",
+      "cover_zh": "仅用一种传感器？因子图让DLO三维力估计更准",
+      "abstract_zh": "由于可变形线性物体（DLO）的欠驱动特性，估计作用在其上的力具有挑战性。然而，可靠的接触估计对于精确控制它们并实现安全操作任务至关重要。与文献中提出的各种方法不同，本工作采用概率公式，通过条件分布将DLO状态与传感器数据关联起来。具体而言，使用因子图来确定作用在DLO上的三维力的大小、方向与位置，同时重建其形状。由于DLOs不被驱动且通常很细，如电缆和电线，应变计和驱动读数通常不切实际。因此，为克服这一问题，本工作仅使用一种传感信息进行测试，从而开发出一种适用于更广泛任务的通用技术。通过在测量中引入噪声进行逼真测试，同时DLO在存在外部力的情况下遵循规定路径，这些外力被准确估计。",
+      "authors": [
+        "Annika Delucchi",
+        "Vincenzo Di Paola",
+        "Bruno Marco Quadrelli"
+      ],
+      "authors_all": [
+        "Annika Delucchi",
+        "Vincenzo Di Paola",
+        "Bruno Marco Quadrelli",
+        "Matteo Zoppi"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-26",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Caltech AMBER"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-35058.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-35058-p2.jpg",
+        "assets/img/covers/arxiv-2610-35058-p3.jpg",
+        "assets/img/covers/arxiv-2610-35058-p4.jpg"
+      ],
+      "arxiv_id": "2610.35058",
+      "abs_url": "http://arxiv.org/abs/2610.35058v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.35058v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 34,
+      "judge": {},
+      "institutions": [
+        "University of Genova",
+        "Jet Propulsion Laboratory, California Institute of Technology"
+      ],
+      "method_tags": [
+        "Factor Graphs",
+        "Probabilistic Formulation",
+        "Contact Force Estimation"
       ],
       "platform": [],
       "sim_stack": [],
@@ -700,6 +1401,71 @@
       "sim_stack": [],
       "method_family": "",
       "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-35458",
+      "source": "arxiv",
+      "title": "RoKON: Efficient and Adaptive Data-Enabled Predictive Control for Robotic Manipulation",
+      "title_zh": "RoKON：面向机器人操作的高效自适应数据驱动预测控制",
+      "tldr_zh": "提出RoKON方法，实现无需动力学模型的实时机器人预测控制。",
+      "cover_zh": "无需动力学模型！这个新方法让机械臂实时适应摩擦变化",
+      "abstract_zh": "数据驱动预测控制最近作为一种有前景的控制范式出现，它提供了一种透明的优化控制公式，而无需学习显式的动力学模型。本文提出了若干扩展，为其在实时机器人任务中的应用铺平道路。遵循最近的工作，我们利用基于高斯核的非线性预测器来表示输入和输出数据之间的关系。我们提出了一种阻尼高斯-牛顿方法，通过有效利用控制问题的最小二乘结构来实现实时控制。此外，我们引入了一种混合缓冲区管理策略，该策略结合了信息丰富的在线数据，同时保留相关的离线数据，使预测器能够适应动力学变化。我们在MuJoCo中使用Franka Research 3机械臂推动方块在表面上移动，在事先不知道其变化的摩擦值的情况下，展示了所提出方法的跟踪性能和计算适用性。",
+      "authors": [
+        "Akshun Sharma",
+        "Zhongqi Wei",
+        "Buqing Ou"
+      ],
+      "authors_all": [
+        "Akshun Sharma",
+        "Zhongqi Wei",
+        "Buqing Ou",
+        "Frederike Dümbgen"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-26",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ CMU RI"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-35458.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-35458-p2.jpg",
+        "assets/img/covers/arxiv-2610-35458-p3.jpg",
+        "assets/img/covers/arxiv-2610-35458-p4.jpg"
+      ],
+      "arxiv_id": "2610.35458",
+      "abs_url": "http://arxiv.org/abs/2610.35458v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.35458v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "University of Maryland",
+        "Carnegie Mellon University"
+      ],
+      "method_tags": [
+        "Data-enabled Predictive Control",
+        "Gauss-Newton",
+        "Gaussian kernel predictor"
+      ],
+      "platform": [
+        "Franka Research 3"
+      ],
+      "sim_stack": [
+        "MuJoCo"
+      ],
+      "method_family": "",
+      "real_robot": "",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -880,114 +1646,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-35066",
-      "source": "arxiv",
-      "title": "MemVLN: Streaming Episodic Memory for Vision-Language Navigation",
-      "title_zh": "MemVLN：面向视觉语言导航的流式情景记忆",
-      "tldr_zh": "提出流式情景记忆框架MemVLN，提升长时程视觉语言导航性能。",
-      "cover_zh": "记忆也能流式？MemVLN让导航智能体不再迷路",
-      "abstract_zh": "视觉语言导航（VLN）要求具身智能体在三维环境中遵循语言指令。对于基于VLM的流式智能体而言，在长时程导航中保持持久的情景记忆仍是一项挑战。我们提出MEMVLN，一种流式情景记忆框架，它维护一个有限的压缩感知特征库，这些特征带有时间步和动作导出的相对位姿标注，并通过交叉注意力生成紧凑的记忆令牌。我们将所提出的记忆与一个冻结的预训练几何编码器配对。为了学习记忆模块，我们设计了一个基于掩码的轨迹摘要任务，并采用多粒度子轨迹分解，鼓励仅从情景记忆中重建路线。在仅限于官方R2R/RxR轨迹的导航训练下，MEMVLN在标准VLN-CE基准的大多数报告指标上达到了最先进的性能。长时程分析进一步刻画了情景记忆何时有用。对于物理评估，我们在一个物理场景中收集了30个指令条件片段，使用24个作为后训练演示，并保留六个用于测试。在留出的片段上，MEMVLN将VLM基线的成功率从17%提升至40%，后训练进一步将其提升至47%。",
-      "authors": [
-        "Yan Wang",
-        "Jiangyong Huang",
-        "Baoxiong Jia"
-      ],
-      "authors_all": [
-        "Yan Wang",
-        "Jiangyong Huang",
-        "Baoxiong Jia",
-        "Siyuan Huang"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-10-26",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [
-        {
-          "kind": "lab",
-          "label": "⭐ Siyuan Huang"
-        }
-      ],
-      "cover_image": "assets/img/covers/arxiv-2610-35066.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-35066-p2.jpg",
-        "assets/img/covers/arxiv-2610-35066-p3.jpg",
-        "assets/img/covers/arxiv-2610-35066-p4.jpg"
-      ],
-      "arxiv_id": "2610.35066",
-      "abs_url": "http://arxiv.org/abs/2610.35066v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.35066v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 26,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-35010",
-      "source": "arxiv",
-      "title": "JevVLA: Jev-Inspired Energy-Based Adaptation for Vision-Language-Action Policies",
-      "title_zh": "JevVLA：受Jev启发的基于能量的视觉-语言-动作策略自适应",
-      "tldr_zh": "JevVLA用轻量能量模型统一离散选择和连续控制，提升VLA策略成功率。",
-      "cover_zh": "冻结基础策略，只加8万参数｜这个能量模型让VLA决策双双提升",
-      "abstract_zh": "视觉-语言-动作（VLA）策略可以在离散候选动作中选择以完成抓取放置操作，或生成连续动作块用于运动控制。通过一种通用机制同时改进这两种决策形式，同时保留预训练策略的能力，是一个重要的自适应问题。受Jev结构化概率决策接口的启发，我们提出了JevVLA，一个用于VLA策略的轻量级基于能量的自适应框架。JevVLA通过建模动作提议的相对质量来实例化这一灵感：在基础策略冻结的情况下，它学习一个可微的标量能量函数，该函数以观测、任务上下文和动作为条件，并使用执行反馈、专家纠正或演示导出的偏好进行训练。JevVLA以两种方式使用这个单一的学习动作偏好函数：其值用于比较离散候选，而其动作梯度用于纠正连续动作或指导其生成。因此，候选选择和连续控制共享一个可训练的决策核心。每个基准测试使用独立训练的权重和固定的输入/输出编码，同时保留相同的核心网络，其可训练参数约为80,000个。在留出测试集上，JevVLA在MetaWorld MT50、VIMA、LanguageTable、LIBERO Plus和CLIPort上分别比各自匹配的基础策略控制提高了1.28、2.31、1.60、1.52和1.28个百分点的任务成功率。这些结果支持了受Jev启发的轻量级能量模型用于自适应离散动作选择和连续动作指导的可行性。JevVLA的实现将在https://github.com/ZJU4EmbodiedAI/JevVLA上开源。",
-      "authors": [
-        "Wei Wang",
-        "Wenqiao Zhang",
-        "Zheqi Lv"
-      ],
-      "authors_all": [
-        "Wei Wang",
-        "Wenqiao Zhang",
-        "Zheqi Lv",
-        "Zheng Dong",
-        "Yingjie Niu",
-        "Jiaqi Zhu",
-        "Jun Xiao",
-        "Chao Li",
-        "Yueting Zhuang"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-26",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-35010.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-35010-p2.jpg",
-        "assets/img/covers/arxiv-2610-35010-p3.jpg",
-        "assets/img/covers/arxiv-2610-35010-p4.jpg"
-      ],
-      "arxiv_id": "2610.35010",
-      "abs_url": "http://arxiv.org/abs/2610.35010v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.35010v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 23,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2610-34740",
       "source": "arxiv",
       "title": "Networked Humanoid Intelligence: Communication, Coordination, Collaboration, and Social Interaction",
@@ -1028,8 +1686,15 @@
       "venue_announced": "",
       "score": 20,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Kyung Hee University",
+        "The University of Sydney"
+      ],
+      "method_tags": [
+        "multi-humanoid systems",
+        "coordination",
+        "fleet learning"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1080,12 +1745,18 @@
       "venue_announced": "",
       "score": 20,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "KIMLAB (Kinetic Intelligent Machine LAB), University of Illinois, Urbana-Champaign"
+      ],
+      "method_tags": [
+        "数据采集",
+        "灵巧操作",
+        "关节级映射"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1368,286 +2039,16 @@
       "venue_announced": "",
       "score": 17,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-34650",
-      "source": "arxiv",
-      "title": "Dream to Assist: Intent-Conditioned World Models for Shared Vehicle Control",
-      "title_zh": "从梦想到辅助：面向共享车辆控制的意图条件世界模型",
-      "tldr_zh": "提出Dream2Assist框架，通过意图推理世界模型实现共享车辆控制，提升安全与对齐。",
-      "cover_zh": "共享控制还能这么玩？意图推理让辅助驾驶更懂你",
-      "abstract_zh": "共享控制场景中的辅助智能体面临双重挑战：既要主动行动以符合人类意图，又要保持可理解性，使人类能够实时理解并流畅响应。我们提出 Dream2Assist，一个基于模型的强化学习框架，用于紧密耦合的共享决策，以应对这两方面挑战。我们的方法扩展了循环状态空间世界模型，加入意图推理，使通过虚拟协同训练得到的辅助策略能够预测并支持离散的人类目标，而不取代人类自主性。除了计算框架，我们还描述了将基于世界模型的策略转化为安全、以人为本系统的完整部署流程，并以资源高效的方式实现。关键的是，我们通过策略筛选和奖励重构，在迭代的人机界面设计中解决了模拟到真实人类的差距。我们通过三项人类受试者研究和一项初步车载部署，在高速赛车（N=30）和具有更丰富意图结构的城市驾驶（N=10）两个定性不同的领域中验证了该框架。结果表明，意图条件化在扭矩对齐和碰撞率方面产生了可测量的改进。我们揭示了在安全关键、实时人机团队中部署基于学习的辅助智能体的关键设计见解和实践。",
-      "authors": [
-        "Jonathan DeCastro",
-        "Thomas Balch",
-        "Emily Sumner"
+      "institutions": [
+        "Aether AI",
+        "University of California San Diego",
+        "University of California Davis"
       ],
-      "authors_all": [
-        "Jonathan DeCastro",
-        "Thomas Balch",
-        "Emily Sumner",
-        "Deepak Gopinath",
-        "Laporsha Dees",
-        "Patricio Reyes Gomez",
-        "Elliot Weiss",
-        "Megan Applegate-Kenton",
-        "Todd Rowell",
-        "John Leonard",
-        "Avinash Balachandran",
-        "Guy Rosman"
+      "method_tags": [
+        "VLA",
+        "World Action Model",
+        "long-horizon"
       ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-26",
-      "channels": [
-        "world-model",
-        "sim2real"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-34650.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-34650-p2.jpg",
-        "assets/img/covers/arxiv-2610-34650-p3.jpg",
-        "assets/img/covers/arxiv-2610-34650-p4.jpg"
-      ],
-      "arxiv_id": "2610.34650",
-      "abs_url": "http://arxiv.org/abs/2610.34650v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.34650v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 17,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-35385",
-      "source": "arxiv",
-      "title": "EmbodiedLab: Benchmarking Embodied Agents That Act to Know",
-      "title_zh": "EmbodiedLab：基准测试通过行动来认知的具身智能体",
-      "tldr_zh": "提出EmbodiedLab基准，测试机器人通过主动实验获取知识的能力。",
-      "cover_zh": "最强AI成功率不到一半？这个基准让机器人动手实验找答案",
-      "abstract_zh": "具身智能体被期望通过自主决定如何以及何时与周围环境交互来实现现实世界目标。对于许多此类目标，改变世界的物理状态是手段而非目的：智能体通过交互改变系统状态，观察反馈，并探索直到它要么自己实现目标（例如发现物理定律），要么了解目标需要什么；它通过行动来认知。操作基准止步于有目标状态给定的行动改变，科学发现基准评估认知但用符号动作或数值查询代替物理实验。我们引入了 EmbodiedLab，一个机器人必须通过行动来认知的基准。定量科学实验使这一设置可控：每个实例的系统参数都会重新采样，因此结果无法预先知道，但可以精确评分。在五个学科的30个实验和14个装置平台上，智能体接收目标和装置，选择自己的程序，并操作基于物理的模拟实验室，通过摄像头读取仪器。评估检查智能体认知的内容（基于回合中记录的读数）以及任务所需的物理状态；每个实验都验证为可解。我们评估了六个前沿模型在其开发者的编码智能体中，分别采用原生观察和控制、添加感知和运动规划、以及从最强智能体蒸馏的操作技能。在原生控制下，即使最强的智能体成功率也不到一半；对于每个智能体，大多数失败源于与装置的交互，而操作技能对较弱智能体的帮助大于感知和规划。基准及其评估代码可在 https://github.com/HexaFuture/EmbodiedLab 获取。",
-      "authors": [
-        "Hongcheng Gao",
-        "Zelin Zheng",
-        "Alex Zhou"
-      ],
-      "authors_all": [
-        "Hongcheng Gao",
-        "Zelin Zheng",
-        "Alex Zhou",
-        "Jay Zhu",
-        "Shijia Ge",
-        "Yazhe Wang",
-        "Xiping Li",
-        "Jianshu Zeng",
-        "Di Wu",
-        "Xuan Shangguan",
-        "Yexing Wan",
-        "Lingyu He",
-        "Yongli Wang",
-        "Xiaohan Yu",
-        "Zhiqi Jia",
-        "Yue Liu",
-        "Bryan Hooi",
-        "Yinpeng Dong",
-        "Wentao Zhang",
-        "Sihang Wu",
-        "Xiao He"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-26",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-35385.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-35385-p2.jpg",
-        "assets/img/covers/arxiv-2610-35385-p3.jpg",
-        "assets/img/covers/arxiv-2610-35385-p4.jpg"
-      ],
-      "arxiv_id": "2610.35385",
-      "abs_url": "http://arxiv.org/abs/2610.35385v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.35385v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 17,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-35051",
-      "source": "arxiv",
-      "title": "VISTA: Active Exploration for Self-Improvement in Embodied Agents",
-      "title_zh": "VISTA：具身智能体自我改进的主动探索",
-      "tldr_zh": "VISTA 通过主动探索环境迭代改进具身智能体框架，提升成功率与效率。",
-      "cover_zh": "别再静态反思了！VISTA 让智能体主动试错，成功率飙升",
-      "abstract_zh": "智能体具身智能在开放、动态的物理环境中起着基础性作用。近期研究揭示，具身系统不仅依赖预训练基础模型，还依赖执行框架（harness），而非将策略学习视为从指令到动作的端到端映射。先前方法大多将轨迹视为静态日志用于事后反思，产生的框架更新未通过后续具身交互进行自主测试与优化。为解决此问题，我们提出 VISTA，一个元智能体框架，将事后轨迹反思转化为主动自我探索以改进具身框架。具体而言，VISTA 维护一个记录所提出框架谱系的框架图，使元智能体能够检索先前假设、基于有效机制构建并避免重复探索失败方向。每次迭代从保留的框架版本及其执行证据开始。元智能体不是直接从这些历史轨迹中提交更新，而是在环境中主动探索：自主生成新轨迹、探查执行失败与恢复行为，并基于所得证据迭代修改框架。优化后的框架随后重新评估并加入框架图。我们在 LIBERO-Pro、RoboCasa 和 RoboTwin 基准上评估 VISTA。实验结果表明，VISTA 逐步提高任务成功率，且比静态反思更具轨迹效率，以更少的模拟器轨迹实现更高成功率。",
-      "authors": [
-        "Zhang Zhang",
-        "Shengjun Zhang",
-        "Simin Huang"
-      ],
-      "authors_all": [
-        "Zhang Zhang",
-        "Shengjun Zhang",
-        "Simin Huang",
-        "Min Chen",
-        "Chong Xia",
-        "Xin Fei",
-        "Yueqi Duan"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-26",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-35051.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-35051-p2.jpg",
-        "assets/img/covers/arxiv-2610-35051-p3.jpg",
-        "assets/img/covers/arxiv-2610-35051-p4.jpg"
-      ],
-      "arxiv_id": "2610.35051",
-      "abs_url": "http://arxiv.org/abs/2610.35051v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.35051v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 15,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-35103",
-      "source": "arxiv",
-      "title": "The Language of Deformation: Semantic Failure Analysis as a Prerequisite for Dexterous Manipulation of Deformable Objects",
-      "title_zh": "变形的语言：语义故障分析作为可变形物体灵巧操作的前提",
-      "tldr_zh": "提出语义故障分析是可变形物体灵巧操作的关键前提。",
-      "cover_zh": "刚性物体操作已成熟？可变形物体还差这一步！",
-      "abstract_zh": "刚性物体的灵巧操作已经达到了成熟的水平，抓取稳定性、控制和规划策略在工业和物流中得到了成功应用。相比之下，操作可变形物体（线缆、塑料件、布料）仍然更具挑战性，因为刚性物体的方法没有考虑到它们额外的复杂性。本文指出语义故障分析是实现成熟的可变形物体操作的关键一步，并通过概念验证实验支持这一主张。与刚性物体操作不同——其目标在力平衡和滑动等标准下定义明确——可变形物体操作涉及更广泛的故障模式，这些模式源于材料、几何形状和行为差异。典型故障包括屈曲、塑性变形、压力变化和撕裂。这些多样且通常难以检测的事件需要不同的纠正策略，使得语义故障分析成为必要。我们定义了其关键组成部分和挑战，并展示了支持其作为研究方向潜力的实验结果。",
-      "authors": [
-        "Ignacio Cuiral-Zueco",
-        "David Hardman",
-        "Michele Pierallini"
-      ],
-      "authors_all": [
-        "Ignacio Cuiral-Zueco",
-        "David Hardman",
-        "Michele Pierallini",
-        "Erfan Shahriari"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-26",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-35103.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-35103-p2.jpg",
-        "assets/img/covers/arxiv-2610-35103-p3.jpg",
-        "assets/img/covers/arxiv-2610-35103-p4.jpg"
-      ],
-      "arxiv_id": "2610.35103",
-      "abs_url": "http://arxiv.org/abs/2610.35103v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.35103v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 15,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-34717",
-      "source": "arxiv",
-      "title": "VLA-HWBench: Where the Time Goes When VLA Models Run on Edge Hardware",
-      "title_zh": "VLA-HWBench：VLA 模型在边缘硬件上运行时时间花在哪里",
-      "tldr_zh": "VLA边缘推理基准揭示行动生成策略比模型大小更关键。",
-      "cover_zh": "VLA模型跑边缘硬件，时间到底花在哪？答案反直觉！",
-      "abstract_zh": "视觉-语言-动作（VLA）模型越来越多地运行在机器人搭载的边缘设备上，其推理延迟制约着闭环机器人控制。然而，如何设计 VLA 模型、推理软件和边缘硬件以使机器人实时运行 VLA 推理仍不清楚。大多数 VLA 模型仅报告任务成功率，而先前研究覆盖有限的行动生成策略，将推理至多划分为三个阶段，且缺乏对同一模型上推理优化的比较。我们在 NVIDIA Jetson AGX Thor 和 AMD Ryzen AI Max+ PRO 395 上对 18 个开源 VLA 模型在已发布和替代后端上进行基准测试，并进行了七阶段推理分解。我们的研究揭示三个洞见。第一，行动生成策略比模型大小更重要。它在 Jetson 的 19 个配置中占主导地位，Jetson 上延迟变化达 82 倍，AMD 上达 157 倍，而参数数量最多解释 15% 的延迟方差。在少量流匹配步骤中生成长动作块的模型能跟上控制，而逐令牌解码则不能。第二，核融合与 4 位权重帮助最大，使 π_{0.5} 和 GR00T N1.7 比使用 torch.compile 的 PyTorch 快 2.6–2.9 倍，但这仅存在于这两个模型且仅在 Jetson 上。优化还将时间转移到其缩短最少的阶段，因为 CPU 预处理在 GR00T N1.7 调用中从 12% 增长到 39%。第三，优化后，内存带宽仅限制 Jetson 上处理少量令牌的阶段，如去噪步骤，而软件限制所有其他阶段，从未融合内核到主机 CPU 上的串行预处理。总体而言，低延迟边缘 VLA 应使用少量行动生成迭代，推理软件应将核融合和低位权扩展到更多模型和平台，边缘硬件需要高内存带宽和快速主机 CPU。",
-      "authors": [
-        "Borui Xu",
-        "Hongshi Tan",
-        "Wenqi Jiang"
-      ],
-      "authors_all": [
-        "Borui Xu",
-        "Hongshi Tan",
-        "Wenqi Jiang",
-        "Bingsheng He",
-        "Ming Wu",
-        "Jason Zeng",
-        "Michael Heinrich"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-26",
-      "channels": [
-        "loco-manip-wbc",
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-34717.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-34717-p2.jpg",
-        "assets/img/covers/arxiv-2610-34717-p3.jpg",
-        "assets/img/covers/arxiv-2610-34717-p4.jpg"
-      ],
-      "arxiv_id": "2610.34717",
-      "abs_url": "http://arxiv.org/abs/2610.34717v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.34717v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 14,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1696,8 +2097,15 @@
       "venue_announced": "",
       "score": 14,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Shandong University",
+        "Yantai University"
+      ],
+      "method_tags": [
+        "Token Pruning",
+        "Joint Source-Channel Coding",
+        "3D-VQA"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1756,162 +2164,6 @@
         "policy as code",
         "data loss prevention"
       ],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-34893",
-      "source": "arxiv",
-      "title": "MMGNet: Multi-Modal 6-DoF Grasp Synthesis for Cluttered Scenes",
-      "title_zh": "MMGNet：面向杂乱场景的多模态6自由度抓取合成",
-      "tldr_zh": "MMGNet通过分层图像特征注入和旋转抓取度建模，提升杂乱场景6自由度抓取性能。",
-      "cover_zh": "点云有噪声？RGB来救场！MMGNet抓取成功率反超AnyGrasp",
-      "abstract_zh": "抓取是机器人操作的基础能力。场景级6自由度抓取合成依赖点云获取度量几何信息，但真实世界的点云观测往往存在噪声、不完整且过度平滑。RGB图像提供物体区域、边界和外观线索，然而两个瓶颈限制了其在场景表示和局部抓取推理中的有效利用。我们提出MMGNet，一种多模态抓取合成网络，通过分层图像到3D特征注入和旋转抓取度建模来解决这些瓶颈。分层注入在3D表示形成过程中整合多尺度图像特征，而旋转抓取度在通过抓取阴影分组组织局部图像信息特征之前，联合预测抓取接近方向和平面内旋转。消融研究表明，这两个模块提供互补增益。MMGNet在GraspNet-1Billion数据集上使用RealSense相机达到60.34的平均AP，超越所有对比方法。在对抗性抓取物体的真实世界实验中，MMGNet相比AnyGrasp将抓取成功率提高了8.46个百分点。代码、模型和数据将在发表后发布。",
-      "authors": [
-        "Rui Cao",
-        "Jia-Hui Pan",
-        "Yichuan Li"
-      ],
-      "authors_all": [
-        "Rui Cao",
-        "Jia-Hui Pan",
-        "Yichuan Li",
-        "Yunfan Yu",
-        "Chi-Wing Fu",
-        "Jiangliu Wang",
-        "Yun-Hui Liu"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-26",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-34893.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-34893-p2.jpg",
-        "assets/img/covers/arxiv-2610-34893-p3.jpg",
-        "assets/img/covers/arxiv-2610-34893-p4.jpg"
-      ],
-      "arxiv_id": "2610.34893",
-      "abs_url": "http://arxiv.org/abs/2610.34893v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.34893v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 12,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-35044",
-      "source": "arxiv",
-      "title": "DriveUniTok: A Unified Multimodal Tokenizer for Driving World-Action Models",
-      "title_zh": "DriveUniTok：面向驾驶世界-动作模型的统一多模态分词器",
-      "tldr_zh": "统一多模态分词器提升驾驶世界模型预测与规划性能。",
-      "cover_zh": "驾驶世界模型还能这样统一？预测规划双提升！",
-      "abstract_zh": "世界模型正逐渐成为现实世界智能体策略学习的基础组件，使智能体能够在学习到的动态环境表示中预测未来世界状态并规划动作。然而，现有方法通常部分或独立地建模外观、由投影激光雷达深度表示的度量几何以及自车运动，忽略了这些模态是共享底层世界状态的不同投影这一事实。这种分离可能导致信息丢失和跨模态不一致，最终限制下游性能。受这种统一世界视角的启发，我们提出了DriveUniTok，一种用于驾驶世界-动作模型（WAM）的统一多模态分词器，将这些模态编码在一个单一的可解码连续潜在空间中。我们冻结DriveUniTok并调整预训练的扩散模型DriveUniWAM来预测未来的统一潜在表示；然后分词器将其解码为未来的外观、投影激光雷达深度和自车轨迹。在NAVSIM上的实验表明，与分离流替代方案相比，我们的统一设计以更低的下游计算成本实现了更好的未来预测和规划性能。通过强化学习后训练，DriveUniWAM达到了91.54的PDMS，在评估的基于WAM的规划器中达到了最先进的性能。",
-      "authors": [
-        "Jingbo Xu",
-        "Hanchao Leng",
-        "JiaHui Huang"
-      ],
-      "authors_all": [
-        "Jingbo Xu",
-        "Hanchao Leng",
-        "JiaHui Huang",
-        "Hanbing Li",
-        "Jingwei Zhao",
-        "Kuiyuan Yang",
-        "Chen Gao",
-        "Guang Chen",
-        "Hangjun Ye",
-        "Yong Li"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-10-26",
-      "channels": [
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-35044.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-35044-p2.jpg",
-        "assets/img/covers/arxiv-2610-35044-p3.jpg",
-        "assets/img/covers/arxiv-2610-35044-p4.jpg"
-      ],
-      "arxiv_id": "2610.35044",
-      "abs_url": "http://arxiv.org/abs/2610.35044v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.35044v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 9,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-35058",
-      "source": "arxiv",
-      "title": "3D-Force Estimation for Dual-arm Manipulation of Deformable Linear Objects via Factor Graphs",
-      "title_zh": "基于因子图的双臂操作可变形线性物体三维力估计",
-      "tldr_zh": "因子图法仅用单一传感信息估计DLO三维力并重建形状。",
-      "cover_zh": "仅用一种传感器？因子图让DLO三维力估计更准",
-      "abstract_zh": "由于可变形线性物体（DLO）的欠驱动特性，估计作用在其上的力具有挑战性。然而，可靠的接触估计对于精确控制它们并实现安全操作任务至关重要。与文献中提出的各种方法不同，本工作采用概率公式，通过条件分布将DLO状态与传感器数据关联起来。具体而言，使用因子图来确定作用在DLO上的三维力的大小、方向与位置，同时重建其形状。由于DLOs不被驱动且通常很细，如电缆和电线，应变计和驱动读数通常不切实际。因此，为克服这一问题，本工作仅使用一种传感信息进行测试，从而开发出一种适用于更广泛任务的通用技术。通过在测量中引入噪声进行逼真测试，同时DLO在存在外部力的情况下遵循规定路径，这些外力被准确估计。",
-      "authors": [
-        "Annika Delucchi",
-        "Vincenzo Di Paola",
-        "Bruno Marco Quadrelli"
-      ],
-      "authors_all": [
-        "Annika Delucchi",
-        "Vincenzo Di Paola",
-        "Bruno Marco Quadrelli",
-        "Matteo Zoppi"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-26",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-35058.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-35058-p2.jpg",
-        "assets/img/covers/arxiv-2610-35058-p3.jpg",
-        "assets/img/covers/arxiv-2610-35058-p4.jpg"
-      ],
-      "arxiv_id": "2610.35058",
-      "abs_url": "http://arxiv.org/abs/2610.35058v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.35058v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 9,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -2122,8 +2374,14 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Seoul National University"
+      ],
+      "method_tags": [
+        "VLA",
+        "VLM-based navigation",
+        "benchmark"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -2170,12 +2428,19 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Harvard Computational Robotics Group",
+        "School of Engineering and Applied Sciences, Harvard University"
+      ],
+      "method_tags": [
+        "real-to-sim",
+        "sim-to-real",
+        "3D Gaussian Splatting"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -2219,8 +2484,14 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Inje University"
+      ],
+      "method_tags": [
+        "Chain-of-Thought",
+        "LoRA",
+        "Instruction Tuning"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -2268,8 +2539,14 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Hunan Normal University School of Engineering and Design"
+      ],
+      "method_tags": [
+        "Hierarchical Classification",
+        "Frequency-Time Adaptive Network",
+        "Adaptive Fusion Attention"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -2334,7 +2611,11 @@
       "score": 6,
       "judge": {},
       "institutions": [],
-      "method_tags": [],
+      "method_tags": [
+        "VLA",
+        "benchmark",
+        "outcome-dependent behavioral adaptation"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -2385,57 +2666,17 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-35458",
-      "source": "arxiv",
-      "title": "RoKON: Efficient and Adaptive Data-Enabled Predictive Control for Robotic Manipulation",
-      "title_zh": "RoKON：面向机器人操作的高效自适应数据驱动预测控制",
-      "tldr_zh": "提出RoKON方法，实现无需动力学模型的实时机器人预测控制。",
-      "cover_zh": "无需动力学模型！这个新方法让机械臂实时适应摩擦变化",
-      "abstract_zh": "数据驱动预测控制最近作为一种有前景的控制范式出现，它提供了一种透明的优化控制公式，而无需学习显式的动力学模型。本文提出了若干扩展，为其在实时机器人任务中的应用铺平道路。遵循最近的工作，我们利用基于高斯核的非线性预测器来表示输入和输出数据之间的关系。我们提出了一种阻尼高斯-牛顿方法，通过有效利用控制问题的最小二乘结构来实现实时控制。此外，我们引入了一种混合缓冲区管理策略，该策略结合了信息丰富的在线数据，同时保留相关的离线数据，使预测器能够适应动力学变化。我们在MuJoCo中使用Franka Research 3机械臂推动方块在表面上移动，在事先不知道其变化的摩擦值的情况下，展示了所提出方法的跟踪性能和计算适用性。",
-      "authors": [
-        "Akshun Sharma",
-        "Zhongqi Wei",
-        "Buqing Ou"
+      "institutions": [
+        "Rudjer Boskovich Institute",
+        "Soochow University",
+        "University of Electronic Science and Technology of China",
+        "University Hospital Center Zagreb"
       ],
-      "authors_all": [
-        "Akshun Sharma",
-        "Zhongqi Wei",
-        "Buqing Ou",
-        "Frederike Dümbgen"
+      "method_tags": [
+        "MERA tensor network",
+        "低秩分解",
+        "Grassmann-manifold nearest-subspace classifier"
       ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-26",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-35458.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-35458-p2.jpg",
-        "assets/img/covers/arxiv-2610-35458-p3.jpg",
-        "assets/img/covers/arxiv-2610-35458-p4.jpg"
-      ],
-      "arxiv_id": "2610.35458",
-      "abs_url": "http://arxiv.org/abs/2610.35458v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.35458v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
