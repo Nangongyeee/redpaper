@@ -1,0 +1,111 @@
+{
+  "id": "arxiv-2612-02901",
+  "source": "arxiv",
+  "title": "Q-Map Fusion: Recovering Shared World Models from Frozen Value Functions",
+  "title_zh": "Q-Map Fusion：从冻结价值函数中恢复共享世界模型",
+  "abstract": "Value functions in reinforcement learning are tied to specific rewards and termination rules, yet tasks within the same environment share the underlying transition dynamics. We study how value functions learned separately across tasks can be consolidated after training to support planning for new objectives. Building on Bellman inversion, we treat frozen Q-functions as complementary linear measurements of the unknown transition law and propose Q-Map Fusion to jointly fit a single shared dynamics model. Model recovery relies only on the source Q-functions and known task specifications, requiring no training trajectories, no updates to the source networks, and no additional environment interaction. Once recovered, the shared model supports multi-step planning under unseen rewards, new safety or termination constraints, and shifted state coordinates. For finite-state recovery, our theoretical analysis establishes two properties of multi-task value inversion. First, accurate planning does not require uniquely identifying the full transition matrix: a one-step backup for a new task is controlled whenever its next-state value function is well approximated by the source Bellman measurements and a constant offset. Second, because value estimation errors enter both current and successor states, redundant or nearly collinear tasks can amplify noise through large representation coefficients, whereas diverse tasks resolve transition ambiguities with better-conditioned representations. Experiments across FourRooms (deterministic, windy, and nonlocal teleporting dynamics) and continuous control (MountainCar, Pendulum, and Reacher) show effective dynamics recovery and planning on held-out tasks. Matched-budget and controlled perturbation studies further verify that task complementarity and robustness to value errors jointly govern the benefit of fusing additional Q-functions.",
+  "abstract_zh": "强化学习中的价值函数与特定奖励和终止规则绑定，但同一环境中的任务共享底层的转移动态。我们研究如何将跨任务分别学习的价值函数在训练后整合，以支持新目标的规划。基于贝尔曼反演，我们将冻结的Q函数视为未知转移律的互补线性测量，并提出Q-Map Fusion来联合拟合一个共享的动态模型。模型恢复仅依赖源Q函数和已知任务规格，无需训练轨迹、无需更新源网络、也无需额外环境交互。一旦恢复，共享模型可支持在未见奖励、新的安全或终止约束以及状态坐标偏移下的多步规划。对于有限状态恢复，我们的理论分析建立了多任务价值反演的两个性质。第一，精确规划不需要唯一识别完整转移矩阵：只要新任务的下一个状态价值函数能由源贝尔曼测量和常数偏移很好地近似，其一步备份就是可控的。第二，由于价值估计误差同时进入当前和后续状态，冗余或近乎共线的任务会通过大的表示系数放大噪声，而多样化的任务则以更好的条件数表示解决转移模糊性。在FourRooms（确定性、风力和非局部传送动态）和连续控制（MountainCar、Pendulum和Reacher）上的实验显示了有效的动态恢复和在留出任务上的规划。匹配预算和受控扰动研究进一步验证了任务互补性和对价值误差的鲁棒性共同决定了融合额外Q函数的收益。",
+  "tldr_zh": "提出Q-Map Fusion，从冻结Q函数恢复共享动态模型，无需额外交互。",
+  "cover_zh": "冻结Q函数还能这么用？｜无需交互直接恢复世界模型",
+  "authors": [
+    {
+      "name": "Fangzhou Lin",
+      "affiliation": ""
+    },
+    {
+      "name": "Shuo Xing",
+      "affiliation": ""
+    },
+    {
+      "name": "Xin Li",
+      "affiliation": ""
+    },
+    {
+      "name": "Wenbin He",
+      "affiliation": ""
+    },
+    {
+      "name": "Zhengzhong Tu",
+      "affiliation": ""
+    },
+    {
+      "name": "Liu Ren",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.AI",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "arxiv_id": "2612.02901",
+  "pdf_url": "https://arxiv.org/pdf/2612.02901v1",
+  "abs_url": "http://arxiv.org/abs/2612.02901v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-02901.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-02901-p2.jpg",
+    "assets/img/covers/arxiv-2612-02901-p3.jpg",
+    "assets/img/covers/arxiv-2612-02901-p4.jpg"
+  ],
+  "channels": [
+    "world-model"
+  ],
+  "badges": [
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 24,
+  "source_tags": [],
+  "score": 19,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 6,
+      "hint": "频道关键词命中 2 个（world model、world models）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 2 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 24 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "medium",
+    "primary_channel": "world-model",
+    "reason": "从冻结Q函数恢复共享动力学模型，属可学习模拟器/世界模型范畴，理论扎实但偏RL理论，机器人落地性一般。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "Texas A&M University",
+    "Worcester Polytechnic Institute",
+    "Tohoku University",
+    "Bosch Research North America & Bosch Center for AI"
+  ],
+  "method_tags": [
+    "Bellman inversion",
+    "Q-function fusion",
+    "dynamics model recovery"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

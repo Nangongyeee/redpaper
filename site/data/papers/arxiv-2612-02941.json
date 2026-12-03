@@ -1,0 +1,132 @@
+{
+  "id": "arxiv-2612-02941",
+  "source": "arxiv",
+  "title": "Scaling Gain Estimator: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models",
+  "title_zh": "缩放增益估计器：学习为视觉-语言-动作模型动态分配测试时计算",
+  "abstract": "Test-time scaling (TTS) improves the performance of vision-language-action (VLA) models by sampling multiple candidate actions and selecting the best one at each action step. However, applying TTS at every step introduces substantial computational overhead from both candidate generation and selection, significantly increasing task completion time. We observe that the effectiveness of TTS varies substantially between action steps, and applying TTS at certain steps can even reduce task success rates. Motivated by this observation, we propose the Scaling Gain Estimator (SGE), which learns \"when to scale\" by predicting the expected improvement in task success from applying TTS at the current step. SGE is a lightweight linear model built on the frozen VLA policy's representations. It is trained using only binary success/failure feedback from TTS rollouts, requiring neither expert demonstrations nor state resets. By selectively allocating additional computation only to steps where TTS is predicted to be beneficial, SGE improves both task success rates and execution efficiency over full-time TTS. We evaluate SGE in both simulation and real-world environments over multiple VLA policies and TTS strategies. Code and demo videos are available on our project page: https://yangchenchen-jin.github.io/SGE-page/",
+  "abstract_zh": "测试时缩放（TTS）通过在每一步采样多个候选动作并选择最佳动作，提升了视觉-语言-动作（VLA）模型的性能。然而，在每一步都应用TTS会因候选生成和选择带来大量计算开销，显著增加任务完成时间。我们观察到，TTS的有效性在不同动作步之间差异很大，在某些步骤应用TTS甚至可能降低任务成功率。受此观察启发，我们提出了缩放增益估计器（SGE），它通过预测在当前步骤应用TTS对任务成功率的预期提升，来学习“何时缩放”。SGE是一个基于冻结VLA策略表示的轻量级线性模型，仅使用TTS rollout的二元成功/失败反馈进行训练，既不需要专家演示，也不需要状态重置。通过仅将额外计算分配给预测TTS有益的步骤，SGE在任务成功率和执行效率上均优于全程TTS。我们在仿真和真实环境中对多种VLA策略和TTS策略进行了评估。代码和演示视频可在项目页面获取：https://yangchenchen-jin.github.io/SGE-page/。",
+  "tldr_zh": "提出轻量线性模型SGE，动态决定VLA模型何时应用测试时缩放，提升效率与成功率。",
+  "cover_zh": "TTS不是每步都灵！这个估计器学会何时缩放，成功率效率双赢",
+  "authors": [
+    {
+      "name": "Yangchenchen Jin",
+      "affiliation": ""
+    },
+    {
+      "name": "Yuning Han",
+      "affiliation": ""
+    },
+    {
+      "name": "Yudong Liu",
+      "affiliation": ""
+    },
+    {
+      "name": "Yunze Man",
+      "affiliation": ""
+    },
+    {
+      "name": "Lin Duan",
+      "affiliation": ""
+    },
+    {
+      "name": "Tamer Kahveci",
+      "affiliation": ""
+    },
+    {
+      "name": "Hongxu Yin",
+      "affiliation": ""
+    },
+    {
+      "name": "Jingwei Sun",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+  ],
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
+  "arxiv_id": "2612.02941",
+  "pdf_url": "https://arxiv.org/pdf/2612.02941v1",
+  "abs_url": "http://arxiv.org/abs/2612.02941v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-02941.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-02941-p2.jpg",
+    "assets/img/covers/arxiv-2612-02941-p3.jpg",
+    "assets/img/covers/arxiv-2612-02941-p4.jpg"
+  ],
+  "channels": [
+    "manipulation"
+  ],
+  "badges": [
+    {
+      "kind": "lab",
+      "label": "⭐ NVIDIA"
+    },
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 11,
+  "source_tags": [],
+  "score": 44,
+  "score_breakdown": [
+    {
+      "id": "famous_lab",
+      "label": "顶尖实验室出品",
+      "points": 25,
+      "hint": "命中 “NVIDIA” 关键词"
+    },
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 6,
+      "hint": "频道关键词命中 2 个（vision-language-action、vla policy）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 1 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 11 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "manipulation",
+    "reason": "面向VLA测试时计算动态分配，提升成功率与效率，仿真真机验证，方法新颖实用。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "University of Florida",
+    "Duke University",
+    "NVIDIA"
+  ],
+  "method_tags": [
+    "Test-time scaling",
+    "VLA",
+    "best-of-N selection"
+  ],
+  "platform": [],
+  "sim_stack": [
+    "SIMPLER"
+  ],
+  "method_family": "",
+  "real_robot": "yes",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

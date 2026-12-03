@@ -1,0 +1,208 @@
+{
+  "id": "arxiv-2612-02556",
+  "source": "arxiv",
+  "title": "SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation",
+  "title_zh": "SageVLA-D0：面向高频交互感知灵巧操作的双系统框架",
+  "abstract": "Generalist vision-language-action(VLA) policies can generate task-level plans, but dexterous manipulation requires adapting ongoing actions to changing contact conditions while preserving task intent. We present SageVLA-D0, an asynchronous dual-system framework that, to our knowledge, is the first VLA framework to couple a generalist task-level planner with a dedicated high-frequency interaction expert pretrained on paired end-effector pose-wrench data. We adopt a two-stage pretraining paradigm: System 1 learns coordinated arm-hand planning from human and robot trajectories with vision-language data, followed by pose-wrench pretraining of System 0 with System 1 frozen. System 0 learns to predict future end-effector poses from pose-wrench histories, with future wrench prediction as auxiliary supervision. Hybrid guidance, combining cached vision-language context and System 1's predicted arm trajectory, is shared across pretraining and deployment. At deployment, System 1 plans at 10Hz, while System 0 refines arm motion at 40Hz using fresh physical feedback without repeated VLM inference. We further develop a reusable agentic skill that enables GPT to profile VLA inference, optimize code, and validate numerical equivalence and GPU latency. On an NVIDIA RTX 5090, it achieves 4.29x and 5.6x single-module inference speedups for System 1 and System 0. In simulation, standalone System 1 achieves 66.18% on DexJoCo, leading evaluated policies without tactile input, 53.79% on the 19-task DexVerse benchmark, leading compared methods, and 33.6% stable success on Bench2Dex. Across 6 real-world contact-rich dexterous manipulation tasks, the complete SageVLA-D0 system achieves 85.7% mean success, exceeding System 1 alone by 40.0%, $π_{0.5}$ by 32.38%, and ForceVLA by 52.38%.",
+  "abstract_zh": "通用视觉-语言-动作（VLA）策略能够生成任务级规划，但灵巧操作需要根据不断变化的接触条件调整正在进行的动作，同时保持任务意图。我们提出 SageVLA-D0，一个异步双系统框架，据我们所知，这是首个将通用任务级规划器与专门的高频交互专家耦合的 VLA 框架，该专家在成对的末端执行器位姿-力数据上预训练。我们采用两阶段预训练范式：系统 1 从人类和机器人轨迹中学习协调的手臂-手部规划，并结合视觉-语言数据；随后在冻结系统 1 的情况下，对系统 0 进行位姿-力预训练。系统 0 学习从位姿-力历史中预测未来的末端执行器位姿，并以未来力预测作为辅助监督。混合引导结合了缓存的视觉-语言上下文和系统 1 预测的手臂轨迹，在预训练和部署中共享。在部署时，系统 1 以 10Hz 进行规划，而系统 0 以 40Hz 利用新鲜物理反馈细化手臂运动，无需重复 VLM 推理。我们进一步开发了一个可复用的智能体技能，使 GPT 能够分析 VLA 推理、优化代码，并验证数值等价性和 GPU 延迟。在 NVIDIA RTX 5090 上，系统 1 和系统 0 的单模块推理分别实现了 4.29 倍和 5.6 倍的加速。在仿真中，独立的系统 1 在 DexJoCo 上达到 66.18%，在无触觉输入的评估策略中领先；在 19 项任务的 DexVerse 基准上达到 53.79%，领先于对比方法；在 Bench2Dex 上达到 33.6% 的稳定成功率。在 6 个真实世界接触丰富的灵巧操作任务中，完整的 SageVLA-D0 系统平均成功率达到 85.7%，比单独的系统 1 高出 40.0%，比 π_{0.5} 高出 32.38%，比 ForceVLA 高出 52.38%。",
+  "tldr_zh": "SageVLA-D0双系统框架实现高频灵巧操作，真实任务成功率85.7%。",
+  "cover_zh": "双系统异步协作｜灵巧操作成功率85.7%！",
+  "authors": [
+    {
+      "name": "Yangkun Zhu",
+      "affiliation": ""
+    },
+    {
+      "name": "Yifan Zhu",
+      "affiliation": ""
+    },
+    {
+      "name": "Chengyu Lin",
+      "affiliation": ""
+    },
+    {
+      "name": "Jiaqi Quan",
+      "affiliation": ""
+    },
+    {
+      "name": "Zilong Xie",
+      "affiliation": ""
+    },
+    {
+      "name": "Wensi Huang",
+      "affiliation": ""
+    },
+    {
+      "name": "Yang Li",
+      "affiliation": ""
+    },
+    {
+      "name": "Minghao Liu",
+      "affiliation": ""
+    },
+    {
+      "name": "Jinda Du",
+      "affiliation": ""
+    },
+    {
+      "name": "Xingyu Ji",
+      "affiliation": ""
+    },
+    {
+      "name": "Yao Mu",
+      "affiliation": ""
+    },
+    {
+      "name": "Tutian Tang",
+      "affiliation": ""
+    },
+    {
+      "name": "Haoxiang Ma",
+      "affiliation": ""
+    },
+    {
+      "name": "Junhao Cai",
+      "affiliation": ""
+    },
+    {
+      "name": "Dong Wei",
+      "affiliation": ""
+    },
+    {
+      "name": "Jianwei Niu",
+      "affiliation": ""
+    },
+    {
+      "name": "Xiaoxu Xu",
+      "affiliation": ""
+    },
+    {
+      "name": "Yuan Xie",
+      "affiliation": ""
+    },
+    {
+      "name": "Fengming Shi",
+      "affiliation": ""
+    },
+    {
+      "name": "Wenqiang Xu",
+      "affiliation": ""
+    },
+    {
+      "name": "Xueyue Zhu",
+      "affiliation": ""
+    },
+    {
+      "name": "Yifu Yuan",
+      "affiliation": ""
+    },
+    {
+      "name": "Ce Hao",
+      "affiliation": ""
+    },
+    {
+      "name": "Jinhui Ye",
+      "affiliation": ""
+    },
+    {
+      "name": "Shiquan Wang",
+      "affiliation": ""
+    },
+    {
+      "name": "Cewu Lu",
+      "affiliation": ""
+    },
+    {
+      "name": "Qiaojun Yu",
+      "affiliation": ""
+    },
+    {
+      "name": "Weinan Zhang",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO",
+    "cs.CV"
+  ],
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "arxiv_id": "2612.02556",
+  "pdf_url": "https://arxiv.org/pdf/2612.02556v1",
+  "abs_url": "http://arxiv.org/abs/2612.02556v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-02556.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-02556-p2.jpg",
+    "assets/img/covers/arxiv-2612-02556-p3.jpg",
+    "assets/img/covers/arxiv-2612-02556-p4.jpg"
+  ],
+  "channels": [
+    "manipulation"
+  ],
+  "badges": [
+    {
+      "kind": "lab",
+      "label": "⭐ 上海 AI Lab"
+    },
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 28,
+  "source_tags": [],
+  "score": 50,
+  "score_breakdown": [
+    {
+      "id": "famous_lab",
+      "label": "顶尖实验室出品",
+      "points": 25,
+      "hint": "命中 “上海 AI Lab” 关键词"
+    },
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 12,
+      "hint": "频道关键词命中 5 个（vision-language-action、manipulation、dexterous、dexterous manipulation）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 2 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 28 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "manipulation",
+    "reason": "双系统VLA+高频力觉交互专家，灵巧操作真机验证，算法新颖且性能显著领先",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "上海人工智能实验室",
+    "Shanghai Artificial Intelligence Laboratory"
+  ],
+  "method_tags": [
+    "VLA",
+    "dual-system",
+    "pose-wrench pretraining"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "yes",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

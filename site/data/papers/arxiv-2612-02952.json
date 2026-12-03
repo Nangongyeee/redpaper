@@ -1,0 +1,114 @@
+{
+  "id": "arxiv-2612-02952",
+  "source": "arxiv",
+  "title": "ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems",
+  "title_zh": "ReSOAR：迈向响应式与自组织的智能体机器人系统",
+  "abstract": "Agentic robot systems, in which multimodal large language models (MLLMs) plan and act through tools, can follow open-ended instructions. When controlling a physical robot that works alongside people, however, they are slow to react and hard to extend: a capable model needs seconds per decision, so a robot told to stop keeps walking until the model finishes its turn, and every new behavior still requires new code or training data. We present ReSOAR, a transferable framework that makes agentic robots responsive and adaptive. It reaches the robot only through a tool interface, so it is not tied to particular hardware, and it keeps the LLM out of the control loop wherever possible. A planner self-organizes each task once, at run time, as a semi-formal task graph: steps in natural language, joined by formal rules for when each starts and stops, with priorities and signals. While it runs, background reflexes driven by a fast decision model and an operating-system-style interrupt hierarchy halt, resume, preempt or redirect the robot directly in code, and the planner is consulted only when something needs its judgment. The same components make the robot adaptive: from a single sentence, optionally with one demonstration, the system composes a new reflex or task graph and has it running within seconds, without collecting data or training any model. We implement ReSOAR with Razmo, an articulated sensor head with color, depth, thermal and audio sensing and onboard compute that lets the robot look around without turning its body and can be mounted on different robots. With Razmo on a Unitree G1 humanoid, ReSOAR carries out open-ended tasks that need a newly acquired reflex, a search conditioned on object relationships, or an active search for a hidden object within a confined area.",
+  "abstract_zh": "智能体机器人系统利用多模态大语言模型（MLLM）通过工具进行规划和行动，能够遵循开放式指令。然而，当控制与人类协同工作的物理机器人时，这类系统反应迟缓且难以扩展：一个能力强的模型每次决策需要数秒，因此当机器人被要求停止时，它会继续行走直到模型完成其回合，而每个新行为仍然需要新的代码或训练数据。我们提出 ReSOAR，一个可迁移的框架，使智能体机器人具有响应性和适应性。它仅通过工具接口与机器人交互，因此不绑定特定硬件，并尽可能将 LLM 置于控制回路之外。规划器在运行时以半形式化任务图的形式对每个任务进行一次自组织：步骤用自然语言表示，通过形式化规则连接每个步骤的启动和停止条件，并带有优先级和信号。在运行过程中，由快速决策模型和操作系统风格的中断层次结构驱动的后台反射直接在代码中暂停、恢复、抢占或重定向机器人，仅在需要规划器判断时才咨询它。相同的组件使机器人具有适应性：从一句话（可选带一个演示），系统即可组合出新的反射或任务图，并在几秒内运行，无需收集数据或训练任何模型。我们使用 Razmo 实现 ReSOAR，Razmo 是一个具有颜色、深度、热感和音频传感以及板载计算能力的铰接式传感器头，使机器人无需转动身体即可环顾四周，并可安装在不同机器人上。在 Unitree G1 人形机器人上搭载 Razmo，ReSOAR 执行需要新获得的反射、以物体关系为条件的搜索或在受限区域内主动搜索隐藏物体的开放式任务。",
+  "tldr_zh": "ReSOAR框架让智能体机器人通过任务图和反射机制实现快速响应与自适应。",
+  "cover_zh": "机器人终于能秒停！这个框架让LLM不再拖后腿",
+  "authors": [
+    {
+      "name": "Jan Stiefel",
+      "affiliation": ""
+    },
+    {
+      "name": "Arthur Alleaume",
+      "affiliation": ""
+    },
+    {
+      "name": "Jonathan Allen",
+      "affiliation": ""
+    },
+    {
+      "name": "Qi Wu",
+      "affiliation": ""
+    },
+    {
+      "name": "Brendan Tidd",
+      "affiliation": ""
+    },
+    {
+      "name": "Jiajun Liu",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO",
+    "cs.AI"
+  ],
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
+  "arxiv_id": "2612.02952",
+  "pdf_url": "https://arxiv.org/pdf/2612.02952v1",
+  "abs_url": "http://arxiv.org/abs/2612.02952v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-02952.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-02952-p2.jpg",
+    "assets/img/covers/arxiv-2612-02952-p3.jpg",
+    "assets/img/covers/arxiv-2612-02952-p4.jpg"
+  ],
+  "channels": [
+    "loco-manip-wbc"
+  ],
+  "badges": [
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 7,
+  "source_tags": [],
+  "score": 16,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 3,
+      "hint": "频道关键词命中 1 个（unitree g1）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 1 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 7 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "medium",
+    "primary_channel": "loco-manip-wbc",
+    "reason": "MLLM 智能体框架驱动 Unitree G1 人形，任务图+反射中断实现响应式全身作业，具系统新意。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "CSIRO Technology",
+    "École Centrale de Nantes",
+    "CentraleSupélec",
+    "The University of Adelaide"
+  ],
+  "method_tags": [
+    "MLLM",
+    "task graph",
+    "reflex"
+  ],
+  "platform": [
+    "Unitree G1"
+  ],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "yes",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

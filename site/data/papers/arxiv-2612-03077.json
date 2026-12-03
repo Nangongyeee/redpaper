@@ -1,0 +1,133 @@
+{
+  "id": "arxiv-2612-03077",
+  "source": "arxiv",
+  "title": "On-Policy Distillation for Compact VLM Planners in Physical Harnesses",
+  "title_zh": "面向物理执行框架的紧凑VLM规划器的在线策略蒸馏",
+  "abstract": "Large vision-language models (VLMs) provide strong planning capabilities, but calling them at every decision step adds latency to robot execution. This motivates transferring their capabilities to compact planners. A straightforward approach is to train a compact planner on teacher demonstrations through supervised fine-tuning (SFT). However, these demonstrations may not cover situations caused by the student's own errors. Such errors can compound over successive decisions. To address this mismatch, we apply on-policy distillation (OPD) to VLM planning through a fixed physical harness. The student collects both successful and failed interactions, and a frozen teacher provides next-token targets under the same observations, tool feedback, and response prefixes. Fresh rollouts after every update keep supervision aligned with the student's changing behavior. Our 4B planner achieves 65.1% success on LIBERO-Pro and 59.57% on a 700-case LIBERO-Plus subset, outperforming offline SFT by 7.75 and 4.43 percentage points, respectively. On the Plus subset, it also reduces output tokens per episode by 41.2%. In shared-request replay tests, it delivers 3.15$\\times$ the output throughput of the 27B teacher. Code will be released at https://github.com/LilRodriguez/opd4phyAgent.",
+  "abstract_zh": "大型视觉语言模型（VLM）具备强大的规划能力，但在每个决策步骤都调用它们会增加机器人执行的延迟。这促使我们将这些能力迁移到紧凑规划器上。一种直接的方法是通过监督微调（SFT）在教师演示上训练紧凑规划器。然而，这些演示可能无法覆盖学生自身错误导致的情况。此类错误会在连续决策中累积。为了解决这种不匹配，我们通过固定的物理执行框架将在线策略蒸馏（OPD）应用于VLM规划。学生收集成功和失败的交互，冻结的教师在相同的观察、工具反馈和响应前缀下提供下一词元目标。每次更新后的新轨迹使学生行为变化与监督保持对齐。我们的4B规划器在LIBERO-Pro上达到65.1%的成功率，在700个案例的LIBERO-Plus子集上达到59.57%，分别比离线SFT高出7.75和4.43个百分点。在Plus子集上，它还将每回合输出词元减少了41.2%。在共享请求重放测试中，其输出吞吐量是27B教师的3.15倍。代码将在https://github.com/LilRodriguez/opd4phyAgent发布。",
+  "tldr_zh": "在线策略蒸馏让4B规划器在物理任务中超越离线SFT，吞吐量达27B教师3.15倍。",
+  "cover_zh": "小模型逆袭！在线蒸馏让4B规划器成功率超离线SFT，吞吐量碾压27B教师",
+  "authors": [
+    {
+      "name": "Junhong Li",
+      "affiliation": ""
+    },
+    {
+      "name": "Yifan Niu",
+      "affiliation": ""
+    },
+    {
+      "name": "Han Xiao",
+      "affiliation": ""
+    },
+    {
+      "name": "Dongyi Liu",
+      "affiliation": ""
+    },
+    {
+      "name": "Chen Zhang",
+      "affiliation": ""
+    },
+    {
+      "name": "Yan Zhou",
+      "affiliation": ""
+    },
+    {
+      "name": "Jia Li",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO"
+  ],
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
+  "arxiv_id": "2612.03077",
+  "pdf_url": "https://arxiv.org/pdf/2612.03077v1",
+  "abs_url": "http://arxiv.org/abs/2612.03077v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-03077.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-03077-p2.jpg",
+    "assets/img/covers/arxiv-2612-03077-p3.jpg",
+    "assets/img/covers/arxiv-2612-03077-p4.jpg"
+  ],
+  "channels": [
+    "manipulation"
+  ],
+  "badges": [
+    {
+      "kind": "lab",
+      "label": "⭐ HKUST"
+    },
+    {
+      "kind": "lab",
+      "label": "⭐ HKU"
+    },
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 11,
+  "source_tags": [],
+  "score": 49,
+  "score_breakdown": [
+    {
+      "id": "famous_lab",
+      "label": "顶尖实验室出品",
+      "points": 25,
+      "hint": "命中 “HKUST” 关键词"
+    },
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 3,
+      "hint": "频道关键词命中 1 个（libero）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 1 天前"
+    },
+    {
+      "id": "github_repo",
+      "label": "附带开源仓库",
+      "points": 8,
+      "hint": "摘要里出现 github.com / huggingface.co 链接"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 11 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "medium",
+    "primary_channel": "manipulation",
+    "reason": "VLM 规划器在线蒸馏，LIBERO 操作基准验证，属操作策略学习，方法有参考价值。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "The Hong Kong University of Science and Technology (Guangzhou)",
+    "Zhejiang CreateLink Technology"
+  ],
+  "method_tags": [
+    "On-Policy Distillation",
+    "VLM Planning",
+    "Distillation"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

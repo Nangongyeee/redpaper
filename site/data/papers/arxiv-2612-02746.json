@@ -1,0 +1,120 @@
+{
+  "id": "arxiv-2612-02746",
+  "source": "arxiv",
+  "title": "CHORD: Rollout-Free Off-Policy Replay of the Denoising Chain for Sample-Efficient Diffusion-Policy Reinforcement Learning",
+  "title_zh": "CHORD：面向样本高效扩散策略强化学习的去噪链无回放离线策略重放",
+  "abstract": "Diffusion Policy Policy Optimization (DPPO) treats the denoising chain as an inner MDP, but its on-policy updates discard every chain after one iteration. This is costly when environment interaction is scarce: on robomimic TRANSPORT with 10 parallel environments, DPPO collapses to 0.05 success. We introduce CHORD (Chain-Held Off-policy Replay for DPPO), which retains the last $H$ iterations of denoising-chain transitions, uses stored per-step log-probabilities as the behavior policy, re-baselines their advantages with the current critic, and stops updates at a KL threshold. CHORD adds no environment interaction or denoising-rollout value estimation. With one fixed configuration across four domains, it reaches 0.52 success on TRANSPORT, improves both scarce SQUARE cells, and raises mean Kitchen-COMPLETE performance at the scarcest budget from 2.02 to 4.00 of 4 subtasks; all three scarce robomimic cells replicate on pre-registered fresh seeds. The remaining completed comparisons show no statistically resolved difference, including dense locomotion. For an ideal importance-weighted estimator, the MSE bound has a roughly $1/H$ variance term and an $(H-1)^2$ squared-staleness term; its large-$H$ stationary approximation gives $H^\\star \\propto (Nδ)^{-1/3}$ in batch size $N$ and policy drift $δ$. This ordering is qualitatively supported by depth ablations and diagnostics. CHORD costs $1.24\\times$ DPPO wall-clock on TRANSPORT while using identical environment data.",
+  "abstract_zh": "扩散策略策略优化（DPPO）将去噪链视为内部马尔可夫决策过程，但其同策略更新在每次迭代后丢弃所有链。当环境交互稀缺时，这种做法的代价高昂：在 robomimic TRANSPORT 任务上使用 10 个并行环境时，DPPO 的成功率骤降至 0.05。我们提出 CHORD（用于 DPPO 的链保持离线策略重放），它保留最近 $H$ 次迭代的去噪链转移，使用存储的每步对数概率作为行为策略，用当前评论家重新基线化其优势，并在 KL 阈值处停止更新。CHORD 不增加环境交互或去噪回放价值估计。在四个领域使用单一固定配置，它在 TRANSPORT 上达到 0.52 的成功率，改善了稀缺的 SQUARE 单元格，并将最稀缺预算下 Kitchen-COMPLETE 的平均性能从 2.02 提升至 4.00（共 4 个子任务）；所有三个稀缺 robomimic 单元格均在预注册的新随机种子上复现。其余完成的比较显示无统计显著差异，包括密集运动任务。对于理想的重要性加权估计器，MSE 界具有约 $1/H$ 的方差项和 $(H-1)^2$ 的平方陈旧度项；其大 $H$ 平稳近似给出 $H^star \\propto (N\\delta)^{-1/3}$，其中批量大小为 $N$，策略漂移为 $\\delta$。深度消融和诊断定性地支持这一排序。在 TRANSPORT 上，CHORD 的挂钟时间为 DPPO 的 $1.24\\times$，同时使用相同的环境数据。",
+  "tldr_zh": "CHORD 通过重放去噪链提升扩散策略强化学习的样本效率。",
+  "cover_zh": "DPPO 在 TRANSPORT 上崩到 0.05？CHORD 用离线重放救回来了",
+  "authors": [
+    {
+      "name": "Kuanyen Liu",
+      "affiliation": ""
+    },
+    {
+      "name": "Ren-jyun Huang",
+      "affiliation": ""
+    },
+    {
+      "name": "Chong-Yan Chen",
+      "affiliation": ""
+    },
+    {
+      "name": "Ning-Han Liu",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.LG",
+  "categories": [
+    "cs.LG",
+    "cs.RO"
+  ],
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "arxiv_id": "2612.02746",
+  "pdf_url": "https://arxiv.org/pdf/2612.02746v1",
+  "abs_url": "http://arxiv.org/abs/2612.02746v1",
+  "venue": "AAAI 2027",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-02746.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-02746-p2.jpg",
+    "assets/img/covers/arxiv-2612-02746-p3.jpg",
+    "assets/img/covers/arxiv-2612-02746-p4.jpg"
+  ],
+  "channels": [
+    "manipulation",
+    "locomotion"
+  ],
+  "badges": [
+    {
+      "kind": "venue",
+      "label": "🎓 AAAI 2027"
+    },
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 27,
+  "source_tags": [],
+  "score": 34,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 6,
+      "hint": "频道关键词命中 2 个（diffusion policy、locomotion）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 2 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 27 页"
+    },
+    {
+      "id": "conf_venue",
+      "label": "机器人顶会 / 顶刊出品",
+      "points": 10,
+      "hint": "被「AAAI 2027」收录"
+    },
+    {
+      "id": "cross_channel",
+      "label": "跨多个方向",
+      "points": 5,
+      "hint": "同时命中 2 个频道"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "manipulation",
+    "reason": "扩散策略强化学习样本效率方法，off-policy回放去噪链，robomimic实验扎实，对操作策略训练有参考价值。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "University of Illinois Urbana-Champaign",
+    "National Yang Ming Chiao Tung University",
+    "National Pingtung University of Science and Technology"
+  ],
+  "method_tags": [
+    "Diffusion Policy",
+    "Off-policy Replay",
+    "PPO/RL"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

@@ -3,6 +3,157 @@
   "count": 49,
   "papers": [
     {
+      "id": "arxiv-2610-30136",
+      "source": "arxiv",
+      "title": "Agentic World Action Models",
+      "title_zh": "智能体世界动作模型",
+      "tldr_zh": "AW-0框架用代码连接规划、预测与执行，提升机器人操作性能。",
+      "cover_zh": "代码也能当技能库？这个模型让机器人边规划边预测",
+      "abstract_zh": "近期世界动作模型为机器人操作提供了视觉预见和未来预测，但缺乏显式的组合技能重用机制。智能体机器人技术将基于代码的规划与推理和可重用技能相结合，但往往缺乏物理动力学中的预测基础。我们提出 AW-0，一个智能体世界动作模型框架，将基于代码的规划与联合视频和动作预测相集成。我们在统一的混合Transformer架构内，将代码、未来视频和机器人动作作为三个耦合的生成流进行联合建模。在该架构中，代码专家生成参数化技能例程和控制逻辑，而视频和动作专家生成未来视觉状态和低级运动命令。代码具有两个互补作用：它在世界模型中构建多步预测和控制的结构，并将技能表示为可重用程序以供后续智能体执行。我们进一步引入一个自动整理流程，用对齐的程序标记机器人和人类视频轨迹，并将重复出现的例程整合为可重用的技能库。在 RoboTwin 2.0 和物理双臂操作任务上的评估表明，相比 VLA 和 WAM 基线，任务性能有所提升，同时在语言遵循、语义推理和鲁棒性方面也有增益，证明智能体代码能够在 WAM 中连接规划、预测和执行。",
+      "authors": [
+        "Zhuoyang Liu",
+        "Dantong Niu",
+        "Botong Zhang"
+      ],
+      "authors_all": [
+        "Zhuoyang Liu",
+        "Dantong Niu",
+        "Botong Zhang",
+        "Boning Shao",
+        "Jing Wang",
+        "Ruijie Zheng",
+        "Yuvan Sharma",
+        "Runyu Lu",
+        "Jiaming Liu",
+        "Renrui Zhang",
+        "Roei Herzig",
+        "Yutong Bai",
+        "Ken Goldberg",
+        "Danfei Xu",
+        "Yuke Zhu",
+        "Guanzhi Wang",
+        "Linxi \"Jim\" Fan",
+        "Trevor Darrell"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-21",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ NVIDIA"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Berkeley (BAIR)"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Yuke Zhu"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-30136.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-30136-p2.jpg",
+        "assets/img/covers/arxiv-2610-30136-p3.jpg",
+        "assets/img/covers/arxiv-2610-30136-p4.jpg"
+      ],
+      "arxiv_id": "2610.30136",
+      "abs_url": "http://arxiv.org/abs/2610.30136v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.30136v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 65,
+      "judge": {},
+      "institutions": [
+        "UC Berkeley",
+        "NVIDIA",
+        "University of Pennsylvania"
+      ],
+      "method_tags": [
+        "World Action Model",
+        "code-based planning",
+        "video and action prediction"
+      ],
+      "platform": [],
+      "sim_stack": [
+        "RoboTwin 2.0"
+      ],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-30129",
+      "source": "arxiv",
+      "title": "Rethinking Video Autoencoders for Interactive World Models",
+      "title_zh": "重新思考交互式世界模型的视频自编码器",
+      "tldr_zh": "提出CADRE自编码器家族，揭示世界模型压缩的四个反直觉发现。",
+      "cover_zh": "世界模型压缩反直觉｜静止相机下空间压缩竟比时间压缩更伤运动",
+      "abstract_zh": "视频世界模型根据过去的帧和动作预测未来的帧。它们作为模拟器，智能体在其中训练、规划或评估，人类也可以交互控制。它们在视频自编码器的潜在空间中生成，其压缩程度决定了每帧的成本以及每个动作生效的等待时间。然而，世界模型通常复用文本到视频生成器的自编码器，这些自编码器是为离线生成而构建的，没有智能体等待，并且在没有其训练数据和代码的情况下，无法以另一种压缩程度重新训练。因此，我们探究世界模型应该如何、在哪里以及压缩多少。我们构建了 CADRE，一个开放的因果扩散表示自编码器家族，涵盖多种时空压缩。其成员仅在冻结特征上的一个小瓶颈处不同，并共享一个自蒸馏到一步或几步的扩散解码器。我们在每个自编码器上训练相同的世界模型，涉及操作和导航两个领域，每个领域两个环境。CADRE 构成了大部分延迟-质量前沿，尤其是在移动相机的情况下。我们的研究还得出四个发现。在强压缩下，扩散解码器比感知回归更清晰。在机器人操作中，时间压缩在自编码器中比在世界模型中更有效。操作和导航需要相反的压缩：当相机静止时，时间压缩成本很低；当相机移动时，空间压缩成本很低。令人惊讶的是，在静止相机下，更粗的空间 token 对运动的损害远大于对图像质量的损害。代码、模型和实时演示见 https://kyutai.org/blog/2026-10-21-cadre",
+      "authors": [
+        "Adrien Ramanana Rahary",
+        "Yutong Bai",
+        "Nicolas Dufour"
+      ],
+      "authors_all": [
+        "Adrien Ramanana Rahary",
+        "Yutong Bai",
+        "Nicolas Dufour",
+        "Patrick Pérez",
+        "David Picard"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-10-21",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Berkeley (BAIR)"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-30129.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-30129-p2.jpg",
+        "assets/img/covers/arxiv-2610-30129-p3.jpg",
+        "assets/img/covers/arxiv-2610-30129-p4.jpg"
+      ],
+      "arxiv_id": "2610.30129",
+      "abs_url": "http://arxiv.org/abs/2610.30129v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.30129v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "Kyutai",
+        "LIGM, ENPC, IP Paris, CNRS, UGE",
+        "UC Berkeley"
+      ],
+      "method_tags": [
+        "causal diffusion representation autoencoder",
+        "world model",
+        "temporal compression"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-29845",
       "source": "arxiv",
       "title": "RangeNav: Task-Aligned LiDAR Range-Image Pretraining for Robot Navigation",
@@ -65,57 +216,6 @@
       "source_tags": []
     },
     {
-      "id": "vid-bilibili-BV1yfni6cEK8",
-      "source": "video_bilibili",
-      "title": "宇树发布：H2-X 功夫传奇  守护",
-      "title_zh": "宇树发布：H2-X 功夫传奇  守护",
-      "tldr_zh": "强劲的性能为您服务和守护，最长续航时间约8小时。 请大家安全友好地使用机器人。",
-      "cover_zh": "强劲的性能为您服务和守护，最长续航时间约8小时。 请大家安全友好地使用机器人。",
-      "abstract_zh": "强劲的性能为您服务和守护，最长续航时间约8小时。\n请大家安全友好地使用机器人。",
-      "authors": [],
-      "authors_all": [],
-      "primary_category": "video",
-      "published": "2026-10-21",
-      "channels": [
-        "locomotion"
-      ],
-      "badges": [
-        {
-          "kind": "lab",
-          "label": "⭐ Unitree"
-        }
-      ],
-      "cover_image": "",
-      "preview_pages": [],
-      "arxiv_id": "",
-      "abs_url": "https://www.bilibili.com/video/BV1yfni6cEK8",
-      "pdf_url": "",
-      "venue": "",
-      "venue_announced": "",
-      "score": 43,
-      "judge": {},
-      "institutions": [
-        "宇树科技"
-      ],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [
-        {
-          "kind": "bilibili",
-          "url": "https://www.bilibili.com/video/BV1yfni6cEK8",
-          "embed_url": "https://player.bilibili.com/player.html?bvid=BV1yfni6cEK8&high_quality=1&autoplay=0",
-          "title": "宇树发布：H2-X 功夫传奇  守护",
-          "source": "channel"
-        }
-      ],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2610-29612",
       "source": "arxiv",
       "title": "Watch Your Step: Anticipated Perception for Humanoid Locomotion",
@@ -167,124 +267,6 @@
       "real_robot": "",
       "training_summary": "",
       "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-30136",
-      "source": "arxiv",
-      "title": "Agentic World Action Models",
-      "title_zh": "智能体世界动作模型",
-      "tldr_zh": "AW-0框架用代码连接规划、预测与执行，提升机器人操作性能。",
-      "cover_zh": "代码也能当技能库？这个模型让机器人边规划边预测",
-      "abstract_zh": "近期世界动作模型为机器人操作提供了视觉预见和未来预测，但缺乏显式的组合技能重用机制。智能体机器人技术将基于代码的规划与推理和可重用技能相结合，但往往缺乏物理动力学中的预测基础。我们提出 AW-0，一个智能体世界动作模型框架，将基于代码的规划与联合视频和动作预测相集成。我们在统一的混合Transformer架构内，将代码、未来视频和机器人动作作为三个耦合的生成流进行联合建模。在该架构中，代码专家生成参数化技能例程和控制逻辑，而视频和动作专家生成未来视觉状态和低级运动命令。代码具有两个互补作用：它在世界模型中构建多步预测和控制的结构，并将技能表示为可重用程序以供后续智能体执行。我们进一步引入一个自动整理流程，用对齐的程序标记机器人和人类视频轨迹，并将重复出现的例程整合为可重用的技能库。在 RoboTwin 2.0 和物理双臂操作任务上的评估表明，相比 VLA 和 WAM 基线，任务性能有所提升，同时在语言遵循、语义推理和鲁棒性方面也有增益，证明智能体代码能够在 WAM 中连接规划、预测和执行。",
-      "authors": [
-        "Zhuoyang Liu",
-        "Dantong Niu",
-        "Botong Zhang"
-      ],
-      "authors_all": [
-        "Zhuoyang Liu",
-        "Dantong Niu",
-        "Botong Zhang",
-        "Boning Shao",
-        "Jing Wang",
-        "Ruijie Zheng",
-        "Yuvan Sharma",
-        "Runyu Lu",
-        "Jiaming Liu",
-        "Renrui Zhang",
-        "Roei Herzig",
-        "Yutong Bai",
-        "Ken Goldberg",
-        "Danfei Xu",
-        "Yuke Zhu",
-        "Guanzhi Wang",
-        "Linxi \"Jim\" Fan",
-        "Trevor Darrell"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-21",
-      "channels": [
-        "manipulation",
-        "world-model"
-      ],
-      "badges": [
-        {
-          "kind": "lab",
-          "label": "⭐ Yuke Zhu"
-        }
-      ],
-      "cover_image": "assets/img/covers/arxiv-2610-30136.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-30136-p2.jpg",
-        "assets/img/covers/arxiv-2610-30136-p3.jpg",
-        "assets/img/covers/arxiv-2610-30136-p4.jpg"
-      ],
-      "arxiv_id": "2610.30136",
-      "abs_url": "http://arxiv.org/abs/2610.30136v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.30136v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 40,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "vid-youtube-Y3zb4o47yqA",
-      "source": "video_youtube",
-      "title": "Unitree Introducing: H2-X Kung Fu Legend Guardian",
-      "title_zh": "宇树科技推出：H2-X 功夫传奇守护者",
-      "tldr_zh": "宇树发布 H2-X 机器人，续航约 8 小时，主打服务与守护。",
-      "cover_zh": "能打功夫还能守护你？这台机器人续航约 8 小时",
-      "abstract_zh": "强劲性能，为你服务与守护，最长续航约 8 小时。请以安全、友好的方式使用该机器人。",
-      "authors": [],
-      "authors_all": [],
-      "primary_category": "video",
-      "published": "2026-10-21",
-      "channels": [],
-      "badges": [
-        {
-          "kind": "lab",
-          "label": "⭐ Unitree"
-        }
-      ],
-      "cover_image": "",
-      "preview_pages": [],
-      "arxiv_id": "",
-      "abs_url": "https://www.youtube.com/watch?v=Y3zb4o47yqA",
-      "pdf_url": "",
-      "venue": "",
-      "venue_announced": "",
-      "score": 40,
-      "judge": {},
-      "institutions": [
-        "Unitree Robotics"
-      ],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [
-        {
-          "kind": "youtube",
-          "url": "https://www.youtube.com/watch?v=Y3zb4o47yqA",
-          "embed_url": "https://www.youtube.com/embed/Y3zb4o47yqA",
-          "title": "Unitree Introducing: H2-X Kung Fu Legend Guardian",
-          "source": "channel"
-        }
-      ],
       "github": {},
       "source_tags": []
     },
@@ -936,59 +918,16 @@
       "venue_announced": "",
       "score": 20,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-30129",
-      "source": "arxiv",
-      "title": "Rethinking Video Autoencoders for Interactive World Models",
-      "title_zh": "重新思考交互式世界模型的视频自编码器",
-      "tldr_zh": "提出CADRE自编码器家族，揭示世界模型压缩的四个反直觉发现。",
-      "cover_zh": "世界模型压缩反直觉｜静止相机下空间压缩竟比时间压缩更伤运动",
-      "abstract_zh": "视频世界模型根据过去的帧和动作预测未来的帧。它们作为模拟器，智能体在其中训练、规划或评估，人类也可以交互控制。它们在视频自编码器的潜在空间中生成，其压缩程度决定了每帧的成本以及每个动作生效的等待时间。然而，世界模型通常复用文本到视频生成器的自编码器，这些自编码器是为离线生成而构建的，没有智能体等待，并且在没有其训练数据和代码的情况下，无法以另一种压缩程度重新训练。因此，我们探究世界模型应该如何、在哪里以及压缩多少。我们构建了 CADRE，一个开放的因果扩散表示自编码器家族，涵盖多种时空压缩。其成员仅在冻结特征上的一个小瓶颈处不同，并共享一个自蒸馏到一步或几步的扩散解码器。我们在每个自编码器上训练相同的世界模型，涉及操作和导航两个领域，每个领域两个环境。CADRE 构成了大部分延迟-质量前沿，尤其是在移动相机的情况下。我们的研究还得出四个发现。在强压缩下，扩散解码器比感知回归更清晰。在机器人操作中，时间压缩在自编码器中比在世界模型中更有效。操作和导航需要相反的压缩：当相机静止时，时间压缩成本很低；当相机移动时，空间压缩成本很低。令人惊讶的是，在静止相机下，更粗的空间 token 对运动的损害远大于对图像质量的损害。代码、模型和实时演示见 https://kyutai.org/blog/2026-10-21-cadre",
-      "authors": [
-        "Adrien Ramanana Rahary",
-        "Yutong Bai",
-        "Nicolas Dufour"
+      "institutions": [
+        "University of California, Santa Cruz",
+        "Google",
+        "University of California, Santa Barbara"
       ],
-      "authors_all": [
-        "Adrien Ramanana Rahary",
-        "Yutong Bai",
-        "Nicolas Dufour",
-        "Patrick Pérez",
-        "David Picard"
+      "method_tags": [
+        "视觉状态编码器",
+        "自监督预训练",
+        "跨视角自蒸馏"
       ],
-      "primary_category": "cs.CV",
-      "published": "2026-10-21",
-      "channels": [
-        "manipulation",
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-30129.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-30129-p2.jpg",
-        "assets/img/covers/arxiv-2610-30129-p3.jpg",
-        "assets/img/covers/arxiv-2610-30129-p4.jpg"
-      ],
-      "arxiv_id": "2610.30129",
-      "abs_url": "http://arxiv.org/abs/2610.30129v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.30129v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1023,8 +962,12 @@
       "venue_announced": "",
       "score": 18,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "生数科技"
+      ],
+      "method_tags": [
+        "世界模型"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1073,6 +1016,50 @@
       "source_tags": [
         "qbitai"
       ]
+    },
+    {
+      "id": "vid-bilibili-BV1yfni6cEK8",
+      "source": "video_bilibili",
+      "title": "宇树发布：H2-X 功夫传奇  守护",
+      "title_zh": "宇树发布：H2-X 功夫传奇  守护",
+      "tldr_zh": "强劲的性能为您服务和守护，最长续航时间约8小时。 请大家安全友好地使用机器人。",
+      "cover_zh": "强劲的性能为您服务和守护，最长续航时间约8小时。 请大家安全友好地使用机器人。",
+      "abstract_zh": "强劲的性能为您服务和守护，最长续航时间约8小时。\n请大家安全友好地使用机器人。",
+      "authors": [],
+      "authors_all": [],
+      "primary_category": "video",
+      "published": "2026-10-21",
+      "channels": [
+        "locomotion"
+      ],
+      "badges": [],
+      "cover_image": "",
+      "preview_pages": [],
+      "arxiv_id": "",
+      "abs_url": "https://www.bilibili.com/video/BV1yfni6cEK8",
+      "pdf_url": "",
+      "venue": "",
+      "venue_announced": "",
+      "score": 18,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [
+        {
+          "kind": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1yfni6cEK8",
+          "embed_url": "https://player.bilibili.com/player.html?bvid=BV1yfni6cEK8&high_quality=1&autoplay=0",
+          "title": "宇树发布：H2-X 功夫传奇  守护",
+          "source": "channel"
+        }
+      ],
+      "github": {},
+      "source_tags": []
     },
     {
       "id": "arxiv-2610-29915",
@@ -1416,6 +1403,50 @@
       "source_tags": []
     },
     {
+      "id": "vid-youtube-Y3zb4o47yqA",
+      "source": "video_youtube",
+      "title": "Unitree Introducing: H2-X Kung Fu Legend Guardian",
+      "title_zh": "宇树科技推出：H2-X 功夫传奇守护者",
+      "tldr_zh": "宇树发布 H2-X 机器人，续航约 8 小时，主打服务与守护。",
+      "cover_zh": "能打功夫还能守护你？这台机器人续航约 8 小时",
+      "abstract_zh": "强劲性能，为你服务与守护，最长续航约 8 小时。请以安全、友好的方式使用该机器人。",
+      "authors": [],
+      "authors_all": [],
+      "primary_category": "video",
+      "published": "2026-10-21",
+      "channels": [],
+      "badges": [],
+      "cover_image": "",
+      "preview_pages": [],
+      "arxiv_id": "",
+      "abs_url": "https://www.youtube.com/watch?v=Y3zb4o47yqA",
+      "pdf_url": "",
+      "venue": "",
+      "venue_announced": "",
+      "score": 15,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [
+        "Unitree H2-X"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=Y3zb4o47yqA",
+          "embed_url": "https://www.youtube.com/embed/Y3zb4o47yqA",
+          "title": "Unitree Introducing: H2-X Kung Fu Legend Guardian",
+          "source": "channel"
+        }
+      ],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-29716",
       "source": "arxiv",
       "title": "Reconstruction-Augmented Visuomotor Pre-Training of 3D-Grounded Bimanual Dexterity from RGB-Only Human Videos",
@@ -1610,8 +1641,14 @@
       "venue_announced": "",
       "score": 12,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University of Michigan"
+      ],
+      "method_tags": [
+        "world model",
+        "in-context prompting",
+        "physics calibration"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -2604,12 +2641,18 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Ant Group"
+      ],
+      "method_tags": [
+        "World Action Model",
+        "force-sensitive manipulation",
+        "admittance control"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},

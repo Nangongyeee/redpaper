@@ -3,6 +3,95 @@
   "count": 38,
   "papers": [
     {
+      "id": "arxiv-2610-30876",
+      "source": "arxiv",
+      "title": "LocoManiLab: A Unified Testbed for Data, Policies, Controllers, and Deployment in Humanoid Loco-Manipulation",
+      "title_zh": "LocoManiLab：用于人形机器人移动操作的数据、策略、控制器和部署的统一测试平台",
+      "tldr_zh": "LocoManiLab 是统一测试平台，用于人形机器人移动操作的数据、策略、控制器和部署评估。",
+      "cover_zh": "人形机器人移动操作难评估？这个统一测试平台让策略排名在仿真和现实一致！",
+      "abstract_zh": "人形机器人必须在日常环境中协调移动和操作，然而在不同策略、控制器和任务设置下，进展难以评估。LocoManiLab 提供了一个集成测试平台，涵盖数据收集与生成、策略训练、评估和物理部署。其任务套件包含 234 个原子和组合任务，跨越五个家庭场景类别，并辅以 51.5 小时的模拟遥操作数据。评估覆盖了十二种策略在任务和场景划分及扰动水平下使用共享控制器的情况，两种策略在五种控制器下的表现，以及演示规模和数据源混合的研究。在未见过的任务和场景上成功率下降，并且通常随着视觉扰动的增加而下降，不同策略在泛化和鲁棒性上存在差异。对于数据生成，微调了一个人形运动生成模型用于移动操作，以研究其输出与任务执行需求的对齐及其在数据生成流程中的集成。三个模拟的移动操作任务与真实世界设置紧密匹配，使得能够在两个域中评估三种策略。相似的策略排名支持了基于模拟评估的可靠性。",
+      "authors": [
+        "Dewei Wang",
+        "Jinrui Han",
+        "Jiyuan Shi"
+      ],
+      "authors_all": [
+        "Dewei Wang",
+        "Jinrui Han",
+        "Jiyuan Shi",
+        "Chenyun Zhang",
+        "Xianbo Lu",
+        "Jiabao Wu",
+        "Jiqin Feng",
+        "Jipeng Kong",
+        "Ping Luo",
+        "Chenjia Bai",
+        "Xuelong Li"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-22",
+      "channels": [
+        "manipulation",
+        "teleop",
+        "loco-manip-wbc",
+        "locomotion"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ USTC"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ TeleAI"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Xuelong Li"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Ping Luo"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-30876.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-30876-p2.jpg",
+        "assets/img/covers/arxiv-2610-30876-p3.jpg",
+        "assets/img/covers/arxiv-2610-30876-p4.jpg"
+      ],
+      "arxiv_id": "2610.30876",
+      "abs_url": "http://arxiv.org/abs/2610.30876v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.30876v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 65,
+      "judge": {},
+      "institutions": [
+        "TeleAI",
+        "China Telecom",
+        "University of Science and Technology of China",
+        "The University of Hong Kong"
+      ],
+      "method_tags": [
+        "Imitation Learning",
+        "loco-manipulation",
+        "Benchmarking"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-31608",
       "source": "arxiv",
       "title": "Humanoid Mobility via Attention-based Contacts",
@@ -74,6 +163,80 @@
         "Reinforcement Learning",
         "Attention-based Contact Planner",
         "Contact-conditioned Tracker"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-30814",
+      "source": "arxiv",
+      "title": "DRILL: Training World Models to Improve Policies, Not Predict Pixels",
+      "title_zh": "DRILL：训练世界模型以改进策略，而非预测像素",
+      "tldr_zh": "DRILL框架训练世界模型以最大化策略回报，而非预测像素。",
+      "cover_zh": "世界模型不拼像素拼策略？DRILL让VLA成功率飙升",
+      "abstract_zh": "世界模型越来越多地用于在通过强化学习对视觉-语言-动作（VLA）策略进行后训练时减少环境交互。然而，它们通常被训练为预测下一帧像素，尽管其作用并非仅仅是渲染视觉上逼真的视频，而是从想象推演中产生学习信号以改进策略。我们表明这种不匹配是显著的：更低的像素MSE可能产生更差的策略梯度，而一个为策略效用训练的世界模型尽管在下一帧上像素MSE高出17%，却能产生更好的下游策略。我们提出下游回报想象学习循环（DRILL），一个双层框架，在想象推演上进行内部GRPO更新后，更新世界模型以最大化策略的回报。DRILL有两种实例化。DRILL-VWI是一种闭式代理，无需额外的模拟器推演，通过策略访问、组相对GRPO优势和模型置信度对预测误差重新加权。DRILL-IMG是一种全元梯度方法，使用截断的Hessian-向量积通过内部更新进行微分。我们证明，在分数兼容性和小残差假设下，DRILL-VWI恢复了DRILL-IMG元梯度的局部一步分量。在五个操作模拟器和两个VLA骨干网络上，DRILL-IMG相比WMPO平均成功率提高13.1个百分点，相比RLVR-World提高7.9个百分点，并且补充而非竞争RLVR预训练。更广泛地说，我们认为用于VLA强化学习的视频世界模型可以通过它们产生的策略梯度来有效训练，而不仅仅是通过像素级预测。",
+      "authors": [
+        "Zhaolu Kang",
+        "Tailong Luo",
+        "Lei Wei"
+      ],
+      "authors_all": [
+        "Zhaolu Kang",
+        "Tailong Luo",
+        "Lei Wei",
+        "Guangyuan Dong",
+        "Sihan Liu",
+        "Yingjie He",
+        "Siheng Wang",
+        "Shuaibo Li",
+        "Rongchao Zhang",
+        "Zhen Tian",
+        "Richeng Xuan",
+        "Zhichao Hu"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-10-22",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 北大"
+        },
+        {
+          "kind": "venue",
+          "label": "🎓 NeurIPS 2026"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-30814.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-30814-p2.jpg",
+        "assets/img/covers/arxiv-2610-30814-p3.jpg",
+        "assets/img/covers/arxiv-2610-30814-p4.jpg"
+      ],
+      "arxiv_id": "2610.30814",
+      "abs_url": "http://arxiv.org/abs/2610.30814v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.30814v1",
+      "venue": "NeurIPS 2026",
+      "venue_announced": "",
+      "score": 55,
+      "judge": {},
+      "institutions": [
+        "Hunyuan, Tencent",
+        "Peking University"
+      ],
+      "method_tags": [
+        "World Model",
+        "GRPO",
+        "VLA"
       ],
       "platform": [],
       "sim_stack": [],
@@ -161,68 +324,259 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-30876",
+      "id": "arxiv-2610-30819",
       "source": "arxiv",
-      "title": "LocoManiLab: A Unified Testbed for Data, Policies, Controllers, and Deployment in Humanoid Loco-Manipulation",
-      "title_zh": "LocoManiLab：用于人形机器人移动操作的数据、策略、控制器和部署的统一测试平台",
-      "tldr_zh": "LocoManiLab 是统一测试平台，用于人形机器人移动操作的数据、策略、控制器和部署评估。",
-      "cover_zh": "人形机器人移动操作难评估？这个统一测试平台让策略排名在仿真和现实一致！",
-      "abstract_zh": "人形机器人必须在日常环境中协调移动和操作，然而在不同策略、控制器和任务设置下，进展难以评估。LocoManiLab 提供了一个集成测试平台，涵盖数据收集与生成、策略训练、评估和物理部署。其任务套件包含 234 个原子和组合任务，跨越五个家庭场景类别，并辅以 51.5 小时的模拟遥操作数据。评估覆盖了十二种策略在任务和场景划分及扰动水平下使用共享控制器的情况，两种策略在五种控制器下的表现，以及演示规模和数据源混合的研究。在未见过的任务和场景上成功率下降，并且通常随着视觉扰动的增加而下降，不同策略在泛化和鲁棒性上存在差异。对于数据生成，微调了一个人形运动生成模型用于移动操作，以研究其输出与任务执行需求的对齐及其在数据生成流程中的集成。三个模拟的移动操作任务与真实世界设置紧密匹配，使得能够在两个域中评估三种策略。相似的策略排名支持了基于模拟评估的可靠性。",
+      "title": "TEAR: Task-Evidence Authority Routing for Robotic Manipulation",
+      "title_zh": "TEAR：面向机器人操作的任务证据权威路由",
+      "tldr_zh": "TEAR框架在机器人端动态分配遥操作与自主控制的权威，提升操作成功率。",
+      "cover_zh": "机器人自己决定听谁的？这个框架让遥操作和自主控制无缝切换",
+      "abstract_zh": "在现场部署环境中实现可靠的机器人操作，不仅需要执行一个能力强的控制器。随着执行条件的变化，系统必须在机器人端在线决定哪个控制源应拥有权威。人类遥操作能轻松适应接触丰富和语义模糊的情况，但依赖于稳定的通信链路。本地自主性无需持续的人工干预即可执行，但在语义模糊、长时程漂移和不可预见的意外情况下可能失败。这两种控制源表现出互补的可靠性特征。我们将这种互补性建模为控制权威路由问题，并提出了任务证据权威路由（TEAR），一个可边缘部署的框架，用于在人类遥操作和本地自主性之间分配权威。TEAR在机器人端利用网络状态证据（决定遥操作的可用性）和任务语义证据（反映自主执行是否与当前任务保持一致）进行仲裁。一个轻量级时间仲裁器同时观察这两种证据以及机器人状态和当前权威，以决定权威转移的时机。在动态网络条件下的仿真和真实世界试验中，TEAR实现了接近纯遥操作的任务成功率，同时将遥操作限制在控制步骤的19.8-27.4%，并在我们的设置中比仅自主执行提高了30-40%的成功率。这些结果展示了互补权威路由在显著减少对持续人工控制依赖的情况下维持成功操作的潜力。",
       "authors": [
-        "Dewei Wang",
-        "Jinrui Han",
-        "Jiyuan Shi"
+        "Shicheng Zhang",
+        "Hui Liu",
+        "Haoliang Li"
       ],
       "authors_all": [
-        "Dewei Wang",
-        "Jinrui Han",
-        "Jiyuan Shi",
-        "Chenyun Zhang",
-        "Xianbo Lu",
-        "Jiabao Wu",
-        "Jiqin Feng",
-        "Jipeng Kong",
-        "Ping Luo",
-        "Chenjia Bai",
-        "Xuelong Li"
+        "Shicheng Zhang",
+        "Hui Liu",
+        "Haoliang Li"
       ],
       "primary_category": "cs.RO",
       "published": "2026-10-22",
       "channels": [
         "manipulation",
-        "teleop",
-        "loco-manip-wbc",
-        "locomotion"
+        "teleop"
       ],
       "badges": [
         {
           "kind": "lab",
-          "label": "⭐ Xuelong Li"
+          "label": "⭐ HKU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-30819.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-30819-p2.jpg",
+        "assets/img/covers/arxiv-2610-30819-p3.jpg",
+        "assets/img/covers/arxiv-2610-30819-p4.jpg"
+      ],
+      "arxiv_id": "2610.30819",
+      "abs_url": "http://arxiv.org/abs/2610.30819v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.30819v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "City University of Hong Kong"
+      ],
+      "method_tags": [
+        "control authority routing",
+        "teleoperation",
+        "local autonomy"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-30988",
+      "source": "arxiv",
+      "title": "In-Context Learning World Models for Robot Dual-Arm Manipulation of Soft Garment with Partial Observations",
+      "title_zh": "面向部分观测下机器人双臂操作软质衣物的上下文学习世界模型",
+      "tldr_zh": "提出软物体世界模型，通过上下文学习泛化到不同衣物和机器人形态。",
+      "cover_zh": "机器人叠衣服总翻车？这个世界模型靠“脑补”搞定软物体",
+      "abstract_zh": "对衣物等软物体的稳健操作是服务与家用机器人需要掌握的关键技能，但由于其高维状态空间和材料相关的形变，这一任务仍具挑战性。人类通过心智世界模型来应对这一挑战，该模型能从部分观测中“想象”形状和材料属性，从而预测动作如何影响未来状态。因此，将此类世界模型嵌入机器人中，可以在真实世界中操作各种衣物时实现更好的泛化。然而，学习到的世界模型通常需要大量难以收集的真实世界数据，以及一种推断控制动力学的潜在属性的机制。我们提出了一种软物体世界模型，它使用在大型模拟软物体交互上训练的Transformer主干进行生成式全状态估计和动作条件动力学预测，并采取措施缩小模拟到现实的差距。通过在可变长度的部分点云历史上进行上下文学习来推断潜在的形状和材料线索，该模型无需权重更新即可泛化到不同的机器人形态、材料参数、衣物类型和形状以及操作协调模式。然后，将世界模型与目标条件动作规划器集成以进行运动合成。我们在模拟和真实世界中验证了该方法用于双臂衣物折叠，报告了在重建保真度、预测准确性和任务成功率方面的改进。",
+      "authors": [
+        "Hengyi Sim",
+        "Quentin Rouxel",
+        "Dennis Hong"
+      ],
+      "authors_all": [
+        "Hengyi Sim",
+        "Quentin Rouxel",
+        "Dennis Hong",
+        "Darwin Caldwell",
+        "Fei Chen"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-22",
+      "channels": [
+        "manipulation",
+        "world-model",
+        "sim2real"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-30988.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-30988-p2.jpg",
+        "assets/img/covers/arxiv-2610-30988-p3.jpg",
+        "assets/img/covers/arxiv-2610-30988-p4.jpg"
+      ],
+      "arxiv_id": "2610.30988",
+      "abs_url": "http://arxiv.org/abs/2610.30988v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.30988v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "The Chinese University of Hong Kong",
+        "University of California, Los Angeles"
+      ],
+      "method_tags": [
+        "World Model",
+        "In-Context Learning",
+        "sim-to-real"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-31162",
+      "source": "arxiv",
+      "title": "HiSTEVE 1.0: Harnessing Human-Interface VLA Agents for Open-World Games",
+      "title_zh": "HiSTEVE 1.0：利用人机接口VLA智能体玩转开放世界游戏",
+      "tldr_zh": "分层VLA智能体在Minecraft中实现长时程自主操作。",
+      "cover_zh": "不用API！这个VLA智能体像人类一样玩Minecraft",
+      "abstract_zh": "构建能在开放世界游戏中像人类玩家一样操作的虚拟具身智能体是一个长期目标，需要长时程自主性和可靠的本地接口控制。作为程序生成的开放世界，Minecraft为研究这些能力的整合提供了天然测试平台。现有智能体通常只提供本地视觉运动控制而无长时程自主性，或通过环境API或预定义技能执行高层规划。为弥补这一差距，我们提出HiSTEVE，一种具有能力感知智能体框架的分层VLA智能体。在编排层，我们为框架配备结构化记忆以跟踪进度，并配备VLM规划器以在VLA能力范围内选择子任务。为可靠确定子任务完成，我们进一步引入策略耦合的任务完成状态检测器，其以VLA策略上下文为条件来发出候选完成信号。在控制层，单个VLA以纯视觉感知和本地键盘鼠标动作执行所有子任务。为减轻异构GUI和非GUI交互之间的干扰，我们引入特定模式的RMSNorm分支和独立的鼠标移动令牌嵌入。我们还通过世界知识注入、模仿学习和利用环境反馈的强化学习来训练VLA，以提高可靠性和恢复能力。HiSTEVE实现了最先进的原子任务性能，在MineStudio Bench上得分85.0%，在OpenHA上平均成功率为37.4%，同时还能像人类玩家一样从头开始制作铁镐等长时程任务。",
+      "authors": [
+        "Zecong Tang",
+        "Zian Guan",
+        "Yuncheng Guo"
+      ],
+      "authors_all": [
+        "Zecong Tang",
+        "Zian Guan",
+        "Yuncheng Guo",
+        "Zhanqiu Zhang",
+        "Yiwen Guo",
+        "Bo Dai"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-10-22",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ ZJU"
         },
         {
           "kind": "lab",
-          "label": "⭐ Ping Luo"
+          "label": "⭐ HKU"
         }
       ],
-      "cover_image": "assets/img/covers/arxiv-2610-30876.jpg",
+      "cover_image": "assets/img/covers/arxiv-2610-31162.jpg",
       "preview_pages": [
-        "assets/img/covers/arxiv-2610-30876-p2.jpg",
-        "assets/img/covers/arxiv-2610-30876-p3.jpg",
-        "assets/img/covers/arxiv-2610-30876-p4.jpg"
+        "assets/img/covers/arxiv-2610-31162-p2.jpg",
+        "assets/img/covers/arxiv-2610-31162-p3.jpg",
+        "assets/img/covers/arxiv-2610-31162-p4.jpg"
       ],
-      "arxiv_id": "2610.30876",
-      "abs_url": "http://arxiv.org/abs/2610.30876v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.30876v1",
+      "arxiv_id": "2610.31162",
+      "abs_url": "http://arxiv.org/abs/2610.31162v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.31162v1",
       "venue": "",
       "venue_announced": "",
-      "score": 40,
+      "score": 37,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "The University of Hong Kong",
+        "Zhejiang University",
+        "Fudan University",
+        "LIGHTSPEED"
+      ],
+      "method_tags": [
+        "VLA",
+        "Imitation Learning",
+        "Reinforcement Learning"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
       "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-31427",
+      "source": "arxiv",
+      "title": "FastHarness: Experience-Driven Review Scheduling for Vision-Language-Action Policies",
+      "title_zh": "FastHarness：经验驱动的视觉-语言-动作策略审查调度",
+      "tldr_zh": "FastHarness 自适应调度审查，降低开销并提升机器人任务成功率。",
+      "cover_zh": "机器人策略审查太烧钱？FastHarness 让监督学会偷懒",
+      "abstract_zh": "智能体机器人系统将语言模型推理与机器人策略相结合，以监控执行并从失败中恢复。然而，审查每个动作块会带来大量开销，即使在熟悉的情况下也是如此。我们提出 FastHarness，一种经验驱动的执行框架，可自适应地调度 GPT-6 Astra 对 π0.5 策略的监督。快速路径利用阶段记忆和已审查的结果，随着经验积累降低审查频率；而互补的恢复路径则专注于纠正错误。一旦恢复得到验证，常规执行便恢复，同时保留失败经验以指导未来的干预。策略保持冻结，并根据当前观察生成新动作。在四个模拟操作任务中，从第一个评估回合到最终五个回合的平均值，每个任务的审查器 token 使用量平均减少 57.2%。同一区间内，平均回合时间从 85.5 分钟降至 52.0 分钟。在相同任务上，平均成功率从 GPT-as-Policy（π0.5 + GPT-6 Astra）的 80% 提升至使用 FastHarness 的 97.19%。这些结果突显了自适应监督是一种无需额外模型训练即可实现更高效智能体机器人的实用途径。",
+      "authors": [
+        "Tao Lin",
+        "Yuxin Du",
+        "Haoxiao Wang"
+      ],
+      "authors_all": [
+        "Tao Lin",
+        "Yuxin Du",
+        "Haoxiao Wang",
+        "Zile Zhong",
+        "Bo Zhao"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-22",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ ZJU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ SJTU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-31427.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-31427-p2.jpg",
+        "assets/img/covers/arxiv-2610-31427-p3.jpg",
+        "assets/img/covers/arxiv-2610-31427-p4.jpg"
+      ],
+      "arxiv_id": "2610.31427",
+      "abs_url": "http://arxiv.org/abs/2610.31427v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.31427v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 37,
+      "judge": {},
+      "institutions": [
+        "Shanghai Jiao Tong University",
+        "Zhejiang University"
+      ],
+      "method_tags": [
+        "VLA",
+        "agentic robot systems",
+        "adaptive supervision"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "no",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -509,69 +863,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-30814",
-      "source": "arxiv",
-      "title": "DRILL: Training World Models to Improve Policies, Not Predict Pixels",
-      "title_zh": "DRILL：训练世界模型以改进策略，而非预测像素",
-      "tldr_zh": "DRILL框架训练世界模型以最大化策略回报，而非预测像素。",
-      "cover_zh": "世界模型不拼像素拼策略？DRILL让VLA成功率飙升",
-      "abstract_zh": "世界模型越来越多地用于在通过强化学习对视觉-语言-动作（VLA）策略进行后训练时减少环境交互。然而，它们通常被训练为预测下一帧像素，尽管其作用并非仅仅是渲染视觉上逼真的视频，而是从想象推演中产生学习信号以改进策略。我们表明这种不匹配是显著的：更低的像素MSE可能产生更差的策略梯度，而一个为策略效用训练的世界模型尽管在下一帧上像素MSE高出17%，却能产生更好的下游策略。我们提出下游回报想象学习循环（DRILL），一个双层框架，在想象推演上进行内部GRPO更新后，更新世界模型以最大化策略的回报。DRILL有两种实例化。DRILL-VWI是一种闭式代理，无需额外的模拟器推演，通过策略访问、组相对GRPO优势和模型置信度对预测误差重新加权。DRILL-IMG是一种全元梯度方法，使用截断的Hessian-向量积通过内部更新进行微分。我们证明，在分数兼容性和小残差假设下，DRILL-VWI恢复了DRILL-IMG元梯度的局部一步分量。在五个操作模拟器和两个VLA骨干网络上，DRILL-IMG相比WMPO平均成功率提高13.1个百分点，相比RLVR-World提高7.9个百分点，并且补充而非竞争RLVR预训练。更广泛地说，我们认为用于VLA强化学习的视频世界模型可以通过它们产生的策略梯度来有效训练，而不仅仅是通过像素级预测。",
-      "authors": [
-        "Zhaolu Kang",
-        "Tailong Luo",
-        "Lei Wei"
-      ],
-      "authors_all": [
-        "Zhaolu Kang",
-        "Tailong Luo",
-        "Lei Wei",
-        "Guangyuan Dong",
-        "Sihan Liu",
-        "Yingjie He",
-        "Siheng Wang",
-        "Shuaibo Li",
-        "Rongchao Zhang",
-        "Zhen Tian",
-        "Richeng Xuan",
-        "Zhichao Hu"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-10-22",
-      "channels": [
-        "manipulation",
-        "world-model"
-      ],
-      "badges": [
-        {
-          "kind": "venue",
-          "label": "🎓 NeurIPS 2026"
-        }
-      ],
-      "cover_image": "assets/img/covers/arxiv-2610-30814.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-30814-p2.jpg",
-        "assets/img/covers/arxiv-2610-30814-p3.jpg",
-        "assets/img/covers/arxiv-2610-30814-p4.jpg"
-      ],
-      "arxiv_id": "2610.30814",
-      "abs_url": "http://arxiv.org/abs/2610.30814v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.30814v1",
-      "venue": "NeurIPS 2026",
-      "venue_announced": "",
-      "score": 30,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2610-31423",
       "source": "arxiv",
       "title": "FocusVLA: Future-Intent Guided Dynamic View Routing for Vision-Language-Action Models",
@@ -613,12 +904,23 @@
       "venue_announced": "",
       "score": 25,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Nanjing Institute of Software Technology",
+        "Institute of Software, Chinese Academy of Sciences",
+        "University of Chinese Academy of Sciences, Nanjing",
+        "Nanjing University of Posts and Telecommunications"
+      ],
+      "method_tags": [
+        "VLA",
+        "多视图路由",
+        "未来意图预测"
+      ],
       "platform": [],
-      "sim_stack": [],
+      "sim_stack": [
+        "RoboTwin 2.0"
+      ],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -684,107 +986,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-30819",
-      "source": "arxiv",
-      "title": "TEAR: Task-Evidence Authority Routing for Robotic Manipulation",
-      "title_zh": "TEAR：面向机器人操作的任务证据权威路由",
-      "tldr_zh": "TEAR框架在机器人端动态分配遥操作与自主控制的权威，提升操作成功率。",
-      "cover_zh": "机器人自己决定听谁的？这个框架让遥操作和自主控制无缝切换",
-      "abstract_zh": "在现场部署环境中实现可靠的机器人操作，不仅需要执行一个能力强的控制器。随着执行条件的变化，系统必须在机器人端在线决定哪个控制源应拥有权威。人类遥操作能轻松适应接触丰富和语义模糊的情况，但依赖于稳定的通信链路。本地自主性无需持续的人工干预即可执行，但在语义模糊、长时程漂移和不可预见的意外情况下可能失败。这两种控制源表现出互补的可靠性特征。我们将这种互补性建模为控制权威路由问题，并提出了任务证据权威路由（TEAR），一个可边缘部署的框架，用于在人类遥操作和本地自主性之间分配权威。TEAR在机器人端利用网络状态证据（决定遥操作的可用性）和任务语义证据（反映自主执行是否与当前任务保持一致）进行仲裁。一个轻量级时间仲裁器同时观察这两种证据以及机器人状态和当前权威，以决定权威转移的时机。在动态网络条件下的仿真和真实世界试验中，TEAR实现了接近纯遥操作的任务成功率，同时将遥操作限制在控制步骤的19.8-27.4%，并在我们的设置中比仅自主执行提高了30-40%的成功率。这些结果展示了互补权威路由在显著减少对持续人工控制依赖的情况下维持成功操作的潜力。",
-      "authors": [
-        "Shicheng Zhang",
-        "Hui Liu",
-        "Haoliang Li"
-      ],
-      "authors_all": [
-        "Shicheng Zhang",
-        "Hui Liu",
-        "Haoliang Li"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-22",
-      "channels": [
-        "manipulation",
-        "teleop"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-30819.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-30819-p2.jpg",
-        "assets/img/covers/arxiv-2610-30819-p3.jpg",
-        "assets/img/covers/arxiv-2610-30819-p4.jpg"
-      ],
-      "arxiv_id": "2610.30819",
-      "abs_url": "http://arxiv.org/abs/2610.30819v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.30819v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-30988",
-      "source": "arxiv",
-      "title": "In-Context Learning World Models for Robot Dual-Arm Manipulation of Soft Garment with Partial Observations",
-      "title_zh": "面向部分观测下机器人双臂操作软质衣物的上下文学习世界模型",
-      "tldr_zh": "提出软物体世界模型，通过上下文学习泛化到不同衣物和机器人形态。",
-      "cover_zh": "机器人叠衣服总翻车？这个世界模型靠“脑补”搞定软物体",
-      "abstract_zh": "对衣物等软物体的稳健操作是服务与家用机器人需要掌握的关键技能，但由于其高维状态空间和材料相关的形变，这一任务仍具挑战性。人类通过心智世界模型来应对这一挑战，该模型能从部分观测中“想象”形状和材料属性，从而预测动作如何影响未来状态。因此，将此类世界模型嵌入机器人中，可以在真实世界中操作各种衣物时实现更好的泛化。然而，学习到的世界模型通常需要大量难以收集的真实世界数据，以及一种推断控制动力学的潜在属性的机制。我们提出了一种软物体世界模型，它使用在大型模拟软物体交互上训练的Transformer主干进行生成式全状态估计和动作条件动力学预测，并采取措施缩小模拟到现实的差距。通过在可变长度的部分点云历史上进行上下文学习来推断潜在的形状和材料线索，该模型无需权重更新即可泛化到不同的机器人形态、材料参数、衣物类型和形状以及操作协调模式。然后，将世界模型与目标条件动作规划器集成以进行运动合成。我们在模拟和真实世界中验证了该方法用于双臂衣物折叠，报告了在重建保真度、预测准确性和任务成功率方面的改进。",
-      "authors": [
-        "Hengyi Sim",
-        "Quentin Rouxel",
-        "Dennis Hong"
-      ],
-      "authors_all": [
-        "Hengyi Sim",
-        "Quentin Rouxel",
-        "Dennis Hong",
-        "Darwin Caldwell",
-        "Fei Chen"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-22",
-      "channels": [
-        "manipulation",
-        "world-model",
-        "sim2real"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-30988.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-30988-p2.jpg",
-        "assets/img/covers/arxiv-2610-30988-p3.jpg",
-        "assets/img/covers/arxiv-2610-30988-p4.jpg"
-      ],
-      "arxiv_id": "2610.30988",
-      "abs_url": "http://arxiv.org/abs/2610.30988v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.30988v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2610-31166",
       "source": "arxiv",
       "title": "Memory before Goal: Role of Pre-History Memory for Humanoid Loco-Manipulation",
@@ -824,12 +1025,20 @@
       "venue_announced": "",
       "score": 20,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
+      "institutions": [
+        "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)"
+      ],
+      "method_tags": [
+        "VLA",
+        "memory",
+        "imitation learning"
+      ],
+      "platform": [
+        "Unitree G1"
+      ],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -971,12 +1180,19 @@
       "venue_announced": "",
       "score": 17,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Northeastern University",
+        "Nanjing University"
+      ],
+      "method_tags": [
+        "LLM-assisted task generation",
+        "contextual flight policy",
+        "sim-to-real"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1022,8 +1238,15 @@
       "venue_announced": "",
       "score": 17,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Astroup Lab",
+        "Harbin Institute of Technology, Beijing Research Institute"
+      ],
+      "method_tags": [
+        "Imitation Learning",
+        "VLA",
+        "ACT"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1073,8 +1296,16 @@
       "venue_announced": "",
       "score": 17,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "MIRAI",
+        "AXXX",
+        "AI Foundation and Algorithm Lab"
+      ],
+      "method_tags": [
+        "scene graph",
+        "video generation evaluation",
+        "foundation model pipeline"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1185,12 +1416,21 @@
       "venue_announced": "",
       "score": 15,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Gwangju Institute of Science and Technology",
+        "Yonsei University",
+        "Korea Electronics Technology Institute",
+        "Polygom"
+      ],
+      "method_tags": [
+        "grasp synthesis",
+        "support-aware",
+        "low-DoF coupled hands"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1238,12 +1478,20 @@
       "venue_announced": "",
       "score": 15,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "MVIG@SJTU",
+        "Shanghai Innovation Institute",
+        "Noematrix"
+      ],
+      "method_tags": [
+        "Diffusion Transformer",
+        "3D scene flow",
+        "World-Action Model"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1284,8 +1532,15 @@
       "venue_announced": "",
       "score": 15,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Australian Institute for Machine Learning, Adelaide University",
+        "Responsible AI Research Centre"
+      ],
+      "method_tags": [
+        "JEPA",
+        "inverse dynamics",
+        "latent world model"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1336,8 +1591,17 @@
       "venue_announced": "",
       "score": 15,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University of Tübingen",
+        "Tübingen AI Center",
+        "Max Planck Institute for Informatics",
+        "University of California, Berkeley"
+      ],
+      "method_tags": [
+        "RL",
+        "VAE",
+        "dexterous manipulation"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1612,107 +1876,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-31162",
-      "source": "arxiv",
-      "title": "HiSTEVE 1.0: Harnessing Human-Interface VLA Agents for Open-World Games",
-      "title_zh": "HiSTEVE 1.0：利用人机接口VLA智能体玩转开放世界游戏",
-      "tldr_zh": "分层VLA智能体在Minecraft中实现长时程自主操作。",
-      "cover_zh": "不用API！这个VLA智能体像人类一样玩Minecraft",
-      "abstract_zh": "构建能在开放世界游戏中像人类玩家一样操作的虚拟具身智能体是一个长期目标，需要长时程自主性和可靠的本地接口控制。作为程序生成的开放世界，Minecraft为研究这些能力的整合提供了天然测试平台。现有智能体通常只提供本地视觉运动控制而无长时程自主性，或通过环境API或预定义技能执行高层规划。为弥补这一差距，我们提出HiSTEVE，一种具有能力感知智能体框架的分层VLA智能体。在编排层，我们为框架配备结构化记忆以跟踪进度，并配备VLM规划器以在VLA能力范围内选择子任务。为可靠确定子任务完成，我们进一步引入策略耦合的任务完成状态检测器，其以VLA策略上下文为条件来发出候选完成信号。在控制层，单个VLA以纯视觉感知和本地键盘鼠标动作执行所有子任务。为减轻异构GUI和非GUI交互之间的干扰，我们引入特定模式的RMSNorm分支和独立的鼠标移动令牌嵌入。我们还通过世界知识注入、模仿学习和利用环境反馈的强化学习来训练VLA，以提高可靠性和恢复能力。HiSTEVE实现了最先进的原子任务性能，在MineStudio Bench上得分85.0%，在OpenHA上平均成功率为37.4%，同时还能像人类玩家一样从头开始制作铁镐等长时程任务。",
-      "authors": [
-        "Zecong Tang",
-        "Zian Guan",
-        "Yuncheng Guo"
-      ],
-      "authors_all": [
-        "Zecong Tang",
-        "Zian Guan",
-        "Yuncheng Guo",
-        "Zhanqiu Zhang",
-        "Yiwen Guo",
-        "Bo Dai"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-10-22",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-31162.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-31162-p2.jpg",
-        "assets/img/covers/arxiv-2610-31162-p3.jpg",
-        "assets/img/covers/arxiv-2610-31162-p4.jpg"
-      ],
-      "arxiv_id": "2610.31162",
-      "abs_url": "http://arxiv.org/abs/2610.31162v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.31162v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 12,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-31427",
-      "source": "arxiv",
-      "title": "FastHarness: Experience-Driven Review Scheduling for Vision-Language-Action Policies",
-      "title_zh": "FastHarness：经验驱动的视觉-语言-动作策略审查调度",
-      "tldr_zh": "FastHarness 自适应调度审查，降低开销并提升机器人任务成功率。",
-      "cover_zh": "机器人策略审查太烧钱？FastHarness 让监督学会偷懒",
-      "abstract_zh": "智能体机器人系统将语言模型推理与机器人策略相结合，以监控执行并从失败中恢复。然而，审查每个动作块会带来大量开销，即使在熟悉的情况下也是如此。我们提出 FastHarness，一种经验驱动的执行框架，可自适应地调度 GPT-6 Astra 对 π0.5 策略的监督。快速路径利用阶段记忆和已审查的结果，随着经验积累降低审查频率；而互补的恢复路径则专注于纠正错误。一旦恢复得到验证，常规执行便恢复，同时保留失败经验以指导未来的干预。策略保持冻结，并根据当前观察生成新动作。在四个模拟操作任务中，从第一个评估回合到最终五个回合的平均值，每个任务的审查器 token 使用量平均减少 57.2%。同一区间内，平均回合时间从 85.5 分钟降至 52.0 分钟。在相同任务上，平均成功率从 GPT-as-Policy（π0.5 + GPT-6 Astra）的 80% 提升至使用 FastHarness 的 97.19%。这些结果突显了自适应监督是一种无需额外模型训练即可实现更高效智能体机器人的实用途径。",
-      "authors": [
-        "Tao Lin",
-        "Yuxin Du",
-        "Haoxiao Wang"
-      ],
-      "authors_all": [
-        "Tao Lin",
-        "Yuxin Du",
-        "Haoxiao Wang",
-        "Zile Zhong",
-        "Bo Zhao"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-22",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-31427.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-31427-p2.jpg",
-        "assets/img/covers/arxiv-2610-31427-p3.jpg",
-        "assets/img/covers/arxiv-2610-31427-p4.jpg"
-      ],
-      "arxiv_id": "2610.31427",
-      "abs_url": "http://arxiv.org/abs/2610.31427v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.31427v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 12,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2610-31617",
       "source": "arxiv",
       "title": "DiffDreamer: Coupling World Models with Differentiable Simulation for Agile Quadrotor Control",
@@ -1810,7 +1973,11 @@
       "score": 6,
       "judge": {},
       "institutions": [],
-      "method_tags": [],
+      "method_tags": [
+        "personalized federated learning",
+        "representation learning",
+        "statistical personalization"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1858,8 +2025,14 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Delft University of Technology"
+      ],
+      "method_tags": [
+        "Extended Kalman Filter",
+        "IMU",
+        "Calibration-free"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1907,8 +2080,15 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Coventry University",
+        "Deakin University"
+      ],
+      "method_tags": [
+        "HAR",
+        "LOSO",
+        "data augmentation"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1961,11 +2141,15 @@
       "score": 6,
       "judge": {},
       "institutions": [],
-      "method_tags": [],
+      "method_tags": [
+        "multimodal trajectory generation",
+        "variable admittance control",
+        "stiffness regulation"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -2013,12 +2197,18 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Sun Yat-sen University"
+      ],
+      "method_tags": [
+        "probabilistic energy modeling",
+        "decentralized policy",
+        "policy gating"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -2120,12 +2310,18 @@
       "venue_announced": "",
       "score": 3,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University of Cambridge"
+      ],
+      "method_tags": [
+        "Transformer",
+        "in-context learning",
+        "action prediction"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
