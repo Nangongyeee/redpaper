@@ -1,0 +1,108 @@
+{
+  "id": "arxiv-2612-04360",
+  "source": "arxiv",
+  "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon",
+  "title_zh": "AnyH：一种适用于任意执行视野的动作分块策略",
+  "abstract": "Modern robot manipulation policies predict action chunks and execute a prefix before replanning. The execution horizon governs a fundamental deployment trade-off: short horizons exhaust their action queue when inference is delayed, whereas long horizons commit to outdated observations as the scene evolves. Existing chunking policies nevertheless fix the execution horizon during training, leaving one model unable to adapt as latency and scene speed change online. We present AnyH, a horizon-conditioned policy that turns the execution horizon into an explicit runtime command across the integer range $[2, H_{\\max}]$, including off-menu lengths never seen during training. We combine horizon-conditioned prefix learning across a sparse training menu with single-pass flow-map generation that preserves one-step inference at every requested length, and formulate a feasible-horizon deployment interface that separates horizon execution from external horizon selection. Evaluated across three policy backbones (A2A, Consistency Policy, and $π_{0.5}$) in simulation and on a physical Franka arm, our method matches or exceeds separately trained per-horizon specialists across all trained horizons while interpolating smoothly to untrained integer requests. Its single-pass generator runs 11-12x faster than ten-step flow sampling, eliminates zero-success regimes across varying conveyor speeds and latencies, and completes 59 of 60 physical trials under injected inference delays.",
+  "abstract_zh": "现代机器人操作策略预测动作块并执行前缀后再重新规划。执行视野决定了部署中的一个基本权衡：短视野在推理延迟时会耗尽动作队列，而长视野在场景演变时会固守过时的观测。然而，现有的分块策略在训练时固定执行视野，导致一个模型无法在延迟和场景速度在线变化时自适应。我们提出 AnyH，一种视野条件策略，将执行视野变为整数范围 $[2, H_{max}]$ 内的显式运行时命令，包括训练中从未见过的菜单外长度。我们结合了稀疏训练菜单上的视野条件前缀学习与单次流图生成，在任意请求长度下保持一步推理，并制定了一个可行视野部署接口，将视野执行与外部视野选择分离。在三种策略骨干（A2A、Consistency Policy 和 $π_{0.5}$）上于仿真和物理 Franka 机械臂上进行评估，我们的方法在所有训练视野上匹配或超过单独训练的每视野专家，同时平滑插值到未训练的整数请求。其单次生成器比十步流采样快 11-12 倍，消除了不同传送带速度和延迟下的零成功率区域，并在注入推理延迟的情况下完成了 60 次物理试验中的 59 次。",
+  "tldr_zh": "AnyH 将执行视野变为运行时命令，适应延迟和场景变化。",
+  "cover_zh": "执行视野还能在线调？AnyH 让机器人策略随延迟自适应",
+  "authors": [
+    {
+      "name": "Guian Fang",
+      "affiliation": ""
+    },
+    {
+      "name": "Hai Ci",
+      "affiliation": ""
+    },
+    {
+      "name": "Mike Zheng Shou",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO"
+  ],
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
+  "arxiv_id": "2612.04360",
+  "pdf_url": "https://arxiv.org/pdf/2612.04360v1",
+  "abs_url": "http://arxiv.org/abs/2612.04360v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-04360.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-04360-p2.jpg",
+    "assets/img/covers/arxiv-2612-04360-p3.jpg",
+    "assets/img/covers/arxiv-2612-04360-p4.jpg"
+  ],
+  "channels": [
+    "manipulation"
+  ],
+  "badges": [
+    {
+      "kind": "lab",
+      "label": "⭐ NUS"
+    },
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 12,
+  "source_tags": [],
+  "score": 41,
+  "score_breakdown": [
+    {
+      "id": "famous_lab",
+      "label": "顶尖实验室出品",
+      "points": 25,
+      "hint": "命中 “NUS” 关键词"
+    },
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 3,
+      "hint": "频道关键词命中 1 个（manipulation）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 1 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 12 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "manipulation",
+    "reason": "面向操作策略的动作分块执行时域条件化方法，在Franka真机验证，对VLA部署有参考价值。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "Show Lab, National University of Singapore"
+  ],
+  "method_tags": [
+    "horizon-conditioned policy",
+    "flow-map generation",
+    "action chunking"
+  ],
+  "platform": [
+    "Franka"
+  ],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "yes",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

@@ -444,6 +444,90 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2610-29408",
+      "source": "arxiv",
+      "title": "LiveAct: Towards Real-Time Multi-Agent World Models with Heterogeneous Action Interfaces",
+      "title_zh": "LiveAct：面向实时多智能体世界模型的异构动作接口",
+      "tldr_zh": "LiveAct 用异构动作接口实现多智能体实时视频世界模型。",
+      "cover_zh": "一个模型搞定多智能体？异构动作接口让控制更精准！",
+      "abstract_zh": "交互式视频世界模型预测环境在用户动作下的演变，但现有系统大多假设单个受控智能体和任务特定的动作接口。我们研究多智能体视频世界建模，即一个模型为多个受控智能体生成联合视觉未来，同时解释从二元游戏按钮到连续机器人指令的异构控制。该任务面临两个互补挑战：第一，每个智能体索引的动作流必须独立控制其预期的视觉实体；第二，模型必须适应每个控制变量在不同任务中的含义，其中相同的张量维度可能表示攻击、转向指令或机器人指令。我们提出LiveAct，其核心是异构动作接口（HAI），两个组件对应上述分解。为支持独立控制，智能体感知空间调制使用语言驱动的空间门和智能体特定注意力，将每个动作流绑定到其预期的视觉智能体。为适应异构控制，模式引导动作适应用语言描述每个控制变量，并用同步数值调制其语义令牌。我们进一步通过教师强制和 rollout 感知分布匹配将完整接口迁移到分块因果生成器，实现高效流式生成，同时保留智能体特定控制和动作语义。我们在涵盖游戏和多机器人操作的六个多智能体源上实例化该公式，并评估视觉质量、动作跟随、智能体归属和延迟。在游戏和机器人操作中，LiveAct 在无智能体位置或身份裁剪的情况下达到 0.898 和 0.942 的智能体归属准确率，因果生成器在 $512× 448$ 下达到 17.70 FPS。",
+      "authors": [
+        "Xinyu Wang",
+        "Huafeng Shi",
+        "Yue Ma"
+      ],
+      "authors_all": [
+        "Xinyu Wang",
+        "Huafeng Shi",
+        "Yue Ma",
+        "Zijie Meng",
+        "Teng Xi",
+        "Yuzhuo Chen",
+        "Yucheng Wang",
+        "Ruicheng Zhang",
+        "Guoxin Zhang",
+        "Pengfei Wan",
+        "Xiu Li",
+        "Fangneng Zhan"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-10-21",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ 北大"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ HKUST"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-29408.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-29408-p2.jpg",
+        "assets/img/covers/arxiv-2610-29408-p3.jpg",
+        "assets/img/covers/arxiv-2610-29408-p4.jpg"
+      ],
+      "arxiv_id": "2610.29408",
+      "abs_url": "http://arxiv.org/abs/2610.29408v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.29408v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "Shenzhen International Graduate School, Tsinghua University",
+        "Kling Team",
+        "The Hong Kong University of Science and Technology",
+        "Peking University"
+      ],
+      "method_tags": [
+        "World Model",
+        "multi-agent",
+        "heterogeneous action interface"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-29903",
       "source": "arxiv",
       "title": "HuMiT: Low-Latency Whole-Body Humanoid Teleoperation via Compact Reference Tracking",
@@ -1140,6 +1224,194 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2610-29329",
+      "source": "arxiv",
+      "title": "Plan First, Act Later: Streaming Reasoning for Executable Memory in Robot Control",
+      "title_zh": "先规划，后行动：面向机器人控制中可执行记忆的流式推理",
+      "tldr_zh": "PAL框架通过分层记忆和先规划后行动，提升机器人长时程操作成功率。",
+      "cover_zh": "机器人记忆新思路｜先规划后行动，成功率直接碾压基线",
+      "abstract_zh": "长时程机器人操作要求机器人记住超出其短观测窗口的任务相关信息。现有的记忆增强策略通常在执行时从历史中检索相关信息并进行推理，这给高层模型带来了沉重的推理负担。为了解决这一挑战，我们提出了PAL（先规划，后行动），一个用于视觉-语言机器人操作的分层记忆框架。它维护一个短期视觉缓冲区、一个语义事件记忆和一个可执行的subtask_list。高层视觉-语言模型（VLM）将流式视觉观察转换为subtask_list。在执行时，VLM从subtask_list中选择当前相关的子任务，并将其传递给低层视觉-语言-动作（VLA）策略。为了教会模型向记忆写入什么以及何时更新，我们引入了一个两阶段数据生成过程：首先扩展稀疏的更新监督，然后使用基于任务验证的自标记来生成更符合执行过程中遇到的状态分布的训练数据。我们在依赖记忆的基准和真实世界操作任务上评估了我们的方法。在RoboMME上，PAL达到了56.05%的成功率，优于最强基线FrameSamp-Modul的44.51%。在四个操作任务的真实世界实验中，PAL达到了60.83%的整体成功率，超过了MemER（45.00%）和FrameSamp-Modul（28.33%）。这些结果表明，主动将未来相关的子任务写入分层记忆可以改善长时程视觉推理和机器人控制。代码和视频可在我们的网站找到：https://qinghangliu.github.io/pal-webpage/",
+      "authors": [
+        "Qinghang Liu",
+        "Conglin Wang",
+        "Zongsheng Li"
+      ],
+      "authors_all": [
+        "Qinghang Liu",
+        "Conglin Wang",
+        "Zongsheng Li",
+        "Boyong He",
+        "Han Gao",
+        "Pengcheng Wang",
+        "Tao Sun",
+        "Lige Liu",
+        "Chang Liu"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-21",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 北大"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-29329.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-29329-p2.jpg",
+        "assets/img/covers/arxiv-2610-29329-p3.jpg",
+        "assets/img/covers/arxiv-2610-29329-p4.jpg"
+      ],
+      "arxiv_id": "2610.29329",
+      "abs_url": "http://arxiv.org/abs/2610.29329v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.29329v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 34,
+      "judge": {},
+      "institutions": [
+        "JD Logistics",
+        "Peking University",
+        "University of California, Berkeley",
+        "PKU-FirstMoveAI Lab"
+      ],
+      "method_tags": [
+        "VLA",
+        "hierarchical memory",
+        "long-horizon"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-29478",
+      "source": "arxiv",
+      "title": "S-Rolling: Steerable Rolling Gaits for Twistable Snake Robots in Low-Clearance Environments",
+      "title_zh": "S-Rolling：面向低净空环境下可扭转蛇形机器人的可转向滚动步态",
+      "tldr_zh": "提出S-rolling步态，使蛇形机器人在低净空下实现转向。",
+      "cover_zh": "蛇形机器人低净空也能转向？新步态S-rolling让航向变化90度！",
+      "abstract_zh": "蛇形机器人能够以无肢运动穿越复杂环境，但在低净空环境中的机动仍具挑战性，因为步态必须保持较小的扫掠高度，同时提供平面转向能力。现有的滚动步态保持了较低的扫掠高度身体构型，但通常转向能力有限；而转向步态往往引入垂直起伏并需要额外净空。为此，本文提出了S-rolling，一种结合低扫掠高度运动与平面机动性的可转向滚动步态，适用于可扭转蛇形机器人。S-rolling基于S形平面骨干曲线设计，其头部和尾部段以独立控制的角速度滚动，产生不同的运动模式。我们推导了其关节空间步态方程，其中中央扭转关节实现两段之间的相对旋转。我们还开发了一个准静态运动学模型，将段滚动速度与机器人的线速度和角速度关联起来。真实机器人实验展示了各种运动模式、通过10厘米净空测试轨道以及在大型工件和汽车底盘下方的机动任务。在这些低净空场景中，S-rolling成功执行了约90度和180度的航向变化，而基线滚动弧步态无法改变机器人航向。",
+      "authors": [
+        "Qingling Fan",
+        "Zhongqiang Ren"
+      ],
+      "authors_all": [
+        "Qingling Fan",
+        "Zhongqiang Ren"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-21",
+      "channels": [
+        "locomotion"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ SJTU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-29478.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-29478-p2.jpg",
+        "assets/img/covers/arxiv-2610-29478-p3.jpg",
+        "assets/img/covers/arxiv-2610-29478-p4.jpg"
+      ],
+      "arxiv_id": "2610.29478",
+      "abs_url": "http://arxiv.org/abs/2610.29478v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.29478v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 34,
+      "judge": {},
+      "institutions": [
+        "Shanghai Jiao Tong University"
+      ],
+      "method_tags": [
+        "steerable rolling gait",
+        "quasi-static kinematic model",
+        "low-clearance locomotion"
+      ],
+      "platform": [
+        "T-Snake"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-29505",
+      "source": "arxiv",
+      "title": "Make it Walk: Computational Design of LEGO Walkers",
+      "title_zh": "让它行走：乐高步行器的计算设计",
+      "tldr_zh": "计算设计乐高步行器，实现稳定多步态行走。",
+      "cover_zh": "乐高也能自己走路？这个计算设计让步态随心换！",
+      "abstract_zh": "乐高步行器是由模块化乐高科技积木构成的步行自动机。它们展现出有趣的运动方式，并且通过模块化科技积木具有高度可重构性，因此在教育、娱乐和机器人研究中广泛应用。然而，现有的乐高步行器大多通过复用现有的单驱动器步行机构来设计。尽管运动稳定，但其固定的步态限制了适应性和多功能性。本文提出了首个能够设计乐高步行器的计算解决方案，这些步行器不仅行走稳定，还支持多种步态。我们的思路有两方面。首先，我们通过专门设计的齿轮-连杆机构机械地控制每条腿的足部运动轨迹，其中我们加入了一对3D打印的非圆齿轮与乐高科技机构配合工作。其次，我们通过独立的电机驱动每条腿，并通过简单且适应性强的控制算法同步多个腿部运动的时序，从而实现稳定且多功能的运动。重要的是，我们以这种建模为基础，共同设计乐高步行器的形态和控制，以满足目标运动和外观。利用我们的方法，我们创建了多种乐高步行器，展示了各种步态和外观，并制作了其中一些以展示它们在现实世界中的运动能力。",
+      "authors": [
+        "Siqi Li",
+        "Fancheng Gao",
+        "Chi-Wing Fu"
+      ],
+      "authors_all": [
+        "Siqi Li",
+        "Fancheng Gao",
+        "Chi-Wing Fu",
+        "Peng Song"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-21",
+      "channels": [
+        "locomotion"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-29505.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-29505-p2.jpg",
+        "assets/img/covers/arxiv-2610-29505-p3.jpg",
+        "assets/img/covers/arxiv-2610-29505-p4.jpg"
+      ],
+      "arxiv_id": "2610.29505",
+      "abs_url": "http://arxiv.org/abs/2610.29505v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.29505v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 34,
+      "judge": {},
+      "institutions": [
+        "Singapore University of Technology and Design",
+        "The Chinese University of Hong Kong"
+      ],
+      "method_tags": [
+        "Computational Design",
+        "Co-design",
+        "Gear-linkage Mechanism"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-29560",
       "source": "arxiv",
       "title": "From VLM Planners to Robotic Agents: Self-Evolving Harnesses for History-Dependent Manipulation",
@@ -1281,6 +1553,148 @@
       "sim_stack": [],
       "method_family": "",
       "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-29282",
+      "source": "arxiv",
+      "title": "Relational Geometry Forcing for World Action Models",
+      "title_zh": "面向世界动作模型的关系几何强制",
+      "tldr_zh": "提出关系几何强制，通过成对特征对齐迁移几何先验，提升世界动作模型操作性能。",
+      "cover_zh": "逐点对齐拖累动作学习？关系几何强制让机器人操作更精准",
+      "abstract_zh": "世界动作模型（WAMs）通过联合学习视觉动态和可执行动作，在机器人操作中展现出强大潜力。然而，其视频和动作目标并未显式约束对精确操作至关重要的3D几何。近期，几何感知的WAMs引入深度或4D预测分支，而表征对齐方法则用预训练的3D基础模型监督中间WAM特征。但我们发现，这种逐点对齐有益于视频特征却损害动作学习，因为稠密几何特征目标过度限制了紧凑的动作特征。为解决这一局限，我们提出关系几何强制（RGF），通过对齐成对特征关系而非逐点特征，从冻结的3D基础模型迁移几何先验。具体而言，RGF应用三个互补的关系目标：帧内和跨视图关系将场景几何和多视图对应迁移到视频特征，而动作-时间关系则将动作动态与几何场景演化耦合。RGF仅在训练时应用，无需显式几何分支或额外推理模块。在仿真和真实世界中的大量实验证明了关系几何强制的有效性，在不同操作场景和WAM范式中均显示出一致的增益。",
+      "authors": [
+        "Yuan Xu",
+        "Yixiang Chen",
+        "Qisen Ma"
+      ],
+      "authors_all": [
+        "Yuan Xu",
+        "Yixiang Chen",
+        "Qisen Ma",
+        "Jiabing Yang",
+        "Peiyan Li",
+        "Kai Wang",
+        "Jianhua Yang",
+        "Jianlou Si",
+        "Jun Huang",
+        "Jing Liu",
+        "Nianfeng Liu",
+        "Yan Huang",
+        "Liang Wang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-21",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 阿里"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-29282.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-29282-p2.jpg",
+        "assets/img/covers/arxiv-2610-29282-p3.jpg",
+        "assets/img/covers/arxiv-2610-29282-p4.jpg"
+      ],
+      "arxiv_id": "2610.29282",
+      "abs_url": "http://arxiv.org/abs/2610.29282v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.29282v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "CASIA",
+        "UCAS",
+        "Alibaba Group",
+        "FiveAges"
+      ],
+      "method_tags": [
+        "World Action Models",
+        "Relational Geometry Forcing",
+        "representation alignment"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-29442",
+      "source": "arxiv",
+      "title": "Beyond Shortcut Learning: Hierarchical Spatial Prototype Regularization for Face Forgery Detection",
+      "title_zh": "超越捷径学习：面向人脸伪造检测的分层空间原型正则化",
+      "tldr_zh": "提出HSP正则化缓解取证表示崩溃，提升跨域泛化能力。",
+      "cover_zh": "取证表示崩溃？HSP正则化让检测器跨域泛化不再难",
+      "abstract_zh": "生成模型的最新进展使得高度逼真的人脸伪造成为可能，然而将深度伪造检测器泛化到未见过的操纵流程仍是一个重大挑战。一个关键但尚未充分探索的问题是，学习到的取证表示本身可能无法在不同操纵源之间保持稳定。本文提供了新的证据，表明朴素微调的视觉模型会遭受严重的取证表示崩溃：它们提取的线索往往与不稳定的、数据集特定的伪影纠缠在一起，导致结构脆弱的表示和较差的跨域泛化能力。利用这一见解，我们提出了分层空间原型（HSP）正则化，通过在空间特征上学习结构化的原型子空间来显式建模伪造流形。我们进一步引入了原型正交性和二阶分配平衡，它们共同保持潜在伪造因素的几何独立性，并促进取证表示的高有效秩利用，从而减少对数据集特定捷径的依赖。实证结果表明，我们的方法显著提高了泛化能力，在跨数据集和跨操纵设置下分别获得了平均帧级AUC提升5.6%和5.3%。此外，当作为即插即用模块使用时，HSP将现有最先进检测器的平均视频级AUC提升至95.3%（+1.8%）。这些结果证明了HSP作为易于采用的正则化模块在增强深度伪造检测器方面的实用价值。",
+      "authors": [
+        "Chao Shuai",
+        "Shaojing Fan",
+        "Kun Pan"
+      ],
+      "authors_all": [
+        "Chao Shuai",
+        "Shaojing Fan",
+        "Kun Pan",
+        "Jinwu Hu",
+        "Weichen Lian",
+        "Ziqi Yang",
+        "Zhongjie Ba",
+        "Zhenguang Liu"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-10-21",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ ZJU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ NUS"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-29442.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-29442-p2.jpg",
+        "assets/img/covers/arxiv-2610-29442-p3.jpg",
+        "assets/img/covers/arxiv-2610-29442-p4.jpg"
+      ],
+      "arxiv_id": "2610.29442",
+      "abs_url": "http://arxiv.org/abs/2610.29442v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.29442v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "Zhejiang University",
+        "National University of Singapore",
+        "South China University of Technology"
+      ],
+      "method_tags": [
+        "prototype regularization",
+        "representation learning",
+        "deepfake detection"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1749,12 +2163,19 @@
       "venue_announced": "2026-10-24",
       "score": 30,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "New Jersey Institute of Technology (NJIT)",
+        "Union County Magnet High School"
+      ],
+      "method_tags": [
+        "linkage-driven design",
+        "dexterous hand",
+        "grasping and manipulation"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1795,8 +2216,14 @@
       "venue_announced": "",
       "score": 23,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University of Wisconsin–Madison"
+      ],
+      "method_tags": [
+        "JEPA",
+        "occlusion as masking",
+        "amodal video segmentation"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1850,76 +2277,27 @@
       "venue_announced": "",
       "score": 20,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Fudan University",
+        "Shanghai Innovation Institute",
+        "Logos Intelligence Lab",
+        "University of Surrey"
+      ],
+      "method_tags": [
+        "Human-in-the-loop",
+        "Online Post-Training",
+        "Supervised Learning"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
       "source_tags": [
         "llm_discover"
       ]
-    },
-    {
-      "id": "arxiv-2610-29408",
-      "source": "arxiv",
-      "title": "LiveAct: Towards Real-Time Multi-Agent World Models with Heterogeneous Action Interfaces",
-      "title_zh": "LiveAct：面向实时多智能体世界模型的异构动作接口",
-      "tldr_zh": "LiveAct 用异构动作接口实现多智能体实时视频世界模型。",
-      "cover_zh": "一个模型搞定多智能体？异构动作接口让控制更精准！",
-      "abstract_zh": "交互式视频世界模型预测环境在用户动作下的演变，但现有系统大多假设单个受控智能体和任务特定的动作接口。我们研究多智能体视频世界建模，即一个模型为多个受控智能体生成联合视觉未来，同时解释从二元游戏按钮到连续机器人指令的异构控制。该任务面临两个互补挑战：第一，每个智能体索引的动作流必须独立控制其预期的视觉实体；第二，模型必须适应每个控制变量在不同任务中的含义，其中相同的张量维度可能表示攻击、转向指令或机器人指令。我们提出LiveAct，其核心是异构动作接口（HAI），两个组件对应上述分解。为支持独立控制，智能体感知空间调制使用语言驱动的空间门和智能体特定注意力，将每个动作流绑定到其预期的视觉智能体。为适应异构控制，模式引导动作适应用语言描述每个控制变量，并用同步数值调制其语义令牌。我们进一步通过教师强制和 rollout 感知分布匹配将完整接口迁移到分块因果生成器，实现高效流式生成，同时保留智能体特定控制和动作语义。我们在涵盖游戏和多机器人操作的六个多智能体源上实例化该公式，并评估视觉质量、动作跟随、智能体归属和延迟。在游戏和机器人操作中，LiveAct 在无智能体位置或身份裁剪的情况下达到 0.898 和 0.942 的智能体归属准确率，因果生成器在 $512× 448$ 下达到 17.70 FPS。",
-      "authors": [
-        "Xinyu Wang",
-        "Huafeng Shi",
-        "Yue Ma"
-      ],
-      "authors_all": [
-        "Xinyu Wang",
-        "Huafeng Shi",
-        "Yue Ma",
-        "Zijie Meng",
-        "Teng Xi",
-        "Yuzhuo Chen",
-        "Yucheng Wang",
-        "Ruicheng Zhang",
-        "Guoxin Zhang",
-        "Pengfei Wan",
-        "Xiu Li",
-        "Fangneng Zhan"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-10-21",
-      "channels": [
-        "manipulation",
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-29408.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-29408-p2.jpg",
-        "assets/img/covers/arxiv-2610-29408-p3.jpg",
-        "assets/img/covers/arxiv-2610-29408-p4.jpg"
-      ],
-      "arxiv_id": "2610.29408",
-      "abs_url": "http://arxiv.org/abs/2610.29408v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.29408v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
     },
     {
       "id": "arxiv-2610-30120",
@@ -2458,155 +2836,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-29329",
-      "source": "arxiv",
-      "title": "Plan First, Act Later: Streaming Reasoning for Executable Memory in Robot Control",
-      "title_zh": "先规划，后行动：面向机器人控制中可执行记忆的流式推理",
-      "tldr_zh": "PAL框架通过分层记忆和先规划后行动，提升机器人长时程操作成功率。",
-      "cover_zh": "机器人记忆新思路｜先规划后行动，成功率直接碾压基线",
-      "abstract_zh": "长时程机器人操作要求机器人记住超出其短观测窗口的任务相关信息。现有的记忆增强策略通常在执行时从历史中检索相关信息并进行推理，这给高层模型带来了沉重的推理负担。为了解决这一挑战，我们提出了PAL（先规划，后行动），一个用于视觉-语言机器人操作的分层记忆框架。它维护一个短期视觉缓冲区、一个语义事件记忆和一个可执行的subtask_list。高层视觉-语言模型（VLM）将流式视觉观察转换为subtask_list。在执行时，VLM从subtask_list中选择当前相关的子任务，并将其传递给低层视觉-语言-动作（VLA）策略。为了教会模型向记忆写入什么以及何时更新，我们引入了一个两阶段数据生成过程：首先扩展稀疏的更新监督，然后使用基于任务验证的自标记来生成更符合执行过程中遇到的状态分布的训练数据。我们在依赖记忆的基准和真实世界操作任务上评估了我们的方法。在RoboMME上，PAL达到了56.05%的成功率，优于最强基线FrameSamp-Modul的44.51%。在四个操作任务的真实世界实验中，PAL达到了60.83%的整体成功率，超过了MemER（45.00%）和FrameSamp-Modul（28.33%）。这些结果表明，主动将未来相关的子任务写入分层记忆可以改善长时程视觉推理和机器人控制。代码和视频可在我们的网站找到：https://qinghangliu.github.io/pal-webpage/",
-      "authors": [
-        "Qinghang Liu",
-        "Conglin Wang",
-        "Zongsheng Li"
-      ],
-      "authors_all": [
-        "Qinghang Liu",
-        "Conglin Wang",
-        "Zongsheng Li",
-        "Boyong He",
-        "Han Gao",
-        "Pengcheng Wang",
-        "Tao Sun",
-        "Lige Liu",
-        "Chang Liu"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-21",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-29329.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-29329-p2.jpg",
-        "assets/img/covers/arxiv-2610-29329-p3.jpg",
-        "assets/img/covers/arxiv-2610-29329-p4.jpg"
-      ],
-      "arxiv_id": "2610.29329",
-      "abs_url": "http://arxiv.org/abs/2610.29329v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.29329v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 9,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-29478",
-      "source": "arxiv",
-      "title": "S-Rolling: Steerable Rolling Gaits for Twistable Snake Robots in Low-Clearance Environments",
-      "title_zh": "S-Rolling：面向低净空环境下可扭转蛇形机器人的可转向滚动步态",
-      "tldr_zh": "提出S-rolling步态，使蛇形机器人在低净空下实现转向。",
-      "cover_zh": "蛇形机器人低净空也能转向？新步态S-rolling让航向变化90度！",
-      "abstract_zh": "蛇形机器人能够以无肢运动穿越复杂环境，但在低净空环境中的机动仍具挑战性，因为步态必须保持较小的扫掠高度，同时提供平面转向能力。现有的滚动步态保持了较低的扫掠高度身体构型，但通常转向能力有限；而转向步态往往引入垂直起伏并需要额外净空。为此，本文提出了S-rolling，一种结合低扫掠高度运动与平面机动性的可转向滚动步态，适用于可扭转蛇形机器人。S-rolling基于S形平面骨干曲线设计，其头部和尾部段以独立控制的角速度滚动，产生不同的运动模式。我们推导了其关节空间步态方程，其中中央扭转关节实现两段之间的相对旋转。我们还开发了一个准静态运动学模型，将段滚动速度与机器人的线速度和角速度关联起来。真实机器人实验展示了各种运动模式、通过10厘米净空测试轨道以及在大型工件和汽车底盘下方的机动任务。在这些低净空场景中，S-rolling成功执行了约90度和180度的航向变化，而基线滚动弧步态无法改变机器人航向。",
-      "authors": [
-        "Qingling Fan",
-        "Zhongqiang Ren"
-      ],
-      "authors_all": [
-        "Qingling Fan",
-        "Zhongqiang Ren"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-21",
-      "channels": [
-        "locomotion"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-29478.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-29478-p2.jpg",
-        "assets/img/covers/arxiv-2610-29478-p3.jpg",
-        "assets/img/covers/arxiv-2610-29478-p4.jpg"
-      ],
-      "arxiv_id": "2610.29478",
-      "abs_url": "http://arxiv.org/abs/2610.29478v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.29478v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 9,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-29505",
-      "source": "arxiv",
-      "title": "Make it Walk: Computational Design of LEGO Walkers",
-      "title_zh": "让它行走：乐高步行器的计算设计",
-      "tldr_zh": "计算设计乐高步行器，实现稳定多步态行走。",
-      "cover_zh": "乐高也能自己走路？这个计算设计让步态随心换！",
-      "abstract_zh": "乐高步行器是由模块化乐高科技积木构成的步行自动机。它们展现出有趣的运动方式，并且通过模块化科技积木具有高度可重构性，因此在教育、娱乐和机器人研究中广泛应用。然而，现有的乐高步行器大多通过复用现有的单驱动器步行机构来设计。尽管运动稳定，但其固定的步态限制了适应性和多功能性。本文提出了首个能够设计乐高步行器的计算解决方案，这些步行器不仅行走稳定，还支持多种步态。我们的思路有两方面。首先，我们通过专门设计的齿轮-连杆机构机械地控制每条腿的足部运动轨迹，其中我们加入了一对3D打印的非圆齿轮与乐高科技机构配合工作。其次，我们通过独立的电机驱动每条腿，并通过简单且适应性强的控制算法同步多个腿部运动的时序，从而实现稳定且多功能的运动。重要的是，我们以这种建模为基础，共同设计乐高步行器的形态和控制，以满足目标运动和外观。利用我们的方法，我们创建了多种乐高步行器，展示了各种步态和外观，并制作了其中一些以展示它们在现实世界中的运动能力。",
-      "authors": [
-        "Siqi Li",
-        "Fancheng Gao",
-        "Chi-Wing Fu"
-      ],
-      "authors_all": [
-        "Siqi Li",
-        "Fancheng Gao",
-        "Chi-Wing Fu",
-        "Peng Song"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-21",
-      "channels": [
-        "locomotion"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-29505.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-29505-p2.jpg",
-        "assets/img/covers/arxiv-2610-29505-p3.jpg",
-        "assets/img/covers/arxiv-2610-29505-p4.jpg"
-      ],
-      "arxiv_id": "2610.29505",
-      "abs_url": "http://arxiv.org/abs/2610.29505v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.29505v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 9,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2610-29730",
       "source": "arxiv",
       "title": "Post-hoc Epistemic Uncertainty for Vision-Language-Action Policies",
@@ -2720,117 +2949,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-29282",
-      "source": "arxiv",
-      "title": "Relational Geometry Forcing for World Action Models",
-      "title_zh": "面向世界动作模型的关系几何强制",
-      "tldr_zh": "提出关系几何强制，通过成对特征对齐迁移几何先验，提升世界动作模型操作性能。",
-      "cover_zh": "逐点对齐拖累动作学习？关系几何强制让机器人操作更精准",
-      "abstract_zh": "世界动作模型（WAMs）通过联合学习视觉动态和可执行动作，在机器人操作中展现出强大潜力。然而，其视频和动作目标并未显式约束对精确操作至关重要的3D几何。近期，几何感知的WAMs引入深度或4D预测分支，而表征对齐方法则用预训练的3D基础模型监督中间WAM特征。但我们发现，这种逐点对齐有益于视频特征却损害动作学习，因为稠密几何特征目标过度限制了紧凑的动作特征。为解决这一局限，我们提出关系几何强制（RGF），通过对齐成对特征关系而非逐点特征，从冻结的3D基础模型迁移几何先验。具体而言，RGF应用三个互补的关系目标：帧内和跨视图关系将场景几何和多视图对应迁移到视频特征，而动作-时间关系则将动作动态与几何场景演化耦合。RGF仅在训练时应用，无需显式几何分支或额外推理模块。在仿真和真实世界中的大量实验证明了关系几何强制的有效性，在不同操作场景和WAM范式中均显示出一致的增益。",
-      "authors": [
-        "Yuan Xu",
-        "Yixiang Chen",
-        "Qisen Ma"
-      ],
-      "authors_all": [
-        "Yuan Xu",
-        "Yixiang Chen",
-        "Qisen Ma",
-        "Jiabing Yang",
-        "Peiyan Li",
-        "Kai Wang",
-        "Jianhua Yang",
-        "Jianlou Si",
-        "Jun Huang",
-        "Jing Liu",
-        "Nianfeng Liu",
-        "Yan Huang",
-        "Liang Wang"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-21",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-29282.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-29282-p2.jpg",
-        "assets/img/covers/arxiv-2610-29282-p3.jpg",
-        "assets/img/covers/arxiv-2610-29282-p4.jpg"
-      ],
-      "arxiv_id": "2610.29282",
-      "abs_url": "http://arxiv.org/abs/2610.29282v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.29282v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-29442",
-      "source": "arxiv",
-      "title": "Beyond Shortcut Learning: Hierarchical Spatial Prototype Regularization for Face Forgery Detection",
-      "title_zh": "超越捷径学习：面向人脸伪造检测的分层空间原型正则化",
-      "tldr_zh": "提出HSP正则化缓解取证表示崩溃，提升跨域泛化能力。",
-      "cover_zh": "取证表示崩溃？HSP正则化让检测器跨域泛化不再难",
-      "abstract_zh": "生成模型的最新进展使得高度逼真的人脸伪造成为可能，然而将深度伪造检测器泛化到未见过的操纵流程仍是一个重大挑战。一个关键但尚未充分探索的问题是，学习到的取证表示本身可能无法在不同操纵源之间保持稳定。本文提供了新的证据，表明朴素微调的视觉模型会遭受严重的取证表示崩溃：它们提取的线索往往与不稳定的、数据集特定的伪影纠缠在一起，导致结构脆弱的表示和较差的跨域泛化能力。利用这一见解，我们提出了分层空间原型（HSP）正则化，通过在空间特征上学习结构化的原型子空间来显式建模伪造流形。我们进一步引入了原型正交性和二阶分配平衡，它们共同保持潜在伪造因素的几何独立性，并促进取证表示的高有效秩利用，从而减少对数据集特定捷径的依赖。实证结果表明，我们的方法显著提高了泛化能力，在跨数据集和跨操纵设置下分别获得了平均帧级AUC提升5.6%和5.3%。此外，当作为即插即用模块使用时，HSP将现有最先进检测器的平均视频级AUC提升至95.3%（+1.8%）。这些结果证明了HSP作为易于采用的正则化模块在增强深度伪造检测器方面的实用价值。",
-      "authors": [
-        "Chao Shuai",
-        "Shaojing Fan",
-        "Kun Pan"
-      ],
-      "authors_all": [
-        "Chao Shuai",
-        "Shaojing Fan",
-        "Kun Pan",
-        "Jinwu Hu",
-        "Weichen Lian",
-        "Ziqi Yang",
-        "Zhongjie Ba",
-        "Zhenguang Liu"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-10-21",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-29442.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-29442-p2.jpg",
-        "assets/img/covers/arxiv-2610-29442-p3.jpg",
-        "assets/img/covers/arxiv-2610-29442-p4.jpg"
-      ],
-      "arxiv_id": "2610.29442",
-      "abs_url": "http://arxiv.org/abs/2610.29442v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.29442v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2610-29474",
       "source": "arxiv",
       "title": "Extending Affordance Segmentation for Wearable Robots to Multi-Object Images",
@@ -2869,8 +2987,14 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University of Genoa"
+      ],
+      "method_tags": [
+        "Affordance Segmentation",
+        "Mixed Reality",
+        "Deep Convolutional Neural Networks"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
