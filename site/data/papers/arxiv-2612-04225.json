@@ -1,0 +1,117 @@
+{
+  "id": "arxiv-2612-04225",
+  "source": "arxiv",
+  "title": "DoomShift: How Much Adaptation Do World Models Need Under Domain Shift?",
+  "title_zh": "DoomShift：世界模型在域偏移下需要多少适应？",
+  "abstract": "World models have become capable simulators, but they are evaluated almost exclusively on held-out rollouts from the domain they were trained on. A small domain shift, such as a new map of the same game, lighting, textures or enemies, can make their outputs drift even when the underlying physics and game engine are unchanged. With DoomShift, a controlled version of this shift in Doom, we measure what breaks and how much adaptation is needed to repair it. We train three diffusion backbones, initialized from pretrained diffusion image models, on four Doom maps and evaluate them on 13 unseen maps. All three preserve their response to controls but fail to reproduce the new scene: scene PSNR drops by 2.8-3.3 dB and LPIPS rises by 0.126-0.145 across the three backbones. This consistent gap shows that action-conditioned behavior transfers more reliably than scene appearance, independent of architecture or model scale. Yet the lost appearance is relatively cheap to recover: rank-16 adapters trained on only eight episodes with 2% of the original training updates recover 72-76% of the LPIPS rise and about half of the lost PSNR. Together, these results suggest that adapting a world model to a new environment may require restoring the scene's appearance rather than relearning the underlying game.",
+  "abstract_zh": "世界模型已成为强大的模拟器，但几乎只在训练域的留出轨迹上评估。微小的域偏移（如相同游戏的新地图、光照、纹理或敌人）即使底层物理和游戏引擎不变，也会导致输出漂移。通过DoomShift（在Doom中受控的此类偏移），我们测量了什么会失效以及修复需要多少适应。我们在四个Doom地图上训练三个扩散骨干网络（从预训练扩散图像模型初始化），并在13个未见地图上评估。三个骨干都保持了对控制的响应，但无法重现新场景：场景PSNR下降2.8-3.3 dB，LPIPS上升0.126-0.145。这一一致差距表明，动作条件行为比场景外观迁移更可靠，且与架构或模型规模无关。然而，丢失的外观恢复相对廉价：仅在八个片段上训练、使用原始训练更新2%的rank-16适配器，恢复了72-76%的LPIPS上升和约一半的PSNR损失。这些结果表明，将世界模型适应新环境可能需要恢复场景外观，而非重新学习底层游戏。",
+  "tldr_zh": "世界模型在新场景中外观漂移，但轻量适配即可恢复。",
+  "cover_zh": "世界模型换个地图就崩？｜轻量适配竟能救回大半",
+  "authors": [
+    {
+      "name": "Rohan Nagabhirava",
+      "affiliation": ""
+    },
+    {
+      "name": "Keerthana Chirumamilla",
+      "affiliation": ""
+    },
+    {
+      "name": "Changliu Liu",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.CV",
+  "categories": [
+    "cs.CV",
+    "cs.LG",
+    "cs.RO"
+  ],
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
+  "arxiv_id": "2612.04225",
+  "pdf_url": "https://arxiv.org/pdf/2612.04225v1",
+  "abs_url": "http://arxiv.org/abs/2612.04225v1",
+  "venue": "CoRL 2026",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-04225.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-04225-p2.jpg",
+    "assets/img/covers/arxiv-2612-04225-p3.jpg",
+    "assets/img/covers/arxiv-2612-04225-p4.jpg"
+  ],
+  "channels": [
+    "world-model"
+  ],
+  "badges": [
+    {
+      "kind": "lab",
+      "label": "⭐ CMU RI"
+    },
+    {
+      "kind": "venue",
+      "label": "🎓 CoRL 2026"
+    },
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 9,
+  "source_tags": [],
+  "score": 54,
+  "score_breakdown": [
+    {
+      "id": "famous_lab",
+      "label": "顶尖实验室出品",
+      "points": 25,
+      "hint": "命中 “CMU RI” 关键词"
+    },
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 6,
+      "hint": "频道关键词命中 2 个（world model、world models）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 1 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 9 页"
+    },
+    {
+      "id": "conf_venue",
+      "label": "机器人顶会 / 顶刊出品",
+      "points": 10,
+      "hint": "被「CoRL 2026」收录"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "world-model",
+    "reason": "研究世界模型在域偏移下的适应性问题，提出DoomShift基准并分析适配器恢复能力，对世界模型泛化有参考价值。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "Carnegie Mellon University"
+  ],
+  "method_tags": [
+    "World Model",
+    "Few-shot Adaptation"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

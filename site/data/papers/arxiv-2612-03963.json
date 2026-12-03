@@ -1,0 +1,105 @@
+{
+  "id": "arxiv-2612-03963",
+  "source": "arxiv",
+  "title": "Feed the Hungriest Robot First, but Not All at Once: De-synchronising Uploads for Robot Fleets Sharing Wi-Fi and an Edge GPU",
+  "title_zh": "先喂最饿的机器人，但别一次全喂：去同步化机器人车队共享Wi-Fi和边缘GPU的上传",
+  "abstract": "Robot fleets that share an edge GPU must coordinate observation uploads with batched inference and buffered action execution. GPU batching can align the depletion times of robot action buffers, causing the next observations to be uploaded together. On a shared Wi-Fi channel, these bursts create correlated transfer delays that a fixed per-robot network model does not capture. We investigate this interaction in an event-driven 802.11ax and TCP simulation parameterised by published L40S inference latencies and the observation payloads of open VLA serving software. With uncompressed observations, a just-in-time scheduler that assumes a fixed transfer delay has 57-98% of its upload intervals overlapping another robot's and a p99 upload delay of about 57 ms for eight GR00T robots, while the channel is busy only 21% of the time. Its starvation for eight GR00T robots is 28.8%, against 0.0% for the same scheduler on an ideal network; it remains 19.8% when the fixed estimate is replaced by the measured isolated transfer time, and 14.7% when TCP restart after idle is disabled. We develop a channel-aware scheduler that combines slack-based robot selection, staggered observation uploads and model-dependent batch sizing. Over held-out seeds, it limits upload overlap to 0-13%, records no starvation for eight GR00T robots, and delivers the chunk for 90% of control steps within 133 ms of observation capture, against 0% for earliest-deadline-first and Lookahead scheduling with one upload per chunk. A comparison on an ideal network separates the gains due to channel-aware upload timing from those due to GPU-side scheduling, and the results identify configurations in which payload size or GPU capacity limits the benefit.",
+  "abstract_zh": "共享边缘GPU的机器人车队必须协调观测上传、批量推理和缓冲动作执行。GPU批处理可能使机器人动作缓冲区的耗尽时间对齐，导致下一个观测一起上传。在共享Wi-Fi信道上，这些突发产生相关的传输延迟，而固定的每机器人网络模型无法捕捉。我们在事件驱动的802.11ax和TCP模拟中研究了这种交互，参数基于已发表的L40S推理延迟和开放VLA服务软件的观测负载。对于未压缩观测，假设固定传输延迟的准时调度器在八个GR00T机器人中，其上传间隔有57-98%与另一个机器人重叠，p99上传延迟约57毫秒，而信道仅忙碌21%的时间。八个GR00T机器人的饥饿率为28.8%，而同一调度器在理想网络上为0.0%；当固定估计被测量的隔离传输时间替换时，饥饿率仍为19.8%，当禁用空闲后TCP重启时为14.7%。我们开发了一种信道感知调度器，结合基于松弛的机器人选择、交错观测上传和依赖模型的批处理大小。在保留的随机种子上，它将上传重叠限制在0-13%，八个GR00T机器人无饥饿，并在观测捕获后133毫秒内为90%的控制步骤交付块，而最早截止优先和前瞻调度每个块一次上传时为0%。在理想网络上的比较将信道感知上传时序的增益与GPU侧调度的增益分开，结果确定了负载大小或GPU容量限制益处的配置。",
+  "tldr_zh": "提出信道感知调度器，解决机器人车队共享Wi-Fi和边缘GPU时的上传冲突与饥饿问题。",
+  "cover_zh": "机器人抢Wi-Fi？这个调度器让上传不再撞车！",
+  "authors": [
+    {
+      "name": "Yichiet Aun",
+      "affiliation": ""
+    },
+    {
+      "name": "Fan Li",
+      "affiliation": ""
+    },
+    {
+      "name": "Shengbang Zhou",
+      "affiliation": ""
+    },
+    {
+      "name": "Soung-Yue Liew",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.NI",
+  "categories": [
+    "cs.NI",
+    "cs.DC",
+    "cs.RO"
+  ],
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
+  "arxiv_id": "2612.03963",
+  "pdf_url": "https://arxiv.org/pdf/2612.03963v1",
+  "abs_url": "http://arxiv.org/abs/2612.03963v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-03963.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-03963-p2.jpg",
+    "assets/img/covers/arxiv-2612-03963-p3.jpg",
+    "assets/img/covers/arxiv-2612-03963-p4.jpg"
+  ],
+  "channels": [
+    "loco-manip-wbc"
+  ],
+  "badges": [
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 12,
+  "source_tags": [],
+  "score": 16,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 3,
+      "hint": "频道关键词命中 1 个（gr00t）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 1 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 12 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "medium",
+    "primary_channel": "manipulation",
+    "reason": "多机器人共享边缘GPU与Wi-Fi的VLA推理调度研究，属系统层优化，对部署VLA fleet有参考价值。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "Universiti Tunku Abdul Rahman (UTAR)",
+    "Nanning Normal University"
+  ],
+  "method_tags": [
+    "channel-aware scheduling",
+    "VLA",
+    "edge GPU inference"
+  ],
+  "platform": [
+    "GR00T"
+  ],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "no",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

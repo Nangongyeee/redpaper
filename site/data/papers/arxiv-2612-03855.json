@@ -1,0 +1,106 @@
+{
+  "id": "arxiv-2612-03855",
+  "source": "arxiv",
+  "title": "DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies",
+  "title_zh": "DuAG：用于基于流的视觉-语言-动作策略的双路径Hopfield注意力引导",
+  "abstract": "Flow-based Vision-Language-Action (VLA) policies generate actions with flow matching, yet their vanilla sampling remains sensitive to variations in instructions, robot states, and observations, often yielding suboptimal actions. Image generators faced the same limitation, which inference-time guidance has addressed, and recent guidance for VLA policies brings this remedy at the cost of additional policy evaluations. In image generation, attention-space guidance avoids this cost by regulating attention as modern Hopfield retrieval, either sparsifying text cross-attention or rebalancing the symmetric and skew-symmetric components of self-attention. However, each method regulates a single attention type, and whether such guidance benefits robot policies remains elusive. Interestingly, we find that VLA policies depart from the image-generation picture: text retrieval benefits from sharpening rather than sparsification, and the asymmetry of self-attention shifts around grasp and release events. Based on these findings, we propose DuAG, a training-free dual-path attention guidance grounded in modern Hopfield retrieval, which sharpens text retrieval in cross-attention and adapts asymmetric interactions in self-attention within a single policy evaluation. In extensive simulations on LIBERO-Plus and SimplerEnv, DuAG consistently improves the success of GR00T N1.7 across language, robot-state, and visual perturbations, and also improves MolmoAct2 on LIBERO-Plus and MolmoSpaces. DuAG further extends to text-to-image generation on SDXL, suggesting that the guidance generalizes across domains.",
+  "abstract_zh": "基于流的视觉-语言-动作（VLA）策略通过流匹配生成动作，但其原始采样对指令、机器人状态和观测的变化仍然敏感，常常产生次优动作。图像生成器面临同样的限制，推理时引导已解决了这一问题，而最近针对VLA策略的引导以额外的策略评估为代价带来了这种补救。在图像生成中，注意力空间引导通过将注意力调节为现代Hopfield检索来避免这种成本，要么稀疏化文本交叉注意力，要么重新平衡自注意力的对称和斜对称分量。然而，每种方法只调节单一注意力类型，且这种引导是否有利于机器人策略仍不清楚。有趣的是，我们发现VLA策略偏离了图像生成的图景：文本检索受益于锐化而非稀疏化，且自注意力的不对称性在抓取和释放事件周围发生偏移。基于这些发现，我们提出了DuAG，一种基于现代Hopfield检索的免训练双路径注意力引导，它在单次策略评估中锐化交叉注意力中的文本检索并自适应调整自注意力中的不对称交互。在LIBERO-Plus和SimplerEnv上的大量仿真中，DuAG在语言、机器人状态和视觉扰动下持续提高了GR00T N1.7的成功率，并在LIBERO-Plus和MolmoSpaces上改进了MolmoAct2。DuAG进一步扩展到SDXL上的文本到图像生成，表明该引导具有跨域泛化能力。",
+  "tldr_zh": "DuAG免训练双路径注意力引导提升VLA策略鲁棒性。",
+  "cover_zh": "免训练双路径注意力引导｜VLA策略成功率飙升",
+  "authors": [
+    {
+      "name": "Kwanjoon Park",
+      "affiliation": ""
+    },
+    {
+      "name": "Kwanyoung Kim",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.LG",
+  "categories": [
+    "cs.LG",
+    "cs.CV"
+  ],
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
+  "arxiv_id": "2612.03855",
+  "pdf_url": "https://arxiv.org/pdf/2612.03855v1",
+  "abs_url": "http://arxiv.org/abs/2612.03855v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-03855.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-03855-p2.jpg",
+    "assets/img/covers/arxiv-2612-03855-p3.jpg",
+    "assets/img/covers/arxiv-2612-03855-p4.jpg"
+  ],
+  "channels": [
+    "loco-manip-wbc",
+    "manipulation"
+  ],
+  "badges": [
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 24,
+  "source_tags": [],
+  "score": 30,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 12,
+      "hint": "频道关键词命中 4 个（gr00t、vision-language-action、grasp、libero）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 1 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 24 页"
+    },
+    {
+      "id": "cross_channel",
+      "label": "跨多个方向",
+      "points": 5,
+      "hint": "同时命中 2 个频道"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "manipulation",
+    "reason": "面向VLA策略的免训练推理时注意力引导，提升GR00T等操作策略鲁棒性，属操作VLA方法创新。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "Gwangju Institute of Science and Technology (GIST)"
+  ],
+  "method_tags": [
+    "attention guidance",
+    "flow matching",
+    "VLA"
+  ],
+  "platform": [
+    "GR00T N1.7",
+    "MolmoAct2"
+  ],
+  "sim_stack": [
+    "LIBERO-Plus",
+    "SimplerEnv"
+  ],
+  "method_family": "",
+  "real_robot": "",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}
