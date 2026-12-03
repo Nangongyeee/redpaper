@@ -1,0 +1,100 @@
+{
+  "id": "arxiv-2612-01882",
+  "source": "arxiv",
+  "title": "Diagnosing and Characterizing Actuator Latency and Estimation Mismatch in Low-Cost Servo-Actuated Quadruped Locomotion",
+  "title_zh": "诊断与表征低成本舵机驱动四足机器人运动中的执行器延迟与估计失配",
+  "abstract": "Moving a simulation-trained quadruped policy onto a low-cost robot exposes timing and estimation mismatches all along the command-to-foot chain. On the Hiwonder ROSpug, an STM32 co-processor serves only one servo read per request (about 20~ms each, 240~ms for 12 joints), so our 20~Hz (50~ms) controller has to walk open-loop on a software observer. Swapping the nominal 40~ms first-order filter for an unshifted second-order observer halves benchtop prediction error, yet 36 runway trials ($N=4$ seeds) show no statistically detectable gain. We audit the full pipeline to find out why. Direct SDK step tests ($N=480$) reveal an interval-censored pre-motion wait of about 46~ms inside the STM32-to-servo path. At matched voltage, standing load leaves initial timing unchanged ($p=0.892$) but slows the completed 50\\% rise by 27.7~ms ($p=0.015$, excluding 9 stalled lifts). Re-scoring 40~Hz bench traces at the instant the policy actually observes the joints, 50~ms after the previous command, exposes a phase-alignment trap: a second-order filter fitted to immediate polls (+14~ms) double-counts the 50~ms tick and trails the nominal filter when unloaded on three of four calves, while under load both sit within 0.02$^\\circ$--0.42$^\\circ$ of each other, far inside the 3$^\\circ$ to 5$^\\circ$ linkage play. At 20~Hz, second-order poles on the fast calves are also poorly identifiable because motor lag settles within one zero-order-hold tick; polling at about 40~Hz within each step resolves them. Runway audits further show 84\\%--86\\% rear-clamp pinning and wide between-seed variance. A counterbalanced ABBA follow-up with widened rear bounds, a corrected back-right curve, post-clamp observer input and rotated IMU axes still finds no detectable observer advantage ($p=0.44$--$0.92$) and reveals degraded attitude under untrimmed swing.",
+  "abstract_zh": "将仿真训练的四足策略迁移到低成本机器人上，会在从指令到足端的整个链条中暴露出时序和估计失配。在 Hiwonder ROSpug 上，STM32 协处理器每次请求仅提供一次舵机读取（每次约 20 毫秒，12 个关节需 240 毫秒），因此我们 20 Hz（50 毫秒）的控制器不得不在软件观测器上开环运行。将标称的 40 毫秒一阶滤波器替换为无偏移的二阶观测器，使台架预测误差减半，然而 36 次跑道试验（N=4 个种子）未显示出可统计检测的增益。我们审计了整个流程以找出原因。直接 SDK 阶跃测试（N=480）揭示出 STM32 到舵机路径内部存在约 46 毫秒的区间删失运动前等待。在匹配电压下，站立负载使初始时序保持不变（p=0.892），但使完成的 50% 上升减慢 27.7 毫秒（p=0.015，排除 9 次停滞抬升）。在策略实际观测关节的时刻（即上一条指令后 50 毫秒）重新评分 40 Hz 台架轨迹，暴露了一个相位对齐陷阱：针对即时轮询（+14 毫秒）拟合的二阶滤波器重复计算了 50 毫秒的节拍，在空载时于四分之三的小腿上都落后于标称滤波器，而在负载下两者彼此相差在 0.02°–0.42° 以内，远在 3° 到 5° 的连杆间隙之内。在 20 Hz 下，快速小腿上的二阶极点也因电机滞后在一个零阶保持节拍内稳定而难以辨识；在每个步内以约 40 Hz 轮询可解决此问题。跑道审计进一步显示 84%–86% 的后夹固定和较大的种子间方差。一项采用加宽后部边界、校正右后曲线、夹持后观测器输入和旋转 IMU 轴的平衡 ABBA 后续实验仍未发现可检测的观测器优势（p=0.44–0.92），并揭示出在未修剪摆动下姿态退化。",
+  "tldr_zh": "低成本四足机器人上执行器延迟和估计失配导致仿真策略迁移无增益。",
+  "cover_zh": "仿真策略上真机就翻车？这个隐藏延迟坑了所有人",
+  "authors": [
+    {
+      "name": "Chaitanya Parate",
+      "affiliation": ""
+    },
+    {
+      "name": "Akash Kumar",
+      "affiliation": ""
+    },
+    {
+      "name": "Jagadeesh Kadiyam",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO"
+  ],
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "arxiv_id": "2612.01882",
+  "pdf_url": "https://arxiv.org/pdf/2612.01882v1",
+  "abs_url": "http://arxiv.org/abs/2612.01882v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-01882.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-01882-p2.jpg",
+    "assets/img/covers/arxiv-2612-01882-p3.jpg",
+    "assets/img/covers/arxiv-2612-01882-p4.jpg"
+  ],
+  "channels": [
+    "locomotion"
+  ],
+  "badges": [
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 9,
+  "source_tags": [],
+  "score": 19,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 6,
+      "hint": "频道关键词命中 2 个（locomotion、quadruped）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 2 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 9 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "medium",
+    "primary_channel": "sim2real",
+    "reason": "低成本四足sim2real部署中执行器延迟与估计失配的系统诊断，属sim2real工程分析，对真机迁移有参考价值。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "Dr. Vishwanath Karad MIT World Peace University",
+    "Indian Institute of Technology Mandi",
+    "Indian Institute of Technology Kharagpur"
+  ],
+  "method_tags": [
+    "sim-to-real",
+    "state estimation",
+    "actuator latency"
+  ],
+  "platform": [
+    "Hiwonder ROSpug"
+  ],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "yes",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

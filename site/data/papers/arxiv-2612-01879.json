@@ -1,0 +1,114 @@
+{
+  "id": "arxiv-2612-01879",
+  "source": "arxiv",
+  "title": "Control Trajectory Learning for World Action Models via Hierarchical Action-Structured Predictive Alignment",
+  "title_zh": "通过分层动作结构预测对齐的世界动作模型控制轨迹学习",
+  "abstract": "A common design in world action models feeds action chunks into a video generation model for joint denoising, with each action token encoding all control channels at a single timestep. However, this layout mixes control channels within token vectors and spreads their waveforms across the time sequence, leaving channel-specific motion patterns and cross-channel dependencies implicit in mixed timestep representations. We introduce AsPa, a world action model that learns a trajectory-level policy through hierarchical Action-structured Predictive alignment. AsPa structures the action chunk by control channel, encoding each channel's waveform over the full prediction horizon as a single action token. We extend this trajectory structure across multiple levels of temporal detail and use auxiliary inverse dynamics models to provide hierarchical supervision for visual learning. The auxiliary networks predict discrete cosine transform coefficients of structured action trajectories from intermediate video features at multiple layers. Increasing the coefficient budget with network depth provides nested supervision targets, from broad motion trends to finer temporal variations. By combining trajectory-level context within action tokens with coarse-to-fine supervision, AsPa introduces an inductive bias for learning coordinated motion across channels and capturing control-relevant visual dynamics. Experiments show that AsPa achieves an average success rate of 94.17% on RoboTwin and improves manipulation performance on real-world tasks.",
+  "abstract_zh": "世界动作模型的一种常见设计是将动作块输入视频生成模型进行联合去噪，其中每个动作 token 在单个时间步编码所有控制通道。然而，这种布局在 token 向量内混合了控制通道，并将它们的波形分散到时间序列中，使得通道特定的运动模式和跨通道依赖关系隐含在混合的时间步表示中。我们提出 AsPa，一种世界动作模型，通过分层动作结构预测对齐学习轨迹级策略。AsPa 按控制通道结构化动作块，将每个通道在整个预测范围内的波形编码为单个动作 token。我们将这种轨迹结构扩展到多个时间细节层次，并使用辅助逆动力学模型为视觉学习提供分层监督。辅助网络从多个层的中间视频特征预测结构化动作轨迹的离散余弦变换系数。随着网络深度增加系数预算，提供嵌套的监督目标，从粗略的运动趋势到更精细的时间变化。通过结合动作 token 内的轨迹级上下文和由粗到细的监督，AsPa 引入了一种归纳偏置，用于学习跨通道的协调运动并捕捉与控制相关的视觉动态。实验表明，AsPa 在 RoboTwin 上平均成功率达到 94.17%，并提升了真实世界任务中的操作性能。",
+  "tldr_zh": "AsPa 通过分层动作结构预测对齐学习轨迹级策略，在 RoboTwin 上达到 94.17% 成功率。",
+  "cover_zh": "动作 token 按通道重组｜AsPa 让跨通道协调运动不再难学",
+  "authors": [
+    {
+      "name": "Yuxuan Yan",
+      "affiliation": ""
+    },
+    {
+      "name": "Na Lu",
+      "affiliation": ""
+    },
+    {
+      "name": "Zexing Wu",
+      "affiliation": ""
+    },
+    {
+      "name": "Zhuohao Li",
+      "affiliation": ""
+    },
+    {
+      "name": "Ruofan Yan",
+      "affiliation": ""
+    },
+    {
+      "name": "Zhilin Zhao",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO",
+    "cs.CV"
+  ],
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "arxiv_id": "2612.01879",
+  "pdf_url": "https://arxiv.org/pdf/2612.01879v1",
+  "abs_url": "http://arxiv.org/abs/2612.01879v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-01879.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-01879-p2.jpg",
+    "assets/img/covers/arxiv-2612-01879-p3.jpg",
+    "assets/img/covers/arxiv-2612-01879-p4.jpg"
+  ],
+  "channels": [
+    "manipulation"
+  ],
+  "badges": [
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 18,
+  "source_tags": [],
+  "score": 19,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 6,
+      "hint": "频道关键词命中 2 个（manipulation、robotwin）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 2 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 18 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "manipulation",
+    "reason": "世界动作模型+轨迹级策略，RoboTwin与真机验证，操作方向算法创新明确。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "Xi'an Jiaotong University",
+    "Shenzhen Loop Area Institute",
+    "Sun Yat-sen University",
+    "Hong Kong Polytechnic University"
+  ],
+  "method_tags": [
+    "World Action Model",
+    "Hierarchical Action-Structured Predictive Alignment",
+    "Inverse Dynamics Supervision"
+  ],
+  "platform": [],
+  "sim_stack": [
+    "RoboTwin"
+  ],
+  "method_family": "",
+  "real_robot": "yes",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

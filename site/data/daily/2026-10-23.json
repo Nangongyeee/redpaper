@@ -290,6 +290,215 @@
       ]
     },
     {
+      "id": "arxiv-2610-32460",
+      "source": "arxiv",
+      "title": "CoCarry: Contact-Support-Structured Retargeting for Dual-Humanoid Cooperative Carrying",
+      "title_zh": "CoCarry：面向双人形机器人协同搬运的接触-支撑结构化重定向",
+      "tldr_zh": "提出CoCarry数据集与接触-支撑结构化重定向方法，实现双人形机器人协同搬运。",
+      "cover_zh": "双人形机器人协同搬运？这个新方法让接触保持率接近完美！",
+      "abstract_zh": "近期，大规模人体运动数据、运动重定向和运动模仿的进展使单个类人机器人的全身控制能力日益增强。协同搬运更具挑战性，因为成功的协调不仅需要合理的个体运动，还需要一致的跨智能体和智能体-物体关系，包括共享抓取、相对构型和全身支撑。我们介绍了 CoCarry，一个协同搬运数据集，包含 220 个同步双人序列，涵盖 21 种任务方案、五种共享物体几何形状、四种地形类型，以及约 61 分钟的运动数据。我们进一步提出了接触-支撑结构化重定向方法，该方法从名义个体运动出发，围绕同一预设物体轨迹联合优化两个类人机器人。协作感知的物体局部手部锚点保持兼容的四手抓取关系，而互补的上部物体交互和下部支撑结构则保留物体相对几何和协调支撑。在全部 220 个 CoCarry 序列重定向到两个 A3 类人机器人上，我们的方法实现了 0.9995 的接触保持率，与 GMR 和 OmniRetarget 相比，穿透持续时间分别减少了 67.0% 和 71.0%，并保持了 100% 的重定向成功率。在 Unitree G1 类人机器人的 CORE4D 数据集上，它实现了 0.9906 的接触保持率，且测量到的滑动为零。我们进一步通过物理仿真和在两个物理 A3 类人机器人上的多次真实世界协同搬运实验验证了生成的参考，证明了它们对下游双类人机器人控制的可用性。",
+      "authors": [
+        "Ziyu Lin",
+        "Shihang Du",
+        "Tianhang Wang"
+      ],
+      "authors_all": [
+        "Ziyu Lin",
+        "Shihang Du",
+        "Tianhang Wang",
+        "Xiaodong Liu",
+        "Runze Zhang",
+        "Zongyou Yu",
+        "Haodong Zhang",
+        "Alois Knoll",
+        "Guang Chen"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-23",
+      "channels": [
+        "manipulation",
+        "loco-manip-wbc"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ AgiBot"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-32460.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-32460-p2.jpg",
+        "assets/img/covers/arxiv-2610-32460-p3.jpg",
+        "assets/img/covers/arxiv-2610-32460-p4.jpg"
+      ],
+      "arxiv_id": "2610.32460",
+      "abs_url": "http://arxiv.org/abs/2610.32460v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.32460v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "Tongji University",
+        "Shanghai Innovation Institute",
+        "RobotScale.AI",
+        "AGIBOT"
+      ],
+      "method_tags": [
+        "motion retargeting",
+        "contact-support structured optimization",
+        "dual-humanoid cooperative carrying"
+      ],
+      "platform": [
+        "A3 humanoid",
+        "Unitree G1"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-32271",
+      "source": "arxiv",
+      "title": "From Tabletop to Walking Bot: Deploying a VLA Model on a Legged Manipulator Robot",
+      "title_zh": "从桌面到行走机器人：在腿式操作机器人上部署VLA模型",
+      "tldr_zh": "将VLA模型部署到四足机械臂，实现闭环移动操作。",
+      "cover_zh": "机械臂装上四足机器人？VLA模型直接让工作空间扩展到整个地面！",
+      "abstract_zh": "视觉-语言-动作（VLA）模型通常在大规模、多样化的数据集上预训练，然后在针对特定目标机器人的相对较小的数据集上进行微调。这种适应方法现已广泛建立，在固定基座机械臂上取得了最成熟的结果，因为其基座动力学静态且参考系一致。将相同的机械臂安装在四足机器人上可将工作空间扩展到整个地面，但从根本上改变了具身形式：策略不再孤立地控制机械臂，而是必须联合协调基座导航、身体姿态和末端执行器运动。在这项工作中，我们研究了这种具身变化在数据收集、模型适应和推理设计方面的实际需求，以在配备AgileX Piper机械臂的Unitree Go2上实现闭环移动操作。我们报告了使这种真实机器人部署可行的选择，即模型变体、动作视野和演示约定，并结合一项针对拾放任务的研究，将数据覆盖与模型容量分开。我们表明，扩大演示覆盖范围可将留出的末端执行器误差降低30%，并且引入次要技能（例如推而不是抓取）可引入新的行为模式而不降低基线性能。最后，闭环真实世界实验展示了数据集组成如何影响成功与失败，验证了该流程可用于更复杂的移动操作。",
+      "authors": [
+        "Giovanni Minelli",
+        "Antonio Langella",
+        "Giovanni B. Dessy"
+      ],
+      "authors_all": [
+        "Giovanni Minelli",
+        "Antonio Langella",
+        "Giovanni B. Dessy",
+        "Lorenzo Amatucci",
+        "Giulio Turrisi",
+        "Victor Barasuol",
+        "Claudio Semini"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-23",
+      "channels": [
+        "manipulation",
+        "loco-manip-wbc",
+        "locomotion"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ IIT (Italy)"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-32271.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-32271-p2.jpg",
+        "assets/img/covers/arxiv-2610-32271-p3.jpg"
+      ],
+      "arxiv_id": "2610.32271",
+      "abs_url": "http://arxiv.org/abs/2610.32271v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.32271v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 42,
+      "judge": {},
+      "institutions": [
+        "Istituto Italiano di Tecnologia (IIT)"
+      ],
+      "method_tags": [
+        "VLA",
+        "Imitation Learning",
+        "loco-manipulation"
+      ],
+      "platform": [
+        "Unitree Go2",
+        "AgileX Piper"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-32459",
+      "source": "arxiv",
+      "title": "MDMR-Bench: A Multi-Dimensional Benchmark for Multi-Reference Image Generation",
+      "title_zh": "MDMR-Bench：多参考图像生成的多维基准",
+      "tldr_zh": "提出多维基准MDMR-Bench，用检查清单细粒度评估多参考图像生成。",
+      "cover_zh": "多参考图像生成评估太片面？这个新基准用检查清单给你诊断级洞察",
+      "abstract_zh": "图像生成模型发展迅速，许多模型现已支持基于多张参考图像和文本指令的生成。此类模型可实现广泛的应用，包括跨图像的实体融合和属性迁移。然而，现有的多参考图像生成基准依赖有限的评估维度，未能捕捉该任务多样化的挑战。为解决这一局限，我们提出 MDMR-Bench，一个面向多参考图像生成的多维基准。MDMR-Bench 围绕代表性能力设置组织，包含多个评估子集，覆盖多参考图像生成的多样维度，包括：（1）常见的实体融合与属性迁移，（2）从单张图像中提取多元素，（3）信息图操作，（4）视觉推理密集型生成。该设计能够系统分析模型在不同挑战维度上的能力和失败模式。此外，为实现更可靠和可解释的评估，我们引入基于检查清单的评估协议，将生成质量分解为细粒度的评估方面。我们的框架不单纯依赖整体评分，而是使用由全局级和原子级查询组成的结构化检查清单，从而对模型性能进行更具诊断性的评估。通过对开源和专有模型进行基准测试，我们证明 MDMR-Bench 能够提供跨不同维度的细粒度模型性能洞察。数据集和代码已公开。",
+      "authors": [
+        "Bowen Zheng",
+        "Jintao Lin",
+        "Changheng Yi"
+      ],
+      "authors_all": [
+        "Bowen Zheng",
+        "Jintao Lin",
+        "Changheng Yi",
+        "Haoran Yang",
+        "Binxiao Huang",
+        "Chenyang Lei",
+        "Rui Liu",
+        "Xihui Liu"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-10-23",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        },
+        {
+          "kind": "venue",
+          "label": "🎓 NeurIPS 2026"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-32459.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-32459-p2.jpg",
+        "assets/img/covers/arxiv-2610-32459-p3.jpg",
+        "assets/img/covers/arxiv-2610-32459-p4.jpg"
+      ],
+      "arxiv_id": "2610.32459",
+      "abs_url": "http://arxiv.org/abs/2610.32459v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.32459v1",
+      "venue": "NeurIPS 2026",
+      "venue_announced": "",
+      "score": 41,
+      "judge": {},
+      "institutions": [
+        "Nanjing University",
+        "The University of Hong Kong",
+        "Huawei Research"
+      ],
+      "method_tags": [
+        "benchmark",
+        "multi-reference image generation",
+        "checklist-based evaluation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-32657",
       "source": "arxiv",
       "title": "DT-JEPA: Learning to Predict Future Representations for Decision-Making",
@@ -768,6 +977,200 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2610-32330",
+      "source": "arxiv",
+      "title": "DynaSlots: Slot-Centric 3D Dynamics Pretraining for Robot Manipulation",
+      "title_zh": "DynaSlots：面向机器人操作的以槽为中心的3D动力学预训练",
+      "tldr_zh": "DynaSlots以槽为中心预训练3D动力学，提升机器人操作鲁棒性。",
+      "cover_zh": "机器人操作总被杂乱场景坑？DynaSlots用槽级动力学直接反杀",
+      "abstract_zh": "机器人操作涉及局部变化：拿起杯子会移动杯子，而周围场景基本保持不变。然而，现有的3D视觉预训练方法，包括最近的动力学感知变体，都在场景级别建模状态转换，将场景中所有物体的运动压缩成一个全局潜在动作。这混淆了多运动部件场景中语义上不同的转换，模糊了变化区域之间的依赖关系，并使学习到的表示容易受到任务无关场景内容的影响。我们提出了DynaSlots，一个无动作、无标签的预训练框架，它将每个点云帧分解为一小组时间一致的槽，并在每个槽的级别而非场景级别建模动力学。一个时间槽传播模块促进跨帧一致的槽分配；一个逆动力学模型然后从特征差异中为每个槽提取一个潜在动作，而一个基于扩散的前向动力学模型，与一个自监督交互头配对，预测每个槽的未来状态，同时学习成对的邻近和运动关系。在Meta-World、Adroit和RealMan RM65-B机器人上的实验表明，DynaSlots优于先前的场景级基线。它在仿真中取得了更高的成功率，并在真实世界操作中对场景杂乱和未见物体表现出强大的鲁棒性。代码可在href{https://zhucezhanghao12345-source.github.io/DynaSlots-Anonymous/}{https://zhucezhanghao12345-source.github.io/DynaSlots-Anonymous/}获取。",
+      "authors": [
+        "Meng Li",
+        "Lijiang Chen",
+        "Qi Zhao"
+      ],
+      "authors_all": [
+        "Meng Li",
+        "Lijiang Chen",
+        "Qi Zhao",
+        "Jun Jiang",
+        "Longhao Zou",
+        "Shuchang Lyu",
+        "Guangliang Cheng"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-23",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Beihang (BUAA)"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-32330.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-32330-p2.jpg",
+        "assets/img/covers/arxiv-2610-32330-p3.jpg",
+        "assets/img/covers/arxiv-2610-32330-p4.jpg"
+      ],
+      "arxiv_id": "2610.32330",
+      "abs_url": "http://arxiv.org/abs/2610.32330v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.32330v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "Beihang University",
+        "Pengcheng Laboratory",
+        "University of Science and Technology Beijing",
+        "University of Liverpool"
+      ],
+      "method_tags": [
+        "Inverse Dynamics Model",
+        "Self-supervised Pretraining"
+      ],
+      "platform": [
+        "RealMan RM65-B"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-32348",
+      "source": "arxiv",
+      "title": "LogLook: Execution-Grounded Memory for Frontier-Model Robot Planners",
+      "title_zh": "LogLook：基于执行的前沿模型机器人规划器记忆",
+      "tldr_zh": "LogLook 用执行日志和选择性视觉记忆提升机器人规划效率。",
+      "cover_zh": "机器人规划器记忆新思路｜少看一半图像，成功率不降反升",
+      "abstract_zh": "许多操作任务要求机器人记住它做过什么、看到过什么。前沿视觉语言模型无需任务特定训练即可规划此类任务，但这样的规划器应如何记忆一个片段仍是一个开放问题。我们认为，其记忆必须跟踪规划器已做和已学的内容，并且必须让规划器选择看什么，因为每一帧都消耗 token；每一步重写的笔记难以同时满足这两点。我们提出 LogLook，其基于执行的记忆让系统保留记录、执行日志和模型先前的笔记，同时由模型决定看哪里：仅在预期变化处返回帧，并在检查所选部分之前略读演示。使用基准的运动规划器测量，LogLook 在 token 减少 43%、图像减少一半以上的情况下，匹配仅笔记记忆的成功率，并且因记忆或所见内容而失败的片段少得多。在直接控制下，LogLook 解决了 RoboMME 测试集的 93.5%。",
+      "authors": [
+        "Tianyi Jiang",
+        "Tianyao Tong",
+        "Zhenshan Bing"
+      ],
+      "authors_all": [
+        "Tianyi Jiang",
+        "Tianyao Tong",
+        "Zhenshan Bing"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-23",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ TUM"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-32348.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-32348-p2.jpg",
+        "assets/img/covers/arxiv-2610-32348-p3.jpg",
+        "assets/img/covers/arxiv-2610-32348-p4.jpg"
+      ],
+      "arxiv_id": "2610.32348",
+      "abs_url": "http://arxiv.org/abs/2610.32348v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.32348v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "Nanjing University (Suzhou Campus)",
+        "Technical University of Munich"
+      ],
+      "method_tags": [
+        "long-horizon",
+        "execution-grounded memory"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-32525",
+      "source": "arxiv",
+      "title": "From Freehand Demonstrations to Autonomous Robotic Ultrasound: An Anatomy-Anchored Learning Framework",
+      "title_zh": "从自由手演示到自主机器人超声：一种解剖锚定的学习框架",
+      "tldr_zh": "解剖锚定模仿学习框架实现自主超声扫描，成功率高达96%。",
+      "cover_zh": "超声机器人新突破！解剖锚定让扫描成功率高达96%",
+      "abstract_zh": "超声成像高度依赖操作者，这促使人们开发机器人系统来一致地复现专家的扫描技能。这些技能涉及对解剖标志、超声图像和探头-组织相互作用的协调解读，难以用人工设计的控制策略编码。模仿学习提供了一种替代方案，但其观察和动作表示应反映扫描的解剖结构特性。我们提出了一种解剖锚定的模仿学习框架，将解剖引导的探头放置与学习到的超声导航相结合。放置模块从外部视觉观察中识别任务特定的解剖起点，并建立初始探头位姿作为扫描的参考坐标系。然后，基于流的策略从相对于锚点的探头位姿、超声图像、探头安装相机视图和接触力生成扫描运动，同时终止头预测任务完成。这避免了对第三人称视觉的持续依赖，并减少了对机器人-患者配置的依赖。手持采集平台允许在自然自由手扫描期间收集多模态演示，无需机器人。在16名未见过的参与者上，肾脏、胆囊和肝脏标准平面采集以及桡动脉扫查的任务成功率分别达到96%、94%、88%和94%。与微调的pi_0模型相比，腹部任务的成功率提高了10-42个百分点，同时目标时间、峰值接触力和轨迹抖动更低。消融实验支持了解剖锚定、自我中心视觉和力反馈的互补作用。自动放置的端到端试验达到90-100%的成功率，并且策略无需重新训练即可迁移到第二台机器人，成功率为83-100%。",
+      "authors": [
+        "Yuan Bi",
+        "Fangxu Han",
+        "Ye Su"
+      ],
+      "authors_all": [
+        "Yuan Bi",
+        "Fangxu Han",
+        "Ye Su",
+        "Yiping Zhou",
+        "Zhongliang Jiang",
+        "Nassir Navab"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-23",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ TUM"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-32525.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-32525-p2.jpg",
+        "assets/img/covers/arxiv-2610-32525-p3.jpg",
+        "assets/img/covers/arxiv-2610-32525-p4.jpg"
+      ],
+      "arxiv_id": "2610.32525",
+      "abs_url": "http://arxiv.org/abs/2610.32525v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.32525v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "Technical University of Munich",
+        "Munich Center for Machine Learning",
+        "The University of Hong Kong"
+      ],
+      "method_tags": [
+        "Imitation Learning",
+        "Flow-based Policy",
+        "Anatomy-anchored"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-32926",
       "source": "arxiv",
       "title": "ZENO: Nonlinear filtering with Zakai Equation Neural Operators",
@@ -873,8 +1276,15 @@
       "venue_announced": "2026-11-17",
       "score": 27,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "King AI Labs, Microsoft Gaming",
+        "KTH Royal Institute of Technology"
+      ],
+      "method_tags": [
+        "context inference",
+        "world model",
+        "dynamics randomization"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -930,12 +1340,21 @@
       "venue_announced": "",
       "score": 22,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Shanghai Innovation Institute",
+        "Tianjin University",
+        "East China Normal University",
+        "Tongji University"
+      ],
+      "method_tags": [
+        "VLA",
+        "LoRA-MoE",
+        "Affordance Learning"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -982,61 +1401,6 @@
           "source": "channel"
         }
       ],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-32460",
-      "source": "arxiv",
-      "title": "CoCarry: Contact-Support-Structured Retargeting for Dual-Humanoid Cooperative Carrying",
-      "title_zh": "CoCarry：面向双人形机器人协同搬运的接触-支撑结构化重定向",
-      "tldr_zh": "提出CoCarry数据集与接触-支撑结构化重定向方法，实现双人形机器人协同搬运。",
-      "cover_zh": "双人形机器人协同搬运？这个新方法让接触保持率接近完美！",
-      "abstract_zh": "近期，大规模人体运动数据、运动重定向和运动模仿的进展使单个类人机器人的全身控制能力日益增强。协同搬运更具挑战性，因为成功的协调不仅需要合理的个体运动，还需要一致的跨智能体和智能体-物体关系，包括共享抓取、相对构型和全身支撑。我们介绍了 CoCarry，一个协同搬运数据集，包含 220 个同步双人序列，涵盖 21 种任务方案、五种共享物体几何形状、四种地形类型，以及约 61 分钟的运动数据。我们进一步提出了接触-支撑结构化重定向方法，该方法从名义个体运动出发，围绕同一预设物体轨迹联合优化两个类人机器人。协作感知的物体局部手部锚点保持兼容的四手抓取关系，而互补的上部物体交互和下部支撑结构则保留物体相对几何和协调支撑。在全部 220 个 CoCarry 序列重定向到两个 A3 类人机器人上，我们的方法实现了 0.9995 的接触保持率，与 GMR 和 OmniRetarget 相比，穿透持续时间分别减少了 67.0% 和 71.0%，并保持了 100% 的重定向成功率。在 Unitree G1 类人机器人的 CORE4D 数据集上，它实现了 0.9906 的接触保持率，且测量到的滑动为零。我们进一步通过物理仿真和在两个物理 A3 类人机器人上的多次真实世界协同搬运实验验证了生成的参考，证明了它们对下游双类人机器人控制的可用性。",
-      "authors": [
-        "Ziyu Lin",
-        "Shihang Du",
-        "Tianhang Wang"
-      ],
-      "authors_all": [
-        "Ziyu Lin",
-        "Shihang Du",
-        "Tianhang Wang",
-        "Xiaodong Liu",
-        "Runze Zhang",
-        "Zongyou Yu",
-        "Haodong Zhang",
-        "Alois Knoll",
-        "Guang Chen"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-23",
-      "channels": [
-        "manipulation",
-        "loco-manip-wbc"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-32460.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-32460-p2.jpg",
-        "assets/img/covers/arxiv-2610-32460-p3.jpg",
-        "assets/img/covers/arxiv-2610-32460-p4.jpg"
-      ],
-      "arxiv_id": "2610.32460",
-      "abs_url": "http://arxiv.org/abs/2610.32460v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.32460v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
       "github": {},
       "source_tags": []
     },
@@ -1143,8 +1507,14 @@
       "venue_announced": "",
       "score": 19,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University of Utah"
+      ],
+      "method_tags": [
+        "Sparse Autoencoder",
+        "VLA",
+        "Failure Prediction"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1329,117 +1699,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-32271",
-      "source": "arxiv",
-      "title": "From Tabletop to Walking Bot: Deploying a VLA Model on a Legged Manipulator Robot",
-      "title_zh": "从桌面到行走机器人：在腿式操作机器人上部署VLA模型",
-      "tldr_zh": "将VLA模型部署到四足机械臂，实现闭环移动操作。",
-      "cover_zh": "机械臂装上四足机器人？VLA模型直接让工作空间扩展到整个地面！",
-      "abstract_zh": "视觉-语言-动作（VLA）模型通常在大规模、多样化的数据集上预训练，然后在针对特定目标机器人的相对较小的数据集上进行微调。这种适应方法现已广泛建立，在固定基座机械臂上取得了最成熟的结果，因为其基座动力学静态且参考系一致。将相同的机械臂安装在四足机器人上可将工作空间扩展到整个地面，但从根本上改变了具身形式：策略不再孤立地控制机械臂，而是必须联合协调基座导航、身体姿态和末端执行器运动。在这项工作中，我们研究了这种具身变化在数据收集、模型适应和推理设计方面的实际需求，以在配备AgileX Piper机械臂的Unitree Go2上实现闭环移动操作。我们报告了使这种真实机器人部署可行的选择，即模型变体、动作视野和演示约定，并结合一项针对拾放任务的研究，将数据覆盖与模型容量分开。我们表明，扩大演示覆盖范围可将留出的末端执行器误差降低30%，并且引入次要技能（例如推而不是抓取）可引入新的行为模式而不降低基线性能。最后，闭环真实世界实验展示了数据集组成如何影响成功与失败，验证了该流程可用于更复杂的移动操作。",
-      "authors": [
-        "Giovanni Minelli",
-        "Antonio Langella",
-        "Giovanni B. Dessy"
-      ],
-      "authors_all": [
-        "Giovanni Minelli",
-        "Antonio Langella",
-        "Giovanni B. Dessy",
-        "Lorenzo Amatucci",
-        "Giulio Turrisi",
-        "Victor Barasuol",
-        "Claudio Semini"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-23",
-      "channels": [
-        "manipulation",
-        "loco-manip-wbc",
-        "locomotion"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-32271.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-32271-p2.jpg",
-        "assets/img/covers/arxiv-2610-32271-p3.jpg"
-      ],
-      "arxiv_id": "2610.32271",
-      "abs_url": "http://arxiv.org/abs/2610.32271v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.32271v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 17,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-32459",
-      "source": "arxiv",
-      "title": "MDMR-Bench: A Multi-Dimensional Benchmark for Multi-Reference Image Generation",
-      "title_zh": "MDMR-Bench：多参考图像生成的多维基准",
-      "tldr_zh": "提出多维基准MDMR-Bench，用检查清单细粒度评估多参考图像生成。",
-      "cover_zh": "多参考图像生成评估太片面？这个新基准用检查清单给你诊断级洞察",
-      "abstract_zh": "图像生成模型发展迅速，许多模型现已支持基于多张参考图像和文本指令的生成。此类模型可实现广泛的应用，包括跨图像的实体融合和属性迁移。然而，现有的多参考图像生成基准依赖有限的评估维度，未能捕捉该任务多样化的挑战。为解决这一局限，我们提出 MDMR-Bench，一个面向多参考图像生成的多维基准。MDMR-Bench 围绕代表性能力设置组织，包含多个评估子集，覆盖多参考图像生成的多样维度，包括：（1）常见的实体融合与属性迁移，（2）从单张图像中提取多元素，（3）信息图操作，（4）视觉推理密集型生成。该设计能够系统分析模型在不同挑战维度上的能力和失败模式。此外，为实现更可靠和可解释的评估，我们引入基于检查清单的评估协议，将生成质量分解为细粒度的评估方面。我们的框架不单纯依赖整体评分，而是使用由全局级和原子级查询组成的结构化检查清单，从而对模型性能进行更具诊断性的评估。通过对开源和专有模型进行基准测试，我们证明 MDMR-Bench 能够提供跨不同维度的细粒度模型性能洞察。数据集和代码已公开。",
-      "authors": [
-        "Bowen Zheng",
-        "Jintao Lin",
-        "Changheng Yi"
-      ],
-      "authors_all": [
-        "Bowen Zheng",
-        "Jintao Lin",
-        "Changheng Yi",
-        "Haoran Yang",
-        "Binxiao Huang",
-        "Chenyang Lei",
-        "Rui Liu",
-        "Xihui Liu"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-10-23",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [
-        {
-          "kind": "venue",
-          "label": "🎓 NeurIPS 2026"
-        }
-      ],
-      "cover_image": "assets/img/covers/arxiv-2610-32459.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-32459-p2.jpg",
-        "assets/img/covers/arxiv-2610-32459-p3.jpg",
-        "assets/img/covers/arxiv-2610-32459-p4.jpg"
-      ],
-      "arxiv_id": "2610.32459",
-      "abs_url": "http://arxiv.org/abs/2610.32459v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.32459v1",
-      "venue": "NeurIPS 2026",
-      "venue_announced": "",
-      "score": 16,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2610-32888",
       "source": "arxiv",
       "title": "When Human Corrections Travel: Safety in Federated VLA Adaptation",
@@ -1535,10 +1794,19 @@
       "venue_announced": "",
       "score": 14,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Department of Electrical Engineering, The City College of New York"
+      ],
+      "method_tags": [
+        "Domain Randomization",
+        "motion tracking",
+        "sim-to-sim transfer"
+      ],
       "platform": [],
-      "sim_stack": [],
+      "sim_stack": [
+        "MuJoCo",
+        "mjlab (MuJoCo-Warp)"
+      ],
       "method_family": "",
       "real_robot": "",
       "training_summary": "",
@@ -1584,9 +1852,15 @@
       "score": 9,
       "judge": {},
       "institutions": [],
-      "method_tags": [],
+      "method_tags": [
+        "action primitives",
+        "soft-gated codebook",
+        "imitation learning"
+      ],
       "platform": [],
-      "sim_stack": [],
+      "sim_stack": [
+        "ManiSkill"
+      ],
       "method_family": "",
       "real_robot": "",
       "training_summary": "",
@@ -1748,111 +2022,15 @@
       "score": 6,
       "judge": {},
       "institutions": [],
-      "method_tags": [],
+      "method_tags": [
+        "SKG",
+        "OOD generalization",
+        "sim-to-real"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-32330",
-      "source": "arxiv",
-      "title": "DynaSlots: Slot-Centric 3D Dynamics Pretraining for Robot Manipulation",
-      "title_zh": "DynaSlots：面向机器人操作的以槽为中心的3D动力学预训练",
-      "tldr_zh": "DynaSlots以槽为中心预训练3D动力学，提升机器人操作鲁棒性。",
-      "cover_zh": "机器人操作总被杂乱场景坑？DynaSlots用槽级动力学直接反杀",
-      "abstract_zh": "机器人操作涉及局部变化：拿起杯子会移动杯子，而周围场景基本保持不变。然而，现有的3D视觉预训练方法，包括最近的动力学感知变体，都在场景级别建模状态转换，将场景中所有物体的运动压缩成一个全局潜在动作。这混淆了多运动部件场景中语义上不同的转换，模糊了变化区域之间的依赖关系，并使学习到的表示容易受到任务无关场景内容的影响。我们提出了DynaSlots，一个无动作、无标签的预训练框架，它将每个点云帧分解为一小组时间一致的槽，并在每个槽的级别而非场景级别建模动力学。一个时间槽传播模块促进跨帧一致的槽分配；一个逆动力学模型然后从特征差异中为每个槽提取一个潜在动作，而一个基于扩散的前向动力学模型，与一个自监督交互头配对，预测每个槽的未来状态，同时学习成对的邻近和运动关系。在Meta-World、Adroit和RealMan RM65-B机器人上的实验表明，DynaSlots优于先前的场景级基线。它在仿真中取得了更高的成功率，并在真实世界操作中对场景杂乱和未见物体表现出强大的鲁棒性。代码可在href{https://zhucezhanghao12345-source.github.io/DynaSlots-Anonymous/}{https://zhucezhanghao12345-source.github.io/DynaSlots-Anonymous/}获取。",
-      "authors": [
-        "Meng Li",
-        "Lijiang Chen",
-        "Qi Zhao"
-      ],
-      "authors_all": [
-        "Meng Li",
-        "Lijiang Chen",
-        "Qi Zhao",
-        "Jun Jiang",
-        "Longhao Zou",
-        "Shuchang Lyu",
-        "Guangliang Cheng"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-23",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-32330.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-32330-p2.jpg",
-        "assets/img/covers/arxiv-2610-32330-p3.jpg",
-        "assets/img/covers/arxiv-2610-32330-p4.jpg"
-      ],
-      "arxiv_id": "2610.32330",
-      "abs_url": "http://arxiv.org/abs/2610.32330v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.32330v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-32348",
-      "source": "arxiv",
-      "title": "LogLook: Execution-Grounded Memory for Frontier-Model Robot Planners",
-      "title_zh": "LogLook：基于执行的前沿模型机器人规划器记忆",
-      "tldr_zh": "LogLook 用执行日志和选择性视觉记忆提升机器人规划效率。",
-      "cover_zh": "机器人规划器记忆新思路｜少看一半图像，成功率不降反升",
-      "abstract_zh": "许多操作任务要求机器人记住它做过什么、看到过什么。前沿视觉语言模型无需任务特定训练即可规划此类任务，但这样的规划器应如何记忆一个片段仍是一个开放问题。我们认为，其记忆必须跟踪规划器已做和已学的内容，并且必须让规划器选择看什么，因为每一帧都消耗 token；每一步重写的笔记难以同时满足这两点。我们提出 LogLook，其基于执行的记忆让系统保留记录、执行日志和模型先前的笔记，同时由模型决定看哪里：仅在预期变化处返回帧，并在检查所选部分之前略读演示。使用基准的运动规划器测量，LogLook 在 token 减少 43%、图像减少一半以上的情况下，匹配仅笔记记忆的成功率，并且因记忆或所见内容而失败的片段少得多。在直接控制下，LogLook 解决了 RoboMME 测试集的 93.5%。",
-      "authors": [
-        "Tianyi Jiang",
-        "Tianyao Tong",
-        "Zhenshan Bing"
-      ],
-      "authors_all": [
-        "Tianyi Jiang",
-        "Tianyao Tong",
-        "Zhenshan Bing"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-23",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-32348.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-32348-p2.jpg",
-        "assets/img/covers/arxiv-2610-32348-p3.jpg",
-        "assets/img/covers/arxiv-2610-32348-p4.jpg"
-      ],
-      "arxiv_id": "2610.32348",
-      "abs_url": "http://arxiv.org/abs/2610.32348v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.32348v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1893,59 +2071,14 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-32525",
-      "source": "arxiv",
-      "title": "From Freehand Demonstrations to Autonomous Robotic Ultrasound: An Anatomy-Anchored Learning Framework",
-      "title_zh": "从自由手演示到自主机器人超声：一种解剖锚定的学习框架",
-      "tldr_zh": "解剖锚定模仿学习框架实现自主超声扫描，成功率高达96%。",
-      "cover_zh": "超声机器人新突破！解剖锚定让扫描成功率高达96%",
-      "abstract_zh": "超声成像高度依赖操作者，这促使人们开发机器人系统来一致地复现专家的扫描技能。这些技能涉及对解剖标志、超声图像和探头-组织相互作用的协调解读，难以用人工设计的控制策略编码。模仿学习提供了一种替代方案，但其观察和动作表示应反映扫描的解剖结构特性。我们提出了一种解剖锚定的模仿学习框架，将解剖引导的探头放置与学习到的超声导航相结合。放置模块从外部视觉观察中识别任务特定的解剖起点，并建立初始探头位姿作为扫描的参考坐标系。然后，基于流的策略从相对于锚点的探头位姿、超声图像、探头安装相机视图和接触力生成扫描运动，同时终止头预测任务完成。这避免了对第三人称视觉的持续依赖，并减少了对机器人-患者配置的依赖。手持采集平台允许在自然自由手扫描期间收集多模态演示，无需机器人。在16名未见过的参与者上，肾脏、胆囊和肝脏标准平面采集以及桡动脉扫查的任务成功率分别达到96%、94%、88%和94%。与微调的pi_0模型相比，腹部任务的成功率提高了10-42个百分点，同时目标时间、峰值接触力和轨迹抖动更低。消融实验支持了解剖锚定、自我中心视觉和力反馈的互补作用。自动放置的端到端试验达到90-100%的成功率，并且策略无需重新训练即可迁移到第二台机器人，成功率为83-100%。",
-      "authors": [
-        "Yuan Bi",
-        "Fangxu Han",
-        "Ye Su"
+      "institutions": [
+        "The University of Electro-Communications"
       ],
-      "authors_all": [
-        "Yuan Bi",
-        "Fangxu Han",
-        "Ye Su",
-        "Yiping Zhou",
-        "Zhongliang Jiang",
-        "Nassir Navab"
+      "method_tags": [
+        "2D hand pose estimation",
+        "benchmark",
+        "Pose-F1"
       ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-23",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-32525.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-32525-p2.jpg",
-        "assets/img/covers/arxiv-2610-32525-p3.jpg",
-        "assets/img/covers/arxiv-2610-32525-p4.jpg"
-      ],
-      "arxiv_id": "2610.32525",
-      "abs_url": "http://arxiv.org/abs/2610.32525v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.32525v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
