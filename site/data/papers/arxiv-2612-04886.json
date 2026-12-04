@@ -1,0 +1,137 @@
+{
+  "id": "arxiv-2612-04886",
+  "source": "arxiv",
+  "title": "Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules",
+  "title_zh": "世界动作模型中的持续模仿学习：理解跨模块的遗忘",
+  "abstract": "Continual Imitation Learning (CIL) studies how a policy can learn successive tasks while retaining previous skills, yet World Action Models (WAMs) remain susceptible to catastrophic forgetting during sequential adaptation. Replay-free CIL for WAMs remains underexplored. Many WAMs use interconnected modules to interpret observations and instructions, predict future states, and generate actions. Developing replay-free methods for these WAMs requires deciding where to preserve shared knowledge and where to introduce task-specific adaptation, while exploiting their ability to predict future states for CIL. To inform this allocation, we systematically analyze forgetting within individual modules and how it propagates across them. We find that vision-language representations drift and become less distinct across instructions, that both this drift and updates to the action head impair performance on earlier tasks, and that degraded world predictions have little direct effect on action generation. Building on these insights, we propose World-Informed Skill Expansion and Selection (WISES), which uses parameter expansion to learn task-specific skills for context understanding and action generation while sharing a frozen world model. At inference, its two-stage selector retrieves candidate skills using the current instruction and observation, then refines the selection by matching the world model's predicted changes to the dynamics learned for each candidate. Evaluations across WAM architectures on LIBERO demonstrate effective new task learning and retention of prior performance without any replay.",
+  "abstract_zh": "持续模仿学习（CIL）研究策略如何在保留先前技能的同时学习后续任务，然而世界动作模型（WAMs）在顺序适应过程中仍然容易遭受灾难性遗忘。针对WAMs的无回放CIL研究尚不充分。许多WAMs使用相互连接的模块来解释观察和指令、预测未来状态并生成动作。为这些WAMs开发无回放方法需要决定在何处保留共享知识、在何处引入任务特定适应，同时利用其预测未来状态的能力来服务于CIL。为了指导这种分配，我们系统地分析了单个模块内的遗忘以及遗忘如何在模块间传播。我们发现视觉-语言表示会漂移并在不同指令间变得不那么可区分，这种漂移和对动作头的更新都会损害先前任务的性能，而退化的世界预测对动作生成几乎没有直接影响。基于这些见解，我们提出了世界信息技能扩展与选择（WISES），它使用参数扩展来学习用于上下文理解和动作生成的任务特定技能，同时共享一个冻结的世界模型。在推理时，其两阶段选择器使用当前指令和观察检索候选技能，然后通过将世界模型预测的变化与每个候选学到的动态进行匹配来细化选择。在LIBERO上跨WAM架构的评估表明，无需任何回放即可有效学习新任务并保持先前性能。",
+  "tldr_zh": "分析WAMs模块遗忘并提出WISES方法，实现无回放持续模仿学习。",
+  "cover_zh": "世界模型也会遗忘？新方法冻结它竟能持续学习！",
+  "authors": [
+    {
+      "name": "Tianqi Wang",
+      "affiliation": ""
+    },
+    {
+      "name": "Yang Chen",
+      "affiliation": ""
+    },
+    {
+      "name": "Jie Zhang",
+      "affiliation": ""
+    },
+    {
+      "name": "Li Shen",
+      "affiliation": ""
+    },
+    {
+      "name": "Dongjie Wang",
+      "affiliation": ""
+    },
+    {
+      "name": "Chuan Guo",
+      "affiliation": ""
+    },
+    {
+      "name": "Jingcai Guo",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO",
+    "cs.CV"
+  ],
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "arxiv_id": "2612.04886",
+  "pdf_url": "https://arxiv.org/pdf/2612.04886v1",
+  "abs_url": "http://arxiv.org/abs/2612.04886v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-04886.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-04886-p2.jpg",
+    "assets/img/covers/arxiv-2612-04886-p3.jpg",
+    "assets/img/covers/arxiv-2612-04886-p4.jpg"
+  ],
+  "channels": [
+    "manipulation",
+    "world-model"
+  ],
+  "badges": [
+    {
+      "kind": "lab",
+      "label": "⭐ HKUST"
+    },
+    {
+      "kind": "lab",
+      "label": "⭐ HKU"
+    },
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 18,
+  "source_tags": [],
+  "score": 52,
+  "score_breakdown": [
+    {
+      "id": "famous_lab",
+      "label": "顶尖实验室出品",
+      "points": 25,
+      "hint": "命中 “HKUST” 关键词"
+    },
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 9,
+      "hint": "频道关键词命中 3 个（imitation learning、libero、world model）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 1 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 18 页"
+    },
+    {
+      "id": "cross_channel",
+      "label": "跨多个方向",
+      "points": 5,
+      "hint": "同时命中 2 个频道"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "manipulation",
+    "reason": "研究World Action Model持续模仿学习与灾难性遗忘，属操作类VLA/策略学习，模块级分析有参考价值。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "The Hong Kong Polytechnic University",
+    "The Hong Kong University of Science and Technology",
+    "Sun Yat-sen University",
+    "Northeast Normal University"
+  ],
+  "method_tags": [
+    "Continual Imitation Learning",
+    "parameter expansion",
+    "replay-free"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

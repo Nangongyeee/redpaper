@@ -1,0 +1,113 @@
+{
+  "id": "arxiv-2612-04834",
+  "source": "arxiv",
+  "title": "HiDi: Long-Horizon World Model Pretraining in High-Dimensional Semantic Space",
+  "title_zh": "HiDi：在高维语义空间中进行长时程世界模型预训练",
+  "abstract": "Driving world models typically operate in highly compressed latent spaces learned with a reconstruction objective, trading away semantic structure for compactness. The high-dimensional features of frozen foundation encoders carry strong semantics, and representation autoencoders have shown that they can be generated directly for images. However, they are widely believed to be unsuited to long-horizon autoregressive generation, as rollouts degrade rapidly. In this work, we challenge this belief. We introduce HiDi, the first world model to generate long-horizon driving video autoregressively in the uncompressed 768-dimensional feature space of a frozen DINOv2-B encoder, with a single flow matching transformer and no feature compression. High dimensionality does not preclude long-horizon generation: short-chunk rollouts deteriorate in both 768- and 16-dimensional spaces. Predicting chunks of frames jointly lowers FVD at 16 s about eightfold over single-frame targets, and self-rollout fine-tuning reduces the remaining exposure bias. On four driving evaluation sets, HiDi is on par with the strongest prior model, Orbis 2, and surpasses it after self-rollout fine-tuning with a single predictor, 2.4x fewer parameters, about 40% less training data, and 2.1x faster generation. Its internal features retain the semantics of the encoder, reaching 61.6 mIoU on Cityscapes and 3.67 RMSE on KITTI depth, outperforming Orbis 2. Code and model weights will be released.",
+  "abstract_zh": "驾驶世界模型通常在高度压缩的潜在空间中运行，这些空间通过重建目标学习得到，以牺牲语义结构换取紧凑性。冻结基础编码器的高维特征携带强语义，表示自编码器已表明它们可以直接用于图像生成。然而，人们普遍认为它们不适合长时程自回归生成，因为展开会迅速退化。在这项工作中，我们挑战了这一观点。我们引入了 HiDi，这是第一个在冻结的 DINOv2-B 编码器的未压缩 768 维特征空间中，使用单个流匹配变换器且无需特征压缩，自回归生成长期驾驶视频的世界模型。高维并不妨碍长时程生成：短块展开在 768 维和 16 维空间中都会退化。联合预测帧块将 16 秒处的 FVD 相比单帧目标降低约八倍，而自展开微调减少了剩余的暴露偏差。在四个驾驶评估集上，HiDi 与最强先前模型 Orbis 2 相当，并在自展开微调后以单个预测器超越它，参数减少 2.4 倍，训练数据减少约 40%，生成速度提高 2.1 倍。其内部特征保留了编码器的语义，在 Cityscapes 上达到 61.6 mIoU，在 KITTI 深度上达到 3.67 RMSE，优于 Orbis 2。代码和模型权重将发布。",
+  "tldr_zh": "HiDi 在未压缩高维特征空间实现长时程驾驶视频生成，性能超越 Orbis 2。",
+  "cover_zh": "高维特征也能长时程生成？HiDi 挑战常识，性能反超 Orbis 2！",
+  "authors": [
+    {
+      "name": "Mirlan Karimov",
+      "affiliation": ""
+    },
+    {
+      "name": "Boyang Zheng",
+      "affiliation": ""
+    },
+    {
+      "name": "Julian Wiederer",
+      "affiliation": ""
+    },
+    {
+      "name": "Marc Pollefeys",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.CV",
+  "categories": [
+    "cs.CV"
+  ],
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "arxiv_id": "2612.04834",
+  "pdf_url": "https://arxiv.org/pdf/2612.04834v1",
+  "abs_url": "http://arxiv.org/abs/2612.04834v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-04834.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-04834-p2.jpg",
+    "assets/img/covers/arxiv-2612-04834-p3.jpg",
+    "assets/img/covers/arxiv-2612-04834-p4.jpg"
+  ],
+  "channels": [
+    "world-model"
+  ],
+  "badges": [
+    {
+      "kind": "lab",
+      "label": "⭐ ETH (RSL)"
+    },
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 25,
+  "source_tags": [],
+  "score": 44,
+  "score_breakdown": [
+    {
+      "id": "famous_lab",
+      "label": "顶尖实验室出品",
+      "points": 25,
+      "hint": "命中 “ETH (RSL)” 关键词"
+    },
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 6,
+      "hint": "频道关键词命中 2 个（world model、world models）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 1 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 25 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "world-model",
+    "reason": "在冻结DINOv2高维语义空间做长时程自回归驾驶世界模型，方法新颖且开源，属world-model频道。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "ETH Zurich",
+    "New York University",
+    "Mercedes-Benz AG",
+    "Microsoft"
+  ],
+  "method_tags": [
+    "World Model",
+    "autoregressive generation",
+    "flow matching transformer"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

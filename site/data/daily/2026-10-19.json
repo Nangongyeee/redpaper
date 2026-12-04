@@ -3,6 +3,164 @@
   "count": 52,
   "papers": [
     {
+      "id": "arxiv-2610-25711",
+      "source": "arxiv",
+      "title": "SWAP: Test-Time Steerable Humanoid Whole-Body Collision Avoidance",
+      "title_zh": "SWAP：测试时可操控的人形机器人全身避障",
+      "tldr_zh": "分层框架实现人形机器人全身避障，测试时可操控。",
+      "cover_zh": "人形机器人避障新解法｜测试时还能随意调？",
+      "abstract_zh": "在人本环境中运行的人形机器人必须协调全身以穿越狭窄、杂乱的空间，同时保持平衡。现有方法往往难以从高维感知输入中同时考虑动态稳定性和避障。此外，对于人形机器人，安全行为本质上是多模态的：同一障碍物可能允许多种有效穿越方式，这难以用单一确定性策略表示。为解决这些挑战，我们提出 SWAP（可操控全身避障策略），一个将碰撞感知决策与稳定控制分离的分层框架。高层、感知条件扩散策略生成多模态、碰撞感知的运动提议，而低层全身强化学习控制器跟踪这些提议并保持动态平衡。为高效训练高层策略，我们通过事后标注获得可扩展的监督：在随机命令下展开低层策略，仅在每次执行运动未扫过的空间放置障碍物，从而构造出无碰撞的运动，并重新渲染机器人本应看到的感知。在部署时，使用简单成本信号的蒙特卡洛采样引导扩散模型朝向安全、任务对齐的行为，无需大量奖励调优。在仿真和真实 Unitree G1 人形机器人上的实验表明，该方法对静态和动态障碍物均能可靠避障。测试时操控进一步实现定制化，将目标奖励（如速度、方向或姿态）平均提高 34%，同时保持高避障率。这些结果共同支持了一种具有测试时可操控性的实用人形机器人全身避障方案。项目网站：https://iscoyizj.github.io/SWAP-steerable-humanoid-oa-website/",
+      "authors": [
+        "Zeji Yi",
+        "Guanqi He",
+        "Xiaofeng Guo"
+      ],
+      "authors_all": [
+        "Zeji Yi",
+        "Guanqi He",
+        "Xiaofeng Guo",
+        "Guannan Qu",
+        "Pieter Abbeel",
+        "Yan Duan",
+        "Karen Liu",
+        "Guanya Shi"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-19",
+      "channels": [
+        "loco-manip-wbc",
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ CMU RI"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Guanya Shi"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ C. Karen Liu"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Pieter Abbeel"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-25711.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-25711-p2.jpg",
+        "assets/img/covers/arxiv-2610-25711-p3.jpg",
+        "assets/img/covers/arxiv-2610-25711-p4.jpg"
+      ],
+      "arxiv_id": "2610.25711",
+      "abs_url": "http://arxiv.org/abs/2610.25711v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.25711v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 65,
+      "judge": {},
+      "institutions": [
+        "Carnegie Mellon University",
+        "Amazon FAR"
+      ],
+      "method_tags": [
+        "Diffusion Policy",
+        "RL",
+        "whole-body control"
+      ],
+      "platform": [
+        "Unitree G1"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-26043",
+      "source": "arxiv",
+      "title": "OmniInteract: Towards Unified Whole-Body Interaction Control for Dual Humanoids",
+      "title_zh": "OmniInteract：面向双人形机器人的统一全身交互控制",
+      "tldr_zh": "OmniInteract 通过表面感知重定向与残差策略学习，实现双人形机器人统一全身交互控制。",
+      "cover_zh": "双人形机器人交互总翻车？这个框架让接触稳如老司机",
+      "abstract_zh": "物理交互是人形机器人协作的关键能力，需要协调的全身运动与精确接触。然而，学习多样化的双人形机器人交互面临两大挑战：（1）人-机器人形态差异在重定向过程中破坏接触界面与空间关系；（2）联合学习运动技能与伙伴协调使得在交互多样性增长时难以保持控制保真度。本文提出 OmniInteract，通过表面感知建模与可扩展残差策略学习来应对这些挑战。首先，我们引入表面接触感知重定向，利用密集的人-机器人表面对应关系联合重定向两个人形机器人，保留显式交互接触界面及其近场几何上下文。其次，我们提出可扩展的基于流的交互策略，用于伙伴条件残差生成。它将双人形机器人控制分解为可复用的运动基础与交互特定适应：伙伴感知专家在冻结的全身运动先验上学习修正，而条件流匹配在共享残差动作空间中将它们统一。这能够在保留预训练运动能力的同时实现可扩展的技能整合。大量实验表明，OmniInteract 提高了重定向保真度与双人形机器人协调性，并在技能多样性增长时更好地保持交互性能。真实世界部署进一步展示了成功的接触建立、稳定的全身协调以及从外部扰动中恢复的能力。",
+      "authors": [
+        "Yinghao Li",
+        "Tianyu Zhang",
+        "Zhuohao Li"
+      ],
+      "authors_all": [
+        "Yinghao Li",
+        "Tianyu Zhang",
+        "Zhuohao Li",
+        "Yi-Lin Wei",
+        "Fa-Ting Hong",
+        "Qing Zhang",
+        "Wei-Shi Zheng"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-19",
+      "channels": [
+        "manipulation",
+        "loco-manip-wbc",
+        "sim2real"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ HKUST"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Wei-Shi Zheng"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-26043.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-26043-p2.jpg",
+        "assets/img/covers/arxiv-2610-26043-p3.jpg",
+        "assets/img/covers/arxiv-2610-26043-p4.jpg"
+      ],
+      "arxiv_id": "2610.26043",
+      "abs_url": "http://arxiv.org/abs/2610.26043v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.26043v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 65,
+      "judge": {},
+      "institutions": [
+        "Sun Yat-sen University",
+        "Shenzhen Loop Area Institute",
+        "Beijing Institute of Technology",
+        "The Hong Kong University of Science and Technology"
+      ],
+      "method_tags": [
+        "动作重定向",
+        "Residual Policy Learning",
+        "Flow Matching"
+      ],
+      "platform": [
+        "Unitree G1"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-26757",
       "source": "arxiv",
       "title": "Simulation Priors for Rapid Adaptation in Model-Based RL for Autonomous Racing",
@@ -66,6 +224,153 @@
         "Model-Based RL",
         "World Model",
         "sim-to-real"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-25692",
+      "source": "arxiv",
+      "title": "Progress-Guided Preference Generation for Aligning Generative Control Policies",
+      "title_zh": "进度引导的偏好生成用于对齐生成式控制策略",
+      "tldr_zh": "无监督偏好对齐框架PGPG，利用进度引导自动生成偏好标签，微调生成式策略。",
+      "cover_zh": "无需人工标注！这个框架让生成式策略自己学会偏好对齐",
+      "abstract_zh": "生成式策略在模仿学习任务中取得了强劲性能，但其成功往往受限于专家演示的有限可用性。尽管基于偏好的微调可以利用次优轨迹提升性能，现有方法严重依赖昂贵的人工标注。本文提出进度引导的偏好生成（PGPG），一种无需人工在环监督的无监督偏好对齐框架。该方法利用有序覆盖对齐来度量相对于少量专家演示的序列进度，从而能够从自主收集的轨迹中自动提取伪偏好标签。此外，我们引入关键增强措施以提高这些进度引导偏好的可靠性，使得无需手动设计奖励函数即可有效微调预训练的生成式策略。在系列具有挑战性的长时域操作任务上的大量实验表明，PGPG优于标准的监督微调基线。此外，我们概念上简单的框架广泛适用于多类生成式策略，在与扩散策略和流匹配策略集成时展现出强大的通用性。",
+      "authors": [
+        "Tung M. Luu",
+        "Tri Ton",
+        "Duc M. Nguyen"
+      ],
+      "authors_all": [
+        "Tung M. Luu",
+        "Tri Ton",
+        "Duc M. Nguyen",
+        "Xuan Thanh Nguyen",
+        "Nguyen Gia Binh",
+        "Quang Tan Nguyen",
+        "Vu Duong",
+        "Daniel Sonntag",
+        "Duy M. H. Nguyen",
+        "Vien Anh Ngo",
+        "Chang D. Yoo"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-10-19",
+      "channels": [
+        "loco-manip-wbc",
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ KAIST"
+        },
+        {
+          "kind": "venue",
+          "label": "🎓 CoRL 2026"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-25692.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-25692-p2.jpg",
+        "assets/img/covers/arxiv-2610-25692-p3.jpg",
+        "assets/img/covers/arxiv-2610-25692-p4.jpg"
+      ],
+      "arxiv_id": "2610.25692",
+      "abs_url": "http://arxiv.org/abs/2610.25692v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.25692v1",
+      "venue": "CoRL 2026",
+      "venue_announced": "",
+      "score": 52,
+      "judge": {},
+      "institutions": [
+        "KAIST",
+        "VinUniversity",
+        "VinRobotics",
+        "University of Stuttgart"
+      ],
+      "method_tags": [
+        "Preference-based RL",
+        "Diffusion Policy",
+        "Flow Matching"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-25785",
+      "source": "arxiv",
+      "title": "Long-Horizon Multi-Object Rearrangement via Distilled Tree Search over Continuous Actions",
+      "title_zh": "基于连续动作蒸馏树搜索的长时域多物体重排",
+      "tldr_zh": "DISCO通过蒸馏MCTS规划到策略价值模型，实现连续动作空间长时域重排。",
+      "cover_zh": "搜索太慢？DISCO把规划蒸馏进策略，长时域重排直接起飞",
+      "abstract_zh": "尽管策略学习近期取得了进展，长时域操作仍然困难，因为学习到的策略必须避免复合误差，同时保持未来的可行性。虽然基于搜索的规划可以显式地推理这些未来后果，但在高维连续动作空间中会迅速变得昂贵。这引发了一个核心问题：如何将搜索中的长时域推理迁移到连续动作空间中的策略中？为此，我们提出了DISCO：连续动作上的蒸馏树搜索。DISCO在物理模拟中使用渐进加宽的MCTS来生成长时域规划。在搜索过程中，学习到的策略提出连续动作，而学习到的价值函数根据任务完成的预期进展对动作进行评分。利用GPU并行化模拟，DISCO定期将MCTS生成的规划蒸馏到策略-价值模型中，改进后续搜索中使用的动作提议和价值估计。最后，学习到的策略-价值模型可以直接部署，无需在测试时进行基于模拟器的搜索。在模拟和真实世界的重排任务中，DISCO优于行为克隆、强化学习和基于搜索的基线方法。",
+      "authors": [
+        "Kallol Saha",
+        "Yining Hong",
+        "Amber Li"
+      ],
+      "authors_all": [
+        "Kallol Saha",
+        "Yining Hong",
+        "Amber Li",
+        "Yejin Choi",
+        "Maxim Likhachev",
+        "David Held"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-19",
+      "channels": [
+        "loco-manip-wbc",
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Stanford"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ CMU RI"
+        },
+        {
+          "kind": "venue",
+          "label": "🎓 CoRL 2026"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-25785.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-25785-p2.jpg",
+        "assets/img/covers/arxiv-2610-25785-p3.jpg",
+        "assets/img/covers/arxiv-2610-25785-p4.jpg"
+      ],
+      "arxiv_id": "2610.25785",
+      "abs_url": "http://arxiv.org/abs/2610.25785v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.25785v1",
+      "venue": "CoRL 2026",
+      "venue_announced": "",
+      "score": 52,
+      "judge": {},
+      "institutions": [
+        "Carnegie Mellon University",
+        "Stanford University"
+      ],
+      "method_tags": [
+        "MCTS",
+        "Distillation",
+        "Behavior Cloning"
       ],
       "platform": [],
       "sim_stack": [],
@@ -500,6 +805,155 @@
       "sim_stack": [],
       "method_family": "",
       "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-25961",
+      "source": "arxiv_discover",
+      "title": "PaceVLA: Adaptive Temporal Action Quantization in Vision-Language-Action Models",
+      "title_zh": "PaceVLA：视觉-语言-动作模型中的自适应时间动作量化",
+      "tldr_zh": "PaceVLA框架通过自适应时间动作量化，在保持任务成功率的同时提升VLA模型执行效率。",
+      "cover_zh": "机器人执行太慢？PaceVLA自适应量化让速度与精度兼得！",
+      "abstract_zh": "快速可靠的操作对于实际机器人部署至关重要。尽管视觉-语言-动作（VLA）模型作为通用机器人策略最近取得了显著进展，但其执行往往在时间上效率低下。这种低效的一个关键来源是策略从遥操作演示中学习细粒度的时间模式，需要许多低级动作步骤。时间动作量化提供了一种简单的方法，通过将连续的低级动作聚合为时间上更粗的动作来加速执行。然而，在不考虑何时需要细粒度控制的情况下应用动作量化会引入速度-精度权衡：加速动作可以在某些阶段有效减少冗余步骤，但在精度敏感的交互中会丢弃关键的运动细节。为了解决这个问题，我们提出了PaceVLA，一个用于VLA中自适应时间执行的统一框架，它集成了两个耦合组件：（1）基于共享动作专家的模式特定动作解码器，支持多种时间粒度和预测范围；（2）量化性引导的模式选择方案，决定粗粒度执行是否合适，以及一个上下文条件路由器，在每个推理步骤选择执行模式。在三个多任务模拟基准和六个真实世界任务上的实验表明，PaceVLA在提高执行效率的同时，在多种 embodiment（包括长时程和灵巧操作）中保持了任务成功率。",
+      "authors": [
+        "Hojin Jeon",
+        "Jimin Lee",
+        "Taekwan Kim"
+      ],
+      "authors_all": [
+        "Hojin Jeon",
+        "Jimin Lee",
+        "Taekwan Kim",
+        "Nayoung Oh",
+        "Taeyoung Kim",
+        "Myungkyu Koo",
+        "Jinmo Koo",
+        "Joonwoo Ahn",
+        "Jinwoo Shin"
+      ],
+      "primary_category": "",
+      "published": "2026-10-19",
+      "channels": [
+        "manipulation",
+        "teleop"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ KAIST"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-25961.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-25961-p2.jpg",
+        "assets/img/covers/arxiv-2610-25961-p3.jpg",
+        "assets/img/covers/arxiv-2610-25961-p4.jpg"
+      ],
+      "arxiv_id": "2610.25961",
+      "abs_url": "http://arxiv.org/abs/2610.25961v2",
+      "pdf_url": "https://arxiv.org/pdf/2610.25961v2",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "KAIST",
+        "RLWRLD",
+        "Korea University",
+        "Seoul National University"
+      ],
+      "method_tags": [
+        "VLA",
+        "temporal action quantization",
+        "imitation learning"
+      ],
+      "platform": [
+        "ALLEX"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "llm_discover"
+      ]
+    },
+    {
+      "id": "arxiv-2610-26169",
+      "source": "arxiv",
+      "title": "Compositional Humanoid Manipulation through Isomorphic Teleoperation and Independent Skill Routing",
+      "title_zh": "通过同构遥操作与独立技能路由的组合式人形操作",
+      "tldr_zh": "提出HS-MoDP组合手臂技能，并用G1Exo外骨骼提升遥操作可靠性。",
+      "cover_zh": "人形机器人学会组合技能｜外骨骼遥操作让成功率翻倍",
+      "abstract_zh": "人形操作需要可复用的手臂技能，但演示所有可能的技能组合是不切实际的。我们提出人形语义混合专家扩散策略（HS-MoDP），它通过共享专家池上的独立语义路由来组合分别演示的手臂技能。这种设计保留了手臂特定的技能控制，同时跨手臂共享动作生成参数。语义调度器通过交替的操作和重新定位阶段，将学习到的策略与现有的运动控制器集成，扩展了有效工作空间，并实现了跨位置变化的技能重用。为了获取全身接触操作的演示，我们开发了G1Exo，一种同构外骨骼，提供手臂配置的直接关节级控制。在Unitree G1上的实验表明，技能组合能力优于基线。与末端执行器VR-IK相比，G1Exo能够实现更可靠的接触遥操作，并且其演示改进了四种策略架构的接触技能学习。对于HS-MoDP，从VR-IK切换到G1Exo演示后，完整柜子工作流程的成功率从35%提高到65%。所有项目硬件设计和源代码将在评审过程后作为开源发布。",
+      "authors": [
+        "Yiming Wang",
+        "Peixian Yang",
+        "Lifeng Zhuo"
+      ],
+      "authors_all": [
+        "Yiming Wang",
+        "Peixian Yang",
+        "Lifeng Zhuo",
+        "Lai Wei",
+        "Xinling Du",
+        "Kun Song",
+        "Weiming Wang",
+        "Daolin Ma"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-19",
+      "channels": [
+        "manipulation",
+        "teleop",
+        "locomotion",
+        "loco-manip-wbc"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ SJTU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-26169.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-26169-p2.jpg",
+        "assets/img/covers/arxiv-2610-26169-p3.jpg",
+        "assets/img/covers/arxiv-2610-26169-p4.jpg"
+      ],
+      "arxiv_id": "2610.26169",
+      "abs_url": "http://arxiv.org/abs/2610.26169v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.26169v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "Shanghai Jiao Tong University",
+        "The University of Hong Kong",
+        "Xense Robotics",
+        "Fudan University"
+      ],
+      "method_tags": [
+        "Diffusion Policy",
+        "Mixture-of-Experts",
+        "Teleoperation"
+      ],
+      "platform": [
+        "Unitree G1"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1035,6 +1489,73 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2610-25962",
+      "source": "arxiv_discover",
+      "title": "SkateNav: Learning Energy-Efficient Navigation through Adaptive Skating on Passive-Wheel Quadrupedal Robots",
+      "title_zh": "SkateNav：通过自适应滑行在被动轮四足机器人上学习节能导航",
+      "tldr_zh": "提出SkateNav强化学习框架，实现被动轮四足机器人节能滑行导航。",
+      "cover_zh": "四足机器人滑行导航｜能耗更低成功率更高",
+      "abstract_zh": "被动轮四足机器人通过腿部驱动推进和动量驱动滑行实现节能运动。然而，导航需要协调转向与间歇推进，并适应任务需求的推滑时机。速度跟踪目标可能抑制滑行固有的速度变化，不利于高效滑行。为解决这些挑战，我们提出SkateNav，一个基于强化学习的统一滑行导航框架。时间预算的目标到达目标允许策略联合学习转向、推进及其时间分配。自适应滑行周期结构化了滑行、推动和恢复阶段，而每个控制步骤的频率调制根据导航需求调整阶段持续时间。仿真实验表明，与评估的规划器-控制器基线相比，平均成功率和运输成本更低，消融实验证实了周期结构和频率适应的贡献。真实世界实验展示了从仿真到被动轮Mini Cheetah的零样本迁移，跨越杂乱的室内空间、坡度和铺砌的户外表面。补充视频可在项目页面获取：https://ktw1404.github.io/SkateNav/",
+      "authors": [
+        "Jeil Jeong",
+        "Taeyun Kim",
+        "Sangjin Kim"
+      ],
+      "authors_all": [
+        "Jeil Jeong",
+        "Taeyun Kim",
+        "Sangjin Kim",
+        "Jinyoung Choi",
+        "Sung-Eui Yoon"
+      ],
+      "primary_category": "",
+      "published": "2026-10-19",
+      "channels": [
+        "locomotion",
+        "sim2real"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ KAIST"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-25962.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-25962-p2.jpg",
+        "assets/img/covers/arxiv-2610-25962-p3.jpg",
+        "assets/img/covers/arxiv-2610-25962-p4.jpg"
+      ],
+      "arxiv_id": "2610.25962",
+      "abs_url": "http://arxiv.org/abs/2610.25962v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.25962v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 42,
+      "judge": {},
+      "institutions": [
+        "NAVER LABS",
+        "KAIST"
+      ],
+      "method_tags": [
+        "Reinforcement Learning",
+        "Navigation",
+        "Zero-shot Transfer"
+      ],
+      "platform": [
+        "Mini Cheetah"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "llm_discover"
+      ]
+    },
+    {
       "id": "arxiv-2610-26813",
       "source": "arxiv",
       "title": "PICA-WAM: Visual Perturbation Invariance via Cross-Appearance Self-Alignment in World Action Models",
@@ -1097,132 +1618,6 @@
       "sim_stack": [],
       "method_family": "",
       "real_robot": "yes",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-25711",
-      "source": "arxiv",
-      "title": "SWAP: Test-Time Steerable Humanoid Whole-Body Collision Avoidance",
-      "title_zh": "SWAP：测试时可操控的人形机器人全身避障",
-      "tldr_zh": "分层框架实现人形机器人全身避障，测试时可操控。",
-      "cover_zh": "人形机器人避障新解法｜测试时还能随意调？",
-      "abstract_zh": "在人本环境中运行的人形机器人必须协调全身以穿越狭窄、杂乱的空间，同时保持平衡。现有方法往往难以从高维感知输入中同时考虑动态稳定性和避障。此外，对于人形机器人，安全行为本质上是多模态的：同一障碍物可能允许多种有效穿越方式，这难以用单一确定性策略表示。为解决这些挑战，我们提出 SWAP（可操控全身避障策略），一个将碰撞感知决策与稳定控制分离的分层框架。高层、感知条件扩散策略生成多模态、碰撞感知的运动提议，而低层全身强化学习控制器跟踪这些提议并保持动态平衡。为高效训练高层策略，我们通过事后标注获得可扩展的监督：在随机命令下展开低层策略，仅在每次执行运动未扫过的空间放置障碍物，从而构造出无碰撞的运动，并重新渲染机器人本应看到的感知。在部署时，使用简单成本信号的蒙特卡洛采样引导扩散模型朝向安全、任务对齐的行为，无需大量奖励调优。在仿真和真实 Unitree G1 人形机器人上的实验表明，该方法对静态和动态障碍物均能可靠避障。测试时操控进一步实现定制化，将目标奖励（如速度、方向或姿态）平均提高 34%，同时保持高避障率。这些结果共同支持了一种具有测试时可操控性的实用人形机器人全身避障方案。项目网站：https://iscoyizj.github.io/SWAP-steerable-humanoid-oa-website/",
-      "authors": [
-        "Zeji Yi",
-        "Guanqi He",
-        "Xiaofeng Guo"
-      ],
-      "authors_all": [
-        "Zeji Yi",
-        "Guanqi He",
-        "Xiaofeng Guo",
-        "Guannan Qu",
-        "Pieter Abbeel",
-        "Yan Duan",
-        "Karen Liu",
-        "Guanya Shi"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-19",
-      "channels": [
-        "loco-manip-wbc",
-        "manipulation"
-      ],
-      "badges": [
-        {
-          "kind": "lab",
-          "label": "⭐ Guanya Shi"
-        },
-        {
-          "kind": "lab",
-          "label": "⭐ C. Karen Liu"
-        },
-        {
-          "kind": "lab",
-          "label": "⭐ Pieter Abbeel"
-        }
-      ],
-      "cover_image": "assets/img/covers/arxiv-2610-25711.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-25711-p2.jpg",
-        "assets/img/covers/arxiv-2610-25711-p3.jpg",
-        "assets/img/covers/arxiv-2610-25711-p4.jpg"
-      ],
-      "arxiv_id": "2610.25711",
-      "abs_url": "http://arxiv.org/abs/2610.25711v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.25711v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 40,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-26043",
-      "source": "arxiv",
-      "title": "OmniInteract: Towards Unified Whole-Body Interaction Control for Dual Humanoids",
-      "title_zh": "OmniInteract：面向双人形机器人的统一全身交互控制",
-      "tldr_zh": "OmniInteract 通过表面感知重定向与残差策略学习，实现双人形机器人统一全身交互控制。",
-      "cover_zh": "双人形机器人交互总翻车？这个框架让接触稳如老司机",
-      "abstract_zh": "物理交互是人形机器人协作的关键能力，需要协调的全身运动与精确接触。然而，学习多样化的双人形机器人交互面临两大挑战：（1）人-机器人形态差异在重定向过程中破坏接触界面与空间关系；（2）联合学习运动技能与伙伴协调使得在交互多样性增长时难以保持控制保真度。本文提出 OmniInteract，通过表面感知建模与可扩展残差策略学习来应对这些挑战。首先，我们引入表面接触感知重定向，利用密集的人-机器人表面对应关系联合重定向两个人形机器人，保留显式交互接触界面及其近场几何上下文。其次，我们提出可扩展的基于流的交互策略，用于伙伴条件残差生成。它将双人形机器人控制分解为可复用的运动基础与交互特定适应：伙伴感知专家在冻结的全身运动先验上学习修正，而条件流匹配在共享残差动作空间中将它们统一。这能够在保留预训练运动能力的同时实现可扩展的技能整合。大量实验表明，OmniInteract 提高了重定向保真度与双人形机器人协调性，并在技能多样性增长时更好地保持交互性能。真实世界部署进一步展示了成功的接触建立、稳定的全身协调以及从外部扰动中恢复的能力。",
-      "authors": [
-        "Yinghao Li",
-        "Tianyu Zhang",
-        "Zhuohao Li"
-      ],
-      "authors_all": [
-        "Yinghao Li",
-        "Tianyu Zhang",
-        "Zhuohao Li",
-        "Yi-Lin Wei",
-        "Fa-Ting Hong",
-        "Qing Zhang",
-        "Wei-Shi Zheng"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-19",
-      "channels": [
-        "manipulation",
-        "loco-manip-wbc",
-        "sim2real"
-      ],
-      "badges": [
-        {
-          "kind": "lab",
-          "label": "⭐ Wei-Shi Zheng"
-        }
-      ],
-      "cover_image": "assets/img/covers/arxiv-2610-26043.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-26043-p2.jpg",
-        "assets/img/covers/arxiv-2610-26043-p3.jpg",
-        "assets/img/covers/arxiv-2610-26043-p4.jpg"
-      ],
-      "arxiv_id": "2610.26043",
-      "abs_url": "http://arxiv.org/abs/2610.26043v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.26043v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 40,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1351,6 +1746,80 @@
       "sim_stack": [],
       "method_family": "",
       "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-25763",
+      "source": "arxiv",
+      "title": "TrajWAM: An Efficient Trajectory-Guided World Action Model for Dynamic Robotic Manipulation",
+      "title_zh": "TrajWAM：一种用于动态机器人操作的高效轨迹引导世界动作模型",
+      "tldr_zh": "TrajWAM通过轨迹引导世界模型实现高效动态操作。",
+      "cover_zh": "动态操作还能一步推理？轨迹引导世界模型直接起飞",
+      "abstract_zh": "动态物体操作要求机器人预测目标运动，同时快速重新规划以避免执行过时的动作。现有方法要么依赖快速反应控制而没有显式的未来目标状态，要么仅隐式地编码预期运动。世界动作模型（WAMs）通过将未来视觉预测与动作生成耦合提供了一种有前景的替代方案，但场景级视频目标可能低估了对操作至关重要的目标动态，而迭代视频-动作去噪会引入大量延迟。我们提出TrajWAM，一种用于高效动态机器人操作的轨迹引导世界动作模型。我们的关键见解是将未来视觉想象显式地基于预测的目标物体运动，并使用得到的未来表示来条件化动作生成，同时在加速后保留这种预期路径。给定物体掩码的短历史，历史条件运动预测器预测编码目标物体轨迹的未来掩码。轻量级Trajectory ControlNet然后引导预训练视频模型朝向轨迹一致的未来。得到的未来表示条件化动作专家以预测可执行的动作块。为了在不破坏此接口的情况下实现一步推理，我们引入了一种解耦蒸馏方案，结合视频主干的分布匹配、Trajectory ControlNet重新对齐和动作展开蒸馏，以支持基于压缩未来表示的准确一步动作预测。在仿真和真实世界中的综合评估表明，TrajWAM在动态物体操作任务上实现了最先进的性能，同时支持高效的一步视频-动作推理。项目页面：https://kevingeng3.github.io/TrajWAM/。",
+      "authors": [
+        "Haohan Geng",
+        "Sha Zhang",
+        "Weishuo Sun"
+      ],
+      "authors_all": [
+        "Haohan Geng",
+        "Sha Zhang",
+        "Weishuo Sun",
+        "Guanting Ye",
+        "Wenhao Yu",
+        "Yuang Xie",
+        "Qicheng Zeng",
+        "Peng Ye",
+        "Jiajun Deng",
+        "Jianmin Ji"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-19",
+      "channels": [
+        "loco-manip-wbc",
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ USTC"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-25763.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-25763-p2.jpg",
+        "assets/img/covers/arxiv-2610-25763-p3.jpg",
+        "assets/img/covers/arxiv-2610-25763-p4.jpg"
+      ],
+      "arxiv_id": "2610.25763",
+      "abs_url": "http://arxiv.org/abs/2610.25763v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.25763v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 39,
+      "judge": {},
+      "institutions": [
+        "University of Science and Technology of China",
+        "The Chinese University of Hong Kong",
+        "University of Macau",
+        "Huawei Technologies Co., Ltd."
+      ],
+      "method_tags": [
+        "World Action Model",
+        "轨迹引导",
+        "蒸馏"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1979,125 +2448,6 @@
       ]
     },
     {
-      "id": "arxiv-2610-25692",
-      "source": "arxiv",
-      "title": "Progress-Guided Preference Generation for Aligning Generative Control Policies",
-      "title_zh": "进度引导的偏好生成用于对齐生成式控制策略",
-      "tldr_zh": "无监督偏好对齐框架PGPG，利用进度引导自动生成偏好标签，微调生成式策略。",
-      "cover_zh": "无需人工标注！这个框架让生成式策略自己学会偏好对齐",
-      "abstract_zh": "生成式策略在模仿学习任务中取得了强劲性能，但其成功往往受限于专家演示的有限可用性。尽管基于偏好的微调可以利用次优轨迹提升性能，现有方法严重依赖昂贵的人工标注。本文提出进度引导的偏好生成（PGPG），一种无需人工在环监督的无监督偏好对齐框架。该方法利用有序覆盖对齐来度量相对于少量专家演示的序列进度，从而能够从自主收集的轨迹中自动提取伪偏好标签。此外，我们引入关键增强措施以提高这些进度引导偏好的可靠性，使得无需手动设计奖励函数即可有效微调预训练的生成式策略。在系列具有挑战性的长时域操作任务上的大量实验表明，PGPG优于标准的监督微调基线。此外，我们概念上简单的框架广泛适用于多类生成式策略，在与扩散策略和流匹配策略集成时展现出强大的通用性。",
-      "authors": [
-        "Tung M. Luu",
-        "Tri Ton",
-        "Duc M. Nguyen"
-      ],
-      "authors_all": [
-        "Tung M. Luu",
-        "Tri Ton",
-        "Duc M. Nguyen",
-        "Xuan Thanh Nguyen",
-        "Nguyen Gia Binh",
-        "Quang Tan Nguyen",
-        "Vu Duong",
-        "Daniel Sonntag",
-        "Duy M. H. Nguyen",
-        "Vien Anh Ngo",
-        "Chang D. Yoo"
-      ],
-      "primary_category": "cs.LG",
-      "published": "2026-10-19",
-      "channels": [
-        "loco-manip-wbc",
-        "manipulation"
-      ],
-      "badges": [
-        {
-          "kind": "venue",
-          "label": "🎓 CoRL 2026"
-        }
-      ],
-      "cover_image": "assets/img/covers/arxiv-2610-25692.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-25692-p2.jpg",
-        "assets/img/covers/arxiv-2610-25692-p3.jpg",
-        "assets/img/covers/arxiv-2610-25692-p4.jpg"
-      ],
-      "arxiv_id": "2610.25692",
-      "abs_url": "http://arxiv.org/abs/2610.25692v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.25692v1",
-      "venue": "CoRL 2026",
-      "venue_announced": "",
-      "score": 27,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-25785",
-      "source": "arxiv",
-      "title": "Long-Horizon Multi-Object Rearrangement via Distilled Tree Search over Continuous Actions",
-      "title_zh": "基于连续动作蒸馏树搜索的长时域多物体重排",
-      "tldr_zh": "DISCO通过蒸馏MCTS规划到策略价值模型，实现连续动作空间长时域重排。",
-      "cover_zh": "搜索太慢？DISCO把规划蒸馏进策略，长时域重排直接起飞",
-      "abstract_zh": "尽管策略学习近期取得了进展，长时域操作仍然困难，因为学习到的策略必须避免复合误差，同时保持未来的可行性。虽然基于搜索的规划可以显式地推理这些未来后果，但在高维连续动作空间中会迅速变得昂贵。这引发了一个核心问题：如何将搜索中的长时域推理迁移到连续动作空间中的策略中？为此，我们提出了DISCO：连续动作上的蒸馏树搜索。DISCO在物理模拟中使用渐进加宽的MCTS来生成长时域规划。在搜索过程中，学习到的策略提出连续动作，而学习到的价值函数根据任务完成的预期进展对动作进行评分。利用GPU并行化模拟，DISCO定期将MCTS生成的规划蒸馏到策略-价值模型中，改进后续搜索中使用的动作提议和价值估计。最后，学习到的策略-价值模型可以直接部署，无需在测试时进行基于模拟器的搜索。在模拟和真实世界的重排任务中，DISCO优于行为克隆、强化学习和基于搜索的基线方法。",
-      "authors": [
-        "Kallol Saha",
-        "Yining Hong",
-        "Amber Li"
-      ],
-      "authors_all": [
-        "Kallol Saha",
-        "Yining Hong",
-        "Amber Li",
-        "Yejin Choi",
-        "Maxim Likhachev",
-        "David Held"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-19",
-      "channels": [
-        "loco-manip-wbc",
-        "manipulation"
-      ],
-      "badges": [
-        {
-          "kind": "venue",
-          "label": "🎓 CoRL 2026"
-        }
-      ],
-      "cover_image": "assets/img/covers/arxiv-2610-25785.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-25785-p2.jpg",
-        "assets/img/covers/arxiv-2610-25785-p3.jpg",
-        "assets/img/covers/arxiv-2610-25785-p4.jpg"
-      ],
-      "arxiv_id": "2610.25785",
-      "abs_url": "http://arxiv.org/abs/2610.25785v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.25785v1",
-      "venue": "CoRL 2026",
-      "venue_announced": "",
-      "score": 27,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2610-26091",
       "source": "arxiv",
       "title": "GeoNaviDiff: Transferring Disentangled Semantic Controls to Diffusion Features via Local Riemannian Navigation",
@@ -2143,8 +2493,16 @@
       "venue_announced": "",
       "score": 26,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Ningbo Key Laboratory of Spatial Intelligence and Digital Derivative, Ningbo Institute of Digital Twin, Eastern Institute of Technology",
+        "Beijing Institute of Technology",
+        "Shaanxi Normal University"
+      ],
+      "method_tags": [
+        "Disentangled Representation Learning",
+        "Diffusion Models",
+        "StyleSpace"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -2204,12 +2562,18 @@
       "venue_announced": "",
       "score": 20,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Georgia Institute of Technology"
+      ],
+      "method_tags": [
+        "Reinforcement Learning",
+        "Trajectory Optimization",
+        "Diffusion Policy"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -2257,7 +2621,11 @@
       "score": 20,
       "judge": {},
       "institutions": [],
-      "method_tags": [],
+      "method_tags": [
+        "World Model",
+        "Fréchet distance",
+        "long-horizon"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -2268,119 +2636,6 @@
       "source_tags": [
         "llm_discover"
       ]
-    },
-    {
-      "id": "arxiv-2610-25961",
-      "source": "arxiv_discover",
-      "title": "PaceVLA: Adaptive Temporal Action Quantization in Vision-Language-Action Models",
-      "title_zh": "PaceVLA：视觉-语言-动作模型中的自适应时间动作量化",
-      "tldr_zh": "PaceVLA框架通过自适应时间动作量化，在保持任务成功率的同时提升VLA模型执行效率。",
-      "cover_zh": "机器人执行太慢？PaceVLA自适应量化让速度与精度兼得！",
-      "abstract_zh": "快速可靠的操作对于实际机器人部署至关重要。尽管视觉-语言-动作（VLA）模型作为通用机器人策略最近取得了显著进展，但其执行往往在时间上效率低下。这种低效的一个关键来源是策略从遥操作演示中学习细粒度的时间模式，需要许多低级动作步骤。时间动作量化提供了一种简单的方法，通过将连续的低级动作聚合为时间上更粗的动作来加速执行。然而，在不考虑何时需要细粒度控制的情况下应用动作量化会引入速度-精度权衡：加速动作可以在某些阶段有效减少冗余步骤，但在精度敏感的交互中会丢弃关键的运动细节。为了解决这个问题，我们提出了PaceVLA，一个用于VLA中自适应时间执行的统一框架，它集成了两个耦合组件：（1）基于共享动作专家的模式特定动作解码器，支持多种时间粒度和预测范围；（2）量化性引导的模式选择方案，决定粗粒度执行是否合适，以及一个上下文条件路由器，在每个推理步骤选择执行模式。在三个多任务模拟基准和六个真实世界任务上的实验表明，PaceVLA在提高执行效率的同时，在多种 embodiment（包括长时程和灵巧操作）中保持了任务成功率。",
-      "authors": [
-        "Hojin Jeon",
-        "Jimin Lee",
-        "Taekwan Kim"
-      ],
-      "authors_all": [
-        "Hojin Jeon",
-        "Jimin Lee",
-        "Taekwan Kim",
-        "Nayoung Oh",
-        "Taeyoung Kim",
-        "Myungkyu Koo",
-        "Jinmo Koo",
-        "Joonwoo Ahn",
-        "Jinwoo Shin"
-      ],
-      "primary_category": "",
-      "published": "2026-10-19",
-      "channels": [
-        "manipulation",
-        "teleop"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-25961.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-25961-p2.jpg",
-        "assets/img/covers/arxiv-2610-25961-p3.jpg",
-        "assets/img/covers/arxiv-2610-25961-p4.jpg"
-      ],
-      "arxiv_id": "2610.25961",
-      "abs_url": "http://arxiv.org/abs/2610.25961v2",
-      "pdf_url": "https://arxiv.org/pdf/2610.25961v2",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": [
-        "llm_discover"
-      ]
-    },
-    {
-      "id": "arxiv-2610-26169",
-      "source": "arxiv",
-      "title": "Compositional Humanoid Manipulation through Isomorphic Teleoperation and Independent Skill Routing",
-      "title_zh": "通过同构遥操作与独立技能路由的组合式人形操作",
-      "tldr_zh": "提出HS-MoDP组合手臂技能，并用G1Exo外骨骼提升遥操作可靠性。",
-      "cover_zh": "人形机器人学会组合技能｜外骨骼遥操作让成功率翻倍",
-      "abstract_zh": "人形操作需要可复用的手臂技能，但演示所有可能的技能组合是不切实际的。我们提出人形语义混合专家扩散策略（HS-MoDP），它通过共享专家池上的独立语义路由来组合分别演示的手臂技能。这种设计保留了手臂特定的技能控制，同时跨手臂共享动作生成参数。语义调度器通过交替的操作和重新定位阶段，将学习到的策略与现有的运动控制器集成，扩展了有效工作空间，并实现了跨位置变化的技能重用。为了获取全身接触操作的演示，我们开发了G1Exo，一种同构外骨骼，提供手臂配置的直接关节级控制。在Unitree G1上的实验表明，技能组合能力优于基线。与末端执行器VR-IK相比，G1Exo能够实现更可靠的接触遥操作，并且其演示改进了四种策略架构的接触技能学习。对于HS-MoDP，从VR-IK切换到G1Exo演示后，完整柜子工作流程的成功率从35%提高到65%。所有项目硬件设计和源代码将在评审过程后作为开源发布。",
-      "authors": [
-        "Yiming Wang",
-        "Peixian Yang",
-        "Lifeng Zhuo"
-      ],
-      "authors_all": [
-        "Yiming Wang",
-        "Peixian Yang",
-        "Lifeng Zhuo",
-        "Lai Wei",
-        "Xinling Du",
-        "Kun Song",
-        "Weiming Wang",
-        "Daolin Ma"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-19",
-      "channels": [
-        "manipulation",
-        "teleop",
-        "locomotion",
-        "loco-manip-wbc"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-26169.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-26169-p2.jpg",
-        "assets/img/covers/arxiv-2610-26169-p3.jpg",
-        "assets/img/covers/arxiv-2610-26169-p4.jpg"
-      ],
-      "arxiv_id": "2610.26169",
-      "abs_url": "http://arxiv.org/abs/2610.26169v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.26169v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
     },
     {
       "id": "arxiv-2610-26414",
@@ -2611,8 +2866,15 @@
       "venue_announced": "",
       "score": 17,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "AI Geeks",
+        "UNSW Sydney"
+      ],
+      "method_tags": [
+        "MLLM",
+        "MotionLLM",
+        "long-horizon"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -2621,59 +2883,6 @@
       "demo_videos": [],
       "github": {},
       "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-25962",
-      "source": "arxiv_discover",
-      "title": "SkateNav: Learning Energy-Efficient Navigation through Adaptive Skating on Passive-Wheel Quadrupedal Robots",
-      "title_zh": "SkateNav：通过自适应滑行在被动轮四足机器人上学习节能导航",
-      "tldr_zh": "提出SkateNav强化学习框架，实现被动轮四足机器人节能滑行导航。",
-      "cover_zh": "四足机器人滑行导航｜能耗更低成功率更高",
-      "abstract_zh": "被动轮四足机器人通过腿部驱动推进和动量驱动滑行实现节能运动。然而，导航需要协调转向与间歇推进，并适应任务需求的推滑时机。速度跟踪目标可能抑制滑行固有的速度变化，不利于高效滑行。为解决这些挑战，我们提出SkateNav，一个基于强化学习的统一滑行导航框架。时间预算的目标到达目标允许策略联合学习转向、推进及其时间分配。自适应滑行周期结构化了滑行、推动和恢复阶段，而每个控制步骤的频率调制根据导航需求调整阶段持续时间。仿真实验表明，与评估的规划器-控制器基线相比，平均成功率和运输成本更低，消融实验证实了周期结构和频率适应的贡献。真实世界实验展示了从仿真到被动轮Mini Cheetah的零样本迁移，跨越杂乱的室内空间、坡度和铺砌的户外表面。补充视频可在项目页面获取：https://ktw1404.github.io/SkateNav/",
-      "authors": [
-        "Jeil Jeong",
-        "Taeyun Kim",
-        "Sangjin Kim"
-      ],
-      "authors_all": [
-        "Jeil Jeong",
-        "Taeyun Kim",
-        "Sangjin Kim",
-        "Jinyoung Choi",
-        "Sung-Eui Yoon"
-      ],
-      "primary_category": "",
-      "published": "2026-10-19",
-      "channels": [
-        "locomotion",
-        "sim2real"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-25962.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-25962-p2.jpg",
-        "assets/img/covers/arxiv-2610-25962-p3.jpg",
-        "assets/img/covers/arxiv-2610-25962-p4.jpg"
-      ],
-      "arxiv_id": "2610.25962",
-      "abs_url": "http://arxiv.org/abs/2610.25962v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.25962v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 17,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": [
-        "llm_discover"
-      ]
     },
     {
       "id": "arxiv-2610-26170",
@@ -2717,12 +2926,21 @@
       "venue_announced": "",
       "score": 17,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
+      "institutions": [
+        "University of Tehran",
+        "Oakland University"
+      ],
+      "method_tags": [
+        "Learning from Demonstration",
+        "prompt-based object detection",
+        "feature-level perception"
+      ],
+      "platform": [
+        "NAO"
+      ],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -2823,68 +3041,20 @@
       "venue_announced": "",
       "score": 16,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Worcester Polytechnic Institute"
+      ],
+      "method_tags": [
+        "Reinforcement Learning",
+        "Curriculum Learning",
+        "Developmental Graph"
+      ],
       "platform": [],
-      "sim_stack": [],
+      "sim_stack": [
+        "Isaac Lab"
+      ],
       "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-25763",
-      "source": "arxiv",
-      "title": "TrajWAM: An Efficient Trajectory-Guided World Action Model for Dynamic Robotic Manipulation",
-      "title_zh": "TrajWAM：一种用于动态机器人操作的高效轨迹引导世界动作模型",
-      "tldr_zh": "TrajWAM通过轨迹引导世界模型实现高效动态操作。",
-      "cover_zh": "动态操作还能一步推理？轨迹引导世界模型直接起飞",
-      "abstract_zh": "动态物体操作要求机器人预测目标运动，同时快速重新规划以避免执行过时的动作。现有方法要么依赖快速反应控制而没有显式的未来目标状态，要么仅隐式地编码预期运动。世界动作模型（WAMs）通过将未来视觉预测与动作生成耦合提供了一种有前景的替代方案，但场景级视频目标可能低估了对操作至关重要的目标动态，而迭代视频-动作去噪会引入大量延迟。我们提出TrajWAM，一种用于高效动态机器人操作的轨迹引导世界动作模型。我们的关键见解是将未来视觉想象显式地基于预测的目标物体运动，并使用得到的未来表示来条件化动作生成，同时在加速后保留这种预期路径。给定物体掩码的短历史，历史条件运动预测器预测编码目标物体轨迹的未来掩码。轻量级Trajectory ControlNet然后引导预训练视频模型朝向轨迹一致的未来。得到的未来表示条件化动作专家以预测可执行的动作块。为了在不破坏此接口的情况下实现一步推理，我们引入了一种解耦蒸馏方案，结合视频主干的分布匹配、Trajectory ControlNet重新对齐和动作展开蒸馏，以支持基于压缩未来表示的准确一步动作预测。在仿真和真实世界中的综合评估表明，TrajWAM在动态物体操作任务上实现了最先进的性能，同时支持高效的一步视频-动作推理。项目页面：https://kevingeng3.github.io/TrajWAM/。",
-      "authors": [
-        "Haohan Geng",
-        "Sha Zhang",
-        "Weishuo Sun"
-      ],
-      "authors_all": [
-        "Haohan Geng",
-        "Sha Zhang",
-        "Weishuo Sun",
-        "Guanting Ye",
-        "Wenhao Yu",
-        "Yuang Xie",
-        "Qicheng Zeng",
-        "Peng Ye",
-        "Jiajun Deng",
-        "Jianmin Ji"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-19",
-      "channels": [
-        "loco-manip-wbc",
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-25763.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-25763-p2.jpg",
-        "assets/img/covers/arxiv-2610-25763-p3.jpg",
-        "assets/img/covers/arxiv-2610-25763-p4.jpg"
-      ],
-      "arxiv_id": "2610.25763",
-      "abs_url": "http://arxiv.org/abs/2610.25763v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.25763v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 14,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
+      "real_robot": "no",
       "training_summary": "",
       "demo_videos": [],
       "github": {},

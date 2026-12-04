@@ -1,12 +1,12 @@
 // Monthly digest page: load monthly_index.json, render tab bar; on tab click,
 // load digest/monthly/<ym>.json and render headline + summary as HTML.
 
-import { Theme } from './storage.js?v=74323fff';
+import { Theme } from './storage.js?v=d7d3a63f';
 import {
   escapeHTML,
   attachSearchRedirect,
   fetchJSON,
-} from './utils.js?v=74323fff';
+} from './utils.js?v=d7d3a63f';
 
 const STATE = {
   digests: [],     // index entries

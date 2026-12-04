@@ -1,0 +1,93 @@
+{
+  "id": "arxiv-2612-04759",
+  "source": "arxiv",
+  "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+  "title_zh": "Nostos：迈向交互式世界生成中的地点恒常性",
+  "abstract": "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models lack this place permanence: even with a full lifelong key-value (KV) cache, past tokens remain in their original camera views, so the scene drifts upon return. We present Nostos, a view-aligned projective memory for streaming video diffusion transformers (DiTs) that adds only 0.115% trainable parameters without modifying the backbone or its KV cache. At each segment, Nostos retrieves recent and long-lag past views by 3D frustum overlap, warps them into the live camera in pixel space, and re-encodes them with causal reliability cues. Simply injecting warped views would drag moving subjects back to past poses. Instead, a reader trained on causal past prefixes uses a static-surface prior and Null-slotted cross-attention to reuse static structure and keep foreground actors coherent and moving. Conditioning only the high-noise denoising steps anchors coarse 3D layout, while unconditioned low-noise steps avoid blurring fine texture under monocular warp errors. Nostos raises revisit background PSNR over native Hy-Nomas from 10.78 to 16.46 dB on third-person game loops and 8.55 to 14.46 dB in CARLA, and lifts held-out first-person endpoint PSNR from 9.72 to 13.67 dB. Across these benchmarks, it also outperforms Matrix-Game 3.5, Memorizon, and SANA-WM in revisit fidelity, even when they receive the initial frame on text-only prompts, and generalizes to single-image-initialized worlds.",
+  "abstract_zh": "当用户在交互式视频世界中探索并返回之前的视角时，即使角色和车辆继续移动，周围场景也应保持不变。当前的流式世界模型缺乏这种地点恒常性：即使使用完整的终身键值（KV）缓存，过去的令牌仍保留在原始相机视角中，因此返回时场景会发生漂移。我们提出 Nostos，一种用于流式视频扩散 Transformer（DiT）的视角对齐投影记忆，仅增加 0.115% 的可训练参数，且不修改主干网络或其 KV 缓存。在每个片段中，Nostos 通过 3D 视锥重叠检索近期和长期过去的视角，在像素空间中将它们扭曲到当前相机视角，并利用因果可靠性线索重新编码。简单地注入扭曲视图会将移动主体拖回过去姿态。相反，一个在因果过去前缀上训练的读取器使用静态表面先验和空槽交叉注意力来重用静态结构，并保持前景演员的连贯性和运动。仅对高噪声去噪步骤进行条件化以锚定粗略 3D 布局，而无条件的低噪声步骤避免在单目扭曲误差下模糊精细纹理。Nostos 在第三人称游戏循环中将重访背景 PSNR 从原生 Hy-Nomas 的 10.78 dB 提升至 16.46 dB，在 CARLA 中从 8.55 dB 提升至 14.46 dB，并将留出的第一人称端点 PSNR 从 9.72 dB 提升至 13.67 dB。在这些基准测试中，它在重访保真度上也优于 Matrix-Game 3.5、Memorizon 和 SANA-WM，即使它们在纯文本提示下获得了初始帧，并且可推广到单图像初始化的世界。",
+  "tldr_zh": "Nostos 用视角对齐投影记忆提升流式世界模型的地点恒常性。",
+  "cover_zh": "返回原地场景还在？这个记忆模块让世界模型不再漂移",
+  "authors": [
+    {
+      "name": "Guoxi Huang",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.CV",
+  "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.GR",
+    "cs.RO"
+  ],
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "arxiv_id": "2612.04759",
+  "pdf_url": "https://arxiv.org/pdf/2612.04759v1",
+  "abs_url": "http://arxiv.org/abs/2612.04759v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-04759.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-04759-p2.jpg",
+    "assets/img/covers/arxiv-2612-04759-p3.jpg",
+    "assets/img/covers/arxiv-2612-04759-p4.jpg"
+  ],
+  "channels": [
+    "world-model"
+  ],
+  "badges": [
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 29,
+  "source_tags": [],
+  "score": 19,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 6,
+      "hint": "频道关键词命中 2 个（world model、world models）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 1 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 29 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "world-model",
+    "reason": "交互式视频世界模型的场景持久性，属世界模型记忆机制创新，方法新颖且实验充分。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "Aston University"
+  ],
+  "method_tags": [
+    "Diffusion Transformer",
+    "view-aligned projective memory",
+    "interactive world generation"
+  ],
+  "platform": [],
+  "sim_stack": [
+    "CARLA"
+  ],
+  "method_family": "",
+  "real_robot": "",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

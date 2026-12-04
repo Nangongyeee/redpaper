@@ -1,0 +1,121 @@
+{
+  "id": "arxiv-2612-04646",
+  "source": "arxiv",
+  "title": "LangSteer: Inference-Time Steering of Generative Policies with Language-Derived Value Maps",
+  "title_zh": "LangSteer：利用语言衍生价值图在推理时引导生成式策略",
+  "abstract": "A robot helping a person in unstructured environments must adapt the same skill to many situations to align with the person's directed preference. Natural language is an intuitive interface for this kind of guidance, yet the dominant approach to language-conditioned manipulation fuses semantic interpretation with motion generation into a single learned model. Such a model must cover a combinatorial space of scene constraints and phrasings, and adapting to new situations or wordings typically requires retraining or fine-tuning the policy. Our key insight is that semantic task specification and low-level motion generation should be decoupled, so that resolving an instruction against the scene happens outside the policy and does not compromise action generation. We introduce LangSteer, an inference-time steering framework that uses a vision-language model to convert each instruction into a set of value maps over the 3D scene, and injects gradients of those maps into the policy's denoising loop. On CALVIN, across both $π_{0.5}$ and 3DDA, LangSteer stays within at most 3.1 percentage points of its unperturbed success rate under four systematic instruction perturbations, while the language-conditioned baseline loses up to 50.4 points and falls as low as 16.3% on the hardest axis. Additional experiments demonstrate LangSteer's ability to satisfy scene-grounded spatial and rotational preferences in simulation and on real hardware. Code is available at https://github.com/MIT-CLEAR-Lab/LangSteer.",
+  "abstract_zh": "在非结构化环境中帮助人类的机器人必须将同一技能适应多种情况，以符合人的定向偏好。自然语言是这类指导的直观接口，然而主流的语言条件操作将语义解释与运动生成融合到一个学习模型中。这样的模型必须覆盖场景约束和措辞的组合空间，适应新情况或新措辞通常需要重新训练或微调策略。我们的关键见解是语义任务规范与低级运动生成应解耦，以便根据场景解析指令发生在策略之外，且不损害动作生成。我们引入 LangSteer，一个推理时引导框架，使用视觉语言模型将每个指令转换为 3D 场景上的一组价值图，并将这些图的梯度注入策略的去噪循环中。在 CALVIN 上，对于 $π_{0.5}$ 和 3DDA，LangSteer 在四种系统性指令扰动下与未扰动成功率相差最多 3.1 个百分点，而语言条件基线损失高达 50.4 个百分点，在最难的轴上低至 16.3%。额外实验证明 LangSteer 能在仿真和真实硬件上满足基于场景的空间和旋转偏好。代码见 https://github.com/MIT-CLEAR-Lab/LangSteer。",
+  "tldr_zh": "LangSteer 在推理时用语言价值图引导生成式策略，提升指令鲁棒性。",
+  "cover_zh": "语言指令扰动下，LangSteer 成功率几乎不掉！",
+  "authors": [
+    {
+      "name": "Michal Lewkowicz",
+      "affiliation": ""
+    },
+    {
+      "name": "Aryan Naveen",
+      "affiliation": ""
+    },
+    {
+      "name": "Nick Walker",
+      "affiliation": ""
+    },
+    {
+      "name": "Nicholas Roy",
+      "affiliation": ""
+    },
+    {
+      "name": "Andreea Bobu",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO",
+    "cs.AI"
+  ],
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
+  "arxiv_id": "2612.04646",
+  "pdf_url": "https://arxiv.org/pdf/2612.04646v1",
+  "abs_url": "http://arxiv.org/abs/2612.04646v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-04646.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-04646-p2.jpg",
+    "assets/img/covers/arxiv-2612-04646-p3.jpg",
+    "assets/img/covers/arxiv-2612-04646-p4.jpg"
+  ],
+  "channels": [
+    "manipulation"
+  ],
+  "badges": [
+    {
+      "kind": "lab",
+      "label": "⭐ MIT CSAIL"
+    },
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 9,
+  "source_tags": [],
+  "score": 49,
+  "score_breakdown": [
+    {
+      "id": "famous_lab",
+      "label": "顶尖实验室出品",
+      "points": 25,
+      "hint": "命中 “MIT CSAIL” 关键词"
+    },
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 3,
+      "hint": "频道关键词命中 1 个（manipulation）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 2 天前"
+    },
+    {
+      "id": "github_repo",
+      "label": "附带开源仓库",
+      "points": 8,
+      "hint": "摘要里出现 github.com / huggingface.co 链接"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 9 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "manipulation",
+    "reason": "语言引导的生成策略推理时转向，解耦语义与运动生成，在CALVIN和真机上验证，属操作VLA新方法。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "MIT CSAIL"
+  ],
+  "method_tags": [
+    "Diffusion Policy",
+    "VLA",
+    "Inference-Time Steering"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "yes",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

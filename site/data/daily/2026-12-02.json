@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "count": 48,
+  "count": 52,
   "papers": [
     {
       "id": "arxiv-2612-03729",
@@ -456,8 +456,8 @@
       "primary_category": "cs.RO",
       "published": "2026-12-02",
       "channels": [
-        "loco-manip-wbc",
-        "manipulation"
+        "manipulation",
+        "loco-manip-wbc"
       ],
       "badges": [
         {
@@ -1278,6 +1278,77 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2612-04646",
+      "source": "arxiv",
+      "title": "LangSteer: Inference-Time Steering of Generative Policies with Language-Derived Value Maps",
+      "title_zh": "LangSteer：利用语言衍生价值图在推理时引导生成式策略",
+      "tldr_zh": "LangSteer 在推理时用语言价值图引导生成式策略，提升指令鲁棒性。",
+      "cover_zh": "语言指令扰动下，LangSteer 成功率几乎不掉！",
+      "abstract_zh": "在非结构化环境中帮助人类的机器人必须将同一技能适应多种情况，以符合人的定向偏好。自然语言是这类指导的直观接口，然而主流的语言条件操作将语义解释与运动生成融合到一个学习模型中。这样的模型必须覆盖场景约束和措辞的组合空间，适应新情况或新措辞通常需要重新训练或微调策略。我们的关键见解是语义任务规范与低级运动生成应解耦，以便根据场景解析指令发生在策略之外，且不损害动作生成。我们引入 LangSteer，一个推理时引导框架，使用视觉语言模型将每个指令转换为 3D 场景上的一组价值图，并将这些图的梯度注入策略的去噪循环中。在 CALVIN 上，对于 $π_{0.5}$ 和 3DDA，LangSteer 在四种系统性指令扰动下与未扰动成功率相差最多 3.1 个百分点，而语言条件基线损失高达 50.4 个百分点，在最难的轴上低至 16.3%。额外实验证明 LangSteer 能在仿真和真实硬件上满足基于场景的空间和旋转偏好。代码见 https://github.com/MIT-CLEAR-Lab/LangSteer。",
+      "authors": [
+        "Michal Lewkowicz",
+        "Aryan Naveen",
+        "Nick Walker"
+      ],
+      "authors_all": [
+        "Michal Lewkowicz",
+        "Aryan Naveen",
+        "Nick Walker",
+        "Nicholas Roy",
+        "Andreea Bobu"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-02",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ MIT CSAIL"
+        },
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-04646.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-04646-p2.jpg",
+        "assets/img/covers/arxiv-2612-04646-p3.jpg",
+        "assets/img/covers/arxiv-2612-04646-p4.jpg"
+      ],
+      "arxiv_id": "2612.04646",
+      "abs_url": "http://arxiv.org/abs/2612.04646v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04646v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 49,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "语言引导的生成策略推理时转向，解耦语义与运动生成，在CALVIN和真机上验证，属操作VLA新方法。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "MIT CSAIL"
+      ],
+      "method_tags": [
+        "Diffusion Policy",
+        "VLA",
+        "Inference-Time Steering"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2612-03058",
       "source": "arxiv",
       "title": "CrashTransfer: Evaluating Autonomous Vehicle Safety with Dashcam Crash-Conditioned World Models",
@@ -2057,6 +2128,76 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2612-04716",
+      "source": "arxiv",
+      "title": "AEGIS: Almost Surely Safe Offline Reinforcement Learning",
+      "title_zh": "AEGIS：几乎必然安全的离线强化学习",
+      "tldr_zh": "AEGIS框架实现几乎必然安全的离线强化学习，单一策略适应多种预算。",
+      "cover_zh": "扩散模型变身安全控制器？AEGIS让离线RL几乎必然安全",
+      "abstract_zh": "在离线强化学习中确保安全保证仍然具有挑战性，尤其是当安全约束必须几乎必然成立时。此外，由于预先指定单一安全预算（约束阈值）通常很困难，因此期望学习一个可以部署在广泛预算范围内的基础策略。我们引入了 AEGIS（几乎必然上镜图引导的隐式安全），这是一个安全的离线强化学习框架，可以通过考虑各种可行预算下的几乎必然约束的评论家来引导扩散策略训练。AEGIS 将初始状态-预算对的可行集表征为通过最坏情况备份更新的可行性评论家的上镜图。基于所提出的表征，我们扩展了隐式 Q 学习（IQL）来训练可行性评论家和奖励评论家。我们使用这些评论家将扩散策略偏向高价值的可行动作。因此，AEGIS 将扩散从生成先验转变为安全感知控制器，使得单一通用策略无需进一步调优即可遵守各种预算。在 DSRL 基准和 humanoid 运动任务上的实证结果表明，AEGIS 在实现高可行性的同时具有竞争力的回报，并且能够泛化到可行的约束阈值。",
+      "authors": [
+        "Junseo Lee",
+        "Hyeokjin Kwon",
+        "Songhwai Oh"
+      ],
+      "authors_all": [
+        "Junseo Lee",
+        "Hyeokjin Kwon",
+        "Songhwai Oh"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-02",
+      "channels": [
+        "loco-manip-wbc",
+        "locomotion"
+      ],
+      "badges": [
+        {
+          "kind": "venue",
+          "label": "🎓 NeurIPS 2026"
+        },
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-04716.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-04716-p2.jpg",
+        "assets/img/covers/arxiv-2612-04716-p3.jpg",
+        "assets/img/covers/arxiv-2612-04716-p4.jpg"
+      ],
+      "arxiv_id": "2612.04716",
+      "abs_url": "http://arxiv.org/abs/2612.04716v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04716v1",
+      "venue": "NeurIPS 2026",
+      "venue_announced": "",
+      "score": 34,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "loco-manip-wbc",
+        "reason": "安全离线RL+扩散策略，含人形运动任务，算法新颖且具通用性",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Seoul National University"
+      ],
+      "method_tags": [
+        "Offline RL",
+        "Diffusion Policy",
+        "Safe RL"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2612-02981",
       "source": "arxiv",
       "title": "ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation",
@@ -2797,8 +2938,8 @@
       "primary_category": "cs.RO",
       "published": "2026-12-02",
       "channels": [
-        "loco-manip-wbc",
-        "sim2real"
+        "sim2real",
+        "loco-manip-wbc"
       ],
       "badges": [
         {
@@ -3379,6 +3520,138 @@
       "sim_stack": [],
       "method_family": "",
       "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-04687",
+      "source": "arxiv",
+      "title": "Learning from kinodynamic demonstrations for robotic selective fruit harvesting",
+      "title_zh": "基于动觉演示学习的机器人选择性水果采摘",
+      "tldr_zh": "机器人通过演示学习实现多阶段苹果采摘，各阶段成功率较高。",
+      "cover_zh": "机器人偷师人类？采摘苹果成功率竟这么高！",
+      "abstract_zh": "选择性水果采摘是一个涉及复杂感知和运动的多阶段任务。采摘过程包含三个不同阶段，每个阶段使用不同的感知模态。在接近阶段，主要模态是视觉，而建立抓取和实际采摘运动则由触觉/力反馈驱动。我们提出使用演示学习来教机器人用为该任务定制设计的夹爪采摘苹果。由于机器人的触摸传感模态与人类不同（气压和腕部力-力矩），我们使用木偶操控方法来收集演示。我们使用具有与真实苹果采摘相似物理特性的物理苹果代理收集了超过374次动觉演示。然后，我们训练了三个长短期记忆（LSTM）模型来预测末端执行器（EEF）的扭转，每个阶段一个。接近阶段使用视觉（手内相机加飞行时间）数据，而抓取和采摘阶段主要使用腕部测量的力-力矩。我们在数据子集上训练LSTM模型，并在剩余子集上评估模型。然后通过执行新颖的端到端采摘序列来测试训练好的模型。在实验室试验中，我们在接近、接触和采摘阶段分别达到了95%、88%和97%的成功率，完整采摘周期的成功率为83%。",
+      "authors": [
+        "Alejandro Velasquez",
+        "Cindy Grimm",
+        "Joseph R. Davidson"
+      ],
+      "authors_all": [
+        "Alejandro Velasquez",
+        "Cindy Grimm",
+        "Joseph R. Davidson"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-02",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-04687.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-04687-p2.jpg",
+        "assets/img/covers/arxiv-2612-04687-p3.jpg",
+        "assets/img/covers/arxiv-2612-04687-p4.jpg"
+      ],
+      "arxiv_id": "2612.04687",
+      "abs_url": "http://arxiv.org/abs/2612.04687v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04687v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 19,
+      "judge": {
+        "relevant": true,
+        "research_value": "medium",
+        "primary_channel": "manipulation",
+        "reason": "真机示教学习+多模态LSTM抓取采摘，属操作模仿学习，农业场景但算法有参考价值",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Oregon State University"
+      ],
+      "method_tags": [
+        "Learning from Demonstration",
+        "LSTM",
+        "kinesthetic demonstrations"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-04702",
+      "source": "arxiv",
+      "title": "Teaching Robots to Grasp Unknown Objects using Foundation Models and Quality-Diversity Algorithms",
+      "title_zh": "利用基础模型和质量多样性算法教机器人抓取未知物体",
+      "tldr_zh": "新系统用基础模型和QD算法，六分钟学会抓取未知物体，成功率92.8%。",
+      "cover_zh": "六分钟学会抓新物体？这个模块化架构有点东西",
+      "abstract_zh": "抓取新物体通常需要大量训练数据、精细调参和专家知识。我们提出一种模块化架构，能够自主学会抓取先前未见过的物体，仅需一对立体图像和文本提示，大约六分钟即可完成。一旦新物体被放置在机器人面前，系统便利用基础模型和质量多样性算法学习抓取。基础模型负责感知：SAM 3 分割目标物体，SAM 3D 重建其网格，SAM-6D 估计其位姿。对于抓取生成，我们引入了 QD-Grasp 2，一种质量多样性算法，可在仿真中生成大量多样化的高质量抓取。物体的网格、用于粗位姿估计的物体模板以及抓取候选均在离线阶段生成。在推理时，系统估计物体位姿，对候选抓取进行排序，并计算和执行最佳无碰撞抓取轨迹。所提方法在 30 个物体上进行了测试，成功率达到 92.8%。源代码和视频可在项目页面获取：https://aletarsi.github.io/grasp_unknown_objects/。",
+      "authors": [
+        "Alessandro Tarsi",
+        "Mohamed Amine Marnissi",
+        "Mahdi Khoramshahi"
+      ],
+      "authors_all": [
+        "Alessandro Tarsi",
+        "Mohamed Amine Marnissi",
+        "Mahdi Khoramshahi",
+        "Stephane Doncieux"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-02",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-04702.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-04702-p2.jpg",
+        "assets/img/covers/arxiv-2612-04702-p3.jpg",
+        "assets/img/covers/arxiv-2612-04702-p4.jpg"
+      ],
+      "arxiv_id": "2612.04702",
+      "abs_url": "http://arxiv.org/abs/2612.04702v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04702v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 19,
+      "judge": {
+        "relevant": true,
+        "research_value": "medium",
+        "primary_channel": "manipulation",
+        "reason": "结合基础模型与QD算法实现未知物体抓取，真机验证92.8%成功率，属操作方向有价值工作",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Sorbonne Université",
+        "ISIR"
+      ],
+      "method_tags": [
+        "Quality-Diversity",
+        "Foundation Models",
+        "Grasp Synthesis"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
