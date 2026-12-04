@@ -3,6 +3,78 @@
   "count": 56,
   "papers": [
     {
+      "id": "arxiv-2610-19753",
+      "source": "arxiv",
+      "title": "Coordi-pi: Coordination-Aware Dual-Hand Action Representation for Bimanual Dexterous Manipulation",
+      "title_zh": "Coordi-π：面向双臂灵巧操作的协调感知双手动作表示",
+      "tldr_zh": "Coordi-π用交错动作序列和分解RoPE提升双臂灵巧操作成功率。",
+      "cover_zh": "双臂机器人总打架？Coordi-π让左右手真正协同｜成功率大涨",
+      "abstract_zh": "视觉-语言-动作（VLA）模型在通用机器人操作中展现出强大潜力，但将其扩展到双臂灵巧操作会引入高维且结构化的动作空间。现有的双臂VLA策略通常在每个控制时间步将左右两侧的手臂-手部动作拼接起来，导致双手交互隐含在单一动作向量中。我们提出Coordi-π，一种用于双臂灵巧操作的结构化动作表示。Coordi-π将左右两侧的手臂-手部动作表示为独立的动作token，并将它们组织成交错序列，从而在动作序列中显式地暴露两侧。为了在这种交错表示中显式编码手部身份和时间同步，一个可学习的手部身份嵌入区分两侧，而序列-控制时间步分解的旋转位置编码（RoPE）将序列位置与控制时间步分离，允许同一控制时间步的动作共享时间坐标同时保留不同的序列位置。在DexJoCo的全部五个双臂灵巧操作任务中，Coordi-π在rand-obj和rand-full两种设置下均达到最先进性能，相比π_{0.5}，平均成功率分别从31.9%提升至51.3%和从18.3%提升至32.3%。Coordi-π在四个真实世界双臂灵巧操作任务中也持续优于π_{0.5}。",
+      "authors": [
+        "Yiming Meng",
+        "Yanming Shao",
+        "Weijie Shen"
+      ],
+      "authors_all": [
+        "Yiming Meng",
+        "Yanming Shao",
+        "Weijie Shen",
+        "Kunyang Lin",
+        "Jiayu Sun",
+        "Ping Luo",
+        "Yao Mu"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-14",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ SJTU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Ping Luo"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-19753.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-19753-p2.jpg",
+        "assets/img/covers/arxiv-2610-19753-p3.jpg",
+        "assets/img/covers/arxiv-2610-19753-p4.jpg"
+      ],
+      "arxiv_id": "2610.19753",
+      "abs_url": "http://arxiv.org/abs/2610.19753v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.19753v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 60,
+      "judge": {},
+      "institutions": [
+        "Shanghai Jiao Tong University",
+        "The University of Hong Kong"
+      ],
+      "method_tags": [
+        "VLA",
+        "动作表示",
+        "双臂灵巧操作"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-20064",
       "source": "arxiv",
       "title": "FoveaVLA: Foveation Actions Replace the Wrist Camera in VLAs",
@@ -199,6 +271,152 @@
       "sim_stack": [],
       "method_family": "",
       "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-19825",
+      "source": "arxiv",
+      "title": "What Matters for World Modeling in Vision-Language-Action Models?",
+      "title_zh": "视觉-语言-动作模型中的世界建模：什么才是关键？",
+      "tldr_zh": "系统评估VLA中世界建模的四种范式，揭示2D语义表示跨范式有效，无单一最优范式。",
+      "cover_zh": "世界模型怎么加才有效？｜四种范式大比拼，结果出人意料",
+      "abstract_zh": "将世界模型集成到视觉-语言-动作模型（VLA）中已成为一个颇有前景的方向，使策略能够预测未来动态，而不仅仅是反应式的观察-动作映射。然而，现有方法在世界表示、集成范式和策略骨干上同时存在差异，使得难以确定什么才是有效世界模型集成的关键。为了厘清这些因素，我们将现有工作分为四种代表性范式，即隐式未来对齐、显式未来查询、MoT未来专家和外部世界预测器。我们在统一框架内实例化每种范式，并在域内、域外、长时程、动态、少样本和真实世界设置下，系统评估这些范式与多样世界表示和策略骨干的组合。我们的研究得出四个主要发现：1）世界表示的有效性依赖于范式，而2D语义表示提供稳健的跨范式增益；2）没有单一范式普遍最优，但解耦的MoT未来专家提供有竞争力的整体性能，尤其在OOD鲁棒性方面；3）世界建模始终有利于基于标准VLM的策略，而解耦设计与预训练VLA表现出更好的兼容性；4）世界建模在多种设置下优于仅动作基线，在长时程和动态任务上增益显著。项目页面和视频演示见 https://dylanmqs.github.io/WM-in-VLAs/。",
+      "authors": [
+        "Qisen Ma",
+        "Yixiang Chen",
+        "Yuan Xu"
+      ],
+      "authors_all": [
+        "Qisen Ma",
+        "Yixiang Chen",
+        "Yuan Xu",
+        "Peiyan Li",
+        "Jiabing Yang",
+        "Kai Wang",
+        "Jianhua Yang",
+        "Jianlou Si",
+        "Jun Huang",
+        "Jing Liu",
+        "Nianfeng Liu",
+        "Yan Huang",
+        "Liang Wang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-14",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 阿里"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-19825.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-19825-p2.jpg",
+        "assets/img/covers/arxiv-2610-19825-p3.jpg",
+        "assets/img/covers/arxiv-2610-19825-p4.jpg"
+      ],
+      "arxiv_id": "2610.19825",
+      "abs_url": "http://arxiv.org/abs/2610.19825v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.19825v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "NLPR, Institute of Automation, Chinese Academy of Sciences",
+        "School of Artificial Intelligence, University of Chinese Academy of Sciences",
+        "Alibaba Group",
+        "FiveAges"
+      ],
+      "method_tags": [
+        "World Model",
+        "VLA",
+        "long-horizon"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-19839",
+      "source": "arxiv",
+      "title": "FOMI: A Force-Feedback Manipulation Interface for Teaching Contact-Rich Manipulation",
+      "title_zh": "FOMI：一种用于教学接触丰富操作任务的力反馈操作接口",
+      "tldr_zh": "FOMI力反馈接口提升接触丰富演示采集效率与策略成功率。",
+      "cover_zh": "没有力传感器也能力反馈？剪刀机构让采集效率飙升！",
+      "abstract_zh": "无机器人手持接口能够可扩展地采集人类演示用于策略学习。然而，现有手持接口通常提供有限的直观力反馈，使得接触丰富演示的采集对人类操作者具有挑战性。为此，我们提出FOMI，一种具有剪刀形机构的力反馈操作接口，它通过驱动连杆将物体交互力直接传递到操作者双手，无需力传感器。这种直观的力反馈支持在无机器人采集接触丰富演示过程中实时调整动作。围绕FOMI，我们构建了一个演示采集系统，集成了传感器校准、数据采集和同步，用于无机器人采集。通过进一步将FOMI的位姿变化和夹爪开合映射到机器人末端执行器位姿和夹爪命令，该系统还支持遥操作。在四个接触丰富任务中，FOMI在无机器人采集和遥操作中分别比最佳基线提高了约29%和18%的采集效率。使用FOMI在两种模式下采集的演示使策略能够以高成功率执行具有挑战性的接触丰富操作任务。",
+      "authors": [
+        "Yishu Shen",
+        "Yiming Luo",
+        "Ruilin Wang"
+      ],
+      "authors_all": [
+        "Yishu Shen",
+        "Yiming Luo",
+        "Ruilin Wang",
+        "Bowen Yang",
+        "Shuai Yang",
+        "Fangyi Xu",
+        "Yujun Shen",
+        "Fu Zhang",
+        "Boyu Zhou",
+        "Yinghao Xu"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-14",
+      "channels": [
+        "manipulation",
+        "teleop"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ HKUST"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-19839.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-19839-p2.jpg",
+        "assets/img/covers/arxiv-2610-19839-p3.jpg",
+        "assets/img/covers/arxiv-2610-19839-p4.jpg"
+      ],
+      "arxiv_id": "2610.19839",
+      "abs_url": "http://arxiv.org/abs/2610.19839v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.19839v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "The Hong Kong University of Science and Technology",
+        "The University of Hong Kong",
+        "Robbyant",
+        "Southern University of Science and Technology"
+      ],
+      "method_tags": [
+        "Teleoperation",
+        "Contact-Rich Manipulation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -787,6 +1005,78 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2610-19518",
+      "source": "arxiv_discover",
+      "title": "HiFun: a Hierarchical Framework for Efficient Functional Dexterous Manipulation Learning",
+      "title_zh": "HiFun：一种用于高效功能灵巧操作学习的分层框架",
+      "tldr_zh": "分层强化学习框架HiFun实现灵巧手功能操作，一小时训练达98.3%成功率。",
+      "cover_zh": "灵巧手操作难？HiFun分层框架一小时训练成功率98.3%！",
+      "abstract_zh": "多指灵巧机械手有潜力提供人类级别的灵巧性，但将其用于功能性操作仍然困难，因为任务成功依赖于精确接触、协调的手臂-手部运动以及对执行错误的反应性恢复。精确接触依赖于复杂的接触动力学，这些动力学在仿真中难以准确建模，因此需要在真实世界中进行学习。然而，在完整的手臂-手部控制空间中进行真实世界演示成本高昂且噪声大，因为每个轨迹必须协调手臂运动与高自由度多指接触。小的执行偏差可能进一步导致接触滑动或过早施力，使得从非标称接触状态恢复对于鲁棒执行非常重要。为了应对这些挑战，我们提出了HiFun，一个用于功能性灵巧操作任务的分层真实世界强化学习框架。我们的关键见解是将控制复杂性解耦为用于精确接触执行的功能手部技能和用于手臂控制及手部技能激活的手臂-手部协调策略。这种设计使得有效的实时人类干预用于反应性恢复学习，并通过动态运动基元（DMP）增强实现高效数据收集。在两个灵巧手上的六个真实世界任务中，HiFun在一小时在线训练内达到98.3%的平均成功率，并且对动态扰动保持鲁棒。项目页面见https://hly-123.github.io/HiFun/。",
+      "authors": [
+        "Linyi Huang",
+        "Guowei Huai",
+        "Weibin Liu"
+      ],
+      "authors_all": [
+        "Linyi Huang",
+        "Guowei Huai",
+        "Weibin Liu",
+        "Shulong Jiang",
+        "Ping Tan",
+        "Weixuan Zhang",
+        "Hui Zhang",
+        "Jie Song"
+      ],
+      "primary_category": "",
+      "published": "2026-10-14",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ ETH (RSL)"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ HKUST"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-19518.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-19518-p2.jpg",
+        "assets/img/covers/arxiv-2610-19518-p3.jpg",
+        "assets/img/covers/arxiv-2610-19518-p4.jpg"
+      ],
+      "arxiv_id": "2610.19518",
+      "abs_url": "http://arxiv.org/abs/2610.19518v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.19518v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 40,
+      "judge": {},
+      "institutions": [
+        "HKUST (Guangzhou)",
+        "HKUST",
+        "ETH Zurich"
+      ],
+      "method_tags": [
+        "Real-world RL",
+        "Hierarchical RL",
+        "DMP augmentation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "llm_discover"
+      ]
+    },
+    {
       "id": "arxiv-2610-20223",
       "source": "arxiv",
       "title": "ObjDream: Guiding Vision-Language-Action Models with Object-Level Understanding and Future State Prediction",
@@ -845,6 +1135,68 @@
         "VLA",
         "object-centric",
         "future state prediction"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-19896",
+      "source": "arxiv",
+      "title": "Active Perception of Upper-Limb Functional Mobility through Human-Robot Handovers",
+      "title_zh": "通过人-机器人交接主动感知上肢功能活动度",
+      "tldr_zh": "机器人通过交接交互主动估计用户上肢活动度。",
+      "cover_zh": "机器人主动试探｜竟能摸清你的上肢活动度",
+      "abstract_zh": "上肢损伤后重返工作岗位往往是一个漫长的过程。在共享工作空间中协作的机器人和人形机器人必须调整其行为以适应人类伙伴的身体能力。实现这一点需要机器人在交互过程中自主估计与任务相关的人类活动度，而不依赖外部临床评估。在这项工作中，我们将上肢功能活动度的估计建模为一个主动感知问题。我们通过损伤系数来建模任务可用的上肢功能活动范围，这些系数参数化了健康关节限度的缩减，并将此表示集成到机器人在交互过程中使用的人体模型中。基于此公式，我们提出了一种在线主动感知流程，机器人通过重复的交接请求主动探测用户，同时逐步更新对损伤系数的贝叶斯信念。这使得机器人能够通过交互而非被动观察不断细化其对用户关节级能力的内部模型。所提出的框架通过仿真研究和机器人平台的物理验证概念验证进行了评估，展示了该流程能够在真实的人-机器人交接过程中准确恢复损伤系数。",
+      "authors": [
+        "Francesco Semeraro",
+        "Marta Lagomarsino",
+        "Alberto Ranavolo"
+      ],
+      "authors_all": [
+        "Francesco Semeraro",
+        "Marta Lagomarsino",
+        "Alberto Ranavolo",
+        "Arash Ajoudani"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-14",
+      "channels": [
+        "manipulation",
+        "loco-manip-wbc"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ IIT (Italy)"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-19896.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-19896-p2.jpg",
+        "assets/img/covers/arxiv-2610-19896-p3.jpg",
+        "assets/img/covers/arxiv-2610-19896-p4.jpg"
+      ],
+      "arxiv_id": "2610.19896",
+      "abs_url": "http://arxiv.org/abs/2610.19896v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.19896v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 39,
+      "judge": {},
+      "institutions": [
+        "Italian Institute of Technology",
+        "INAIL"
+      ],
+      "method_tags": [
+        "Active Perception",
+        "Bayesian belief update",
+        "Human-Robot Handover"
       ],
       "platform": [],
       "sim_stack": [],
@@ -924,6 +1276,72 @@
       "demo_videos": [],
       "github": {},
       "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-19795",
+      "source": "arxiv_discover",
+      "title": "StateCraft: Augmenting Video World Models with Abstract-State Reasoning",
+      "title_zh": "StateCraft：用抽象状态推理增强视频世界模型",
+      "tldr_zh": "StateCraft解耦抽象状态与视觉状态，提升视频世界模型长程一致性。",
+      "cover_zh": "视频世界模型总失忆？StateCraft用抽象状态推理找回记忆！",
+      "abstract_zh": "视频世界模型旨在模拟具有逼真外观和动态的复杂环境。在长交互中保持一致性需要跟踪过去的动作并理解这些动作如何影响环境。视频世界模型一次只能生成整个世界的部分观测。仅记住过去的观测在每个场景中可能不够，因为在一系列动作之后，它们可能不再反映世界。我们引入一种范式，将持久、可更新的抽象状态与视觉状态解耦。抽象状态跟踪世界演化过程中实体的变化，并用于条件化表示当前视图的视觉状态。我们提出StateCraft，一种新颖的架构，将语言模型与视频扩散模型配对以演化动态世界。我们在生成式接口上评估我们的方法，这构成了重大挑战，因为单个动作可能改变当前不可见的部分状态。为了支持训练和评估，我们开发了一个数据收集流水线，无需人工或智能体监督即可大规模生成信息丰富、密集标注的轨迹，并附带一个衡量生成质量、记忆和可控性的基准。在该基准上，我们的方法超越了最先进的基线。我们证明StateCraft在长轨迹上保持高自一致性和强生成质量。由于抽象状态是显式的，可以直接编辑，并且生成遵循对数据中从未观测到的状态的编辑。最后，一个概念验证的3D实验，其中动作改变未观测房间的照明，表明该范式也可以应用于空间环境。项目页面：https://insait-institute.github.io/StateCraft/。",
+      "authors": [
+        "Lorenzo Venturoli",
+        "Nedko Savov",
+        "Xi Wang"
+      ],
+      "authors_all": [
+        "Lorenzo Venturoli",
+        "Nedko Savov",
+        "Xi Wang",
+        "Marc Pollefeys",
+        "Luc Van Gool"
+      ],
+      "primary_category": "",
+      "published": "2026-10-14",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ ETH (RSL)"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-19795.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-19795-p2.jpg",
+        "assets/img/covers/arxiv-2610-19795-p3.jpg",
+        "assets/img/covers/arxiv-2610-19795-p4.jpg"
+      ],
+      "arxiv_id": "2610.19795",
+      "abs_url": "http://arxiv.org/abs/2610.19795v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.19795v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 37,
+      "judge": {},
+      "institutions": [
+        "INSAIT, Sofia University \"St. Kliment Ohridski\"",
+        "ETH Zurich",
+        "University of Ulm",
+        "TUM"
+      ],
+      "method_tags": [
+        "video world model",
+        "VLM",
+        "video diffusion model"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "llm_discover"
+      ]
     },
     {
       "id": "arxiv-2610-20606",
@@ -1036,11 +1454,15 @@
       "score": 35,
       "judge": {},
       "institutions": [],
-      "method_tags": [],
+      "method_tags": [
+        "Reinforcement Learning",
+        "cross-embodiment",
+        "morphology-conditioned policy"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1049,26 +1471,28 @@
       ]
     },
     {
-      "id": "arxiv-2610-19753",
+      "id": "arxiv-2610-19765",
       "source": "arxiv",
-      "title": "Coordi-pi: Coordination-Aware Dual-Hand Action Representation for Bimanual Dexterous Manipulation",
-      "title_zh": "Coordi-π：面向双臂灵巧操作的协调感知双手动作表示",
-      "tldr_zh": "Coordi-π用交错动作序列和分解RoPE提升双臂灵巧操作成功率。",
-      "cover_zh": "双臂机器人总打架？Coordi-π让左右手真正协同｜成功率大涨",
-      "abstract_zh": "视觉-语言-动作（VLA）模型在通用机器人操作中展现出强大潜力，但将其扩展到双臂灵巧操作会引入高维且结构化的动作空间。现有的双臂VLA策略通常在每个控制时间步将左右两侧的手臂-手部动作拼接起来，导致双手交互隐含在单一动作向量中。我们提出Coordi-π，一种用于双臂灵巧操作的结构化动作表示。Coordi-π将左右两侧的手臂-手部动作表示为独立的动作token，并将它们组织成交错序列，从而在动作序列中显式地暴露两侧。为了在这种交错表示中显式编码手部身份和时间同步，一个可学习的手部身份嵌入区分两侧，而序列-控制时间步分解的旋转位置编码（RoPE）将序列位置与控制时间步分离，允许同一控制时间步的动作共享时间坐标同时保留不同的序列位置。在DexJoCo的全部五个双臂灵巧操作任务中，Coordi-π在rand-obj和rand-full两种设置下均达到最先进性能，相比π_{0.5}，平均成功率分别从31.9%提升至51.3%和从18.3%提升至32.3%。Coordi-π在四个真实世界双臂灵巧操作任务中也持续优于π_{0.5}。",
+      "title": "Refine Actions If Needed: Adaptive Action Chunk Refinement for Robot Manipulation",
+      "title_zh": "按需精炼动作：面向机器人操作的自适应动作块精炼",
+      "tldr_zh": "RAIN框架按需精炼动作，平衡成功率与延迟。",
+      "cover_zh": "按需精炼动作｜机器人成功率飙升，延迟还更低",
+      "abstract_zh": "计算轻量的操作策略能以低推理延迟预测可执行动作，但预测误差可能限制任务成功率。迭代生成策略能实现更高的任务成功率，但重复的网络评估增加了推理延迟。精炼来自计算轻量策略的动作提议可以结合这些优势，但所需的精炼量因状态而异。我们提出 RAIN（Refine Actions If Needed），一个在执行任何精炼之前，通过预测不同精炼级别下的动作误差来决定是否以及精炼多少每个可执行提议的框架。我们训练一个集成模型，通过将动作提议及其精炼版本与离线演示中的专家动作进行比较来预测这些误差，无需精炼需求的显式标签。校准平衡了不确定性、计算和时间一致性。我们在八个 ManiSkill 任务和四个真实机器人任务上评估 RAIN。在仿真中，我们的策略达到 66.6% 的成功率，接近最佳评估的扩散策略成功率，同时策略延迟降低 5.71 倍。在真实机器人上，成功率从使用 Transformer 动作分块（ACT）的 55.0% 提高到 72.5%，平均成功完成时间相当。匹配对照表明，动态路由在保持观察到的最强固定精炼成功率水平的同时，精炼器评估减少了 26.6%。项目页面：https://rain-policy.github.io/。",
       "authors": [
-        "Yiming Meng",
-        "Yanming Shao",
-        "Weijie Shen"
+        "Hanlin Liu",
+        "Zichen Zhou",
+        "Jiacheng Zhang"
       ],
       "authors_all": [
-        "Yiming Meng",
-        "Yanming Shao",
-        "Weijie Shen",
-        "Kunyang Lin",
-        "Jiayu Sun",
-        "Ping Luo",
-        "Yao Mu"
+        "Hanlin Liu",
+        "Zichen Zhou",
+        "Jiacheng Zhang",
+        "Liuyuan Na",
+        "Jin Jin",
+        "Guangyan Chen",
+        "Yufeng Yue",
+        "Gen Li",
+        "Fangqiang Ding"
       ],
       "primary_category": "cs.RO",
       "published": "2026-10-14",
@@ -1078,28 +1502,47 @@
       "badges": [
         {
           "kind": "lab",
-          "label": "⭐ Ping Luo"
+          "label": "⭐ SJTU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ HKUST"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
         }
       ],
-      "cover_image": "assets/img/covers/arxiv-2610-19753.jpg",
+      "cover_image": "assets/img/covers/arxiv-2610-19765.jpg",
       "preview_pages": [
-        "assets/img/covers/arxiv-2610-19753-p2.jpg",
-        "assets/img/covers/arxiv-2610-19753-p3.jpg",
-        "assets/img/covers/arxiv-2610-19753-p4.jpg"
+        "assets/img/covers/arxiv-2610-19765-p2.jpg",
+        "assets/img/covers/arxiv-2610-19765-p3.jpg",
+        "assets/img/covers/arxiv-2610-19765-p4.jpg"
       ],
-      "arxiv_id": "2610.19753",
-      "abs_url": "http://arxiv.org/abs/2610.19753v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.19753v1",
+      "arxiv_id": "2610.19765",
+      "abs_url": "http://arxiv.org/abs/2610.19765v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.19765v1",
       "venue": "",
       "venue_announced": "",
-      "score": 35,
+      "score": 34,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "The Hong Kong University of Science and Technology (Guangzhou)",
+        "Beijing Institute of Technology",
+        "Shanghai Jiao Tong University",
+        "University of Oxford"
+      ],
+      "method_tags": [
+        "Action Chunk Refinement",
+        "Flow Matching",
+        "Diffusion Policy"
+      ],
       "platform": [],
-      "sim_stack": [],
+      "sim_stack": [
+        "ManiSkill"
+      ],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1228,6 +1671,139 @@
       "sim_stack": [],
       "method_family": "",
       "real_robot": "no",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-19527",
+      "source": "arxiv_discover",
+      "title": "Dual-arm Cooperation for Tabletop Wiping with Temporal Object Removal",
+      "title_zh": "双臂协作桌面擦拭与临时物体移除",
+      "tldr_zh": "双臂协作框架通过移物与擦拭并行，提升覆盖与效率。",
+      "cover_zh": "双臂机器人边擦桌边移物｜死角全覆盖，规划时间省9倍",
+      "abstract_zh": "我们设计了一个双臂协作规划框架，用于在存在散落物体的情况下擦拭桌面。与传统仅覆盖空闲区域并绕开障碍物的表面清洁策略不同，我们的框架明确分配一只手臂重新排列物体，另一只手臂执行覆盖擦拭，从而能够访问先前被遮挡的区域。具体而言，我们首先构建一组擦拭和物体重排动作原语。基于这些原语，我们引入Geo-MILP，一种几何感知的任务规划器，将其建模为混合整数线性规划（MILP）。通过集成基于逻辑的Benders分解（LBBD），Geo-MILP迭代优化动作序列和时序以解决几何冲突，促进擦拭与物体重排之间的高效协作。然后，我们采用K阶马尔可夫优化（KOMO）生成平滑、无碰撞的运动以确保可行执行。仿真和物理实验表明，所提出的框架不仅通过访问被遮挡区域增加了可达覆盖范围，而且与任务与运动规划（TAMP）基线相比显著提高了时间效率，规划时间最多减少9倍，执行完工时间约减少40%。",
+      "authors": [
+        "Pengqi Zhang",
+        "Longchang Yu",
+        "Daohan Li"
+      ],
+      "authors_all": [
+        "Pengqi Zhang",
+        "Longchang Yu",
+        "Daohan Li",
+        "Liang Yan",
+        "Hangxin Liu"
+      ],
+      "primary_category": "",
+      "published": "2026-10-14",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 北大"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ Beihang (BUAA)"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-19527.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-19527-p2.jpg",
+        "assets/img/covers/arxiv-2610-19527-p3.jpg",
+        "assets/img/covers/arxiv-2610-19527-p4.jpg"
+      ],
+      "arxiv_id": "2610.19527",
+      "abs_url": "http://arxiv.org/abs/2610.19527v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.19527v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "Beihang University",
+        "Beijing Institute for General Artificial Intelligence (BIGAI)",
+        "Delta Intelligence",
+        "Peking University"
+      ],
+      "method_tags": [
+        "Task and Motion Planning",
+        "Mixed-Integer Linear Programming",
+        "K-Order Markov Optimization"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "llm_discover"
+      ]
+    },
+    {
+      "id": "arxiv-2610-19830",
+      "source": "arxiv",
+      "title": "DarKnight: Retrieval-Guided Agentic Framework for Breaking Dark Web CAPTCHA Gates",
+      "title_zh": "DarKnight：检索引导的智能体框架，突破暗网 CAPTCHA 关卡",
+      "tldr_zh": "DarKnight 用本地小模型和检索引导，在暗网 CAPTCHA 上超越商业大模型。",
+      "cover_zh": "小模型逆袭！暗网验证码被这个框架轻松拿捏",
+      "abstract_zh": "监控暗网市场泄露凭证和入侵列表的网络威胁情报（CTI）调查人员，必须通过运营者部署的各类 CAPTCHA 以阻止自动收集。现有求解器要么需要不可扩展的逐站点微调，要么依赖商业视觉语言模型（VLM）API，这放弃了操作主权：提供商政策、Tor 出口封锁、政府监管或模型更新不在调查人员控制范围内，可能一夜之间停止或改变求解器，且每次会话和重试都会产生重复的按次调用费用。我们提出 DarKnight，一个自改进的智能体框架，设计用于在调查人员的 Tor 爬虫内、单工作站 GPU 上运行，使用小型本地托管开放权重 VLM 解决 CAPTCHA，无需逐市场训练或第三方服务，且任何提供商决策都无法撤回。对于每个 CAPTCHA，DarKnight 检索相似图像上过去成功和失败的尝试（双信号 RAG），组合图像特定的预处理流程，并从站点的通过/失败判定中学习。在四个真实暗网市场的案例研究中，智能体工具选择优于参数扩展。一个可部署的开放权重 VLM 配合 DarKnight 在最重防御市场上达到 83.2%，比其基础模型高 37.2 个百分点，甚至超过了前沿的 Claude Opus 5（44%）。DarKnight 以 7.6% 的退化成本恢复了 48.2% 的基线失败，表明选择性工具使用可以避免统一预处理造成的大部分退化。",
+      "authors": [
+        "Binghui Wu",
+        "Yeo Zi Yi",
+        "Darren Tan"
+      ],
+      "authors_all": [
+        "Binghui Wu",
+        "Yeo Zi Yi",
+        "Darren Tan",
+        "Manit Baser",
+        "Levente Csikor",
+        "Dinil Mon Divakaran"
+      ],
+      "primary_category": "cs.CR",
+      "published": "2026-10-14",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ NUS"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-19830.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-19830-p2.jpg",
+        "assets/img/covers/arxiv-2610-19830-p3.jpg",
+        "assets/img/covers/arxiv-2610-19830-p4.jpg"
+      ],
+      "arxiv_id": "2610.19830",
+      "abs_url": "http://arxiv.org/abs/2610.19830v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.19830v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "National University of Singapore",
+        "A*STAR Institute of Advanced Intelligence and Compute"
+      ],
+      "method_tags": [
+        "RAG",
+        "agentic framework",
+        "VLM"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1633,12 +2209,18 @@
       "venue_announced": "2026-10-17",
       "score": 27,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Georgia Institute of Technology"
+      ],
+      "method_tags": [
+        "Meta-Learning",
+        "Sim-and-Real Co-Training",
+        "Sim-to-Real Transfer"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1757,133 +2339,24 @@
       "venue_announced": "",
       "score": 20,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Jiangnan University",
+        "Linkerbot Beijing Technology Co., Ltd."
+      ],
+      "method_tags": [
+        "Imitation Learning",
+        "long-horizon"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
       "source_tags": [
         "llm_discover"
       ]
-    },
-    {
-      "id": "arxiv-2610-19825",
-      "source": "arxiv",
-      "title": "What Matters for World Modeling in Vision-Language-Action Models?",
-      "title_zh": "视觉-语言-动作模型中的世界建模：什么才是关键？",
-      "tldr_zh": "系统评估VLA中世界建模的四种范式，揭示2D语义表示跨范式有效，无单一最优范式。",
-      "cover_zh": "世界模型怎么加才有效？｜四种范式大比拼，结果出人意料",
-      "abstract_zh": "将世界模型集成到视觉-语言-动作模型（VLA）中已成为一个颇有前景的方向，使策略能够预测未来动态，而不仅仅是反应式的观察-动作映射。然而，现有方法在世界表示、集成范式和策略骨干上同时存在差异，使得难以确定什么才是有效世界模型集成的关键。为了厘清这些因素，我们将现有工作分为四种代表性范式，即隐式未来对齐、显式未来查询、MoT未来专家和外部世界预测器。我们在统一框架内实例化每种范式，并在域内、域外、长时程、动态、少样本和真实世界设置下，系统评估这些范式与多样世界表示和策略骨干的组合。我们的研究得出四个主要发现：1）世界表示的有效性依赖于范式，而2D语义表示提供稳健的跨范式增益；2）没有单一范式普遍最优，但解耦的MoT未来专家提供有竞争力的整体性能，尤其在OOD鲁棒性方面；3）世界建模始终有利于基于标准VLM的策略，而解耦设计与预训练VLA表现出更好的兼容性；4）世界建模在多种设置下优于仅动作基线，在长时程和动态任务上增益显著。项目页面和视频演示见 https://dylanmqs.github.io/WM-in-VLAs/。",
-      "authors": [
-        "Qisen Ma",
-        "Yixiang Chen",
-        "Yuan Xu"
-      ],
-      "authors_all": [
-        "Qisen Ma",
-        "Yixiang Chen",
-        "Yuan Xu",
-        "Peiyan Li",
-        "Jiabing Yang",
-        "Kai Wang",
-        "Jianhua Yang",
-        "Jianlou Si",
-        "Jun Huang",
-        "Jing Liu",
-        "Nianfeng Liu",
-        "Yan Huang",
-        "Liang Wang"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-14",
-      "channels": [
-        "manipulation",
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-19825.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-19825-p2.jpg",
-        "assets/img/covers/arxiv-2610-19825-p3.jpg",
-        "assets/img/covers/arxiv-2610-19825-p4.jpg"
-      ],
-      "arxiv_id": "2610.19825",
-      "abs_url": "http://arxiv.org/abs/2610.19825v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.19825v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-19839",
-      "source": "arxiv",
-      "title": "FOMI: A Force-Feedback Manipulation Interface for Teaching Contact-Rich Manipulation",
-      "title_zh": "FOMI：一种用于教学接触丰富操作任务的力反馈操作接口",
-      "tldr_zh": "FOMI力反馈接口提升接触丰富演示采集效率与策略成功率。",
-      "cover_zh": "没有力传感器也能力反馈？剪刀机构让采集效率飙升！",
-      "abstract_zh": "无机器人手持接口能够可扩展地采集人类演示用于策略学习。然而，现有手持接口通常提供有限的直观力反馈，使得接触丰富演示的采集对人类操作者具有挑战性。为此，我们提出FOMI，一种具有剪刀形机构的力反馈操作接口，它通过驱动连杆将物体交互力直接传递到操作者双手，无需力传感器。这种直观的力反馈支持在无机器人采集接触丰富演示过程中实时调整动作。围绕FOMI，我们构建了一个演示采集系统，集成了传感器校准、数据采集和同步，用于无机器人采集。通过进一步将FOMI的位姿变化和夹爪开合映射到机器人末端执行器位姿和夹爪命令，该系统还支持遥操作。在四个接触丰富任务中，FOMI在无机器人采集和遥操作中分别比最佳基线提高了约29%和18%的采集效率。使用FOMI在两种模式下采集的演示使策略能够以高成功率执行具有挑战性的接触丰富操作任务。",
-      "authors": [
-        "Yishu Shen",
-        "Yiming Luo",
-        "Ruilin Wang"
-      ],
-      "authors_all": [
-        "Yishu Shen",
-        "Yiming Luo",
-        "Ruilin Wang",
-        "Bowen Yang",
-        "Shuai Yang",
-        "Fangyi Xu",
-        "Yujun Shen",
-        "Fu Zhang",
-        "Boyu Zhou",
-        "Yinghao Xu"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-14",
-      "channels": [
-        "manipulation",
-        "teleop"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-19839.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-19839-p2.jpg",
-        "assets/img/covers/arxiv-2610-19839-p3.jpg",
-        "assets/img/covers/arxiv-2610-19839-p4.jpg"
-      ],
-      "arxiv_id": "2610.19839",
-      "abs_url": "http://arxiv.org/abs/2610.19839v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.19839v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
     },
     {
       "id": "arxiv-2610-20336",
@@ -2315,61 +2788,6 @@
       ]
     },
     {
-      "id": "arxiv-2610-19518",
-      "source": "arxiv_discover",
-      "title": "HiFun: a Hierarchical Framework for Efficient Functional Dexterous Manipulation Learning",
-      "title_zh": "HiFun：一种用于高效功能灵巧操作学习的分层框架",
-      "tldr_zh": "分层强化学习框架HiFun实现灵巧手功能操作，一小时训练达98.3%成功率。",
-      "cover_zh": "灵巧手操作难？HiFun分层框架一小时训练成功率98.3%！",
-      "abstract_zh": "多指灵巧机械手有潜力提供人类级别的灵巧性，但将其用于功能性操作仍然困难，因为任务成功依赖于精确接触、协调的手臂-手部运动以及对执行错误的反应性恢复。精确接触依赖于复杂的接触动力学，这些动力学在仿真中难以准确建模，因此需要在真实世界中进行学习。然而，在完整的手臂-手部控制空间中进行真实世界演示成本高昂且噪声大，因为每个轨迹必须协调手臂运动与高自由度多指接触。小的执行偏差可能进一步导致接触滑动或过早施力，使得从非标称接触状态恢复对于鲁棒执行非常重要。为了应对这些挑战，我们提出了HiFun，一个用于功能性灵巧操作任务的分层真实世界强化学习框架。我们的关键见解是将控制复杂性解耦为用于精确接触执行的功能手部技能和用于手臂控制及手部技能激活的手臂-手部协调策略。这种设计使得有效的实时人类干预用于反应性恢复学习，并通过动态运动基元（DMP）增强实现高效数据收集。在两个灵巧手上的六个真实世界任务中，HiFun在一小时在线训练内达到98.3%的平均成功率，并且对动态扰动保持鲁棒。项目页面见https://hly-123.github.io/HiFun/。",
-      "authors": [
-        "Linyi Huang",
-        "Guowei Huai",
-        "Weibin Liu"
-      ],
-      "authors_all": [
-        "Linyi Huang",
-        "Guowei Huai",
-        "Weibin Liu",
-        "Shulong Jiang",
-        "Ping Tan",
-        "Weixuan Zhang",
-        "Hui Zhang",
-        "Jie Song"
-      ],
-      "primary_category": "",
-      "published": "2026-10-14",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-19518.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-19518-p2.jpg",
-        "assets/img/covers/arxiv-2610-19518-p3.jpg",
-        "assets/img/covers/arxiv-2610-19518-p4.jpg"
-      ],
-      "arxiv_id": "2610.19518",
-      "abs_url": "http://arxiv.org/abs/2610.19518v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.19518v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 15,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": [
-        "llm_discover"
-      ]
-    },
-    {
       "id": "arxiv-2610-19683",
       "source": "arxiv_discover",
       "title": "MemWM: Associative Memory-Enhanced Latent World Models for Long-Horizon Planning",
@@ -2404,8 +2822,15 @@
       "venue_announced": "",
       "score": 15,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Shanghai Academy of AI for Science",
+        "Fudan University"
+      ],
+      "method_tags": [
+        "World Model",
+        "JEPA",
+        "long-horizon planning"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -2492,56 +2917,6 @@
       "sim_stack": [],
       "method_family": "",
       "real_robot": "yes",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-19896",
-      "source": "arxiv",
-      "title": "Active Perception of Upper-Limb Functional Mobility through Human-Robot Handovers",
-      "title_zh": "通过人-机器人交接主动感知上肢功能活动度",
-      "tldr_zh": "机器人通过交接交互主动估计用户上肢活动度。",
-      "cover_zh": "机器人主动试探｜竟能摸清你的上肢活动度",
-      "abstract_zh": "上肢损伤后重返工作岗位往往是一个漫长的过程。在共享工作空间中协作的机器人和人形机器人必须调整其行为以适应人类伙伴的身体能力。实现这一点需要机器人在交互过程中自主估计与任务相关的人类活动度，而不依赖外部临床评估。在这项工作中，我们将上肢功能活动度的估计建模为一个主动感知问题。我们通过损伤系数来建模任务可用的上肢功能活动范围，这些系数参数化了健康关节限度的缩减，并将此表示集成到机器人在交互过程中使用的人体模型中。基于此公式，我们提出了一种在线主动感知流程，机器人通过重复的交接请求主动探测用户，同时逐步更新对损伤系数的贝叶斯信念。这使得机器人能够通过交互而非被动观察不断细化其对用户关节级能力的内部模型。所提出的框架通过仿真研究和机器人平台的物理验证概念验证进行了评估，展示了该流程能够在真实的人-机器人交接过程中准确恢复损伤系数。",
-      "authors": [
-        "Francesco Semeraro",
-        "Marta Lagomarsino",
-        "Alberto Ranavolo"
-      ],
-      "authors_all": [
-        "Francesco Semeraro",
-        "Marta Lagomarsino",
-        "Alberto Ranavolo",
-        "Arash Ajoudani"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-14",
-      "channels": [
-        "manipulation",
-        "loco-manip-wbc"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-19896.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-19896-p2.jpg",
-        "assets/img/covers/arxiv-2610-19896-p3.jpg",
-        "assets/img/covers/arxiv-2610-19896-p4.jpg"
-      ],
-      "arxiv_id": "2610.19896",
-      "abs_url": "http://arxiv.org/abs/2610.19896v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.19896v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 14,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -2709,8 +3084,16 @@
       "venue_announced": "",
       "score": 12,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Beijing Institute of Technology",
+        "Shenzhen MSU-BIT University",
+        "AInnovation Technology Group Co., Ltd."
+      ],
+      "method_tags": [
+        "VLA",
+        "human video guidance",
+        "cross-task adaptation"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -2719,58 +3102,6 @@
       "demo_videos": [],
       "github": {},
       "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-19795",
-      "source": "arxiv_discover",
-      "title": "StateCraft: Augmenting Video World Models with Abstract-State Reasoning",
-      "title_zh": "StateCraft：用抽象状态推理增强视频世界模型",
-      "tldr_zh": "StateCraft解耦抽象状态与视觉状态，提升视频世界模型长程一致性。",
-      "cover_zh": "视频世界模型总失忆？StateCraft用抽象状态推理找回记忆！",
-      "abstract_zh": "视频世界模型旨在模拟具有逼真外观和动态的复杂环境。在长交互中保持一致性需要跟踪过去的动作并理解这些动作如何影响环境。视频世界模型一次只能生成整个世界的部分观测。仅记住过去的观测在每个场景中可能不够，因为在一系列动作之后，它们可能不再反映世界。我们引入一种范式，将持久、可更新的抽象状态与视觉状态解耦。抽象状态跟踪世界演化过程中实体的变化，并用于条件化表示当前视图的视觉状态。我们提出StateCraft，一种新颖的架构，将语言模型与视频扩散模型配对以演化动态世界。我们在生成式接口上评估我们的方法，这构成了重大挑战，因为单个动作可能改变当前不可见的部分状态。为了支持训练和评估，我们开发了一个数据收集流水线，无需人工或智能体监督即可大规模生成信息丰富、密集标注的轨迹，并附带一个衡量生成质量、记忆和可控性的基准。在该基准上，我们的方法超越了最先进的基线。我们证明StateCraft在长轨迹上保持高自一致性和强生成质量。由于抽象状态是显式的，可以直接编辑，并且生成遵循对数据中从未观测到的状态的编辑。最后，一个概念验证的3D实验，其中动作改变未观测房间的照明，表明该范式也可以应用于空间环境。项目页面：https://insait-institute.github.io/StateCraft/。",
-      "authors": [
-        "Lorenzo Venturoli",
-        "Nedko Savov",
-        "Xi Wang"
-      ],
-      "authors_all": [
-        "Lorenzo Venturoli",
-        "Nedko Savov",
-        "Xi Wang",
-        "Marc Pollefeys",
-        "Luc Van Gool"
-      ],
-      "primary_category": "",
-      "published": "2026-10-14",
-      "channels": [
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-19795.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-19795-p2.jpg",
-        "assets/img/covers/arxiv-2610-19795-p3.jpg",
-        "assets/img/covers/arxiv-2610-19795-p4.jpg"
-      ],
-      "arxiv_id": "2610.19795",
-      "abs_url": "http://arxiv.org/abs/2610.19795v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.19795v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 12,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": [
-        "llm_discover"
-      ]
     },
     {
       "id": "arxiv-2610-20524",
@@ -2894,60 +3225,6 @@
       ]
     },
     {
-      "id": "arxiv-2610-19765",
-      "source": "arxiv",
-      "title": "Refine Actions If Needed: Adaptive Action Chunk Refinement for Robot Manipulation",
-      "title_zh": "按需精炼动作：面向机器人操作的自适应动作块精炼",
-      "tldr_zh": "RAIN框架按需精炼动作，平衡成功率与延迟。",
-      "cover_zh": "按需精炼动作｜机器人成功率飙升，延迟还更低",
-      "abstract_zh": "计算轻量的操作策略能以低推理延迟预测可执行动作，但预测误差可能限制任务成功率。迭代生成策略能实现更高的任务成功率，但重复的网络评估增加了推理延迟。精炼来自计算轻量策略的动作提议可以结合这些优势，但所需的精炼量因状态而异。我们提出 RAIN（Refine Actions If Needed），一个在执行任何精炼之前，通过预测不同精炼级别下的动作误差来决定是否以及精炼多少每个可执行提议的框架。我们训练一个集成模型，通过将动作提议及其精炼版本与离线演示中的专家动作进行比较来预测这些误差，无需精炼需求的显式标签。校准平衡了不确定性、计算和时间一致性。我们在八个 ManiSkill 任务和四个真实机器人任务上评估 RAIN。在仿真中，我们的策略达到 66.6% 的成功率，接近最佳评估的扩散策略成功率，同时策略延迟降低 5.71 倍。在真实机器人上，成功率从使用 Transformer 动作分块（ACT）的 55.0% 提高到 72.5%，平均成功完成时间相当。匹配对照表明，动态路由在保持观察到的最强固定精炼成功率水平的同时，精炼器评估减少了 26.6%。项目页面：https://rain-policy.github.io/。",
-      "authors": [
-        "Hanlin Liu",
-        "Zichen Zhou",
-        "Jiacheng Zhang"
-      ],
-      "authors_all": [
-        "Hanlin Liu",
-        "Zichen Zhou",
-        "Jiacheng Zhang",
-        "Liuyuan Na",
-        "Jin Jin",
-        "Guangyan Chen",
-        "Yufeng Yue",
-        "Gen Li",
-        "Fangqiang Ding"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-14",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-19765.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-19765-p2.jpg",
-        "assets/img/covers/arxiv-2610-19765-p3.jpg",
-        "assets/img/covers/arxiv-2610-19765-p4.jpg"
-      ],
-      "arxiv_id": "2610.19765",
-      "abs_url": "http://arxiv.org/abs/2610.19765v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.19765v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 9,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2610-19913",
       "source": "arxiv",
       "title": "MUCO: A Mani-Unit-Structured Manipulation Framework for Compositional Long-Horizon Robot Tasks",
@@ -3047,8 +3324,16 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Beijing Institute of Technology",
+        "Southern University of Science and Technology",
+        "Aerospace Center Hospital"
+      ],
+      "method_tags": [
+        "VR training",
+        "dual-mode control",
+        "sensorless interaction estimation"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -3059,109 +3344,6 @@
       "source_tags": [
         "llm_discover"
       ]
-    },
-    {
-      "id": "arxiv-2610-19527",
-      "source": "arxiv_discover",
-      "title": "Dual-arm Cooperation for Tabletop Wiping with Temporal Object Removal",
-      "title_zh": "双臂协作桌面擦拭与临时物体移除",
-      "tldr_zh": "双臂协作框架通过移物与擦拭并行，提升覆盖与效率。",
-      "cover_zh": "双臂机器人边擦桌边移物｜死角全覆盖，规划时间省9倍",
-      "abstract_zh": "我们设计了一个双臂协作规划框架，用于在存在散落物体的情况下擦拭桌面。与传统仅覆盖空闲区域并绕开障碍物的表面清洁策略不同，我们的框架明确分配一只手臂重新排列物体，另一只手臂执行覆盖擦拭，从而能够访问先前被遮挡的区域。具体而言，我们首先构建一组擦拭和物体重排动作原语。基于这些原语，我们引入Geo-MILP，一种几何感知的任务规划器，将其建模为混合整数线性规划（MILP）。通过集成基于逻辑的Benders分解（LBBD），Geo-MILP迭代优化动作序列和时序以解决几何冲突，促进擦拭与物体重排之间的高效协作。然后，我们采用K阶马尔可夫优化（KOMO）生成平滑、无碰撞的运动以确保可行执行。仿真和物理实验表明，所提出的框架不仅通过访问被遮挡区域增加了可达覆盖范围，而且与任务与运动规划（TAMP）基线相比显著提高了时间效率，规划时间最多减少9倍，执行完工时间约减少40%。",
-      "authors": [
-        "Pengqi Zhang",
-        "Longchang Yu",
-        "Daohan Li"
-      ],
-      "authors_all": [
-        "Pengqi Zhang",
-        "Longchang Yu",
-        "Daohan Li",
-        "Liang Yan",
-        "Hangxin Liu"
-      ],
-      "primary_category": "",
-      "published": "2026-10-14",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-19527.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-19527-p2.jpg",
-        "assets/img/covers/arxiv-2610-19527-p3.jpg",
-        "assets/img/covers/arxiv-2610-19527-p4.jpg"
-      ],
-      "arxiv_id": "2610.19527",
-      "abs_url": "http://arxiv.org/abs/2610.19527v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.19527v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": [
-        "llm_discover"
-      ]
-    },
-    {
-      "id": "arxiv-2610-19830",
-      "source": "arxiv",
-      "title": "DarKnight: Retrieval-Guided Agentic Framework for Breaking Dark Web CAPTCHA Gates",
-      "title_zh": "DarKnight：检索引导的智能体框架，突破暗网 CAPTCHA 关卡",
-      "tldr_zh": "DarKnight 用本地小模型和检索引导，在暗网 CAPTCHA 上超越商业大模型。",
-      "cover_zh": "小模型逆袭！暗网验证码被这个框架轻松拿捏",
-      "abstract_zh": "监控暗网市场泄露凭证和入侵列表的网络威胁情报（CTI）调查人员，必须通过运营者部署的各类 CAPTCHA 以阻止自动收集。现有求解器要么需要不可扩展的逐站点微调，要么依赖商业视觉语言模型（VLM）API，这放弃了操作主权：提供商政策、Tor 出口封锁、政府监管或模型更新不在调查人员控制范围内，可能一夜之间停止或改变求解器，且每次会话和重试都会产生重复的按次调用费用。我们提出 DarKnight，一个自改进的智能体框架，设计用于在调查人员的 Tor 爬虫内、单工作站 GPU 上运行，使用小型本地托管开放权重 VLM 解决 CAPTCHA，无需逐市场训练或第三方服务，且任何提供商决策都无法撤回。对于每个 CAPTCHA，DarKnight 检索相似图像上过去成功和失败的尝试（双信号 RAG），组合图像特定的预处理流程，并从站点的通过/失败判定中学习。在四个真实暗网市场的案例研究中，智能体工具选择优于参数扩展。一个可部署的开放权重 VLM 配合 DarKnight 在最重防御市场上达到 83.2%，比其基础模型高 37.2 个百分点，甚至超过了前沿的 Claude Opus 5（44%）。DarKnight 以 7.6% 的退化成本恢复了 48.2% 的基线失败，表明选择性工具使用可以避免统一预处理造成的大部分退化。",
-      "authors": [
-        "Binghui Wu",
-        "Yeo Zi Yi",
-        "Darren Tan"
-      ],
-      "authors_all": [
-        "Binghui Wu",
-        "Yeo Zi Yi",
-        "Darren Tan",
-        "Manit Baser",
-        "Levente Csikor",
-        "Dinil Mon Divakaran"
-      ],
-      "primary_category": "cs.CR",
-      "published": "2026-10-14",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-19830.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-19830-p2.jpg",
-        "assets/img/covers/arxiv-2610-19830-p3.jpg",
-        "assets/img/covers/arxiv-2610-19830-p4.jpg"
-      ],
-      "arxiv_id": "2610.19830",
-      "abs_url": "http://arxiv.org/abs/2610.19830v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.19830v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
     },
     {
       "id": "arxiv-2610-20104",

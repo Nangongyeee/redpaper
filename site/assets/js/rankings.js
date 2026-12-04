@@ -2,7 +2,7 @@
 // Each ranking row is a slim list item (medal + score + title + meta)
 // so the user can scan top-N quickly.
 
-import { Theme } from './storage.js?v=d2df92e4';
+import { Theme } from './storage.js?v=d03e9e2f';
 import {
   escapeHTML,
   formatAuthors,
@@ -10,7 +10,7 @@ import {
   attachSearchRedirect,
   showToast,
   fetchJSON,
-} from './utils.js?v=d2df92e4';
+} from './utils.js?v=d03e9e2f';
 
 const DAY_MS = 86400000;
 

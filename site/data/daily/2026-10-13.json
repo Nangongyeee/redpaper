@@ -75,6 +75,399 @@
       ]
     },
     {
+      "id": "arxiv-2610-18872",
+      "source": "arxiv",
+      "title": "EgoExplorer: A Vision-Motion-Touch Observatory for Human Loco-Manipulation In Situ",
+      "title_zh": "EgoExplorer：用于现场人体移动-操作观测的视觉-运动-触觉观测站",
+      "tldr_zh": "EgoExplorer 用可穿戴系统采集100小时多模态数据，并提出校准-补全-约束流程降低身体点误差。",
+      "cover_zh": "穿戴设备就能采集人体移动操作数据？误差还大幅降低！",
+      "abstract_zh": "从人类演示中学习人形机器人的移动-操作，依赖于观察移动、姿态和物体交互如何随着任务展开而共同演变。为了在不同环境中扩大数据收集规模，轻便、可穿戴的采集系统更受青睐。然而，现有数据集仅提供了这种协调的部分视图。因此，我们推出了 EgoExplorer，一个基于可穿戴系统构建的、时长100小时的视觉-运动-触觉人体移动-操作观测站。它侧重于专业活动，其连续记录将自我中心视频与重建的全身运动、精细的手指关节运动以及触觉观测对齐，并附有步骤级描述。为了在稀疏身体传感下实现这种覆盖，我们开发了校准-补全-约束（Calibrate-Complete-Constrain）流程。具体而言，可重复使用的校准在运动推断之前固定参与者几何结构和传感器附件，从而将安装偏移与关节运动解耦。然后，时间先验补全未观测到的关节运动，而分层约束促进测量一致性、时间连续性和几何一致性，这些特性仅靠运动合理性无法保证。与跟踪器拟合的参考相比，该方法相对于最强基线将身体点误差降低了71.9%；匹配评估还显示手部稳定性和接触估计有所改善。初步研究探索了多模态生成和条件化，以及在仿真中结合全身控制的人形机器人重定向。",
+      "authors": [
+        "Yunsong Zhou",
+        "Xuekun Jiang",
+        "Haiqi Shen"
+      ],
+      "authors_all": [
+        "Yunsong Zhou",
+        "Xuekun Jiang",
+        "Haiqi Shen",
+        "Hangxu Liu",
+        "Chaojian Shi",
+        "Yujie Liu",
+        "Jingyuan Li",
+        "Haoran Yang",
+        "Jiafei Cao",
+        "Dongzhan Zhou",
+        "Dong Wang",
+        "Yao Mu",
+        "Chunhua Shen",
+        "Weinan Zhang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-13",
+      "channels": [
+        "loco-manip-wbc",
+        "manipulation",
+        "locomotion"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 上海 AI Lab"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ ZJU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ SJTU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-18872.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-18872-p2.jpg",
+        "assets/img/covers/arxiv-2610-18872-p3.jpg",
+        "assets/img/covers/arxiv-2610-18872-p4.jpg"
+      ],
+      "arxiv_id": "2610.18872",
+      "abs_url": "http://arxiv.org/abs/2610.18872v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.18872v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "Shanghai AI Laboratory",
+        "Zhejiang University",
+        "Shanghai Jiao Tong University"
+      ],
+      "method_tags": [
+        "动作重定向",
+        "全身控制",
+        "多模态数据采集"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-18873",
+      "source": "arxiv",
+      "title": "LoopWAM: Closed-Loop Generalist Policy Improvement from Deployment Rollouts",
+      "title_zh": "LoopWAM：基于部署回放的闭环通用策略改进",
+      "tldr_zh": "LoopWAM利用部署回放中的混合质量经验实现闭环策略改进。",
+      "cover_zh": "失败也是养料！这个闭环模型让机器人越挫越强",
+      "abstract_zh": "仅靠扩展专家演示无法让通用机器人策略从部署中改进。真实世界的回放包含成功、次优行为和失败：模仿每个记录的动作可能强化不良行为，而过滤掉失败则会丢弃物理交互及其后果的证据。我们提出LoopWAM，一种闭环世界-动作模型，它直接从自身和其他已部署策略的回放中学习，利用完整质量谱。源相关噪声采样统一了行为学习和动作条件世界建模，而质量引导和质量加权监督在保留所有质量视频监督的同时规范动作模仿。视频和动作令牌在并行去噪过程中全程交互，使学到的后果直接指导动作生成。在RoboChallenge Table30-V2上，三轮部署与训练将成功率从23.67%提升至43.33%，提高了19.7个百分点，最终得分为56.80。LoopWAM在RoboTwin 2.0上达到94.5%的平均成功率，在RoboCasa365上达到49.5%的总体成功率，无需额外具身预训练，在三个基准测试中均获得最佳总体结果。在具有挑战性的叠衬衫任务上，单任务后训练后的两轮部署驱动改进将成功率从13.20%提升至55.56%。这些结果证明了在多任务学习和单任务后训练下，从混合质量经验中实现闭环改进。项目页面：https://loop-wam.github.io/",
+      "authors": [
+        "Wenxuan Guo",
+        "Yingping Liang",
+        "Zhaoguo Wang"
+      ],
+      "authors_all": [
+        "Wenxuan Guo",
+        "Yingping Liang",
+        "Zhaoguo Wang",
+        "Ziyuan Li",
+        "Angyuan Ma",
+        "Zhenyu Wu",
+        "Chengkun Wang",
+        "Bingyao Yu",
+        "Ze Chen",
+        "Borui Zhang",
+        "Xiuwei Xu",
+        "Meng Zhang",
+        "Erjin Zhou",
+        "Jiwen Lu"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-13",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-18873.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-18873-p2.jpg",
+        "assets/img/covers/arxiv-2610-18873-p3.jpg",
+        "assets/img/covers/arxiv-2610-18873-p4.jpg"
+      ],
+      "arxiv_id": "2610.18873",
+      "abs_url": "http://arxiv.org/abs/2610.18873v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.18873v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "Tsinghua University",
+        "Dexmal",
+        "Loopeva"
+      ],
+      "method_tags": [
+        "world-action model",
+        "closed-loop policy improvement",
+        "quality-weighted supervision"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-18950",
+      "source": "arxiv_discover",
+      "title": "$λ_0$: Scaling Open-World Egocentric Human Data for Humanoid Loco-Manipulation",
+      "title_zh": "$λ_0$：扩展开放世界第一人称人类数据用于人形机器人移动操作",
+      "tldr_zh": "提出500小时人类移动操作数据集和$λ_0$人形机器人基础模型，实现零样本迁移。",
+      "cover_zh": "人类视频直接教人形机器人？零样本迁移还能这么玩",
+      "abstract_zh": "人形机器人的移动操作需要与物理世界进行协调的全身交互，但大规模收集机器人演示数据仍然成本高昂。人类演示提供了一种可扩展的替代方案，但现有的第一人称人类监督往往忽略了移动和姿态，而具身差异和控制器动力学阻碍了精确的末端执行器执行。我们介绍了HumanVerse，一个500小时的开放世界人类移动操作数据集，将第一人称视频与同步的身体和手部运动配对。我们的人到人形机器人流程对齐相机视角和手臂外观，并离线优化运动参考和控制器输入，以减少末端执行器误差，同时保持全身协调。我们通过零样本迁移到Unitree G1在代表性的全身操作和长距离移动操作任务上验证了该流程，无需目标任务的机器人演示。基于该流程，我们开发了$λ_0$，一个用于全身移动操作的人形机器人基础模型，机器人对齐的人类演示为中期训练提供监督。增加全身人类数据持续改善下游任务进展。$λ_0$在SIMPLE上达到90.0%的成功率，在真实世界移动操作任务中达到62.5%。我们期望这项研究能够指导可扩展的全身人类数据收集，以构建人形机器人基础模型，实现与物理世界更丰富的交互。主页：https://lambdahumanoid.github.io/",
+      "authors": [
+        "Lambda-humanoid Team",
+        ":",
+        "Chongyang Xu"
+      ],
+      "authors_all": [
+        "Lambda-humanoid Team",
+        ":",
+        "Chongyang Xu",
+        "Jin Chen",
+        "Jinhui Ye",
+        "Yilun Chen",
+        "Yiming Jiang",
+        "Zhao Wu",
+        "Hu Wei",
+        "Lin Qu",
+        "Shifeng Zhang",
+        "Yisheng He",
+        "Yuming Jiang",
+        "Zenan Meng",
+        "Zheng Wu",
+        "Mu Xu",
+        "Steven Hoi"
+      ],
+      "primary_category": "",
+      "published": "2026-10-13",
+      "channels": [
+        "loco-manip-wbc",
+        "manipulation",
+        "locomotion",
+        "sim2real"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 阿里"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-18950.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-18950-p2.jpg",
+        "assets/img/covers/arxiv-2610-18950-p3.jpg",
+        "assets/img/covers/arxiv-2610-18950-p4.jpg"
+      ],
+      "arxiv_id": "2610.18950",
+      "abs_url": "http://arxiv.org/abs/2610.18950v2",
+      "pdf_url": "https://arxiv.org/pdf/2610.18950v2",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "Alibaba Token Hub",
+        "Amap",
+        "Alibaba Group"
+      ],
+      "method_tags": [
+        "human-to-humanoid alignment",
+        "whole-body loco-manipulation",
+        "zero-shot transfer"
+      ],
+      "platform": [
+        "Unitree G1"
+      ],
+      "sim_stack": [
+        "SIMPLE"
+      ],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "llm_discover"
+      ]
+    },
+    {
+      "id": "arxiv-2610-18848",
+      "source": "arxiv",
+      "title": "Contact Trajectory Prompting: In-Context Transfer of Contact-Rich Behaviors from a Single Demonstration",
+      "title_zh": "接触轨迹提示：从单次演示中上下文迁移接触丰富的行为",
+      "tldr_zh": "CTP 框架通过单次演示实现接触丰富行为的上下文迁移，在真实任务中成功率显著提升。",
+      "cover_zh": "单次演示就能迁移接触行为？CTP 让机器人学会物理交互！",
+      "abstract_zh": "上下文机器人学习使机器人能够从演示中获取新行为，而无需在测试时更新参数。然而，仅凭视觉和运动学规格可能无法区分那些运动相似但需要不同交互强度或模式的接触丰富行为。我们提出了接触轨迹提示（CTP），一个用于单次迁移接触丰富操作行为的框架。CTP 将单次演示中的运动和接触信息编码为有序的接触轨迹提示，该提示捕捉了它们的时间演变并指定了所需的物理交互行为。在执行过程中，策略使用在线感官反馈从提示中检索与交互相关的信息，以演示的接触行为为条件进行闭环动作生成。在真实世界的擦拭、旋转和插入任务中，针对训练中未包含的物体，CTP 实现了 78.7% 的整体成功率，比最强的评估基线高出 13.0 个百分点。仅改变参考演示，CTP 就能遵循强度和方向的接触规格，包括中间擦拭力水平以及顺时针或逆时针盖子旋转。这些结果表明，接触轨迹可作为有效的行为规格，将上下文机器人学习从运动模仿扩展到物理交互迁移。项目网站：https://ctp-robotics.github.io/project_page。",
+      "authors": [
+        "Xian Nie",
+        "Yujie Zang",
+        "Yuhang Zheng"
+      ],
+      "authors_all": [
+        "Xian Nie",
+        "Yujie Zang",
+        "Yuhang Zheng",
+        "Yupeng Zheng",
+        "Songen Gu",
+        "Wendi Chen",
+        "Chuan Wen",
+        "Cewu Lu",
+        "Wenchao Ding",
+        "Junchi Yan",
+        "Shuicheng Yan"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-13",
+      "channels": [
+        "loco-manip-wbc",
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ SJTU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ NUS"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-18848.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-18848-p2.jpg",
+        "assets/img/covers/arxiv-2610-18848-p3.jpg",
+        "assets/img/covers/arxiv-2610-18848-p4.jpg"
+      ],
+      "arxiv_id": "2610.18848",
+      "abs_url": "http://arxiv.org/abs/2610.18848v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.18848v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 42,
+      "judge": {},
+      "institutions": [
+        "Shanghai Jiao Tong University",
+        "TARS Robotics",
+        "National University of Singapore",
+        "Institute of Automation, Chinese Academy of Sciences"
+      ],
+      "method_tags": [
+        "in-context learning",
+        "one-shot imitation",
+        "contact-rich manipulation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-18852",
+      "source": "arxiv",
+      "title": "ForceWAM: Decoupling Future and Response Learning from Demo and Play Data for Contact-Rich Manipulation",
+      "title_zh": "ForceWAM：从演示与游玩数据中解耦未来与响应学习，实现富接触操作",
+      "tldr_zh": "ForceWAM 解耦未来预测与动作响应，融合演示与游玩数据提升富接触操作成功率。",
+      "cover_zh": "演示数据不够用？ForceWAM 靠游玩数据让机器人学会力控操作！",
+      "abstract_zh": "专家演示展示了如何完成富接触任务，但仅能有限覆盖交互力对不同动作的响应。任务无关的游玩数据提供了更广泛的接触动力学经验，却不指定任务目标。为充分利用这两类数据，我们提出 ForceWAM，一种力世界动作模型，将任务兼容的交互结果知识与局部动作如何改变接触的知识解耦。世界模型从成功演示中学习，联合预测未来视频和六轴力/力矩轨迹，这些未来共同描述了任务中运动与接触的预期演化。独立的逆动力学模型（IDM）从任务和游玩数据中学习，将当前观测和记录的视觉-力觉未来映射到相应的机器人动作。因此，游玩数据提供了目标导向执行中力响应的知识。部署时，IDM 反应式地将生成的未来转化为动作，并在世界模型更新之间利用新的力觉反馈重用它们。在真实机器人的力调节滑动、有/无干扰的盒子翻转和圆环放置任务中，ForceWAM 实现了 85-95% 的平均成功率，超越了世界建模和反应式基线。实验进一步表明，加入任务无关的游玩数据可将成功率提升 15-45 个百分点，证明了其对学习富接触执行的价值。项目页面和代码见 https://force-wam.github.io/。",
+      "authors": [
+        "Zijun Xu",
+        "Wendi Chen",
+        "Xinkai Wang"
+      ],
+      "authors_all": [
+        "Zijun Xu",
+        "Wendi Chen",
+        "Xinkai Wang",
+        "Jiachen Zou",
+        "Hongjin Chen",
+        "Hairuo Liu",
+        "Bokai Lin",
+        "Shihao Ma",
+        "Ke Ma",
+        "Zhiwei Zhang",
+        "Zhuohao Yan",
+        "Ke Wu",
+        "Haoming Song",
+        "Xueqi Li",
+        "Chuan Wen",
+        "Jieru Zhao",
+        "Wenchao Ding",
+        "Cewu Lu",
+        "Lixin Yang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-13",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ SJTU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-18852.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-18852-p2.jpg",
+        "assets/img/covers/arxiv-2610-18852-p3.jpg",
+        "assets/img/covers/arxiv-2610-18852-p4.jpg"
+      ],
+      "arxiv_id": "2610.18852",
+      "abs_url": "http://arxiv.org/abs/2610.18852v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.18852v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 42,
+      "judge": {},
+      "institutions": [
+        "Fudan University",
+        "Shanghai Jiao Tong University",
+        "Southeast University",
+        "Shanghai Innovation Institute"
+      ],
+      "method_tags": [
+        "World Model",
+        "Inverse Dynamics Model",
+        "Contact-Rich Manipulation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-18596",
       "source": "arxiv",
       "title": "ACCRUE: Continual Off-Policy Reinforcement Learning for Robot Foundation Models",
@@ -197,6 +590,71 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2610-19089",
+      "source": "arxiv_discover",
+      "title": "DexMimic: A Generalist Dexterous Hand-Object Tracking Policy via Value-Guided Reset Allocation",
+      "title_zh": "DexMimic：通过价值引导重置分配实现通用灵巧手-物体跟踪策略",
+      "tldr_zh": "DexMimic通过价值引导重置分配实现通用灵巧手-物体跟踪策略。",
+      "cover_zh": "灵巧手终于能通用跟踪了？价值引导重置让训练效率飙升",
+      "abstract_zh": "实现类人灵巧操作仍然是机器人领域的核心挑战。从人手-物体交互（HOI）数据集中学习为获取多样化的灵巧技能提供了有前景的途径，然而现有的基于物理的方法针对单个轨迹训练专用策略，从而限制了技能在大规模上的复用。我们提出DexMimic，一种在多样HOI轨迹上联合训练的通用灵巧手-物体跟踪策略。高效的联合训练需要将每次rollout分配到训练不足的阶段以及支持持续跟踪的起始状态。DexMimic通过价值引导重置分配实现这一见解，该方法在线调整初始化分布，以优先考虑困难阶段并选择具有更高预期跟踪回报的重置状态。我们进一步引入了一个涵盖训练、微调和泛化的基准。实验表明，跟踪成功率和训练效率得到提升，微调速度更快，并且具有对未见轨迹和物体的零样本泛化潜力；更大的训练集进一步提高了效率和泛化能力。最后，我们在真实世界的灵巧操作平台上验证了DexMimic。",
+      "authors": [
+        "Zhexi Luo",
+        "Zhixuan Xu",
+        "Rui Yang"
+      ],
+      "authors_all": [
+        "Zhexi Luo",
+        "Zhixuan Xu",
+        "Rui Yang",
+        "Zeyu Xiao",
+        "Yiwen Hou",
+        "Lin Shao"
+      ],
+      "primary_category": "",
+      "published": "2026-10-13",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ NUS"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-19089.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-19089-p2.jpg",
+        "assets/img/covers/arxiv-2610-19089-p3.jpg",
+        "assets/img/covers/arxiv-2610-19089-p4.jpg"
+      ],
+      "arxiv_id": "2610.19089",
+      "abs_url": "http://arxiv.org/abs/2610.19089v2",
+      "pdf_url": "https://arxiv.org/pdf/2610.19089v2",
+      "venue": "",
+      "venue_announced": "",
+      "score": 40,
+      "judge": {},
+      "institutions": [
+        "National University of Singapore (NUS)",
+        "RoboScience"
+      ],
+      "method_tags": [
+        "RL",
+        "hand-object tracking",
+        "Value-Guided Reset Allocation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "llm_discover"
+      ]
+    },
+    {
       "id": "arxiv-2610-18790",
       "source": "arxiv",
       "title": "EqC: Equilibrium Energy Control for Introspective Lifelong Robot Learning",
@@ -249,6 +707,160 @@
       "method_tags": [],
       "platform": [],
       "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-18869",
+      "source": "arxiv",
+      "title": "What Matters in Quality-Aware VLA Pretraining: A Benchmark and Empirical Study",
+      "title_zh": "质量感知VLA预训练中什么最重要：基准与实证研究",
+      "tldr_zh": "质量感知VLA预训练中，情节条件化优于行为克隆，模拟预训练提升真实任务成功率。",
+      "cover_zh": "模拟预训练让真实机器人成功率翻三倍？质量标签这样用就对了",
+      "abstract_zh": "在视觉-语言-动作（VLA）预训练中，应如何利用演示质量来提升目标任务微调后的性能？我们使用5000个自然次优的人类演示和24个目标任务，比较了加权、过滤和条件化方法在不同奖励定义和标签粒度下的效果。在每个VLA内，我们匹配演示和训练预算。额外的比较考察了预训练数据规模以及质量标签在微调和推理阶段的作用。在三个VLA上，我们发现：感知方法的情节条件化比普通行为克隆提高了平均成功率；条件化和过滤平均分别偏好情节标签和块标签，但存在模型相关的反转；在条件化预训练后，使用恒定标签微调可提高平均成功率，无论推理时使用带标签还是无标签。我们引入了AXIS-Bench来支持这些受控比较。它基于众包模拟演示构建，提供记录的对象和接触状态，以便在共享轨迹上重新计算质量标签。可重放的轨迹支持工作空间对齐的渲染和用户定义的真实世界目标任务。在我们的真实世界实验中，模拟预训练将成功率从9.6%提高到31.7%。项目页面：https://axis-bench.github.io/。",
+      "authors": [
+        "Mingxuan Yan",
+        "Litian Gong",
+        "Dihong Huang"
+      ],
+      "authors_all": [
+        "Mingxuan Yan",
+        "Litian Gong",
+        "Dihong Huang",
+        "Zhixu Li",
+        "Tianyu Zhang",
+        "Wenqian Zhang",
+        "Hefeifei Jiang",
+        "Peihao Li",
+        "Jian Zhang",
+        "Mengfei Zhao",
+        "Yikai Tang",
+        "Hai Zhai",
+        "Zehao Wang",
+        "Ruijian Liang",
+        "Yanjia Huang",
+        "Lin Shao",
+        "Changliu Liu",
+        "Kaiyu Hang",
+        "Zhiwen Fan",
+        "Masayoshi Tomizuka",
+        "Jianfei Yang",
+        "Jiachen Li"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-13",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ CMU RI"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-18869.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-18869-p2.jpg",
+        "assets/img/covers/arxiv-2610-18869-p3.jpg",
+        "assets/img/covers/arxiv-2610-18869-p4.jpg"
+      ],
+      "arxiv_id": "2610.18869",
+      "abs_url": "http://arxiv.org/abs/2610.18869v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.18869v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 34,
+      "judge": {},
+      "institutions": [
+        "Georgia Institute of Technology",
+        "Axis Robotics",
+        "University of California, Riverside",
+        "Carnegie Mellon University"
+      ],
+      "method_tags": [
+        "VLA pretraining",
+        "behavioral cloning",
+        "quality-aware conditioning"
+      ],
+      "platform": [],
+      "sim_stack": [
+        "MuJoCo"
+      ],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-18867",
+      "source": "arxiv",
+      "title": "EmbodiedEvo: Self-improving Coding Agents for Physical Intelligence",
+      "title_zh": "EmbodiedEvo：面向物理智能的自改进编程智能体",
+      "tldr_zh": "EmbodiedEvo让编程智能体在物理任务中自改进，复用技能与课程，降低执行成本。",
+      "cover_zh": "物理任务总翻车？这个编程智能体竟能自己进化技能！",
+      "abstract_zh": "将通用智能体引入物理世界需要一种可执行的物理智能表示。与直接将观察和语言指令映射到动作的视觉-语言-动作（VLA）模型相比，代码使控制逻辑显式且可复用。代码不仅可以作为策略表示，还可以作为智能体解决任务的工作空间。智能体无需遵循规划、执行和验证的预设流程，而是可以自主检查状态、修改并执行代码，并利用反馈选择下一步。这种SWE式循环在数字环境中的成功促使将其扩展到物理任务。然而，物理执行仍然容易出现反复失败。为了保留和提炼经验以供后续场景使用，我们引入了EmbodiedEvo，其中编程智能体通过在单个Playground场景上的反馈来进化可复用的技能和课程，然后冻结所得的执行框架以用于多样化的新场景。在RoboDojo-Sim上，EmbodiedEvo取得了44.48的平均分和37.82%的成功率，超越了所有官方验证结果。配对测试显示，在依赖记忆的任务上收益最大，并成功复用协调过程，而精细接触控制仍然困难。来自更强模型的经验也能改进较弱的执行器：Astra的经验使Sol和Luna的成功率分别比无经验时提高了8.86和5.50个百分点。与原始交互历史相比，技能和课程在任务性能相当的情况下，执行成本降低了53.0%。",
+      "authors": [
+        "Wenyi Li",
+        "Yizhe Chi",
+        "Youjie Zheng"
+      ],
+      "authors_all": [
+        "Wenyi Li",
+        "Yizhe Chi",
+        "Youjie Zheng",
+        "Chunyu Liu",
+        "Xiaoqiu Wang",
+        "Mingju Gao",
+        "Zheng Jiang",
+        "Deyao Hong",
+        "Calvin Xiao",
+        "Kaisen Yang",
+        "Qinhuai Na"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-13",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-18867.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-18867-p2.jpg",
+        "assets/img/covers/arxiv-2610-18867-p3.jpg",
+        "assets/img/covers/arxiv-2610-18867-p4.jpg"
+      ],
+      "arxiv_id": "2610.18867",
+      "abs_url": "http://arxiv.org/abs/2610.18867v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.18867v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "Navers Lab",
+        "Einsia.AI",
+        "Tsinghua University"
+      ],
+      "method_tags": [
+        "Code as Policy",
+        "Self-improving",
+        "Skill Learning"
+      ],
+      "platform": [],
+      "sim_stack": [
+        "RoboDojo-Sim"
+      ],
       "method_family": "",
       "real_robot": "",
       "training_summary": "",
@@ -978,194 +1590,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-18872",
-      "source": "arxiv",
-      "title": "EgoExplorer: A Vision-Motion-Touch Observatory for Human Loco-Manipulation In Situ",
-      "title_zh": "EgoExplorer：用于现场人体移动-操作观测的视觉-运动-触觉观测站",
-      "tldr_zh": "EgoExplorer 用可穿戴系统采集100小时多模态数据，并提出校准-补全-约束流程降低身体点误差。",
-      "cover_zh": "穿戴设备就能采集人体移动操作数据？误差还大幅降低！",
-      "abstract_zh": "从人类演示中学习人形机器人的移动-操作，依赖于观察移动、姿态和物体交互如何随着任务展开而共同演变。为了在不同环境中扩大数据收集规模，轻便、可穿戴的采集系统更受青睐。然而，现有数据集仅提供了这种协调的部分视图。因此，我们推出了 EgoExplorer，一个基于可穿戴系统构建的、时长100小时的视觉-运动-触觉人体移动-操作观测站。它侧重于专业活动，其连续记录将自我中心视频与重建的全身运动、精细的手指关节运动以及触觉观测对齐，并附有步骤级描述。为了在稀疏身体传感下实现这种覆盖，我们开发了校准-补全-约束（Calibrate-Complete-Constrain）流程。具体而言，可重复使用的校准在运动推断之前固定参与者几何结构和传感器附件，从而将安装偏移与关节运动解耦。然后，时间先验补全未观测到的关节运动，而分层约束促进测量一致性、时间连续性和几何一致性，这些特性仅靠运动合理性无法保证。与跟踪器拟合的参考相比，该方法相对于最强基线将身体点误差降低了71.9%；匹配评估还显示手部稳定性和接触估计有所改善。初步研究探索了多模态生成和条件化，以及在仿真中结合全身控制的人形机器人重定向。",
-      "authors": [
-        "Yunsong Zhou",
-        "Xuekun Jiang",
-        "Haiqi Shen"
-      ],
-      "authors_all": [
-        "Yunsong Zhou",
-        "Xuekun Jiang",
-        "Haiqi Shen",
-        "Hangxu Liu",
-        "Chaojian Shi",
-        "Yujie Liu",
-        "Jingyuan Li",
-        "Haoran Yang",
-        "Jiafei Cao",
-        "Dongzhan Zhou",
-        "Dong Wang",
-        "Yao Mu",
-        "Chunhua Shen",
-        "Weinan Zhang"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-13",
-      "channels": [
-        "loco-manip-wbc",
-        "manipulation",
-        "locomotion"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-18872.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-18872-p2.jpg",
-        "assets/img/covers/arxiv-2610-18872-p3.jpg",
-        "assets/img/covers/arxiv-2610-18872-p4.jpg"
-      ],
-      "arxiv_id": "2610.18872",
-      "abs_url": "http://arxiv.org/abs/2610.18872v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.18872v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-18873",
-      "source": "arxiv",
-      "title": "LoopWAM: Closed-Loop Generalist Policy Improvement from Deployment Rollouts",
-      "title_zh": "LoopWAM：基于部署回放的闭环通用策略改进",
-      "tldr_zh": "LoopWAM利用部署回放中的混合质量经验实现闭环策略改进。",
-      "cover_zh": "失败也是养料！这个闭环模型让机器人越挫越强",
-      "abstract_zh": "仅靠扩展专家演示无法让通用机器人策略从部署中改进。真实世界的回放包含成功、次优行为和失败：模仿每个记录的动作可能强化不良行为，而过滤掉失败则会丢弃物理交互及其后果的证据。我们提出LoopWAM，一种闭环世界-动作模型，它直接从自身和其他已部署策略的回放中学习，利用完整质量谱。源相关噪声采样统一了行为学习和动作条件世界建模，而质量引导和质量加权监督在保留所有质量视频监督的同时规范动作模仿。视频和动作令牌在并行去噪过程中全程交互，使学到的后果直接指导动作生成。在RoboChallenge Table30-V2上，三轮部署与训练将成功率从23.67%提升至43.33%，提高了19.7个百分点，最终得分为56.80。LoopWAM在RoboTwin 2.0上达到94.5%的平均成功率，在RoboCasa365上达到49.5%的总体成功率，无需额外具身预训练，在三个基准测试中均获得最佳总体结果。在具有挑战性的叠衬衫任务上，单任务后训练后的两轮部署驱动改进将成功率从13.20%提升至55.56%。这些结果证明了在多任务学习和单任务后训练下，从混合质量经验中实现闭环改进。项目页面：https://loop-wam.github.io/",
-      "authors": [
-        "Wenxuan Guo",
-        "Yingping Liang",
-        "Zhaoguo Wang"
-      ],
-      "authors_all": [
-        "Wenxuan Guo",
-        "Yingping Liang",
-        "Zhaoguo Wang",
-        "Ziyuan Li",
-        "Angyuan Ma",
-        "Zhenyu Wu",
-        "Chengkun Wang",
-        "Bingyao Yu",
-        "Ze Chen",
-        "Borui Zhang",
-        "Xiuwei Xu",
-        "Meng Zhang",
-        "Erjin Zhou",
-        "Jiwen Lu"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-13",
-      "channels": [
-        "manipulation",
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-18873.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-18873-p2.jpg",
-        "assets/img/covers/arxiv-2610-18873-p3.jpg",
-        "assets/img/covers/arxiv-2610-18873-p4.jpg"
-      ],
-      "arxiv_id": "2610.18873",
-      "abs_url": "http://arxiv.org/abs/2610.18873v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.18873v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-18950",
-      "source": "arxiv_discover",
-      "title": "$λ_0$: Scaling Open-World Egocentric Human Data for Humanoid Loco-Manipulation",
-      "title_zh": "$λ_0$：扩展开放世界第一人称人类数据用于人形机器人移动操作",
-      "tldr_zh": "提出500小时人类移动操作数据集和$λ_0$人形机器人基础模型，实现零样本迁移。",
-      "cover_zh": "人类视频直接教人形机器人？零样本迁移还能这么玩",
-      "abstract_zh": "人形机器人的移动操作需要与物理世界进行协调的全身交互，但大规模收集机器人演示数据仍然成本高昂。人类演示提供了一种可扩展的替代方案，但现有的第一人称人类监督往往忽略了移动和姿态，而具身差异和控制器动力学阻碍了精确的末端执行器执行。我们介绍了HumanVerse，一个500小时的开放世界人类移动操作数据集，将第一人称视频与同步的身体和手部运动配对。我们的人到人形机器人流程对齐相机视角和手臂外观，并离线优化运动参考和控制器输入，以减少末端执行器误差，同时保持全身协调。我们通过零样本迁移到Unitree G1在代表性的全身操作和长距离移动操作任务上验证了该流程，无需目标任务的机器人演示。基于该流程，我们开发了$λ_0$，一个用于全身移动操作的人形机器人基础模型，机器人对齐的人类演示为中期训练提供监督。增加全身人类数据持续改善下游任务进展。$λ_0$在SIMPLE上达到90.0%的成功率，在真实世界移动操作任务中达到62.5%。我们期望这项研究能够指导可扩展的全身人类数据收集，以构建人形机器人基础模型，实现与物理世界更丰富的交互。主页：https://lambdahumanoid.github.io/",
-      "authors": [
-        "Lambda-humanoid Team",
-        ":",
-        "Chongyang Xu"
-      ],
-      "authors_all": [
-        "Lambda-humanoid Team",
-        ":",
-        "Chongyang Xu",
-        "Jin Chen",
-        "Jinhui Ye",
-        "Yilun Chen",
-        "Yiming Jiang",
-        "Zhao Wu",
-        "Hu Wei",
-        "Lin Qu",
-        "Shifeng Zhang",
-        "Yisheng He",
-        "Yuming Jiang",
-        "Zenan Meng",
-        "Zheng Wu",
-        "Mu Xu",
-        "Steven Hoi"
-      ],
-      "primary_category": "",
-      "published": "2026-10-13",
-      "channels": [
-        "loco-manip-wbc",
-        "manipulation",
-        "locomotion",
-        "sim2real"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-18950.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-18950-p2.jpg",
-        "assets/img/covers/arxiv-2610-18950-p3.jpg",
-        "assets/img/covers/arxiv-2610-18950-p4.jpg"
-      ],
-      "arxiv_id": "2610.18950",
-      "abs_url": "http://arxiv.org/abs/2610.18950v2",
-      "pdf_url": "https://arxiv.org/pdf/2610.18950v2",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": [
-        "llm_discover"
-      ]
-    },
-    {
       "id": "qbitai-34ce17a23b",
       "source": "qbitai",
       "title": "9大赛道，23份企业真实考卷！上海具身智能大考，邀千队共解题",
@@ -1337,128 +1761,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-18848",
-      "source": "arxiv",
-      "title": "Contact Trajectory Prompting: In-Context Transfer of Contact-Rich Behaviors from a Single Demonstration",
-      "title_zh": "接触轨迹提示：从单次演示中上下文迁移接触丰富的行为",
-      "tldr_zh": "CTP 框架通过单次演示实现接触丰富行为的上下文迁移，在真实任务中成功率显著提升。",
-      "cover_zh": "单次演示就能迁移接触行为？CTP 让机器人学会物理交互！",
-      "abstract_zh": "上下文机器人学习使机器人能够从演示中获取新行为，而无需在测试时更新参数。然而，仅凭视觉和运动学规格可能无法区分那些运动相似但需要不同交互强度或模式的接触丰富行为。我们提出了接触轨迹提示（CTP），一个用于单次迁移接触丰富操作行为的框架。CTP 将单次演示中的运动和接触信息编码为有序的接触轨迹提示，该提示捕捉了它们的时间演变并指定了所需的物理交互行为。在执行过程中，策略使用在线感官反馈从提示中检索与交互相关的信息，以演示的接触行为为条件进行闭环动作生成。在真实世界的擦拭、旋转和插入任务中，针对训练中未包含的物体，CTP 实现了 78.7% 的整体成功率，比最强的评估基线高出 13.0 个百分点。仅改变参考演示，CTP 就能遵循强度和方向的接触规格，包括中间擦拭力水平以及顺时针或逆时针盖子旋转。这些结果表明，接触轨迹可作为有效的行为规格，将上下文机器人学习从运动模仿扩展到物理交互迁移。项目网站：https://ctp-robotics.github.io/project_page。",
-      "authors": [
-        "Xian Nie",
-        "Yujie Zang",
-        "Yuhang Zheng"
-      ],
-      "authors_all": [
-        "Xian Nie",
-        "Yujie Zang",
-        "Yuhang Zheng",
-        "Yupeng Zheng",
-        "Songen Gu",
-        "Wendi Chen",
-        "Chuan Wen",
-        "Cewu Lu",
-        "Wenchao Ding",
-        "Junchi Yan",
-        "Shuicheng Yan"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-13",
-      "channels": [
-        "loco-manip-wbc",
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-18848.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-18848-p2.jpg",
-        "assets/img/covers/arxiv-2610-18848-p3.jpg",
-        "assets/img/covers/arxiv-2610-18848-p4.jpg"
-      ],
-      "arxiv_id": "2610.18848",
-      "abs_url": "http://arxiv.org/abs/2610.18848v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.18848v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 17,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-18852",
-      "source": "arxiv",
-      "title": "ForceWAM: Decoupling Future and Response Learning from Demo and Play Data for Contact-Rich Manipulation",
-      "title_zh": "ForceWAM：从演示与游玩数据中解耦未来与响应学习，实现富接触操作",
-      "tldr_zh": "ForceWAM 解耦未来预测与动作响应，融合演示与游玩数据提升富接触操作成功率。",
-      "cover_zh": "演示数据不够用？ForceWAM 靠游玩数据让机器人学会力控操作！",
-      "abstract_zh": "专家演示展示了如何完成富接触任务，但仅能有限覆盖交互力对不同动作的响应。任务无关的游玩数据提供了更广泛的接触动力学经验，却不指定任务目标。为充分利用这两类数据，我们提出 ForceWAM，一种力世界动作模型，将任务兼容的交互结果知识与局部动作如何改变接触的知识解耦。世界模型从成功演示中学习，联合预测未来视频和六轴力/力矩轨迹，这些未来共同描述了任务中运动与接触的预期演化。独立的逆动力学模型（IDM）从任务和游玩数据中学习，将当前观测和记录的视觉-力觉未来映射到相应的机器人动作。因此，游玩数据提供了目标导向执行中力响应的知识。部署时，IDM 反应式地将生成的未来转化为动作，并在世界模型更新之间利用新的力觉反馈重用它们。在真实机器人的力调节滑动、有/无干扰的盒子翻转和圆环放置任务中，ForceWAM 实现了 85-95% 的平均成功率，超越了世界建模和反应式基线。实验进一步表明，加入任务无关的游玩数据可将成功率提升 15-45 个百分点，证明了其对学习富接触执行的价值。项目页面和代码见 https://force-wam.github.io/。",
-      "authors": [
-        "Zijun Xu",
-        "Wendi Chen",
-        "Xinkai Wang"
-      ],
-      "authors_all": [
-        "Zijun Xu",
-        "Wendi Chen",
-        "Xinkai Wang",
-        "Jiachen Zou",
-        "Hongjin Chen",
-        "Hairuo Liu",
-        "Bokai Lin",
-        "Shihao Ma",
-        "Ke Ma",
-        "Zhiwei Zhang",
-        "Zhuohao Yan",
-        "Ke Wu",
-        "Haoming Song",
-        "Xueqi Li",
-        "Chuan Wen",
-        "Jieru Zhao",
-        "Wenchao Ding",
-        "Cewu Lu",
-        "Lixin Yang"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-13",
-      "channels": [
-        "manipulation",
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-18852.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-18852-p2.jpg",
-        "assets/img/covers/arxiv-2610-18852-p3.jpg",
-        "assets/img/covers/arxiv-2610-18852-p4.jpg"
-      ],
-      "arxiv_id": "2610.18852",
-      "abs_url": "http://arxiv.org/abs/2610.18852v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.18852v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 17,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2610-18386",
       "source": "arxiv",
       "title": "Intent-guided Adaptive Stiffening for Visuomotor Policies under Unknown Resistance",
@@ -1548,59 +1850,6 @@
       "arxiv_id": "2610.17625",
       "abs_url": "http://arxiv.org/abs/2610.17625v1",
       "pdf_url": "https://arxiv.org/pdf/2610.17625v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 15,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": [
-        "llm_discover"
-      ]
-    },
-    {
-      "id": "arxiv-2610-19089",
-      "source": "arxiv_discover",
-      "title": "DexMimic: A Generalist Dexterous Hand-Object Tracking Policy via Value-Guided Reset Allocation",
-      "title_zh": "DexMimic：通过价值引导重置分配实现通用灵巧手-物体跟踪策略",
-      "tldr_zh": "DexMimic通过价值引导重置分配实现通用灵巧手-物体跟踪策略。",
-      "cover_zh": "灵巧手终于能通用跟踪了？价值引导重置让训练效率飙升",
-      "abstract_zh": "实现类人灵巧操作仍然是机器人领域的核心挑战。从人手-物体交互（HOI）数据集中学习为获取多样化的灵巧技能提供了有前景的途径，然而现有的基于物理的方法针对单个轨迹训练专用策略，从而限制了技能在大规模上的复用。我们提出DexMimic，一种在多样HOI轨迹上联合训练的通用灵巧手-物体跟踪策略。高效的联合训练需要将每次rollout分配到训练不足的阶段以及支持持续跟踪的起始状态。DexMimic通过价值引导重置分配实现这一见解，该方法在线调整初始化分布，以优先考虑困难阶段并选择具有更高预期跟踪回报的重置状态。我们进一步引入了一个涵盖训练、微调和泛化的基准。实验表明，跟踪成功率和训练效率得到提升，微调速度更快，并且具有对未见轨迹和物体的零样本泛化潜力；更大的训练集进一步提高了效率和泛化能力。最后，我们在真实世界的灵巧操作平台上验证了DexMimic。",
-      "authors": [
-        "Zhexi Luo",
-        "Zhixuan Xu",
-        "Rui Yang"
-      ],
-      "authors_all": [
-        "Zhexi Luo",
-        "Zhixuan Xu",
-        "Rui Yang",
-        "Zeyu Xiao",
-        "Yiwen Hou",
-        "Lin Shao"
-      ],
-      "primary_category": "",
-      "published": "2026-10-13",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-19089.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-19089-p2.jpg",
-        "assets/img/covers/arxiv-2610-19089-p3.jpg",
-        "assets/img/covers/arxiv-2610-19089-p4.jpg"
-      ],
-      "arxiv_id": "2610.19089",
-      "abs_url": "http://arxiv.org/abs/2610.19089v2",
-      "pdf_url": "https://arxiv.org/pdf/2610.19089v2",
       "venue": "",
       "venue_announced": "",
       "score": 15,
@@ -1763,12 +2012,21 @@
       "venue_announced": "",
       "score": 12,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "NUS",
+        "Anyverse Robotics",
+        "Open-Phoenix Team",
+        "BIT"
+      ],
+      "method_tags": [
+        "flow-matching",
+        "VLA",
+        "contact-rich manipulation"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1814,8 +2072,16 @@
       "venue_announced": "",
       "score": 12,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University of Southern California",
+        "University of Central Florida",
+        "Stony Brook University"
+      ],
+      "method_tags": [
+        "action chunking",
+        "LLM agent",
+        "VLA"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -2137,73 +2403,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-18869",
-      "source": "arxiv",
-      "title": "What Matters in Quality-Aware VLA Pretraining: A Benchmark and Empirical Study",
-      "title_zh": "质量感知VLA预训练中什么最重要：基准与实证研究",
-      "tldr_zh": "质量感知VLA预训练中，情节条件化优于行为克隆，模拟预训练提升真实任务成功率。",
-      "cover_zh": "模拟预训练让真实机器人成功率翻三倍？质量标签这样用就对了",
-      "abstract_zh": "在视觉-语言-动作（VLA）预训练中，应如何利用演示质量来提升目标任务微调后的性能？我们使用5000个自然次优的人类演示和24个目标任务，比较了加权、过滤和条件化方法在不同奖励定义和标签粒度下的效果。在每个VLA内，我们匹配演示和训练预算。额外的比较考察了预训练数据规模以及质量标签在微调和推理阶段的作用。在三个VLA上，我们发现：感知方法的情节条件化比普通行为克隆提高了平均成功率；条件化和过滤平均分别偏好情节标签和块标签，但存在模型相关的反转；在条件化预训练后，使用恒定标签微调可提高平均成功率，无论推理时使用带标签还是无标签。我们引入了AXIS-Bench来支持这些受控比较。它基于众包模拟演示构建，提供记录的对象和接触状态，以便在共享轨迹上重新计算质量标签。可重放的轨迹支持工作空间对齐的渲染和用户定义的真实世界目标任务。在我们的真实世界实验中，模拟预训练将成功率从9.6%提高到31.7%。项目页面：https://axis-bench.github.io/。",
-      "authors": [
-        "Mingxuan Yan",
-        "Litian Gong",
-        "Dihong Huang"
-      ],
-      "authors_all": [
-        "Mingxuan Yan",
-        "Litian Gong",
-        "Dihong Huang",
-        "Zhixu Li",
-        "Tianyu Zhang",
-        "Wenqian Zhang",
-        "Hefeifei Jiang",
-        "Peihao Li",
-        "Jian Zhang",
-        "Mengfei Zhao",
-        "Yikai Tang",
-        "Hai Zhai",
-        "Zehao Wang",
-        "Ruijian Liang",
-        "Yanjia Huang",
-        "Lin Shao",
-        "Changliu Liu",
-        "Kaiyu Hang",
-        "Zhiwen Fan",
-        "Masayoshi Tomizuka",
-        "Jianfei Yang",
-        "Jiachen Li"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-13",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-18869.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-18869-p2.jpg",
-        "assets/img/covers/arxiv-2610-18869-p3.jpg",
-        "assets/img/covers/arxiv-2610-18869-p4.jpg"
-      ],
-      "arxiv_id": "2610.18869",
-      "abs_url": "http://arxiv.org/abs/2610.18869v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.18869v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 9,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2610-18871",
       "source": "arxiv",
       "title": "Cepheid: Decoupling Scale from Structure for Cross-Family Motion Completion",
@@ -2240,10 +2439,21 @@
       "venue_announced": "",
       "score": 9,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
+      "institutions": [
+        "National Yang Ming Chiao Tung University",
+        "Department of Computer Science and Information Engineering, National Taiwan University"
+      ],
+      "method_tags": [
+        "motion completion",
+        "harmonic extension",
+        "zero-shot cross-family"
+      ],
+      "platform": [
+        "Franka"
+      ],
+      "sim_stack": [
+        "Isaac Lab"
+      ],
       "method_family": "",
       "real_robot": "",
       "training_summary": "",
@@ -2288,12 +2498,18 @@
       "venue_announced": "",
       "score": 9,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "CSIR-Central Mechanical Engineering Research Institute"
+      ],
+      "method_tags": [
+        "visuo-inertial",
+        "terrain classification",
+        "gait phase estimation"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -2437,62 +2653,6 @@
       "arxiv_id": "2610.18604",
       "abs_url": "http://arxiv.org/abs/2610.18604v1",
       "pdf_url": "https://arxiv.org/pdf/2610.18604v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-18867",
-      "source": "arxiv",
-      "title": "EmbodiedEvo: Self-improving Coding Agents for Physical Intelligence",
-      "title_zh": "EmbodiedEvo：面向物理智能的自改进编程智能体",
-      "tldr_zh": "EmbodiedEvo让编程智能体在物理任务中自改进，复用技能与课程，降低执行成本。",
-      "cover_zh": "物理任务总翻车？这个编程智能体竟能自己进化技能！",
-      "abstract_zh": "将通用智能体引入物理世界需要一种可执行的物理智能表示。与直接将观察和语言指令映射到动作的视觉-语言-动作（VLA）模型相比，代码使控制逻辑显式且可复用。代码不仅可以作为策略表示，还可以作为智能体解决任务的工作空间。智能体无需遵循规划、执行和验证的预设流程，而是可以自主检查状态、修改并执行代码，并利用反馈选择下一步。这种SWE式循环在数字环境中的成功促使将其扩展到物理任务。然而，物理执行仍然容易出现反复失败。为了保留和提炼经验以供后续场景使用，我们引入了EmbodiedEvo，其中编程智能体通过在单个Playground场景上的反馈来进化可复用的技能和课程，然后冻结所得的执行框架以用于多样化的新场景。在RoboDojo-Sim上，EmbodiedEvo取得了44.48的平均分和37.82%的成功率，超越了所有官方验证结果。配对测试显示，在依赖记忆的任务上收益最大，并成功复用协调过程，而精细接触控制仍然困难。来自更强模型的经验也能改进较弱的执行器：Astra的经验使Sol和Luna的成功率分别比无经验时提高了8.86和5.50个百分点。与原始交互历史相比，技能和课程在任务性能相当的情况下，执行成本降低了53.0%。",
-      "authors": [
-        "Wenyi Li",
-        "Yizhe Chi",
-        "Youjie Zheng"
-      ],
-      "authors_all": [
-        "Wenyi Li",
-        "Yizhe Chi",
-        "Youjie Zheng",
-        "Chunyu Liu",
-        "Xiaoqiu Wang",
-        "Mingju Gao",
-        "Zheng Jiang",
-        "Deyao Hong",
-        "Calvin Xiao",
-        "Kaisen Yang",
-        "Qinhuai Na"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-13",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-18867.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-18867-p2.jpg",
-        "assets/img/covers/arxiv-2610-18867-p3.jpg",
-        "assets/img/covers/arxiv-2610-18867-p4.jpg"
-      ],
-      "arxiv_id": "2610.18867",
-      "abs_url": "http://arxiv.org/abs/2610.18867v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.18867v1",
       "venue": "",
       "venue_announced": "",
       "score": 6,
