@@ -38,10 +38,12 @@
         "Boston Dynamics"
       ],
       "method_tags": [],
-      "platform": [],
+      "platform": [
+        "Atlas"
+      ],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [
         {
@@ -54,6 +56,227 @@
       ],
       "github": {},
       "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-20609",
+      "source": "arxiv",
+      "title": "SafeDriveVLA: Navigation-Conditioned World Model Dreaming for Conflict-Aware End-to-End Autonomous Driving",
+      "title_zh": "SafeDriveVLA：面向冲突感知端到端自动驾驶的导航条件世界模型 dreaming",
+      "tldr_zh": "提出SafeDriveVLA，通过导航条件世界模型预测合规模式，提升安全性与语言跟随。",
+      "cover_zh": "导航指令也能‘做梦’？新VLA模型让冲突感知更安全",
+      "abstract_zh": "视觉-语言-动作（VLA）模型在自动驾驶领域正受到关注，它们继承了大语言模型（LLM）的常识先验，并将导航接口从固定指令集扩展为自由形式的自然语言指令。然而，这种开放式接口暴露了新的脆弱面：分心的驾驶员可能发出在当前场景下不安全的指令，而恶意用户可能故意发出危险指令。我们提出了首个同时评估导航跟随与冲突感知以及对抗鲁棒性的基准套件。现有 VLA 模型在两方面均表现不足：SimLingo 在闭环中未能完成任何语言指令的变道，且所有模型在冲突信号下性能急剧下降。我们提出了 SafeDriveVLA，这是首个驾驶 VLA，它（1）显式预测三级导航合规模式，将冲突推理与动作生成解耦；（2）使用导航条件世界模型 dreaming 来辅助该预测。与先前基于专家或规划动作展开的世界模型不同，我们的模型 dreaming 严格遵循导航信号，展示何时跟随是安全的。SafeDriveVLA 在 Bench2Drive 上达到 88.16 驾驶分数（DS）和 68.64% 成功率（SR），相比最佳 SimLingo 变体，闭环语言跟随提升 49.3%，并将不安全指令下的碰撞从 60 次减少到 38 次。视频演示可在项目页面获取。",
+      "authors": [
+        "Shaoyuan Xie",
+        "Zihan Zhang",
+        "Jingxuan Wang"
+      ],
+      "authors_all": [
+        "Shaoyuan Xie",
+        "Zihan Zhang",
+        "Jingxuan Wang",
+        "Jiashu Qu",
+        "Xiaoqing Liang",
+        "Lingdong Kong",
+        "Junchi Lu",
+        "Henrik I. Christensen",
+        "Qi Alfred Chen"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-14",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ NUS"
+        },
+        {
+          "kind": "venue",
+          "label": "🎓 CoRL 2026"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-20609.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-20609-p2.jpg",
+        "assets/img/covers/arxiv-2610-20609-p3.jpg",
+        "assets/img/covers/arxiv-2610-20609-p4.jpg"
+      ],
+      "arxiv_id": "2610.20609",
+      "abs_url": "http://arxiv.org/abs/2610.20609v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.20609v1",
+      "venue": "CoRL 2026",
+      "venue_announced": "",
+      "score": 52,
+      "judge": {},
+      "institutions": [
+        "UC Irvine",
+        "UC San Diego",
+        "University of Cincinnati",
+        "National University of Singapore"
+      ],
+      "method_tags": [
+        "VLA",
+        "World Model",
+        "Autonomous Driving"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-20904",
+      "source": "arxiv_discover",
+      "title": "EgoJEPA: Beyond Retargeting for Dexterous Manipulation from Egocentric Videos",
+      "title_zh": "EgoJEPA：超越重定向，从第一人称视频学习灵巧操作",
+      "tldr_zh": "EgoJEPA 无需重定向，从第一人称视频学习灵巧操作，成功率更高且成本更低。",
+      "cover_zh": "不用重定向！EgoJEPA 让机器人直接从人类视频学灵巧操作",
+      "abstract_zh": "第一人称人类视频为昂贵的机器人演示提供了一种可扩展的替代方案，但将其操作先验迁移到机器人控制仍具挑战。常用的基于重定向的方法通过手工几何映射将人类手腕和手指姿态转换为特定本体的动作命令。然而，这种映射需要针对不同本体进行细致重新校准，并存在将手部跟踪误差传播到下游机器人控制流程的风险。为此，我们提出 EgoJEPA，一个三阶段框架，无需基于规则的人到机器人重定向，从第一人称人类视频中学习本体无关的表征：1）人类动作预训练通过以手部运动差异为条件的 JEPA 风格视觉预测，学习效果感知的潜在动作；2）基于潜在动作的世界建模联合预测未来视觉动态和潜在动作，将人类先验预训练与机器人特定控制参数化解耦；3）本体特定调优通过轻量级动作适配器将预训练模型适配到多种机器人。在三个机器人本体上的五个真实世界操作任务实验证明了 EgoJEPA 的有效性和高效性。在域外评估中，它实现了 74% 的平均成功率，而重定向基线为 65%，同时将跨本体累计挂钟成本降低了 47.2%，从 743.2 小时降至 392.7 小时。",
+      "authors": [
+        "Meng Cao",
+        "Can Zhao",
+        "Jinjie Wei"
+      ],
+      "authors_all": [
+        "Meng Cao",
+        "Can Zhao",
+        "Jinjie Wei",
+        "Haonan Zhao",
+        "Yulong Zhang",
+        "Duo Han",
+        "Xiaofan Li",
+        "Ziwu Song",
+        "Rongtao Xu",
+        "Ruyi Gan",
+        "Hao Wang",
+        "Qian Wang",
+        "Daolin Ma",
+        "Ian Reid",
+        "Xiaodan Liang"
+      ],
+      "primary_category": "",
+      "published": "2026-10-14",
+      "channels": [
+        "loco-manip-wbc",
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ SJTU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-20904.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-20904-p2.jpg",
+        "assets/img/covers/arxiv-2610-20904-p3.jpg",
+        "assets/img/covers/arxiv-2610-20904-p4.jpg"
+      ],
+      "arxiv_id": "2610.20904",
+      "abs_url": "http://arxiv.org/abs/2610.20904v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.20904v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "Mohamed bin Zayed University of Artificial Intelligence",
+        "Shanghai Jiao Tong University",
+        "X Square Robot",
+        "Xense Robotics"
+      ],
+      "method_tags": [
+        "JEPA",
+        "world model",
+        "cross-embodiment transfer"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "llm_discover"
+      ]
+    },
+    {
+      "id": "arxiv-2610-23982",
+      "source": "arxiv_discover",
+      "title": "Time-JEPA: Grounding Video World Models with Physical Time Series",
+      "title_zh": "Time-JEPA：用物理时间序列为视频世界模型提供物理基础",
+      "tldr_zh": "Time-JEPA用物理时间序列微调视频世界模型，提升物理理解。",
+      "cover_zh": "物理时间序列加持，视频世界模型竟能预判未来？",
+      "abstract_zh": "视频世界模型通过预测缺失或未来内容来学习视觉环境如何演变。然而，物理状态信息可以为预测环境演变提供有用的上下文。先前的工作通过不同机制纳入这一信息：领域特定的物理定律会使多领域训练复杂化，而对单帧或帧对的监督对物理状态如何随时间演变的关注有限。我们提出 Time-JEPA，它使用低维、时间对齐的物理时间序列作为辅助监督来微调视频世界模型。物理时间序列将视频表示与相应时间位置上的物理状态联系起来，鼓励模型保留物理状态如何演变的信息。在自动驾驶、机器人操作和人体运动等多个领域中，Time-JEPA 在条件分布偏移和状态变量分布偏移下，均优于匹配的视频微调对照组，改善了当前状态解码、多步未来状态预测和运动学重建。多领域训练在所有三项任务上均比匹配的单领域训练带来总体增益。外部评估进一步表明，时间序列监督提高了对物理异常的敏感性以及对物理交互的表示能力，包括在未见场景中。在第二个视频骨干网络上的总体增益表明该方法可以应用于更多骨干网络。这些结果表明，物理时间序列有助于视频世界模型更好地理解物理世界。",
+      "authors": [
+        "Shenyi Li",
+        "Ziyang Zhang",
+        "Wen Wu"
+      ],
+      "authors_all": [
+        "Shenyi Li",
+        "Ziyang Zhang",
+        "Wen Wu",
+        "Ming Liu",
+        "Chao Zhang"
+      ],
+      "primary_category": "",
+      "published": "2026-10-14",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ 上海 AI Lab"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-23982.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-23982-p2.jpg",
+        "assets/img/covers/arxiv-2610-23982-p3.jpg",
+        "assets/img/covers/arxiv-2610-23982-p4.jpg"
+      ],
+      "arxiv_id": "2610.23982",
+      "abs_url": "http://arxiv.org/abs/2610.23982v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.23982v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "Harbin Institute of Technology",
+        "Tsinghua University",
+        "Shanghai Artificial Intelligence Laboratory"
+      ],
+      "method_tags": [
+        "World Model",
+        "JEPA",
+        "physical time series supervision"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "llm_discover"
+      ]
     },
     {
       "id": "arxiv-2610-20606",
@@ -384,72 +607,22 @@
       "venue_announced": "",
       "score": 27,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
+      "institutions": [
+        "Northeastern University",
+        "University of California, Riverside",
+        "Georgia Institute of Technology"
+      ],
+      "method_tags": [
+        "Hierarchical Residual Learning",
+        "Reinforcement Learning",
+        "Human-in-the-Loop Fine-Tuning"
+      ],
+      "platform": [
+        "TIAGo++"
+      ],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-20609",
-      "source": "arxiv",
-      "title": "SafeDriveVLA: Navigation-Conditioned World Model Dreaming for Conflict-Aware End-to-End Autonomous Driving",
-      "title_zh": "SafeDriveVLA：面向冲突感知端到端自动驾驶的导航条件世界模型 dreaming",
-      "tldr_zh": "提出SafeDriveVLA，通过导航条件世界模型预测合规模式，提升安全性与语言跟随。",
-      "cover_zh": "导航指令也能‘做梦’？新VLA模型让冲突感知更安全",
-      "abstract_zh": "视觉-语言-动作（VLA）模型在自动驾驶领域正受到关注，它们继承了大语言模型（LLM）的常识先验，并将导航接口从固定指令集扩展为自由形式的自然语言指令。然而，这种开放式接口暴露了新的脆弱面：分心的驾驶员可能发出在当前场景下不安全的指令，而恶意用户可能故意发出危险指令。我们提出了首个同时评估导航跟随与冲突感知以及对抗鲁棒性的基准套件。现有 VLA 模型在两方面均表现不足：SimLingo 在闭环中未能完成任何语言指令的变道，且所有模型在冲突信号下性能急剧下降。我们提出了 SafeDriveVLA，这是首个驾驶 VLA，它（1）显式预测三级导航合规模式，将冲突推理与动作生成解耦；（2）使用导航条件世界模型 dreaming 来辅助该预测。与先前基于专家或规划动作展开的世界模型不同，我们的模型 dreaming 严格遵循导航信号，展示何时跟随是安全的。SafeDriveVLA 在 Bench2Drive 上达到 88.16 驾驶分数（DS）和 68.64% 成功率（SR），相比最佳 SimLingo 变体，闭环语言跟随提升 49.3%，并将不安全指令下的碰撞从 60 次减少到 38 次。视频演示可在项目页面获取。",
-      "authors": [
-        "Shaoyuan Xie",
-        "Zihan Zhang",
-        "Jingxuan Wang"
-      ],
-      "authors_all": [
-        "Shaoyuan Xie",
-        "Zihan Zhang",
-        "Jingxuan Wang",
-        "Jiashu Qu",
-        "Xiaoqing Liang",
-        "Lingdong Kong",
-        "Junchi Lu",
-        "Henrik I. Christensen",
-        "Qi Alfred Chen"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-14",
-      "channels": [
-        "manipulation",
-        "world-model"
-      ],
-      "badges": [
-        {
-          "kind": "venue",
-          "label": "🎓 CoRL 2026"
-        }
-      ],
-      "cover_image": "assets/img/covers/arxiv-2610-20609.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-20609-p2.jpg",
-        "assets/img/covers/arxiv-2610-20609-p3.jpg",
-        "assets/img/covers/arxiv-2610-20609-p4.jpg"
-      ],
-      "arxiv_id": "2610.20609",
-      "abs_url": "http://arxiv.org/abs/2610.20609v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.20609v1",
-      "venue": "CoRL 2026",
-      "venue_announced": "",
-      "score": 27,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -848,70 +1021,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-20904",
-      "source": "arxiv_discover",
-      "title": "EgoJEPA: Beyond Retargeting for Dexterous Manipulation from Egocentric Videos",
-      "title_zh": "EgoJEPA：超越重定向，从第一人称视频学习灵巧操作",
-      "tldr_zh": "EgoJEPA 无需重定向，从第一人称视频学习灵巧操作，成功率更高且成本更低。",
-      "cover_zh": "不用重定向！EgoJEPA 让机器人直接从人类视频学灵巧操作",
-      "abstract_zh": "第一人称人类视频为昂贵的机器人演示提供了一种可扩展的替代方案，但将其操作先验迁移到机器人控制仍具挑战。常用的基于重定向的方法通过手工几何映射将人类手腕和手指姿态转换为特定本体的动作命令。然而，这种映射需要针对不同本体进行细致重新校准，并存在将手部跟踪误差传播到下游机器人控制流程的风险。为此，我们提出 EgoJEPA，一个三阶段框架，无需基于规则的人到机器人重定向，从第一人称人类视频中学习本体无关的表征：1）人类动作预训练通过以手部运动差异为条件的 JEPA 风格视觉预测，学习效果感知的潜在动作；2）基于潜在动作的世界建模联合预测未来视觉动态和潜在动作，将人类先验预训练与机器人特定控制参数化解耦；3）本体特定调优通过轻量级动作适配器将预训练模型适配到多种机器人。在三个机器人本体上的五个真实世界操作任务实验证明了 EgoJEPA 的有效性和高效性。在域外评估中，它实现了 74% 的平均成功率，而重定向基线为 65%，同时将跨本体累计挂钟成本降低了 47.2%，从 743.2 小时降至 392.7 小时。",
-      "authors": [
-        "Meng Cao",
-        "Can Zhao",
-        "Jinjie Wei"
-      ],
-      "authors_all": [
-        "Meng Cao",
-        "Can Zhao",
-        "Jinjie Wei",
-        "Haonan Zhao",
-        "Yulong Zhang",
-        "Duo Han",
-        "Xiaofan Li",
-        "Ziwu Song",
-        "Rongtao Xu",
-        "Ruyi Gan",
-        "Hao Wang",
-        "Qian Wang",
-        "Daolin Ma",
-        "Ian Reid",
-        "Xiaodan Liang"
-      ],
-      "primary_category": "",
-      "published": "2026-10-14",
-      "channels": [
-        "loco-manip-wbc",
-        "manipulation",
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-20904.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-20904-p2.jpg",
-        "assets/img/covers/arxiv-2610-20904-p3.jpg",
-        "assets/img/covers/arxiv-2610-20904-p4.jpg"
-      ],
-      "arxiv_id": "2610.20904",
-      "abs_url": "http://arxiv.org/abs/2610.20904v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.20904v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": [
-        "llm_discover"
-      ]
-    },
-    {
       "id": "arxiv-2610-20968",
       "source": "arxiv_discover",
       "title": "SOMA: Stack-of-Objects Manipulation using a Quadruped Robot",
@@ -950,64 +1059,17 @@
       "score": 20,
       "judge": {},
       "institutions": [],
-      "method_tags": [],
-      "platform": [],
+      "method_tags": [
+        "hierarchical reinforcement learning",
+        "sim-to-real",
+        "whole-body non-prehensile manipulation"
+      ],
+      "platform": [
+        "Unitree Go1"
+      ],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": [
-        "llm_discover"
-      ]
-    },
-    {
-      "id": "arxiv-2610-23982",
-      "source": "arxiv_discover",
-      "title": "Time-JEPA: Grounding Video World Models with Physical Time Series",
-      "title_zh": "Time-JEPA：用物理时间序列为视频世界模型提供物理基础",
-      "tldr_zh": "Time-JEPA用物理时间序列微调视频世界模型，提升物理理解。",
-      "cover_zh": "物理时间序列加持，视频世界模型竟能预判未来？",
-      "abstract_zh": "视频世界模型通过预测缺失或未来内容来学习视觉环境如何演变。然而，物理状态信息可以为预测环境演变提供有用的上下文。先前的工作通过不同机制纳入这一信息：领域特定的物理定律会使多领域训练复杂化，而对单帧或帧对的监督对物理状态如何随时间演变的关注有限。我们提出 Time-JEPA，它使用低维、时间对齐的物理时间序列作为辅助监督来微调视频世界模型。物理时间序列将视频表示与相应时间位置上的物理状态联系起来，鼓励模型保留物理状态如何演变的信息。在自动驾驶、机器人操作和人体运动等多个领域中，Time-JEPA 在条件分布偏移和状态变量分布偏移下，均优于匹配的视频微调对照组，改善了当前状态解码、多步未来状态预测和运动学重建。多领域训练在所有三项任务上均比匹配的单领域训练带来总体增益。外部评估进一步表明，时间序列监督提高了对物理异常的敏感性以及对物理交互的表示能力，包括在未见场景中。在第二个视频骨干网络上的总体增益表明该方法可以应用于更多骨干网络。这些结果表明，物理时间序列有助于视频世界模型更好地理解物理世界。",
-      "authors": [
-        "Shenyi Li",
-        "Ziyang Zhang",
-        "Wen Wu"
-      ],
-      "authors_all": [
-        "Shenyi Li",
-        "Ziyang Zhang",
-        "Wen Wu",
-        "Ming Liu",
-        "Chao Zhang"
-      ],
-      "primary_category": "",
-      "published": "2026-10-14",
-      "channels": [
-        "manipulation",
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-23982.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-23982-p2.jpg",
-        "assets/img/covers/arxiv-2610-23982-p3.jpg",
-        "assets/img/covers/arxiv-2610-23982-p4.jpg"
-      ],
-      "arxiv_id": "2610.23982",
-      "abs_url": "http://arxiv.org/abs/2610.23982v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.23982v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1193,7 +1255,9 @@
       "score": 18,
       "judge": {},
       "institutions": [],
-      "method_tags": [],
+      "method_tags": [
+        "世界模型"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1353,8 +1417,14 @@
       "venue_announced": "",
       "score": 17,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University of Stirling"
+      ],
+      "method_tags": [
+        "Reinforcement Learning",
+        "Co4 architecture",
+        "Transformer baseline"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1404,12 +1474,20 @@
       "venue_announced": "",
       "score": 17,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
+      "institutions": [
+        "Georgia Institute of Technology"
+      ],
+      "method_tags": [
+        "Robust Adaptive Model Predictive Control",
+        "System-Level Synthesis",
+        "GPU-accelerated solver"
+      ],
+      "platform": [
+        "Crazyflie"
+      ],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1894,11 +1972,15 @@
       "score": 14,
       "judge": {},
       "institutions": [],
-      "method_tags": [],
+      "method_tags": [
+        "trajectory optimization",
+        "augmented Lagrangian",
+        "contact-constrained optimal control"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -2103,12 +2185,21 @@
       "venue_announced": "",
       "score": 12,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
+      "institutions": [
+        "Purdue University",
+        "DEVCOM Army Research Laboratory"
+      ],
+      "method_tags": [
+        "Vision-Language",
+        "Zero-Shot",
+        "6DoF Grasping"
+      ],
+      "platform": [
+        "Franka Research 3"
+      ],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
