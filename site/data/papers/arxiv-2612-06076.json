@@ -1,0 +1,92 @@
+{
+  "id": "arxiv-2612-06076",
+  "source": "arxiv",
+  "title": "Exploration through Splicing",
+  "title_zh": "通过拼接进行探索",
+  "abstract": "Generative robot policies and planners are fit to demonstrations, so sampling them mostly returns paths close to the ones they were shown, even when other valid paths would serve the task better. We propose splicing, a training-free operator that cuts several sampled paths where they meet and joins the pieces into new paths that the model never sampled. Splicing comes with a small algebra that keeps every joined path executable (matching poses, velocities and gripper states, and closing the residual gap at the seam), exact graph searches that select the fewest-step or the most-progress recombination, and a smoothing operator for the abrupt speed changes that seams introduce. We apply the same operator to a vision-language-action model, a world-model planner and two diffusion planners. On $π_{0.5}$ RoboCasa, the time-optimal splice with smoothing raises success by 5.6 percentage points (95\\% CI $\\pm$3.7) and shortens successful episodes by 31\\%. On the giant PointMaze of OGBench, splicing the diffusion planner's own segments under its own score raises success by 11.3 points (95\\% CI $\\pm$5.5), and the gain persists when four times as many candidates are sampled. On arm motion planning among unseen obstacles, splicing 100 diffusion samples solves 13.3 points more problems than the best of the same samples (95\\% CI $\\pm$5.8) and loses none. Because splicing acts on the path, it composes with methods that act on the timing of a path, such as training-free speed-up: splicing before a speed-up raises success by up to 8.5 points (95\\% CI $\\pm$3.8), against 5.9 for the speed-up alone, and shortens successful episodes by a further 15\\% to 20\\%. Where the candidates differ little, as among the final elites of a world-model planner, the gains are smaller (up to 2.3 points, 95\\% CI $\\pm$2.2).",
+  "abstract_zh": "生成式机器人策略和规划器拟合于演示，因此采样它们大多返回接近所示路径的路径，即使其他有效路径更适合任务。我们提出拼接，一种无需训练的算子，它在多个采样路径相交处切割并连接片段，形成模型从未采样的新路径。拼接附带一个小代数，保持每个连接路径可执行（匹配姿态、速度和夹爪状态，并闭合接缝处的残余间隙），精确图搜索选择最少步数或最大进度的重组，以及平滑算子处理接缝引入的突然速度变化。我们将同一算子应用于视觉-语言-动作模型、世界模型规划器和两个扩散规划器。在 $π_{0.5}$ RoboCasa 上，带平滑的时间最优拼接将成功率提高 5.6 个百分点（95\\% CI $±$3.7），并将成功回合缩短 31\\%。在 OGBench 的巨大 PointMaze 上，在扩散规划器自身评分下拼接其自身片段将成功率提高 11.3 点（95\\% CI $±$5.5），且当采样四倍候选时增益持续。在未见障碍物间的机械臂运动规划中，拼接 100 个扩散样本比相同样本中的最佳者多解决 13.3 点问题（95\\% CI $±$5.8）且无损失。因为拼接作用于路径，它与作用于路径时序的方法（如无训练加速）组合：加速前拼接将成功率提高多达 8.5 点（95\\% CI $±$3.8），而单独加速为 5.9，并将成功回合进一步缩短 15\\% 至 20\\%。在候选差异很小的地方，如世界模型规划器的最终精英中，增益较小（多达 2.3 点，95\\% CI $±$2.2）。",
+  "tldr_zh": "无需训练的路径拼接算子，组合采样路径提升机器人规划成功率。",
+  "cover_zh": "采样路径太保守？拼接一下，成功率直接涨！",
+  "authors": [
+    {
+      "name": "Itay Hazan",
+      "affiliation": ""
+    },
+    {
+      "name": "Lior Wolf",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO"
+  ],
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "arxiv_id": "2612.06076",
+  "pdf_url": "https://arxiv.org/pdf/2612.06076v1",
+  "abs_url": "http://arxiv.org/abs/2612.06076v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-06076.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-06076-p2.jpg",
+    "assets/img/covers/arxiv-2612-06076-p3.jpg",
+    "assets/img/covers/arxiv-2612-06076-p4.jpg"
+  ],
+  "channels": [
+    "manipulation"
+  ],
+  "badges": [
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 10,
+  "source_tags": [],
+  "score": 19,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 6,
+      "hint": "频道关键词命中 2 个（vision-language-action、robocasa）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 1 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 10 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "manipulation",
+    "reason": "提出免训练路径拼接算子，在π0.5 VLA、世界模型规划器与扩散规划器上验证，提升操作成功率，方法通用且实验扎实。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "Tel Aviv University"
+  ],
+  "method_tags": [
+    "Diffusion Policy",
+    "VLA",
+    "World Model"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

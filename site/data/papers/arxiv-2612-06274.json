@@ -1,0 +1,110 @@
+{
+  "id": "arxiv-2612-06274",
+  "source": "arxiv",
+  "title": "Clay4D: A Video Dataset of Whole-Body and Hand Interactions with Deforming Clay",
+  "title_zh": "Clay4D：一个包含全身与手部交互及变形黏土的视频数据集",
+  "abstract": "Reconstructing pottery making requires tracking the potter's whole-body and hand movements alongside the changing shape of the clay. This is challenging because the hands occlude the very regions of clay being deformed, while the clay's continuous deformation makes it difficult to attach markers that remain fixed relative to the material without interfering with the shaping process. Developing and evaluating reconstruction methods therefore requires data that jointly capture body motion, detailed hand movements, and evolving clay geometry, which no existing dataset provides. To address this gap, we introduce Clay4D, a multi-view ego-exo dataset of wheel-thrown pottery, together with a markerless annotation pipeline that reconstructs the body, both hands, and clay in a shared metric frame. Clay4D contains 8 complete shaping sessions (165 sequences, 2.2 hours), recorded by 17 synchronized, calibrated exo cameras and Aria glasses, with SMPL-X body and hand annotations and time-varying clay surfaces. Our pipeline first fits SMPL-X across views and refines hand geometry through multi-view triangulation. We then leverage the reconstructed hands to guide clay reconstruction through multi-view volumetric fusion, which recovers clay occupancy across views while excluding hand-occupied regions. Finally, we aggregate occupancy across time and exploit the rotational symmetry of wheel-thrown clay to fit parametric surfaces of revolution, yielding complete and temporally consistent clay geometry. We benchmark existing monocular hand, object, and hand-object reconstruction methods on Clay4D, highlighting their limitations in reconstructing hand motion and clay deformation during shaping.",
+  "abstract_zh": "重建陶器制作过程需要同时追踪陶艺师的全身和手部运动以及黏土形状的变化。这极具挑战性，因为手部会遮挡正在变形的黏土区域，而黏土的连续变形使得难以在不干扰成型过程的情况下附着相对于材料固定的标记。因此，开发和评估重建方法需要能够同时捕捉身体运动、详细手部运动和黏土几何演变的数据，而现有数据集均无法提供。为此，我们推出了Clay4D，一个多视角自我中心与外部中心结合的轮制陶器数据集，以及一个无标记标注流程，可在共享度量框架中重建身体、双手和黏土。Clay4D包含8个完整的成型会话（165个序列，2.2小时），由17个同步校准的外部相机和Aria眼镜记录，并带有SMPL-X身体和手部标注以及时变黏土表面。我们的流程首先跨视角拟合SMPL-X，并通过多视角三角测量细化手部几何。然后，我们利用重建的手部通过多视角体积融合指导黏土重建，该融合在排除手部占据区域的同时恢复跨视角的黏土占据情况。最后，我们聚合时间上的占据情况，并利用轮制黏土的旋转对称性拟合参数化旋转曲面，从而获得完整且时间一致的黏土几何。我们在Clay4D上对现有的单目手部、物体和手-物体重建方法进行了基准测试，突出了它们在重建成型过程中的手部运动和黏土变形方面的局限性。",
+  "tldr_zh": "提出Clay4D数据集与无标记流程，联合重建陶艺师全身、手部与变形黏土。",
+  "cover_zh": "手挡住黏土也能重建？这个数据集让陶艺动作全捕捉",
+  "authors": [
+    {
+      "name": "Zhewen Zheng",
+      "affiliation": ""
+    },
+    {
+      "name": "Simon Minami",
+      "affiliation": ""
+    },
+    {
+      "name": "Jyun-Ting Song",
+      "affiliation": ""
+    },
+    {
+      "name": "Nicolás Ugrinovic",
+      "affiliation": ""
+    },
+    {
+      "name": "Dina El-Zanfaly",
+      "affiliation": ""
+    },
+    {
+      "name": "Xiaoxuan Ma",
+      "affiliation": ""
+    },
+    {
+      "name": "Kris Kitani",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.CV",
+  "categories": [
+    "cs.CV"
+  ],
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "arxiv_id": "2612.06274",
+  "pdf_url": "https://arxiv.org/pdf/2612.06274v1",
+  "abs_url": "http://arxiv.org/abs/2612.06274v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-06274.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-06274-p2.jpg",
+    "assets/img/covers/arxiv-2612-06274-p3.jpg",
+    "assets/img/covers/arxiv-2612-06274-p4.jpg"
+  ],
+  "channels": [
+    "loco-manip-wbc"
+  ],
+  "badges": [
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 22,
+  "source_tags": [],
+  "score": 22,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 9,
+      "hint": "频道关键词命中 3 个（whole-body、smpl、smpl-x）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 1 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 22 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "manipulation",
+    "reason": "多视角全身+手+形变黏土数据集与标注管线，属操作/手物重建方向，对IL与重建研究有参考价值。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [],
+  "method_tags": [
+    "SMPL-X fitting",
+    "multi-view volumetric fusion",
+    "hand-object reconstruction"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

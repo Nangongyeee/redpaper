@@ -498,6 +498,225 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2610-22932",
+      "source": "arxiv_discover",
+      "title": "Ego2Contact: Predicting Touch from Egocentric Human Video for Contact-Rich Robot Manipulation",
+      "title_zh": "Ego2Contact：从第一人称人类视频预测触觉，用于接触丰富的机器人操作",
+      "tldr_zh": "从人类视频学习触觉先验，迁移至机器人手，提升接触丰富操作。",
+      "cover_zh": "人类视频学触觉｜机器人操作直接开挂",
+      "abstract_zh": "接触位置和交互力对于接触丰富的机器人操作至关重要，但仅凭视觉往往难以明确。在机器人上测量这些信息需要专门的触觉硬件和平台特定的数据收集，这导致机器人触觉数据稀缺。人类第一人称视频更容易扩展，但缺乏触觉。最近，通过将第一人称记录与触觉手套测量配对训练的预测器，可以仅从视频预测这种缺失的信号。然而，这些预测器仅限于人手，而人手在外观和触觉布局上与机器人手不同。我们提出了 Ego2Contact，它从人类交互中学习视觉-触觉先验，并将其迁移到机器人手。其预测器融合时间场景上下文与手部局部视觉特征，从 RGB 视频推断双手触觉场。解剖区域对应关系将不同的机器人触觉布局与预测器的规范网格对齐，将机器人测量转化为微调目标，并将预测转化为策略输入。Ego2Contact 在人类数据（包括未见物体）和适应后的机器人数据上均优于先前的触觉预测器。适应后的预测器为模拟强化学习和真实机器人策略后训练提供触觉输入。在模拟中，使用预测触觉的策略优于无触觉基线，并恢复了部分真实触觉传感的益处。这些结果表明，人类学习的触觉先验可以在直接触觉传感有限时提供触觉。",
+      "authors": [
+        "Qianqian Yang",
+        "Dayou Li",
+        "Bangya Liu"
+      ],
+      "authors_all": [
+        "Qianqian Yang",
+        "Dayou Li",
+        "Bangya Liu",
+        "Zihao Zhu",
+        "Nuo Chen",
+        "Siyuan Xu",
+        "Hezhen Hu",
+        "Chen Yu",
+        "Rebecca Friesen",
+        "Minghui Zheng",
+        "Cynthia Hipwell",
+        "Xiaoning Qian",
+        "Kenji Shimada",
+        "Zhiwen Fan"
+      ],
+      "primary_category": "",
+      "published": "2026-10-16",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ CMU RI"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-22932.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-22932-p2.jpg",
+        "assets/img/covers/arxiv-2610-22932-p3.jpg",
+        "assets/img/covers/arxiv-2610-22932-p4.jpg"
+      ],
+      "arxiv_id": "2610.22932",
+      "abs_url": "http://arxiv.org/abs/2610.22932v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.22932v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 40,
+      "judge": {},
+      "institutions": [
+        "Carnegie Mellon University",
+        "Texas A&M University",
+        "UW-Madison",
+        "UT Austin"
+      ],
+      "method_tags": [
+        "visual-tactile prior transfer",
+        "reinforcement learning",
+        "policy post-training"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "llm_discover"
+      ]
+    },
+    {
+      "id": "arxiv-2610-23123",
+      "source": "arxiv",
+      "title": "GRASP: Global-Local Representation Alignment and Spatial-Physical Grounding for Bimanual Robotic Manipulation",
+      "title_zh": "GRASP：面向双臂机器人操作的全局-局部表示对齐与空间-物理基础",
+      "tldr_zh": "提出训练阶段先验注入框架，提升双臂机器人操作性能。",
+      "cover_zh": "关节空间损失忽略物理后果？这个框架让双臂机器人操作更精准",
+      "abstract_zh": "直接回归关节空间动作的视觉-语言-动作（VLA）模型避免了逆运动学的部署成本。然而，其训练目标仍与任务成功不一致，因为关节空间损失忽略了关节误差的不平等物理后果，且视觉条件缺乏对双手-物体交互区域的明确关注。为解决这些问题，我们提出了一种用于细粒度双臂操作的训练阶段先验注入框架。首先，基于物理的流匹配损失通过可微分前向运动学（FK）映射每个噪声水平下的隐式干净动作估计，并监督得到的工具中心点（TCP）位姿和臂间相对位姿，采用有界噪声水平加权以补偿梯度衰减。其次，我们引入了一个全局预测查询组，通过未来帧特征预测从冻结的DINOv3教师中蒸馏，以及一个在注意力层面由Grounding DINO监督的局部交互查询。两个教师在推理时均被移除，部署流程为标准关节空间流策略，仅添加学习到的查询路径。在长时程双臂任务上的仿真和真实机器人实验表明，这两个先验在不同部署设置下互补。完整模型在分布内部署中表现出色，而在强视觉随机化下，蒸馏查询分支更可取。",
+      "authors": [
+        "Zeyuan Ren",
+        "Guanxun Zhao",
+        "Qi Li"
+      ],
+      "authors_all": [
+        "Zeyuan Ren",
+        "Guanxun Zhao",
+        "Qi Li",
+        "Hao Wang",
+        "Wenlong Liao",
+        "Keyi Luo",
+        "Xijing Zhang",
+        "Zhiyuan Zhang",
+        "Jingye Cui",
+        "Qibin Gu",
+        "Zhichen Wang",
+        "Yucheng Hu",
+        "Liqiao Xia",
+        "Nan Bu",
+        "Zhengde Ma",
+        "Rankun Li",
+        "Xue Yang",
+        "Wende Xie"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-16",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ SJTU"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-23123.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-23123-p2.jpg",
+        "assets/img/covers/arxiv-2610-23123-p3.jpg",
+        "assets/img/covers/arxiv-2610-23123-p4.jpg"
+      ],
+      "arxiv_id": "2610.23123",
+      "abs_url": "http://arxiv.org/abs/2610.23123v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.23123v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 40,
+      "judge": {},
+      "institutions": [
+        "COWARobot Co. Ltd",
+        "The Hong Kong Polytechnic University",
+        "Tongji University",
+        "Shanghai Jiao Tong University"
+      ],
+      "method_tags": [
+        "VLA",
+        "flow matching",
+        "distillation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-23128",
+      "source": "arxiv",
+      "title": "SCOPE: Selective Certification of Program Edits for Embodied Heuristic Learning",
+      "title_zh": "SCOPE：面向具身启发式学习的程序编辑选择性认证",
+      "tldr_zh": "SCOPE 用失败与成功执行证据选择性认证程序编辑，提升具身学习成功率。",
+      "cover_zh": "失败也是证据？SCOPE 用选择性认证让程序编辑不再翻车",
+      "abstract_zh": "具身启发式学习必须在策略适应与保留先前成功行为之间取得平衡。局部修复可能无法解决结构性失败，而更广泛的修改可能引入回归，通过重复环境交互检测这些回归代价高昂。我们提出 SCOPE（程序编辑选择性认证），它利用失败和成功的执行作为程序修订的互补证据。前沿引导的程序搜索在共享诊断图上标注执行证据，以区分有支持的进展与未解决的检查。选择性行为认证使用有状态 API 重放来恢复记录的响应和变异，检查编辑是否保留了选定的历史成功。诊断和认证反馈，辅以稀疏的环境诊断，指导跨配置的连续修复。SCOPE 在仿真和真实世界任务中均优于最强基线。在 LIBERO-PRO 和 Robosuite 上，它分别达到 80.66% 和 84.48% 的平均成功率，增益分别为 6.51 和 3.48 个百分点。我们的代码可在 https://github.com/VDIGPKU/SCOPE 获取。",
+      "authors": [
+        "Junyang Shu",
+        "Bingqing Wei",
+        "Jishuo Li"
+      ],
+      "authors_all": [
+        "Junyang Shu",
+        "Bingqing Wei",
+        "Jishuo Li",
+        "Zheqi He",
+        "Yongtao Wang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-16",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 北大"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-23128.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-23128-p2.jpg",
+        "assets/img/covers/arxiv-2610-23128-p3.jpg",
+        "assets/img/covers/arxiv-2610-23128-p4.jpg"
+      ],
+      "arxiv_id": "2610.23128",
+      "abs_url": "http://arxiv.org/abs/2610.23128v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.23128v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 39,
+      "judge": {},
+      "institutions": [
+        "Wangxuan Institute of Computer Technology, Peking University",
+        "Beijing Academy of Artificial Intelligence",
+        "VGI Labs"
+      ],
+      "method_tags": [
+        "program search",
+        "execution feedback",
+        "embodied heuristic learning"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2610-23542",
       "source": "arxiv",
       "title": "Execution Before Memory: Diagnosing Memory Failures in Video World Models",
@@ -559,6 +778,331 @@
       "sim_stack": [],
       "method_family": "",
       "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-23002",
+      "source": "arxiv",
+      "title": "Robotic Spatiotemporal Editing: A Unified Interface for Controllable Action Generation via Masked Action Reconstruction",
+      "title_zh": "机器人时空编辑：通过掩码动作重建实现可控动作生成的统一接口",
+      "tldr_zh": "提出MAP接口统一时空参考，将可控操作转化为动作修复问题。",
+      "cover_zh": "机器人动作也能像修图一样编辑？这个接口让控制更精准",
+      "abstract_zh": "生成式策略能够合成机器人行为，但通过多样化的时空参考来控制和编辑这些行为仍然具有挑战性。在现实世界中，人类意图要求机器人行为满足关于动作执行的地点、时间和方式的约束。我们的关键见解是，时空控制参考（如关键点、流、方向和关键姿态）可以被视为同一时间笛卡尔动作空间的部分规范。我们引入了 MAP（掩码动作空间）接口来统一这些动作参考，并将可控操作表述为动作修复问题。我们的修复策略（IP）重建末端执行器的缺失动作维度，结合进度引导的对齐和多掩码训练，以支持未见过的动作约束组合。我们进一步采用了一种无需训练的 RePaint 变体，在去噪过程中迭代修复动作以减少控制误差。在 ManiSkill 和 LIBERO-10 上，我们的策略分别实现了 92.67% 和 64.67% 的平均任务成功率。真实世界实验展示了时空控制，平均位置和旋转误差分别为 44.3 毫米和 7°，表明我们的策略能够使用多样化的参考来指导可执行的机器人行为。",
+      "authors": [
+        "Yanbang Li",
+        "Bu He",
+        "Yi Tian"
+      ],
+      "authors_all": [
+        "Yanbang Li",
+        "Bu He",
+        "Yi Tian",
+        "Yu-Chiao Huang",
+        "Chenyu Zhang",
+        "Ruoqu Chen",
+        "Yuanzhe Liu",
+        "Yuxiang Gao",
+        "Mengdi Xu"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-16",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-23002.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-23002-p2.jpg",
+        "assets/img/covers/arxiv-2610-23002-p3.jpg",
+        "assets/img/covers/arxiv-2610-23002-p4.jpg"
+      ],
+      "arxiv_id": "2610.23002",
+      "abs_url": "http://arxiv.org/abs/2610.23002v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.23002v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 34,
+      "judge": {},
+      "institutions": [
+        "Tsinghua University",
+        "CocoMatrix",
+        "Shanghai Qizhi Institute",
+        "UIUC"
+      ],
+      "method_tags": [
+        "action inpainting",
+        "spatiotemporal control"
+      ],
+      "platform": [],
+      "sim_stack": [
+        "ManiSkill",
+        "LIBERO-10"
+      ],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-23018",
+      "source": "arxiv",
+      "title": "VLA-Fabric: Learning Interaction for Composable Multi-Arm VLA Agents",
+      "title_zh": "VLA-Fabric：学习交互以实现可组合的多臂VLA智能体",
+      "tldr_zh": "VLA-Fabric让多臂VLA通过显式交互协调，物理任务成功率提升16-40个百分点。",
+      "cover_zh": "多臂机器人终于学会「对话」｜成功率飙升40个百分点！",
+      "abstract_zh": "视觉-语言-动作（VLA）模型正迅速扩展单个机器人所能完成的任务，然而许多真实世界的操作场景需要多只机械臂作为协调系统来运作。现有方法以不同方式组织多臂协调，包括集中式联合策略、高层任务或角色分配，以及响应队友的局部执行策略。然而，完整的动作生成VLA在动作生成过程中应如何显式地相互交互，在很大程度上仍未被探索。我们提出VLA-Fabric，它为每只机械臂组织一个完整的VLA，同时保留局部感知和动作所有权，并通过跨策略边界的学习交互实现协调。我们首先系统地研究了这种交互应发生在何处、同伴信息应如何聚合以及交互应如何学习，揭示了涵盖共享上下文、同伴特定潜在信息和动作阶段交互的互补协调功能。然后，我们在结构不同的VLA架构中重新实例化这些功能，表明协调原则并不依赖于特定的张量布局或骨干实现。最后，我们组合了三臂和四臂团队，并在仿真和物理实验中进行了评估。在所有四个物理任务上，完整交互相比独立训练的局部策略将成功率提高了16至40个百分点。总之，这些结果表明，完整VLA策略之间的显式交互为网络化具身智能提供了一条可扩展的路径。",
+      "authors": [
+        "Chenglong Zhang",
+        "Shuaijun Liu",
+        "Feiyang You"
+      ],
+      "authors_all": [
+        "Chenglong Zhang",
+        "Shuaijun Liu",
+        "Feiyang You",
+        "Shuyang Hao",
+        "Chengyu Wu",
+        "Ningxin Su"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-16",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ HKUST"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-23018.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-23018-p2.jpg",
+        "assets/img/covers/arxiv-2610-23018-p3.jpg",
+        "assets/img/covers/arxiv-2610-23018-p4.jpg"
+      ],
+      "arxiv_id": "2610.23018",
+      "abs_url": "http://arxiv.org/abs/2610.23018v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.23018v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 34,
+      "judge": {},
+      "institutions": [
+        "The Hong Kong University of Science and Technology (Guangzhou)"
+      ],
+      "method_tags": [
+        "VLA",
+        "multi-arm coordination",
+        "interaction learning"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-23053",
+      "source": "arxiv",
+      "title": "Unifying Embodied Foundation Models via a Model-to-Policy Formulation",
+      "title_zh": "通过模型到策略的公式化统一具身基础模型",
+      "tldr_zh": "提出统一概率框架，连接VLA与WAM模型到策略部署。",
+      "cover_zh": "VLA和WAM终于能统一了？这个概率框架打通预训练到部署",
+      "abstract_zh": "视觉-语言-动作（VLA）模型和世界-动作模型（WAM）已成为机器人学习与控制的有前景方法。这些模型整合了多模态感知与动作生成，但在架构、输出表示和学习目标上存在差异。本文提出一个统一的、与架构无关的具身基础模型概率公式化框架，基于随机核。该公式化包含两个关键部分：（i）我们通过条件输出分布和动作实现核来刻画具身基础模型，二者共同诱导任务条件机器人策略；（ii）我们将预训练和后训练与策略部署联系起来，容纳模型特定的预训练目标以及离线或在线后训练策略。我们为OpenVLA和DreamZero实例化了该公式化，涵盖了自回归动作令牌预测和联合视频-动作生成。",
+      "authors": [
+        "Xinyi Hong",
+        "Mingyang Ren"
+      ],
+      "authors_all": [
+        "Xinyi Hong",
+        "Mingyang Ren"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-16",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ SJTU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-23053.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-23053-p2.jpg",
+        "assets/img/covers/arxiv-2610-23053-p3.jpg",
+        "assets/img/covers/arxiv-2610-23053-p4.jpg"
+      ],
+      "arxiv_id": "2610.23053",
+      "abs_url": "http://arxiv.org/abs/2610.23053v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.23053v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 34,
+      "judge": {},
+      "institutions": [
+        "Shanghai Jiao Tong University"
+      ],
+      "method_tags": [
+        "VLA",
+        "World Model",
+        "probabilistic formulation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-23068",
+      "source": "arxiv",
+      "title": "Foundation Models for Autonomous Space Robotics: Architectures, Physical Adaptation, and Validation",
+      "title_zh": "面向自主空间机器人的基础模型：架构、物理适应与验证",
+      "tldr_zh": "综述空间机器人基础模型的架构、物理适应与验证路径。",
+      "cover_zh": "空间机器人用上基础模型？物理验证才是真门槛",
+      "abstract_zh": "空间机器人必须在陌生动力学、困难传感条件和有限人工干预机会下解读任务并行动。基础模型提供了可复用的感知与行为知识，但其价值取决于这些知识如何到达物理执行端。这篇批判性综述沿着空间特定需求，贯穿感知、预测、规划与行动，直至部署与验证，重点关注轨道操作与接近操作。地面比较确立了特定预训练阶段和模型接口的优势；它们向空间动力学和受限星上运行的迁移仍未得到充分测试。事件相机在强光照对比下提供及时的运动观测，而脉冲神经网络提供了稀疏局部计算的可能途径。我们考察传感器退化、状态估计和计算选择如何影响反馈与恢复。更高的动作吞吐量未必带来更新的反馈；更低的处理器功耗也可能与更高的单次推理能耗共存。我们将验证组织为迭代的仿真-地面-空间路径，将物理测试与基于遥测的诊断和闭环再验证连接起来。一个卫星捕获示例将观测与接近、接触和恢复联系起来，而相应的协议在有限目标域交互下将泛化与适应分开。这些比较明确了模型已贡献的内容以及支持自主空间运行所需的物理证据。",
+      "authors": [
+        "Zizhe Wang",
+        "Jia Deng",
+        "Xin Lu"
+      ],
+      "authors_all": [
+        "Zizhe Wang",
+        "Jia Deng",
+        "Xin Lu",
+        "Zehao Jia",
+        "Yi Huang",
+        "Yao Zhu",
+        "Jianing Li"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-16",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 北大"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-23068.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-23068-p2.jpg",
+        "assets/img/covers/arxiv-2610-23068-p3.jpg",
+        "assets/img/covers/arxiv-2610-23068-p4.jpg"
+      ],
+      "arxiv_id": "2610.23068",
+      "abs_url": "http://arxiv.org/abs/2610.23068v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.23068v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "Astroup Lab",
+        "Harbin Institute of Technology, Beijing Research Institute",
+        "Peking University"
+      ],
+      "method_tags": [
+        "foundation models",
+        "vision-language-action models",
+        "sim-to-real"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-23098",
+      "source": "arxiv",
+      "title": "InstAgent: A Recursively Self-Improving Agent Operating System for Heterogeneous Robot Collaboration",
+      "title_zh": "InstAgent：面向异构机器人协作的递归自改进智能体操作系统",
+      "tldr_zh": "InstAgent让异构机器人团队通过递归自改进和共享记忆实现高效协作。",
+      "cover_zh": "机器人团队自己进化？InstAgent让协作越用越聪明",
+      "abstract_zh": "异构机器人团队通过结合跨多种具身形态的互补感知、移动和操作能力，能够完成复杂的长时程任务。然而，现有系统难以将执行时的修正保留为可复用经验，难以在空间和时间上维护与任务相关的上下文记忆以实现可靠交接，也难以显式表示结构化协作所需的机器人间依赖关系。为了解决这些挑战，我们提出了InstAgent，一个面向异构机器人协作的递归自改进（RSI）智能体操作系统。InstAgent将团队行为组织为智能体行为树（BT），显式建模能力分配、机器人间依赖关系和交接检查。RSI机制根据执行反馈更新这些协作程序，并保留成功的修订以供未来任务复用，而共享的多模态时空记忆为规划和交接验证提供上下文。在20个真实世界多机器人任务上，使用三种高层模型的实验表明，任务成功率、首次尝试完成率和执行效率均得到一致提升。",
+      "authors": [
+        "Haoyang Luo",
+        "Junhao Qin",
+        "Jingyan Cao"
+      ],
+      "authors_all": [
+        "Haoyang Luo",
+        "Junhao Qin",
+        "Jingyan Cao",
+        "Yi Huang",
+        "Guangjie Yang",
+        "Xiaoyu Chen",
+        "Haotao Lu",
+        "Tianxiang Gui",
+        "Ye Shi",
+        "Jingya Wang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-16",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ ShanghaiTech"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-23098.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-23098-p2.jpg",
+        "assets/img/covers/arxiv-2610-23098-p3.jpg",
+        "assets/img/covers/arxiv-2610-23098-p4.jpg"
+      ],
+      "arxiv_id": "2610.23098",
+      "abs_url": "http://arxiv.org/abs/2610.23098v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.23098v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 31,
+      "judge": {},
+      "institutions": [
+        "ShanghaiTech University",
+        "InstAdapt"
+      ],
+      "method_tags": [
+        "Behavior Tree",
+        "Recursive Self-Improvement",
+        "Heterogeneous Robot Collaboration"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -798,12 +1342,19 @@
       "venue_announced": "",
       "score": 28,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "MBZUAI",
+        "Technical University of Denmark"
+      ],
+      "method_tags": [
+        "VLA",
+        "flow-matching",
+        "Mamba action expert"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1640,130 +2191,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-22932",
-      "source": "arxiv_discover",
-      "title": "Ego2Contact: Predicting Touch from Egocentric Human Video for Contact-Rich Robot Manipulation",
-      "title_zh": "Ego2Contact：从第一人称人类视频预测触觉，用于接触丰富的机器人操作",
-      "tldr_zh": "从人类视频学习触觉先验，迁移至机器人手，提升接触丰富操作。",
-      "cover_zh": "人类视频学触觉｜机器人操作直接开挂",
-      "abstract_zh": "接触位置和交互力对于接触丰富的机器人操作至关重要，但仅凭视觉往往难以明确。在机器人上测量这些信息需要专门的触觉硬件和平台特定的数据收集，这导致机器人触觉数据稀缺。人类第一人称视频更容易扩展，但缺乏触觉。最近，通过将第一人称记录与触觉手套测量配对训练的预测器，可以仅从视频预测这种缺失的信号。然而，这些预测器仅限于人手，而人手在外观和触觉布局上与机器人手不同。我们提出了 Ego2Contact，它从人类交互中学习视觉-触觉先验，并将其迁移到机器人手。其预测器融合时间场景上下文与手部局部视觉特征，从 RGB 视频推断双手触觉场。解剖区域对应关系将不同的机器人触觉布局与预测器的规范网格对齐，将机器人测量转化为微调目标，并将预测转化为策略输入。Ego2Contact 在人类数据（包括未见物体）和适应后的机器人数据上均优于先前的触觉预测器。适应后的预测器为模拟强化学习和真实机器人策略后训练提供触觉输入。在模拟中，使用预测触觉的策略优于无触觉基线，并恢复了部分真实触觉传感的益处。这些结果表明，人类学习的触觉先验可以在直接触觉传感有限时提供触觉。",
-      "authors": [
-        "Qianqian Yang",
-        "Dayou Li",
-        "Bangya Liu"
-      ],
-      "authors_all": [
-        "Qianqian Yang",
-        "Dayou Li",
-        "Bangya Liu",
-        "Zihao Zhu",
-        "Nuo Chen",
-        "Siyuan Xu",
-        "Hezhen Hu",
-        "Chen Yu",
-        "Rebecca Friesen",
-        "Minghui Zheng",
-        "Cynthia Hipwell",
-        "Xiaoning Qian",
-        "Kenji Shimada",
-        "Zhiwen Fan"
-      ],
-      "primary_category": "",
-      "published": "2026-10-16",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-22932.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-22932-p2.jpg",
-        "assets/img/covers/arxiv-2610-22932-p3.jpg",
-        "assets/img/covers/arxiv-2610-22932-p4.jpg"
-      ],
-      "arxiv_id": "2610.22932",
-      "abs_url": "http://arxiv.org/abs/2610.22932v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.22932v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 15,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": [
-        "llm_discover"
-      ]
-    },
-    {
-      "id": "arxiv-2610-23123",
-      "source": "arxiv",
-      "title": "GRASP: Global-Local Representation Alignment and Spatial-Physical Grounding for Bimanual Robotic Manipulation",
-      "title_zh": "GRASP：面向双臂机器人操作的全局-局部表示对齐与空间-物理基础",
-      "tldr_zh": "提出训练阶段先验注入框架，提升双臂机器人操作性能。",
-      "cover_zh": "关节空间损失忽略物理后果？这个框架让双臂机器人操作更精准",
-      "abstract_zh": "直接回归关节空间动作的视觉-语言-动作（VLA）模型避免了逆运动学的部署成本。然而，其训练目标仍与任务成功不一致，因为关节空间损失忽略了关节误差的不平等物理后果，且视觉条件缺乏对双手-物体交互区域的明确关注。为解决这些问题，我们提出了一种用于细粒度双臂操作的训练阶段先验注入框架。首先，基于物理的流匹配损失通过可微分前向运动学（FK）映射每个噪声水平下的隐式干净动作估计，并监督得到的工具中心点（TCP）位姿和臂间相对位姿，采用有界噪声水平加权以补偿梯度衰减。其次，我们引入了一个全局预测查询组，通过未来帧特征预测从冻结的DINOv3教师中蒸馏，以及一个在注意力层面由Grounding DINO监督的局部交互查询。两个教师在推理时均被移除，部署流程为标准关节空间流策略，仅添加学习到的查询路径。在长时程双臂任务上的仿真和真实机器人实验表明，这两个先验在不同部署设置下互补。完整模型在分布内部署中表现出色，而在强视觉随机化下，蒸馏查询分支更可取。",
-      "authors": [
-        "Zeyuan Ren",
-        "Guanxun Zhao",
-        "Qi Li"
-      ],
-      "authors_all": [
-        "Zeyuan Ren",
-        "Guanxun Zhao",
-        "Qi Li",
-        "Hao Wang",
-        "Wenlong Liao",
-        "Keyi Luo",
-        "Xijing Zhang",
-        "Zhiyuan Zhang",
-        "Jingye Cui",
-        "Qibin Gu",
-        "Zhichen Wang",
-        "Yucheng Hu",
-        "Liqiao Xia",
-        "Nan Bu",
-        "Zhengde Ma",
-        "Rankun Li",
-        "Xue Yang",
-        "Wende Xie"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-16",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-23123.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-23123-p2.jpg",
-        "assets/img/covers/arxiv-2610-23123-p3.jpg",
-        "assets/img/covers/arxiv-2610-23123-p4.jpg"
-      ],
-      "arxiv_id": "2610.23123",
-      "abs_url": "http://arxiv.org/abs/2610.23123v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.23123v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 15,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2610-23551",
       "source": "arxiv",
       "title": "Embodiment-Aware Planning for Heterogeneous Bimanual Manipulation",
@@ -1922,56 +2349,6 @@
           "source": "channel"
         }
       ],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-23128",
-      "source": "arxiv",
-      "title": "SCOPE: Selective Certification of Program Edits for Embodied Heuristic Learning",
-      "title_zh": "SCOPE：面向具身启发式学习的程序编辑选择性认证",
-      "tldr_zh": "SCOPE 用失败与成功执行证据选择性认证程序编辑，提升具身学习成功率。",
-      "cover_zh": "失败也是证据？SCOPE 用选择性认证让程序编辑不再翻车",
-      "abstract_zh": "具身启发式学习必须在策略适应与保留先前成功行为之间取得平衡。局部修复可能无法解决结构性失败，而更广泛的修改可能引入回归，通过重复环境交互检测这些回归代价高昂。我们提出 SCOPE（程序编辑选择性认证），它利用失败和成功的执行作为程序修订的互补证据。前沿引导的程序搜索在共享诊断图上标注执行证据，以区分有支持的进展与未解决的检查。选择性行为认证使用有状态 API 重放来恢复记录的响应和变异，检查编辑是否保留了选定的历史成功。诊断和认证反馈，辅以稀疏的环境诊断，指导跨配置的连续修复。SCOPE 在仿真和真实世界任务中均优于最强基线。在 LIBERO-PRO 和 Robosuite 上，它分别达到 80.66% 和 84.48% 的平均成功率，增益分别为 6.51 和 3.48 个百分点。我们的代码可在 https://github.com/VDIGPKU/SCOPE 获取。",
-      "authors": [
-        "Junyang Shu",
-        "Bingqing Wei",
-        "Jishuo Li"
-      ],
-      "authors_all": [
-        "Junyang Shu",
-        "Bingqing Wei",
-        "Jishuo Li",
-        "Zheqi He",
-        "Yongtao Wang"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-16",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-23128.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-23128-p2.jpg",
-        "assets/img/covers/arxiv-2610-23128-p3.jpg",
-        "assets/img/covers/arxiv-2610-23128-p4.jpg"
-      ],
-      "arxiv_id": "2610.23128",
-      "abs_url": "http://arxiv.org/abs/2610.23128v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.23128v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 14,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
       "github": {},
       "source_tags": []
     },
@@ -2217,157 +2594,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-23002",
-      "source": "arxiv",
-      "title": "Robotic Spatiotemporal Editing: A Unified Interface for Controllable Action Generation via Masked Action Reconstruction",
-      "title_zh": "机器人时空编辑：通过掩码动作重建实现可控动作生成的统一接口",
-      "tldr_zh": "提出MAP接口统一时空参考，将可控操作转化为动作修复问题。",
-      "cover_zh": "机器人动作也能像修图一样编辑？这个接口让控制更精准",
-      "abstract_zh": "生成式策略能够合成机器人行为，但通过多样化的时空参考来控制和编辑这些行为仍然具有挑战性。在现实世界中，人类意图要求机器人行为满足关于动作执行的地点、时间和方式的约束。我们的关键见解是，时空控制参考（如关键点、流、方向和关键姿态）可以被视为同一时间笛卡尔动作空间的部分规范。我们引入了 MAP（掩码动作空间）接口来统一这些动作参考，并将可控操作表述为动作修复问题。我们的修复策略（IP）重建末端执行器的缺失动作维度，结合进度引导的对齐和多掩码训练，以支持未见过的动作约束组合。我们进一步采用了一种无需训练的 RePaint 变体，在去噪过程中迭代修复动作以减少控制误差。在 ManiSkill 和 LIBERO-10 上，我们的策略分别实现了 92.67% 和 64.67% 的平均任务成功率。真实世界实验展示了时空控制，平均位置和旋转误差分别为 44.3 毫米和 7°，表明我们的策略能够使用多样化的参考来指导可执行的机器人行为。",
-      "authors": [
-        "Yanbang Li",
-        "Bu He",
-        "Yi Tian"
-      ],
-      "authors_all": [
-        "Yanbang Li",
-        "Bu He",
-        "Yi Tian",
-        "Yu-Chiao Huang",
-        "Chenyu Zhang",
-        "Ruoqu Chen",
-        "Yuanzhe Liu",
-        "Yuxiang Gao",
-        "Mengdi Xu"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-16",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-23002.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-23002-p2.jpg",
-        "assets/img/covers/arxiv-2610-23002-p3.jpg",
-        "assets/img/covers/arxiv-2610-23002-p4.jpg"
-      ],
-      "arxiv_id": "2610.23002",
-      "abs_url": "http://arxiv.org/abs/2610.23002v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.23002v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 9,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-23018",
-      "source": "arxiv",
-      "title": "VLA-Fabric: Learning Interaction for Composable Multi-Arm VLA Agents",
-      "title_zh": "VLA-Fabric：学习交互以实现可组合的多臂VLA智能体",
-      "tldr_zh": "VLA-Fabric让多臂VLA通过显式交互协调，物理任务成功率提升16-40个百分点。",
-      "cover_zh": "多臂机器人终于学会「对话」｜成功率飙升40个百分点！",
-      "abstract_zh": "视觉-语言-动作（VLA）模型正迅速扩展单个机器人所能完成的任务，然而许多真实世界的操作场景需要多只机械臂作为协调系统来运作。现有方法以不同方式组织多臂协调，包括集中式联合策略、高层任务或角色分配，以及响应队友的局部执行策略。然而，完整的动作生成VLA在动作生成过程中应如何显式地相互交互，在很大程度上仍未被探索。我们提出VLA-Fabric，它为每只机械臂组织一个完整的VLA，同时保留局部感知和动作所有权，并通过跨策略边界的学习交互实现协调。我们首先系统地研究了这种交互应发生在何处、同伴信息应如何聚合以及交互应如何学习，揭示了涵盖共享上下文、同伴特定潜在信息和动作阶段交互的互补协调功能。然后，我们在结构不同的VLA架构中重新实例化这些功能，表明协调原则并不依赖于特定的张量布局或骨干实现。最后，我们组合了三臂和四臂团队，并在仿真和物理实验中进行了评估。在所有四个物理任务上，完整交互相比独立训练的局部策略将成功率提高了16至40个百分点。总之，这些结果表明，完整VLA策略之间的显式交互为网络化具身智能提供了一条可扩展的路径。",
-      "authors": [
-        "Chenglong Zhang",
-        "Shuaijun Liu",
-        "Feiyang You"
-      ],
-      "authors_all": [
-        "Chenglong Zhang",
-        "Shuaijun Liu",
-        "Feiyang You",
-        "Shuyang Hao",
-        "Chengyu Wu",
-        "Ningxin Su"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-16",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-23018.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-23018-p2.jpg",
-        "assets/img/covers/arxiv-2610-23018-p3.jpg",
-        "assets/img/covers/arxiv-2610-23018-p4.jpg"
-      ],
-      "arxiv_id": "2610.23018",
-      "abs_url": "http://arxiv.org/abs/2610.23018v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.23018v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 9,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-23053",
-      "source": "arxiv",
-      "title": "Unifying Embodied Foundation Models via a Model-to-Policy Formulation",
-      "title_zh": "通过模型到策略的公式化统一具身基础模型",
-      "tldr_zh": "提出统一概率框架，连接VLA与WAM模型到策略部署。",
-      "cover_zh": "VLA和WAM终于能统一了？这个概率框架打通预训练到部署",
-      "abstract_zh": "视觉-语言-动作（VLA）模型和世界-动作模型（WAM）已成为机器人学习与控制的有前景方法。这些模型整合了多模态感知与动作生成，但在架构、输出表示和学习目标上存在差异。本文提出一个统一的、与架构无关的具身基础模型概率公式化框架，基于随机核。该公式化包含两个关键部分：（i）我们通过条件输出分布和动作实现核来刻画具身基础模型，二者共同诱导任务条件机器人策略；（ii）我们将预训练和后训练与策略部署联系起来，容纳模型特定的预训练目标以及离线或在线后训练策略。我们为OpenVLA和DreamZero实例化了该公式化，涵盖了自回归动作令牌预测和联合视频-动作生成。",
-      "authors": [
-        "Xinyi Hong",
-        "Mingyang Ren"
-      ],
-      "authors_all": [
-        "Xinyi Hong",
-        "Mingyang Ren"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-16",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-23053.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-23053-p2.jpg",
-        "assets/img/covers/arxiv-2610-23053-p3.jpg",
-        "assets/img/covers/arxiv-2610-23053-p4.jpg"
-      ],
-      "arxiv_id": "2610.23053",
-      "abs_url": "http://arxiv.org/abs/2610.23053v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.23053v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 9,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2610-23662",
       "source": "arxiv",
       "title": "Learning Robot Metareasoning: Adaptive Computation Budgets for Real-Time Control",
@@ -2461,119 +2687,20 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
+      "institutions": [
+        "SB Intuitions Corporation"
+      ],
+      "method_tags": [
+        "Imitation Learning",
+        "Hardware-as-Regularization",
+        "joint-space L2 regularization"
+      ],
+      "platform": [
+        "GELLO"
+      ],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-23068",
-      "source": "arxiv",
-      "title": "Foundation Models for Autonomous Space Robotics: Architectures, Physical Adaptation, and Validation",
-      "title_zh": "面向自主空间机器人的基础模型：架构、物理适应与验证",
-      "tldr_zh": "综述空间机器人基础模型的架构、物理适应与验证路径。",
-      "cover_zh": "空间机器人用上基础模型？物理验证才是真门槛",
-      "abstract_zh": "空间机器人必须在陌生动力学、困难传感条件和有限人工干预机会下解读任务并行动。基础模型提供了可复用的感知与行为知识，但其价值取决于这些知识如何到达物理执行端。这篇批判性综述沿着空间特定需求，贯穿感知、预测、规划与行动，直至部署与验证，重点关注轨道操作与接近操作。地面比较确立了特定预训练阶段和模型接口的优势；它们向空间动力学和受限星上运行的迁移仍未得到充分测试。事件相机在强光照对比下提供及时的运动观测，而脉冲神经网络提供了稀疏局部计算的可能途径。我们考察传感器退化、状态估计和计算选择如何影响反馈与恢复。更高的动作吞吐量未必带来更新的反馈；更低的处理器功耗也可能与更高的单次推理能耗共存。我们将验证组织为迭代的仿真-地面-空间路径，将物理测试与基于遥测的诊断和闭环再验证连接起来。一个卫星捕获示例将观测与接近、接触和恢复联系起来，而相应的协议在有限目标域交互下将泛化与适应分开。这些比较明确了模型已贡献的内容以及支持自主空间运行所需的物理证据。",
-      "authors": [
-        "Zizhe Wang",
-        "Jia Deng",
-        "Xin Lu"
-      ],
-      "authors_all": [
-        "Zizhe Wang",
-        "Jia Deng",
-        "Xin Lu",
-        "Zehao Jia",
-        "Yi Huang",
-        "Yao Zhu",
-        "Jianing Li"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-16",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-23068.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-23068-p2.jpg",
-        "assets/img/covers/arxiv-2610-23068-p3.jpg",
-        "assets/img/covers/arxiv-2610-23068-p4.jpg"
-      ],
-      "arxiv_id": "2610.23068",
-      "abs_url": "http://arxiv.org/abs/2610.23068v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.23068v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-23098",
-      "source": "arxiv",
-      "title": "InstAgent: A Recursively Self-Improving Agent Operating System for Heterogeneous Robot Collaboration",
-      "title_zh": "InstAgent：面向异构机器人协作的递归自改进智能体操作系统",
-      "tldr_zh": "InstAgent让异构机器人团队通过递归自改进和共享记忆实现高效协作。",
-      "cover_zh": "机器人团队自己进化？InstAgent让协作越用越聪明",
-      "abstract_zh": "异构机器人团队通过结合跨多种具身形态的互补感知、移动和操作能力，能够完成复杂的长时程任务。然而，现有系统难以将执行时的修正保留为可复用经验，难以在空间和时间上维护与任务相关的上下文记忆以实现可靠交接，也难以显式表示结构化协作所需的机器人间依赖关系。为了解决这些挑战，我们提出了InstAgent，一个面向异构机器人协作的递归自改进（RSI）智能体操作系统。InstAgent将团队行为组织为智能体行为树（BT），显式建模能力分配、机器人间依赖关系和交接检查。RSI机制根据执行反馈更新这些协作程序，并保留成功的修订以供未来任务复用，而共享的多模态时空记忆为规划和交接验证提供上下文。在20个真实世界多机器人任务上，使用三种高层模型的实验表明，任务成功率、首次尝试完成率和执行效率均得到一致提升。",
-      "authors": [
-        "Haoyang Luo",
-        "Junhao Qin",
-        "Jingyan Cao"
-      ],
-      "authors_all": [
-        "Haoyang Luo",
-        "Junhao Qin",
-        "Jingyan Cao",
-        "Yi Huang",
-        "Guangjie Yang",
-        "Xiaoyu Chen",
-        "Haotao Lu",
-        "Tianxiang Gui",
-        "Ye Shi",
-        "Jingya Wang"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-16",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-23098.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-23098-p2.jpg",
-        "assets/img/covers/arxiv-2610-23098-p3.jpg",
-        "assets/img/covers/arxiv-2610-23098-p4.jpg"
-      ],
-      "arxiv_id": "2610.23098",
-      "abs_url": "http://arxiv.org/abs/2610.23098v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.23098v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 6,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
