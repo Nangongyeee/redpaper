@@ -1,0 +1,127 @@
+{
+  "id": "arxiv-2612-05221",
+  "source": "arxiv",
+  "title": "StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation",
+  "title_zh": "StriPE：一种相位感知的两阶段训练框架，用于有效且高效的机器人操作",
+  "abstract": "Vision-language-action (VLA) models enable generalist robotic manipulation, yet every action carries a dual cost: invoking a multi-billion-parameter backbone per policy call and consuming physical time per control step. VLAs are commonly adapted via supervised fine-tuning (SFT) followed by reinforcement learning (RL) post-training, yet existing methods fail to couple both stages around trajectory phases: prior phase-aware acceleration is confined to offline SFT, whereas two-stage pipelines imitate demonstrations conservatively and perturb all actions in an action chunk uniformly during RL. To address this, we propose StriPE (Stride Resampling and Phase-Guided Exploration), a phase-aware two-stage training framework that couples SFT and RL through a shared trajectory decomposition into free-space transit and contact-rich interaction phases. First, during SFT, phase-aware stride resampling trains the policy to dynamically skip across transit phases while densely refining actions in interaction phases. Next, leveraging intermediate representations of the frozen VLA backbone, we train a lightweight phase head to predict step-wise interaction probabilities across each action chunk. Finally, guided by these predictions during PPO, StriPE reallocates a fixed exploration budget toward contact-critical steps to improve exploration efficiency without deployment overhead. Extensive simulation and real-robot experiments show that StriPE achieves the highest success rates after SFT with up to 40% fewer control steps and 39% fewer policy calls, and on challenging tasks RL post-training substantially boosts reliability, matching or surpassing strong RL baselines with markedly higher execution efficiency.",
+  "abstract_zh": "视觉-语言-动作（VLA）模型能够实现通用机器人操作，但每个动作都带来双重成本：每次策略调用需调用数十亿参数的主干网络，且每个控制步骤消耗物理时间。VLA通常通过监督微调（SFT）后接强化学习（RL）后训练来适配，然而现有方法未能围绕轨迹相位将两个阶段耦合：先前的相位感知加速仅限于离线SFT，而两阶段流程在模仿演示时保守，且在RL期间对动作块中的所有动作均匀扰动。为此，我们提出StriPE（跨步重采样与相位引导探索），一种相位感知的两阶段训练框架，通过共享的轨迹分解将SFT和RL耦合为自由空间传输和接触丰富交互两个相位。首先，在SFT期间，相位感知的跨步重采样训练策略在传输相位动态跳跃，同时在交互相位密集细化动作。接着，利用冻结VLA主干的中间表示，我们训练一个轻量级相位头来预测每个动作块中逐步的交互概率。最后，在PPO期间，以这些预测为指导，StriPE将固定的探索预算重新分配到接触关键步骤，以提高探索效率且无部署开销。大量仿真和真实机器人实验表明，StriPE在SFT后达到最高成功率，控制步骤减少多达40%，策略调用减少39%，并且在挑战性任务上，RL后训练显著提升可靠性，以明显更高的执行效率匹配或超越强RL基线。",
+  "tldr_zh": "StriPE通过相位感知的两阶段训练，提升机器人操作效率与成功率。",
+  "cover_zh": "机器人操作新框架｜控制步骤减少40%！",
+  "authors": [
+    {
+      "name": "Mingtong Dai",
+      "affiliation": ""
+    },
+    {
+      "name": "Lingbo Liu",
+      "affiliation": ""
+    },
+    {
+      "name": "Zhouxia Wang",
+      "affiliation": ""
+    },
+    {
+      "name": "Guanqi Peng",
+      "affiliation": ""
+    },
+    {
+      "name": "Yongjie Bai",
+      "affiliation": ""
+    },
+    {
+      "name": "Zejia Liu",
+      "affiliation": ""
+    },
+    {
+      "name": "Feng Yan",
+      "affiliation": ""
+    },
+    {
+      "name": "Heng Yang",
+      "affiliation": ""
+    },
+    {
+      "name": "Chunjie Chen",
+      "affiliation": ""
+    },
+    {
+      "name": "Xinyu Wu",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO"
+  ],
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "arxiv_id": "2612.05221",
+  "pdf_url": "https://arxiv.org/pdf/2612.05221v1",
+  "abs_url": "http://arxiv.org/abs/2612.05221v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-05221.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-05221-p2.jpg",
+    "assets/img/covers/arxiv-2612-05221-p3.jpg",
+    "assets/img/covers/arxiv-2612-05221-p4.jpg"
+  ],
+  "channels": [
+    "manipulation"
+  ],
+  "badges": [
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 20,
+  "source_tags": [],
+  "score": 25,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 12,
+      "hint": "频道关键词命中 4 个（vision-language-action、generalist robot、manipulation、contact-rich）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 1 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 20 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "manipulation",
+    "reason": "VLA 两阶段 SFT+RL 训练框架，相位感知重采样与探索，提升操作效率，属 manipulation。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences",
+    "Peng Cheng Laboratory",
+    "Sun Yat-sen University",
+    "Southern University of Science and Technology"
+  ],
+  "method_tags": [
+    "VLA",
+    "SFT",
+    "RL"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "yes",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

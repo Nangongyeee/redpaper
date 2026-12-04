@@ -1,0 +1,110 @@
+{
+  "id": "arxiv-2612-05151",
+  "source": "arxiv",
+  "title": "What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control",
+  "title_zh": "具身策略模型应该记住什么？学习策略充分记忆用于非马尔可夫机器人控制",
+  "abstract": "Robotic manipulation often requires acting on information no longer visible in the current observation, such as object-state changes, failed attempts, or completed subtasks. Existing policies approximate this dependence with short histories, fixed action chunks, or retrieved episodes, but do not directly learn a fixed-capacity online state optimized for action prediction. We propose Policy-Sufficient Memory (PSM), a jointly trainable module that treats memory as a compact policy-conditioning state rather than a full-history cache. PSM uses learnable event queries to extract event tokens from multimodal encoder features, matches them to fixed-size memory slots, and updates each slot with a learned mixture of keep, write, accumulate, and forget operators anchored by a learnable empty-memory state. The key advantage is that PSM lets the policy learn what to remember and how to update memory from the standard robot-learning objective itself, while maintaining a fixed inference-time memory footprint, avoiding external episode banks, and requiring no task-specific memory labels. On RMBench, PSM raises the total average success rate of Diffusion Policy from 5.8% to 26.6% and that of Mem-0 from 39.2% to 48.2%. Mem-0+PSM achieves the highest total average among the evaluated methods and the best result on six of nine tasks. In real-world evaluation, PSM improves the average success rate from 19.2% to 27.5%. These results demonstrate the potential of learned policy-sufficient memory to support effective decision-making in memory-dependent manipulation. The project repository is at https://github.com/VDIGPKU/PSM.",
+  "abstract_zh": "机器人操作通常需要基于当前观察中不再可见的信息进行决策，例如物体状态变化、失败尝试或已完成子任务。现有策略通过短历史、固定动作块或检索片段来近似这种依赖关系，但并未直接学习一个为动作预测优化的固定容量在线状态。我们提出策略充分记忆（PSM），这是一个可联合训练的模块，将记忆视为紧凑的策略条件状态而非完整历史缓存。PSM 使用可学习的事件查询从多模态编码器特征中提取事件令牌，将其匹配到固定大小的记忆槽，并通过由可学习空记忆状态锚定的学习混合的保持、写入、累积和遗忘算子来更新每个槽。关键优势在于，PSM 让策略从标准机器人学习目标本身学习记住什么以及如何更新记忆，同时保持固定的推理时内存占用，避免外部片段库，且无需任务特定的记忆标签。在 RMBench 上，PSM 将 Diffusion Policy 的总平均成功率从 5.8% 提升至 26.6%，将 Mem-0 的总平均成功率从 39.2% 提升至 48.2%。Mem-0+PSM 在评估方法中取得最高总平均，并在九个任务中的六个上取得最佳结果。在真实世界评估中，PSM 将平均成功率从 19.2% 提升至 27.5%。这些结果展示了学习到的策略充分记忆在支持依赖记忆的操作中有效决策的潜力。项目仓库位于 https://github.com/VDIGPKU/PSM。",
+  "tldr_zh": "PSM让策略从学习目标中自主决定记忆内容，提升非马尔可夫机器人控制成功率。",
+  "cover_zh": "机器人策略该记什么？PSM让模型自己学｜成功率大幅提升",
+  "authors": [
+    {
+      "name": "Junyang Shu",
+      "affiliation": ""
+    },
+    {
+      "name": "Yongtao Wang",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO"
+  ],
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "arxiv_id": "2612.05151",
+  "pdf_url": "https://arxiv.org/pdf/2612.05151v1",
+  "abs_url": "http://arxiv.org/abs/2612.05151v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-05151.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-05151-p2.jpg",
+    "assets/img/covers/arxiv-2612-05151-p3.jpg",
+    "assets/img/covers/arxiv-2612-05151-p4.jpg"
+  ],
+  "channels": [
+    "manipulation"
+  ],
+  "badges": [
+    {
+      "kind": "lab",
+      "label": "⭐ 北大"
+    },
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 9,
+  "source_tags": [],
+  "score": 58,
+  "score_breakdown": [
+    {
+      "id": "famous_lab",
+      "label": "顶尖实验室出品",
+      "points": 25,
+      "hint": "命中 “北大” 关键词"
+    },
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 12,
+      "hint": "频道关键词命中 4 个（embodied policy、manipulation、diffusion policy、act policy）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 1 天前"
+    },
+    {
+      "id": "github_repo",
+      "label": "附带开源仓库",
+      "points": 8,
+      "hint": "摘要里出现 github.com / huggingface.co 链接"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 9 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "high",
+    "primary_channel": "manipulation",
+    "reason": "面向非马尔可夫操作任务的可学习记忆模块，RMBench与真机验证，对操作策略研究有参考价值。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "Wangxuan Institute of Computer Technology, Peking University",
+    "Beijing Academy of Artificial Intelligence",
+    "VGI Labs"
+  ],
+  "method_tags": [
+    "memory module",
+    "Diffusion Policy",
+    "long-horizon"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "yes",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

@@ -1,0 +1,116 @@
+{
+  "id": "arxiv-2612-05230",
+  "source": "arxiv",
+  "title": "CLOSURE-VLA: Narrow Visual States for Efficient Robot Policies",
+  "title_zh": "CLOSURE-VLA：面向高效机器人策略的窄视觉状态",
+  "abstract": "Robot policies run hundreds of visual positions at full width each time they predict an action. CLOSURE-VLA allocates full-width computation and attention access separately. After a shared prefix, 64 visual positions stay wide and the other 448 carry independently updated 128-dimensional states at their original positions. We freeze the backbone and fit the narrow pathway on demonstrations using student-path readouts on OpenVLA-OFT, prefix key/value targets on flow policies, and action supervision on both. On OpenVLA-OFT, CLOSURE reaches 96.35% average LIBERO success versus 96.95% for dense, with a 1.91x decoder-trunk and 1.34x full-policy speedup. Against matched-prefix dense, full-policy speedups average 1.30x on $π_0$ and 1.31x on $π_{0.5}$. Success is 89.90% and 96.30%, compared with 93.10% and 96.75% for the native dense policies. On 400 paired $π_0$ starts, CLOSURE solves 362 episodes and spatial-PCA deletion at K88 solves 262. Their full-policy median latencies differ by at most 0.55 ms per suite on an A800. On $π_{0.5}$, CLOSURE solves 390/400 starts versus 341/400 for spatial-PCA deletion at K80, at an extra 7.47-7.94 ms per query.",
+  "abstract_zh": "机器人策略在每次预测动作时，都会以全宽度运行数百个视觉位置。CLOSURE-VLA 将全宽度计算和注意力访问分开分配。在共享前缀之后，64 个视觉位置保持宽宽度，其余 448 个位置在原始位置携带独立更新的 128 维状态。我们冻结主干网络，并在演示数据上拟合窄路径，使用 OpenVLA-OFT 上的学生路径读出、流策略上的前缀键/值目标以及两者上的动作监督。在 OpenVLA-OFT 上，CLOSURE 达到 96.35% 的平均 LIBERO 成功率，而密集方法为 96.95%，解码器主干加速 1.91 倍，全策略加速 1.34 倍。与匹配前缀的密集方法相比，在 $π_0$ 和 $π_{0.5}$ 上全策略平均加速分别为 1.30 倍和 1.31 倍。成功率分别为 89.90% 和 96.30%，而原生密集策略为 93.10% 和 96.75%。在 400 个配对的 $π_0$ 起始点上，CLOSURE 解决了 362 个回合，而空间-PCA 删除在 K88 时解决了 262 个。在 A800 上，它们的全策略中位延迟在每个套件上相差最多 0.55 毫秒。在 $π_{0.5}$ 上，CLOSURE 解决了 390/400 个起始点，而空间-PCA 删除在 K80 时解决了 341/400 个，每次查询额外增加 7.47-7.94 毫秒。",
+  "tldr_zh": "CLOSURE-VLA 通过分离全宽度计算与注意力访问，在保持接近密集策略成功率的同时实现加速。",
+  "cover_zh": "机器人策略还能这样加速？｜窄视觉状态让推理更快",
+  "authors": [
+    {
+      "name": "Youwen Xu",
+      "affiliation": ""
+    },
+    {
+      "name": "Yunjie Tan",
+      "affiliation": ""
+    },
+    {
+      "name": "Rongxiang Zeng",
+      "affiliation": ""
+    },
+    {
+      "name": "Jing Guo",
+      "affiliation": ""
+    },
+    {
+      "name": "Zhijian Wu",
+      "affiliation": ""
+    },
+    {
+      "name": "Zhiyu Zhang",
+      "affiliation": ""
+    },
+    {
+      "name": "Yixian Li",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO",
+    "cs.CV"
+  ],
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "arxiv_id": "2612.05230",
+  "pdf_url": "https://arxiv.org/pdf/2612.05230v1",
+  "abs_url": "http://arxiv.org/abs/2612.05230v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-05230.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-05230-p2.jpg",
+    "assets/img/covers/arxiv-2612-05230-p3.jpg",
+    "assets/img/covers/arxiv-2612-05230-p4.jpg"
+  ],
+  "channels": [
+    "manipulation"
+  ],
+  "badges": [
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 26,
+  "source_tags": [],
+  "score": 22,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 9,
+      "hint": "频道关键词命中 3 个（π_0、openvla、libero）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 1 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 26 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "medium",
+    "primary_channel": "manipulation",
+    "reason": "VLA策略视觉token压缩加速，在OpenVLA-OFT/π0上验证，属操作VLA效率优化，有参考价值",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "East China University of Science and Technology",
+    "HHS Robotics",
+    "RWTH Aachen University",
+    "Westlake University"
+  ],
+  "method_tags": [
+    "VLA",
+    "视觉token压缩",
+    "动作监督"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}

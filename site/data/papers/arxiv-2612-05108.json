@@ -1,0 +1,108 @@
+{
+  "id": "arxiv-2612-05108",
+  "source": "arxiv",
+  "title": "JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models",
+  "title_zh": "JPT-Pruner：面向视觉-语言-动作模型的联合补丁-令牌剪枝",
+  "abstract": "Visual pruning in vision-language-action (VLA) models faces a trade-off: pruning patches before the visual encoder (VE) reduces encoding cost but causes information loss, whereas pruning tokens before the large language model (LLM) better preserves task performance but leaves VE computation unchanged. To balance these trade-offs, we propose JPT-Pruner, a training-free framework that jointly prunes patches before the VE and tokens before the LLM using independent retention budgets, without modifying the VLA architecture. Specifically, we use the LLM attention maps from the previous observation to predict the patch and token importance maps of the current observation through inter-observation visual matching. The predicted importance maps guide both patch and token pruning without extra full-token inference passes. On four LIBERO suites with $π_{0.5}$, JPT-Pruner (token-only) saves 51.73% of average per-episode FLOPs with a success rate (SR) drop of only 0.02 percentage points; JPT-Pruner (patch-only) achieves the lowest VE cost; and JPT-Pruner (joint) nearly halves the unpruned model's VE cost with an SR drop of 0.40 percentage points. Latency measurements confirm full-pipeline speedups. Further evaluations on OpenVLA-OFT and a real robotic platform support the applicability of our method across models and in real-world settings. Code will be publicly released.",
+  "abstract_zh": "视觉-语言-动作（VLA）模型中的视觉剪枝面临权衡：在视觉编码器（VE）之前剪枝补丁可降低编码成本但导致信息损失，而在大语言模型（LLM）之前剪枝令牌能更好地保持任务性能但VE计算量不变。为平衡这些权衡，我们提出JPT-Pruner，一个无需训练的框架，在不修改VLA架构的情况下，使用独立的保留预算联合剪枝VE前的补丁和LLM前的令牌。具体而言，我们利用来自先前观测的LLM注意力图，通过跨观测视觉匹配预测当前观测的补丁和令牌重要性图。预测的重要性图指导补丁和令牌剪枝，无需额外的全令牌推理过程。在四个LIBERO套件上使用π_{0.5}，JPT-Pruner（仅令牌）节省了51.73%的平均每回合FLOPs，成功率（SR）仅下降0.02个百分点；JPT-Pruner（仅补丁）实现了最低的VE成本；JPT-Pruner（联合）几乎将未剪枝模型的VE成本减半，SR下降0.40个百分点。延迟测量证实了全流程加速。在OpenVLA-OFT和真实机器人平台上的进一步评估支持了我们的方法跨模型和真实场景的适用性。代码将公开。",
+  "tldr_zh": "提出免训练联合剪枝框架，平衡VLA模型视觉编码与LLM计算成本。",
+  "cover_zh": "免训练剪枝新框架｜VLA模型FLOPs减半，成功率几乎不掉！",
+  "authors": [
+    {
+      "name": "Zhengxin Li",
+      "affiliation": ""
+    },
+    {
+      "name": "Chongzhen Tian",
+      "affiliation": ""
+    },
+    {
+      "name": "Hui Yuan",
+      "affiliation": ""
+    },
+    {
+      "name": "Longyue Qian",
+      "affiliation": ""
+    },
+    {
+      "name": "Tao Zhou",
+      "affiliation": ""
+    },
+    {
+      "name": "Jinglin Zhang",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.CV",
+  "categories": [
+    "cs.CV"
+  ],
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "arxiv_id": "2612.05108",
+  "pdf_url": "https://arxiv.org/pdf/2612.05108v1",
+  "abs_url": "http://arxiv.org/abs/2612.05108v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-05108.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-05108-p2.jpg",
+    "assets/img/covers/arxiv-2612-05108-p3.jpg",
+    "assets/img/covers/arxiv-2612-05108-p4.jpg"
+  ],
+  "channels": [
+    "manipulation"
+  ],
+  "badges": [
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 12,
+  "source_tags": [],
+  "score": 22,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 9,
+      "hint": "频道关键词命中 3 个（vision-language-action、openvla、libero）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 1 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 12 页"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "medium",
+    "primary_channel": "manipulation",
+    "reason": "VLA 推理加速剪枝，在 LIBERO 与真机验证，对部署有参考价值，但属工程优化非新范式。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [
+    "Shandong University"
+  ],
+  "method_tags": [
+    "视觉剪枝",
+    "VLA",
+    "training-free"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "yes",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {}
+}
