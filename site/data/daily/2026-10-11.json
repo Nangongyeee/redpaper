@@ -3,51 +3,6 @@
   "count": 22,
   "papers": [
     {
-      "id": "arxiv-2610-15556",
-      "source": "arxiv",
-      "title": "Vision-Predictor-Action: Towards Efficient Embodied AI via Neuro-Symbolic JEPA Predictors",
-      "title_zh": "视觉-预测-动作：通过神经符号JEPA预测器实现高效具身AI",
-      "tldr_zh": "VPA用神经符号JEPA预测器替代自回归解码，实现低延迟机器人控制。",
-      "cover_zh": "抛弃逐词生成！这个神经符号JEPA预测器让机器人动作快如闪电",
-      "abstract_zh": "视觉-语言-动作（VLA）模型通常通过大语言模型（LLM）解码器逐词生成机器人动作，导致推理延迟随动作序列长度增长，限制了闭环控制频率。我们提出目标条件视觉-预测-动作（VPA），用轻量级潜在控制回路替代自回归解码器。共享视觉编码器和冻结文本编码器嵌入观测、目标图像和指令；神经符号选择器选择离散技能；联合嵌入预测架构（JEPA）预测器预测下一潜在状态；流匹配求解器在少数积分步骤中生成整个动作块，使得每个决策步骤的序列网络评估不依赖于动作视野。我们分析了推理复杂度、针对表示崩溃的正则化，以及潜在子目标阈值化限制跨任务阶段误差累积的条件。作为初步概念验证，我们在LIBERO-10套件上评估了VPA。可训练模型参数少于20M（检查点小于75 MB，不包括冻结的63.4M参数CLIP文本编码器）；单相机参考配置的决策步骤在Apple M4上耗时10-14毫秒；仅在LIBERO-10演示上训练不到三小时（单GPU），双相机策略在200个评估回合中成功率为40.0%。这些来自单次训练的初步结果表明该方法可行。代码和权重可在https://github.com/ylee-sling/Vision-Predictor-Action和https://huggingface.co/ylee-sling/vpa-libero10获取，并归档于https://doi.org/10.5281/zenodo.22960920。",
-      "authors": [
-        "Yeonseok Lee"
-      ],
-      "authors_all": [
-        "Yeonseok Lee"
-      ],
-      "primary_category": "cs.LO",
-      "published": "2026-10-11",
-      "channels": [
-        "manipulation",
-        "world-model"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-15556.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-15556-p2.jpg",
-        "assets/img/covers/arxiv-2610-15556-p3.jpg",
-        "assets/img/covers/arxiv-2610-15556-p4.jpg"
-      ],
-      "arxiv_id": "2610.15556",
-      "abs_url": "http://arxiv.org/abs/2610.15556v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.15556v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 28,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2610-15625",
       "source": "arxiv",
       "title": "1Step-WAM: Your World Action Model but Faster using 1-Step Action Generation",
@@ -78,7 +33,16 @@
         "world-model",
         "sim2real"
       ],
-      "badges": [],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 北大"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ USTC"
+        }
+      ],
       "cover_image": "assets/img/covers/arxiv-2610-15625.jpg",
       "preview_pages": [
         "assets/img/covers/arxiv-2610-15625-p2.jpg",
@@ -90,14 +54,23 @@
       "pdf_url": "https://arxiv.org/pdf/2610.15625v1",
       "venue": "",
       "venue_announced": "",
-      "score": 28,
+      "score": 53,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Fudan University",
+        "University of Science and Technology of China",
+        "Peking University",
+        "Shanghai Innovation Institute"
+      ],
+      "method_tags": [
+        "World Action Model",
+        "1-step action generation",
+        "action denoising"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -133,6 +106,14 @@
       ],
       "badges": [
         {
+          "kind": "lab",
+          "label": "⭐ HKUST"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ HKU"
+        },
+        {
           "kind": "venue",
           "label": "🎓 CoRL 2026"
         }
@@ -148,10 +129,473 @@
       "pdf_url": "https://arxiv.org/pdf/2610.15572v1",
       "venue": "CoRL 2026",
       "venue_announced": "",
-      "score": 24,
+      "score": 49,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "The Hong Kong University of Science and Technology (Guangzhou)"
+      ],
+      "method_tags": [
+        "Imitation Learning",
+        "VLM agent",
+        "active vision"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-15585",
+      "source": "arxiv",
+      "title": "StreamingWAM: Streaming World Action Modeling via Chunk-Wise Staircase Flow Matching",
+      "title_zh": "StreamingWAM：基于分块阶梯流匹配的流式世界动作建模",
+      "tldr_zh": "提出流式扩散框架 StreamingWAM，提升动作连续性并降低重规划延迟。",
+      "cover_zh": "机器人动作卡顿？StreamingWAM 让执行丝滑如流水",
+      "abstract_zh": "世界动作模型（WAMs）通常基于预训练的视频生成世界模型构建，已成为通用和开放式机器人控制的一种有前景的框架。然而，其在实际部署中常常面临不连续和抖动执行的问题。现有方法通常通过提高推理效率或增强预测块之间的动作连续性来解决此问题，但未能同时应对这两个挑战。为弥补这一差距，我们提出 StreamingWAM，一种用于基于 WAM 的机器人控制的流式扩散框架。StreamingWAM 结合了用于分块动作预测的噪声阶梯、用于跨块连续性的前缀展开模块，以及用于时间一致条件化的密集视频历史记忆。在 LIBERO、LIBERO-Plus、RoboTwin 2.0 和真实世界机器人任务上的实验表明，StreamingWAM 在静态和动态设置下均提高了动作连续性，在实现有竞争力的性能的同时，将稳态重规划延迟在仿真中降至 72.9 毫秒，在真实机器人上降至 57.3 毫秒。该方法还产生了更平滑的动作过渡，而流式阶梯降低了对执行视野 K 的敏感性。",
+      "authors": [
+        "Shaojie Ren",
+        "Jingwen Sun",
+        "Zezhi Liu"
+      ],
+      "authors_all": [
+        "Shaojie Ren",
+        "Jingwen Sun",
+        "Zezhi Liu",
+        "Hongjin Chen",
+        "Xin Jin",
+        "Wei Zou",
+        "Zhibo Chen"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-11",
+      "channels": [
+        "manipulation",
+        "world-model",
+        "sim2real"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ USTC"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-15585.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-15585-p2.jpg",
+        "assets/img/covers/arxiv-2610-15585-p3.jpg",
+        "assets/img/covers/arxiv-2610-15585-p4.jpg"
+      ],
+      "arxiv_id": "2610.15585",
+      "abs_url": "http://arxiv.org/abs/2610.15585v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.15585v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "University of Chinese Academy of Sciences",
+        "Beijing Zhongguancun Academy",
+        "Institute of Automation, Chinese Academy of Sciences",
+        "University of Science and Technology of China"
+      ],
+      "method_tags": [
+        "World Action Model",
+        "streaming diffusion",
+        "flow matching"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-15769",
+      "source": "arxiv",
+      "title": "Hand2Robot: Object-Centric 4D Hand Reconstruction from Human Demonstrations for Robotics",
+      "title_zh": "Hand2Robot：面向机器人的人类演示中以物体为中心的4D手部重建",
+      "tldr_zh": "提出Hand2Robot框架，从人类演示视频重建4D手物交互并生成机器人动作监督。",
+      "cover_zh": "人类视频直接变机器人训练数据？手物交互还能这样重建！",
+      "abstract_zh": "人类演示可以捕捉与任务相关的操作技能，而无需使用目标机器人，但记录的手部运动不能直接作为机器人动作监督。手部重建和运动重定向为此类监督提供了直接途径，然而仅恢复手部运动并不能确保物理一致的手-物体交互。为解决这个问题，我们提出了Hand2Robot，一个用于机器人策略后训练的以物体为中心的4D手部重建框架。给定人类执行目标任务的视频，Hand2Robot提取交互片段，重建物体几何，并通过手-物体交互优化和运动重定向生成机器人动作监督。对于物体跟踪，我们结合观测置信度和时间运动约束，从每帧姿态候选中选择全局一致的物体姿态轨迹。对于手部细化，我们以物体几何和运动为参考，结合分阶段2D对齐和物体局部接触约束来细化手部轨迹和手指关节配置。在DexYCB和HO3D-v3上的实验表明，物体姿态精度和手-物体交互质量得到提高。在三个真实机器人灵巧操作任务上的实验进一步表明，重建和重定向的人类演示可以有效地补充有限的机器人数据，用于目标任务策略的后训练。",
+      "authors": [
+        "Zetao Du",
+        "Weiqing Wang",
+        "Hanbing Zhang"
+      ],
+      "authors_all": [
+        "Zetao Du",
+        "Weiqing Wang",
+        "Hanbing Zhang",
+        "Yimiao Zhou",
+        "Ye Shi",
+        "Liang Wang",
+        "Jingya Wang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-11",
+      "channels": [
+        "loco-manip-wbc",
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ ShanghaiTech"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-15769.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-15769-p2.jpg",
+        "assets/img/covers/arxiv-2610-15769-p3.jpg",
+        "assets/img/covers/arxiv-2610-15769-p4.jpg"
+      ],
+      "arxiv_id": "2610.15769",
+      "abs_url": "http://arxiv.org/abs/2610.15769v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.15769v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "ShanghaiTech University",
+        "InstAdapt",
+        "Institute of Automation, Chinese Academy of Sciences"
+      ],
+      "method_tags": [
+        "motion retargeting",
+        "hand reconstruction",
+        "hand-object interaction optimization"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-15833",
+      "source": "arxiv",
+      "title": "P-BFM: Perceptive Behavioral Foundation Models for Humanoid Control via Unsupervised Reinforcement Learning",
+      "title_zh": "P-BFM：通过无监督强化学习实现人形机器人感知行为基础模型",
+      "tldr_zh": "P-BFM 通过无监督强化学习分解意图与地形实现，提升人形机器人控制。",
+      "cover_zh": "同一个意图，不同地形竟能自动变步高？人形机器人新突破",
+      "abstract_zh": "行为基础模型（BFMs）为人形机器人提供了可复用的全身行为库；在真实世界的人形机器人控制中，相同的行为意图在不同地形约束下可能需要根本不同的动作。通过地形匹配的演示来覆盖这种变化，需要枚举行为与地形几何的组合空间。我们提出 P-BFM，一种感知行为基础模型，将人形机器人控制分解为地形不变意图和地形条件实现。前向-后向表示将运动参考、目标状态和奖励函数映射到共享的意图空间，而不包含地形信息，而感知策略学习如何在周围地形几何下实现每个意图。我们进一步识别了纯潜在控制的一个补充性局限：行为潜在变量可以保留局部运动模式，但丢失精确的全局进展。因此，我们引入显式根指令（ERI），将全局运输（例如航向和平面速度）与行为意图分离，同时将局部全身适应留给感知策略。这种分解带来了传统 BFMs 所不具备的特征能力：一个固定意图可以诱导出不同的、地形适宜的行为，包括步高、步幅、姿态、落脚点和接触的变化，而无需地形特定的演示。在具有挑战性的地形上，P-BFM 在运动保真度、根控制精度和扰动恢复方面优于强基线。单个冻结策略进一步支持运动跟踪、目标到达、奖励推断、遥操作和地形感知恢复，并使用机载深度传感零样本迁移到 Unitree G1。",
+      "authors": [
+        "Xue Wang",
+        "Yitang Li",
+        "Yiming Zhang"
+      ],
+      "authors_all": [
+        "Xue Wang",
+        "Yitang Li",
+        "Yiming Zhang",
+        "Siqin Wang",
+        "Junhan Sun",
+        "Zhihao Liu",
+        "Yaojie Shen",
+        "Jingbo Yuan",
+        "Hao Zhao",
+        "Qingdu Li"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-11",
+      "channels": [
+        "loco-manip-wbc",
+        "teleop",
+        "locomotion"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ 清华"
+        },
+        {
+          "kind": "lab",
+          "label": "⭐ ZJU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-15833.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-15833-p2.jpg",
+        "assets/img/covers/arxiv-2610-15833-p3.jpg",
+        "assets/img/covers/arxiv-2610-15833-p4.jpg"
+      ],
+      "arxiv_id": "2610.15833",
+      "abs_url": "http://arxiv.org/abs/2610.15833v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.15833v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 45,
+      "judge": {},
+      "institutions": [
+        "University of Shanghai for Science and Technology",
+        "Tsinghua University",
+        "RoboPartyLab",
+        "Zhejiang University"
+      ],
+      "method_tags": [
+        "Unsupervised Reinforcement Learning",
+        "Forward-Backward Representation",
+        "Perceptive Policy"
+      ],
+      "platform": [
+        "Unitree G1"
+      ],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-15794",
+      "source": "arxiv",
+      "title": "$Δ$ Flow Matching for Robot Foundation Models",
+      "title_zh": "面向机器人基础模型的Δ流匹配",
+      "tldr_zh": "Δ-flow用近期历史替代高斯先验，实现机器人基础模型高效单步推理。",
+      "cover_zh": "机器人模型推理慢？Δ-flow用历史做先验，单步就搞定！",
+      "abstract_zh": "流匹配是机器人基础模型常用的生成方法。视觉-语言-动作模型（VLA）生成动作块，而世界-动作模型（WAM）额外生成未来视觉状态。两者都从固定的高斯先验开始生成，尽管过去与未来的状态和动作之间存在时间连续性。这需要昂贵的训练和迭代采样，尤其是对于带有额外视觉分支的WAM。我们引入Δ-flow，它从近期历史构建源，并加入轻微噪声，而不是从固定的高斯先验构建。这使得源更接近目标，将传输减少为一个小残差Δ，可以高效学习并实现单步推理。我们将Δ-flow集成到VLA策略π_{0.5}以及WAM策略ImageWAM和Fast-WAM中。在LIBERO上，ImageWAM在一个epoch内达到90%的成功率，而不是六个epoch；Fast-WAM在两个epoch内达到95%，而不是八个epoch。通过LoRA微调，π_{0.5}在一个epoch后超过了其基线五个epoch的性能。单步推理在π_{0.5}、ImageWAM和Fast-WAM上分别带来1.54倍、2.49倍和4.45倍的加速。它保持了动作的平滑性，与一步高斯采样相比，动作抖动减少了4.5倍。Δ-flow在LIBERO-Plus上达到了最先进的泛化性能。动作历史源可以应用于预训练的WAM策略而无需重新训练。在推理时替换高斯动作源，在单步采样下基本保持了任务成功率，并可能略有提升。我们进一步研究了动作表示和动作学习中的视觉信息如何影响Δ-flow中从历史到未来的预测。这些结果表明，Δ-flow简单而有效，提高了机器人基础模型的效率和泛化能力。",
+      "authors": [
+        "Kuangji Zuo",
+        "Tuo An",
+        "Xinying Guo"
+      ],
+      "authors_all": [
+        "Kuangji Zuo",
+        "Tuo An",
+        "Xinying Guo",
+        "Gen Li",
+        "Mengfei Zhao",
+        "Jiaqi Bai",
+        "Bofan Lyu",
+        "Zhuoyuan Yu",
+        "Jinghan Yang",
+        "Jiayi Li",
+        "Jindou Jia",
+        "Jianfei Yang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-11",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ NTU"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-15794.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-15794-p2.jpg",
+        "assets/img/covers/arxiv-2610-15794-p3.jpg",
+        "assets/img/covers/arxiv-2610-15794-p4.jpg"
+      ],
+      "arxiv_id": "2610.15794",
+      "abs_url": "http://arxiv.org/abs/2610.15794v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.15794v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 40,
+      "judge": {},
+      "institutions": [
+        "MARS Lab, Nanyang Technological University"
+      ],
+      "method_tags": [
+        "Flow Matching",
+        "VLA",
+        "World-Action Model"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-15722",
+      "source": "arxiv",
+      "title": "PhySimCode: A Benchmark and Evaluation Method for Physics Video to Code Generation",
+      "title_zh": "PhySimCode：物理视频到代码生成的基准与评估方法",
+      "tldr_zh": "提出PhySimCode基准，评估MLLMs从视频生成物理模拟代码的能力，发现显著差距。",
+      "cover_zh": "视频到模拟代码生成｜模型能背物理定律却推不出视频里的参数",
+      "abstract_zh": "多模态大语言模型（MLLMs）擅长视频理解和代码生成，但它们能否恢复视频背后的物理规律仍不清楚，而这一能力对于将视频转换为可执行模拟以及在机器人中提供结构化物理监督至关重要。描述运动视频并不意味着模型已经推断出支配动力学、估计了定量参数或能够从代码重新生成观察到的场景。现有的视频物理基准评估合理性、属性估计或未来状态预测，但无法深入了解模型能否将视觉动力学转化为可运行的模拟代码。我们提出了 PhySimCode，一个用于物理视频到代码生成的基准：仅给定原始视频，模型必须推断相关物理规律、恢复参数值并生成可运行的 Python 代码来重现输入视频。该数据集包含 160.6K 个程序生成的样本，涵盖 162 种物理现象，涉及解析 SciPy 模拟和 PyBullet 渲染的刚体、关节体、流体和接触丰富场景；每个样本捆绑了模拟代码、物理参数、渲染视频以及涵盖观察、定律、常微分方程、数值方法和验证检查的结构化思维链。我们评估了十个最先进的闭源和开源 MLLMs 在物理定律正确性、模拟等价性、代码可执行性和参数恢复方面的表现。模型能可靠地陈述物理定律（4.27-4.93/5），但在从视频推断物理定律方面仅得分 1.51-2.47/5，最佳系统（Claude Sonnet 4.6）在 ±20% 误差内仅恢复了 7.7% 的真实参数，暴露出显著的视频到模拟差距。包含 2,430 个视频的评估集可在 https://huggingface.co/datasets/SourajaKundu123/PhySimCode 获取，评估代码可在 https://github.com/SourajaKundu/PhySimCode 获取。",
+      "authors": [
+        "Souraja Kundu",
+        "Aditya Gupta",
+        "Joel Julin"
+      ],
+      "authors_all": [
+        "Souraja Kundu",
+        "Aditya Gupta",
+        "Joel Julin",
+        "Yizhou Zhao",
+        "Liuyue Xie",
+        "Laszlo A. Jeni"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-10-11",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ CMU RI"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-15722.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-15722-p2.jpg",
+        "assets/img/covers/arxiv-2610-15722-p3.jpg",
+        "assets/img/covers/arxiv-2610-15722-p4.jpg"
+      ],
+      "arxiv_id": "2610.15722",
+      "abs_url": "http://arxiv.org/abs/2610.15722v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.15722v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 39,
+      "judge": {},
+      "institutions": [
+        "Carnegie Mellon University",
+        "Amazon AGI"
+      ],
+      "method_tags": [
+        "video-to-code generation",
+        "physics inference",
+        "MLLM benchmark"
+      ],
+      "platform": [],
+      "sim_stack": [
+        "PyBullet",
+        "SciPy"
+      ],
+      "method_family": "",
+      "real_robot": "no",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-15639",
+      "source": "arxiv",
+      "title": "Imitation Learning via Discrete and Rhythmic Primitive Composition",
+      "title_zh": "通过离散和节奏性基元组合的模仿学习",
+      "tldr_zh": "提出NDC框架，用原始轨迹监督组合运动基元，统一离散与节奏运动。",
+      "cover_zh": "只用原始轨迹就能组合运动基元？离散节奏运动一网打尽",
+      "abstract_zh": "长时程机器人操作本质上由语义上有意义的子任务组成。虽然运动基元（MPs）可以对这些组件进行建模，但它们的组合通常依赖于手动工程或样本效率低的强化学习。现有的监督方法受限于标准数据集中缺乏MP标签，并且往往无法在离散和节奏性运动之间泛化。我们提出了神经动态组合（NDC），一个监督框架，仅使用原始轨迹作为监督，在给定每个基元一个示例的情况下组合动态运动基元（DMPs）。我们的方法利用DMPs的并行组合作为分类基元选择的可微松弛，并利用一种扭曲不变损失公式来识别基元，尽管存在空间或时间变化。采用分阶段训练课程来学习选择策略和DMP参数，在一个框架中统一离散和节奏性运动。在2D手写和3D机器人任务上评估，我们的方法在大多数任务和指标上优于基线。消融研究表明每个设计选择如何贡献于系统性能。",
+      "authors": [
+        "Rafid Saif",
+        "Auke Ijspeert",
+        "Hsiu-Chin Lin"
+      ],
+      "authors_all": [
+        "Rafid Saif",
+        "Auke Ijspeert",
+        "Hsiu-Chin Lin"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-10-11",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ EPFL"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2610-15639.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-15639-p2.jpg",
+        "assets/img/covers/arxiv-2610-15639-p3.jpg",
+        "assets/img/covers/arxiv-2610-15639-p4.jpg"
+      ],
+      "arxiv_id": "2610.15639",
+      "abs_url": "http://arxiv.org/abs/2610.15639v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.15639v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 34,
+      "judge": {},
+      "institutions": [
+        "McGill University",
+        "Mila - Quebec AI Institute",
+        "EPFL"
+      ],
+      "method_tags": [
+        "Imitation Learning",
+        "Dynamic Movement Primitives",
+        "Learning from Demonstration"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2610-15556",
+      "source": "arxiv",
+      "title": "Vision-Predictor-Action: Towards Efficient Embodied AI via Neuro-Symbolic JEPA Predictors",
+      "title_zh": "视觉-预测-动作：通过神经符号JEPA预测器实现高效具身AI",
+      "tldr_zh": "VPA用神经符号JEPA预测器替代自回归解码，实现低延迟机器人控制。",
+      "cover_zh": "抛弃逐词生成！这个神经符号JEPA预测器让机器人动作快如闪电",
+      "abstract_zh": "视觉-语言-动作（VLA）模型通常通过大语言模型（LLM）解码器逐词生成机器人动作，导致推理延迟随动作序列长度增长，限制了闭环控制频率。我们提出目标条件视觉-预测-动作（VPA），用轻量级潜在控制回路替代自回归解码器。共享视觉编码器和冻结文本编码器嵌入观测、目标图像和指令；神经符号选择器选择离散技能；联合嵌入预测架构（JEPA）预测器预测下一潜在状态；流匹配求解器在少数积分步骤中生成整个动作块，使得每个决策步骤的序列网络评估不依赖于动作视野。我们分析了推理复杂度、针对表示崩溃的正则化，以及潜在子目标阈值化限制跨任务阶段误差累积的条件。作为初步概念验证，我们在LIBERO-10套件上评估了VPA。可训练模型参数少于20M（检查点小于75 MB，不包括冻结的63.4M参数CLIP文本编码器）；单相机参考配置的决策步骤在Apple M4上耗时10-14毫秒；仅在LIBERO-10演示上训练不到三小时（单GPU），双相机策略在200个评估回合中成功率为40.0%。这些来自单次训练的初步结果表明该方法可行。代码和权重可在https://github.com/ylee-sling/Vision-Predictor-Action和https://huggingface.co/ylee-sling/vpa-libero10获取，并归档于https://doi.org/10.5281/zenodo.22960920。",
+      "authors": [
+        "Yeonseok Lee"
+      ],
+      "authors_all": [
+        "Yeonseok Lee"
+      ],
+      "primary_category": "cs.LO",
+      "published": "2026-10-11",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2610-15556.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2610-15556-p2.jpg",
+        "assets/img/covers/arxiv-2610-15556-p3.jpg",
+        "assets/img/covers/arxiv-2610-15556-p4.jpg"
+      ],
+      "arxiv_id": "2610.15556",
+      "abs_url": "http://arxiv.org/abs/2610.15556v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.15556v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 28,
+      "judge": {},
+      "institutions": [
+        "SLING AI Inc."
+      ],
+      "method_tags": [
+        "VLA",
+        "JEPA",
+        "flow matching"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -329,170 +773,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2610-15585",
-      "source": "arxiv",
-      "title": "StreamingWAM: Streaming World Action Modeling via Chunk-Wise Staircase Flow Matching",
-      "title_zh": "StreamingWAM：基于分块阶梯流匹配的流式世界动作建模",
-      "tldr_zh": "提出流式扩散框架 StreamingWAM，提升动作连续性并降低重规划延迟。",
-      "cover_zh": "机器人动作卡顿？StreamingWAM 让执行丝滑如流水",
-      "abstract_zh": "世界动作模型（WAMs）通常基于预训练的视频生成世界模型构建，已成为通用和开放式机器人控制的一种有前景的框架。然而，其在实际部署中常常面临不连续和抖动执行的问题。现有方法通常通过提高推理效率或增强预测块之间的动作连续性来解决此问题，但未能同时应对这两个挑战。为弥补这一差距，我们提出 StreamingWAM，一种用于基于 WAM 的机器人控制的流式扩散框架。StreamingWAM 结合了用于分块动作预测的噪声阶梯、用于跨块连续性的前缀展开模块，以及用于时间一致条件化的密集视频历史记忆。在 LIBERO、LIBERO-Plus、RoboTwin 2.0 和真实世界机器人任务上的实验表明，StreamingWAM 在静态和动态设置下均提高了动作连续性，在实现有竞争力的性能的同时，将稳态重规划延迟在仿真中降至 72.9 毫秒，在真实机器人上降至 57.3 毫秒。该方法还产生了更平滑的动作过渡，而流式阶梯降低了对执行视野 K 的敏感性。",
-      "authors": [
-        "Shaojie Ren",
-        "Jingwen Sun",
-        "Zezhi Liu"
-      ],
-      "authors_all": [
-        "Shaojie Ren",
-        "Jingwen Sun",
-        "Zezhi Liu",
-        "Hongjin Chen",
-        "Xin Jin",
-        "Wei Zou",
-        "Zhibo Chen"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-11",
-      "channels": [
-        "manipulation",
-        "world-model",
-        "sim2real"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-15585.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-15585-p2.jpg",
-        "assets/img/covers/arxiv-2610-15585-p3.jpg",
-        "assets/img/covers/arxiv-2610-15585-p4.jpg"
-      ],
-      "arxiv_id": "2610.15585",
-      "abs_url": "http://arxiv.org/abs/2610.15585v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.15585v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-15769",
-      "source": "arxiv",
-      "title": "Hand2Robot: Object-Centric 4D Hand Reconstruction from Human Demonstrations for Robotics",
-      "title_zh": "Hand2Robot：面向机器人的人类演示中以物体为中心的4D手部重建",
-      "tldr_zh": "提出Hand2Robot框架，从人类演示视频重建4D手物交互并生成机器人动作监督。",
-      "cover_zh": "人类视频直接变机器人训练数据？手物交互还能这样重建！",
-      "abstract_zh": "人类演示可以捕捉与任务相关的操作技能，而无需使用目标机器人，但记录的手部运动不能直接作为机器人动作监督。手部重建和运动重定向为此类监督提供了直接途径，然而仅恢复手部运动并不能确保物理一致的手-物体交互。为解决这个问题，我们提出了Hand2Robot，一个用于机器人策略后训练的以物体为中心的4D手部重建框架。给定人类执行目标任务的视频，Hand2Robot提取交互片段，重建物体几何，并通过手-物体交互优化和运动重定向生成机器人动作监督。对于物体跟踪，我们结合观测置信度和时间运动约束，从每帧姿态候选中选择全局一致的物体姿态轨迹。对于手部细化，我们以物体几何和运动为参考，结合分阶段2D对齐和物体局部接触约束来细化手部轨迹和手指关节配置。在DexYCB和HO3D-v3上的实验表明，物体姿态精度和手-物体交互质量得到提高。在三个真实机器人灵巧操作任务上的实验进一步表明，重建和重定向的人类演示可以有效地补充有限的机器人数据，用于目标任务策略的后训练。",
-      "authors": [
-        "Zetao Du",
-        "Weiqing Wang",
-        "Hanbing Zhang"
-      ],
-      "authors_all": [
-        "Zetao Du",
-        "Weiqing Wang",
-        "Hanbing Zhang",
-        "Yimiao Zhou",
-        "Ye Shi",
-        "Liang Wang",
-        "Jingya Wang"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-11",
-      "channels": [
-        "loco-manip-wbc",
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-15769.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-15769-p2.jpg",
-        "assets/img/covers/arxiv-2610-15769-p3.jpg",
-        "assets/img/covers/arxiv-2610-15769-p4.jpg"
-      ],
-      "arxiv_id": "2610.15769",
-      "abs_url": "http://arxiv.org/abs/2610.15769v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.15769v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-15833",
-      "source": "arxiv",
-      "title": "P-BFM: Perceptive Behavioral Foundation Models for Humanoid Control via Unsupervised Reinforcement Learning",
-      "title_zh": "P-BFM：通过无监督强化学习实现人形机器人感知行为基础模型",
-      "tldr_zh": "P-BFM 通过无监督强化学习分解意图与地形实现，提升人形机器人控制。",
-      "cover_zh": "同一个意图，不同地形竟能自动变步高？人形机器人新突破",
-      "abstract_zh": "行为基础模型（BFMs）为人形机器人提供了可复用的全身行为库；在真实世界的人形机器人控制中，相同的行为意图在不同地形约束下可能需要根本不同的动作。通过地形匹配的演示来覆盖这种变化，需要枚举行为与地形几何的组合空间。我们提出 P-BFM，一种感知行为基础模型，将人形机器人控制分解为地形不变意图和地形条件实现。前向-后向表示将运动参考、目标状态和奖励函数映射到共享的意图空间，而不包含地形信息，而感知策略学习如何在周围地形几何下实现每个意图。我们进一步识别了纯潜在控制的一个补充性局限：行为潜在变量可以保留局部运动模式，但丢失精确的全局进展。因此，我们引入显式根指令（ERI），将全局运输（例如航向和平面速度）与行为意图分离，同时将局部全身适应留给感知策略。这种分解带来了传统 BFMs 所不具备的特征能力：一个固定意图可以诱导出不同的、地形适宜的行为，包括步高、步幅、姿态、落脚点和接触的变化，而无需地形特定的演示。在具有挑战性的地形上，P-BFM 在运动保真度、根控制精度和扰动恢复方面优于强基线。单个冻结策略进一步支持运动跟踪、目标到达、奖励推断、遥操作和地形感知恢复，并使用机载深度传感零样本迁移到 Unitree G1。",
-      "authors": [
-        "Xue Wang",
-        "Yitang Li",
-        "Yiming Zhang"
-      ],
-      "authors_all": [
-        "Xue Wang",
-        "Yitang Li",
-        "Yiming Zhang",
-        "Siqin Wang",
-        "Junhan Sun",
-        "Zhihao Liu",
-        "Yaojie Shen",
-        "Jingbo Yuan",
-        "Hao Zhao",
-        "Qingdu Li"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-11",
-      "channels": [
-        "loco-manip-wbc",
-        "teleop",
-        "locomotion"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-15833.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-15833-p2.jpg",
-        "assets/img/covers/arxiv-2610-15833-p3.jpg",
-        "assets/img/covers/arxiv-2610-15833-p4.jpg"
-      ],
-      "arxiv_id": "2610.15833",
-      "abs_url": "http://arxiv.org/abs/2610.15833v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.15833v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 20,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2610-15675",
       "source": "arxiv",
       "title": "Recovering Low-Bit Failures in Vision-Language-Action Policies via Quantization-Conditioned Reinforcement Learning",
@@ -534,12 +814,19 @@
       "venue_announced": "",
       "score": 17,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Hanyang University",
+        "LG Electronics"
+      ],
+      "method_tags": [
+        "Quantization",
+        "Reinforcement Learning",
+        "VLA"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -599,63 +886,6 @@
       ]
     },
     {
-      "id": "arxiv-2610-15794",
-      "source": "arxiv",
-      "title": "$Δ$ Flow Matching for Robot Foundation Models",
-      "title_zh": "面向机器人基础模型的Δ流匹配",
-      "tldr_zh": "Δ-flow用近期历史替代高斯先验，实现机器人基础模型高效单步推理。",
-      "cover_zh": "机器人模型推理慢？Δ-flow用历史做先验，单步就搞定！",
-      "abstract_zh": "流匹配是机器人基础模型常用的生成方法。视觉-语言-动作模型（VLA）生成动作块，而世界-动作模型（WAM）额外生成未来视觉状态。两者都从固定的高斯先验开始生成，尽管过去与未来的状态和动作之间存在时间连续性。这需要昂贵的训练和迭代采样，尤其是对于带有额外视觉分支的WAM。我们引入Δ-flow，它从近期历史构建源，并加入轻微噪声，而不是从固定的高斯先验构建。这使得源更接近目标，将传输减少为一个小残差Δ，可以高效学习并实现单步推理。我们将Δ-flow集成到VLA策略π_{0.5}以及WAM策略ImageWAM和Fast-WAM中。在LIBERO上，ImageWAM在一个epoch内达到90%的成功率，而不是六个epoch；Fast-WAM在两个epoch内达到95%，而不是八个epoch。通过LoRA微调，π_{0.5}在一个epoch后超过了其基线五个epoch的性能。单步推理在π_{0.5}、ImageWAM和Fast-WAM上分别带来1.54倍、2.49倍和4.45倍的加速。它保持了动作的平滑性，与一步高斯采样相比，动作抖动减少了4.5倍。Δ-flow在LIBERO-Plus上达到了最先进的泛化性能。动作历史源可以应用于预训练的WAM策略而无需重新训练。在推理时替换高斯动作源，在单步采样下基本保持了任务成功率，并可能略有提升。我们进一步研究了动作表示和动作学习中的视觉信息如何影响Δ-flow中从历史到未来的预测。这些结果表明，Δ-flow简单而有效，提高了机器人基础模型的效率和泛化能力。",
-      "authors": [
-        "Kuangji Zuo",
-        "Tuo An",
-        "Xinying Guo"
-      ],
-      "authors_all": [
-        "Kuangji Zuo",
-        "Tuo An",
-        "Xinying Guo",
-        "Gen Li",
-        "Mengfei Zhao",
-        "Jiaqi Bai",
-        "Bofan Lyu",
-        "Zhuoyuan Yu",
-        "Jinghan Yang",
-        "Jiayi Li",
-        "Jindou Jia",
-        "Jianfei Yang"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-11",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-15794.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-15794-p2.jpg",
-        "assets/img/covers/arxiv-2610-15794-p3.jpg",
-        "assets/img/covers/arxiv-2610-15794-p4.jpg"
-      ],
-      "arxiv_id": "2610.15794",
-      "abs_url": "http://arxiv.org/abs/2610.15794v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.15794v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 15,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2610-15558",
       "source": "arxiv",
       "title": "Analytic Robot Self-Model: Learning Screw-Axis Kinematics for Rendering and Model-Based Control",
@@ -691,63 +921,18 @@
       "venue_announced": "",
       "score": 14,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Sun Yat-sen University"
+      ],
+      "method_tags": [
+        "Gaussian Splatting",
+        "Screw-Axis Kinematics",
+        "Visual Self-Modelling"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-15722",
-      "source": "arxiv",
-      "title": "PhySimCode: A Benchmark and Evaluation Method for Physics Video to Code Generation",
-      "title_zh": "PhySimCode：物理视频到代码生成的基准与评估方法",
-      "tldr_zh": "提出PhySimCode基准，评估MLLMs从视频生成物理模拟代码的能力，发现显著差距。",
-      "cover_zh": "视频到模拟代码生成｜模型能背物理定律却推不出视频里的参数",
-      "abstract_zh": "多模态大语言模型（MLLMs）擅长视频理解和代码生成，但它们能否恢复视频背后的物理规律仍不清楚，而这一能力对于将视频转换为可执行模拟以及在机器人中提供结构化物理监督至关重要。描述运动视频并不意味着模型已经推断出支配动力学、估计了定量参数或能够从代码重新生成观察到的场景。现有的视频物理基准评估合理性、属性估计或未来状态预测，但无法深入了解模型能否将视觉动力学转化为可运行的模拟代码。我们提出了 PhySimCode，一个用于物理视频到代码生成的基准：仅给定原始视频，模型必须推断相关物理规律、恢复参数值并生成可运行的 Python 代码来重现输入视频。该数据集包含 160.6K 个程序生成的样本，涵盖 162 种物理现象，涉及解析 SciPy 模拟和 PyBullet 渲染的刚体、关节体、流体和接触丰富场景；每个样本捆绑了模拟代码、物理参数、渲染视频以及涵盖观察、定律、常微分方程、数值方法和验证检查的结构化思维链。我们评估了十个最先进的闭源和开源 MLLMs 在物理定律正确性、模拟等价性、代码可执行性和参数恢复方面的表现。模型能可靠地陈述物理定律（4.27-4.93/5），但在从视频推断物理定律方面仅得分 1.51-2.47/5，最佳系统（Claude Sonnet 4.6）在 ±20% 误差内仅恢复了 7.7% 的真实参数，暴露出显著的视频到模拟差距。包含 2,430 个视频的评估集可在 https://huggingface.co/datasets/SourajaKundu123/PhySimCode 获取，评估代码可在 https://github.com/SourajaKundu/PhySimCode 获取。",
-      "authors": [
-        "Souraja Kundu",
-        "Aditya Gupta",
-        "Joel Julin"
-      ],
-      "authors_all": [
-        "Souraja Kundu",
-        "Aditya Gupta",
-        "Joel Julin",
-        "Yizhou Zhao",
-        "Liuyue Xie",
-        "Laszlo A. Jeni"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-10-11",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-15722.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-15722-p2.jpg",
-        "assets/img/covers/arxiv-2610-15722-p3.jpg",
-        "assets/img/covers/arxiv-2610-15722-p4.jpg"
-      ],
-      "arxiv_id": "2610.15722",
-      "abs_url": "http://arxiv.org/abs/2610.15722v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.15722v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 14,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -788,12 +973,18 @@
       "venue_announced": "",
       "score": 12,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Indian Institute of Technology Hyderabad"
+      ],
+      "method_tags": [
+        "MPC",
+        "trajectory generation",
+        "bipedal locomotion"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "no",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -839,12 +1030,22 @@
       "venue_announced": "",
       "score": 12,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
+      "institutions": [
+        "IIT Mandi",
+        "Addverb Technologies Limited",
+        "Dubai Electricity & Water Authority"
+      ],
+      "method_tags": [
+        "Artificial Potential Field",
+        "Task Allocation",
+        "Vision-based Manipulation"
+      ],
+      "platform": [
+        "Kinova Gen3 Lite"
+      ],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -886,54 +1087,6 @@
       "arxiv_id": "2610.15491",
       "abs_url": "http://arxiv.org/abs/2610.15491v1",
       "pdf_url": "https://arxiv.org/pdf/2610.15491v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 9,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2610-15639",
-      "source": "arxiv",
-      "title": "Imitation Learning via Discrete and Rhythmic Primitive Composition",
-      "title_zh": "通过离散和节奏性基元组合的模仿学习",
-      "tldr_zh": "提出NDC框架，用原始轨迹监督组合运动基元，统一离散与节奏运动。",
-      "cover_zh": "只用原始轨迹就能组合运动基元？离散节奏运动一网打尽",
-      "abstract_zh": "长时程机器人操作本质上由语义上有意义的子任务组成。虽然运动基元（MPs）可以对这些组件进行建模，但它们的组合通常依赖于手动工程或样本效率低的强化学习。现有的监督方法受限于标准数据集中缺乏MP标签，并且往往无法在离散和节奏性运动之间泛化。我们提出了神经动态组合（NDC），一个监督框架，仅使用原始轨迹作为监督，在给定每个基元一个示例的情况下组合动态运动基元（DMPs）。我们的方法利用DMPs的并行组合作为分类基元选择的可微松弛，并利用一种扭曲不变损失公式来识别基元，尽管存在空间或时间变化。采用分阶段训练课程来学习选择策略和DMP参数，在一个框架中统一离散和节奏性运动。在2D手写和3D机器人任务上评估，我们的方法在大多数任务和指标上优于基线。消融研究表明每个设计选择如何贡献于系统性能。",
-      "authors": [
-        "Rafid Saif",
-        "Auke Ijspeert",
-        "Hsiu-Chin Lin"
-      ],
-      "authors_all": [
-        "Rafid Saif",
-        "Auke Ijspeert",
-        "Hsiu-Chin Lin"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-10-11",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2610-15639.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2610-15639-p2.jpg",
-        "assets/img/covers/arxiv-2610-15639-p3.jpg",
-        "assets/img/covers/arxiv-2610-15639-p4.jpg"
-      ],
-      "arxiv_id": "2610.15639",
-      "abs_url": "http://arxiv.org/abs/2610.15639v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.15639v1",
       "venue": "",
       "venue_announced": "",
       "score": 9,
@@ -1038,8 +1191,14 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "Malek Ashtar University of Technology",
+        "Isfahan University of Technology"
+      ],
+      "method_tags": [
+        "chain-of-thought prompting",
+        "retrieval-augmentation"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -1089,12 +1248,22 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
+      "institutions": [
+        "Fudan University",
+        "Singapore Management University",
+        "Institute of Trustworthy Embodied AI, Fudan University"
+      ],
+      "method_tags": [
+        "failure attribution",
+        "retrospective reasoning",
+        "self-improvement"
+      ],
+      "platform": [
+        "Franka Research 3"
+      ],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
@@ -1137,12 +1306,19 @@
       "venue_announced": "",
       "score": 6,
       "judge": {},
-      "institutions": [],
-      "method_tags": [],
+      "institutions": [
+        "University College London",
+        "Universidad Técnica Federico Santa María"
+      ],
+      "method_tags": [
+        "Physics-guided machine learning",
+        "Model predictive control",
+        "Surrogate model"
+      ],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
-      "real_robot": "",
+      "real_robot": "no",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
