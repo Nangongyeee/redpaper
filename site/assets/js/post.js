@@ -1,6 +1,6 @@
 // Detail page: load /data/papers/{id}.json, render hero + bilingual content.
 
-import { Favorites, Curated, Reads, Theme } from './storage.js?v=fe4c1e3c';
+import { Favorites, Curated, Reads, Theme } from './storage.js?v=3bab20a6';
 import {
   escapeHTML,
   formatAuthors,
@@ -13,7 +13,7 @@ import {
   HEART_SVG_OUTLINE,
   HEART_SVG_FILL,
   fetchJSON,
-} from './utils.js?v=fe4c1e3c';
+} from './utils.js?v=3bab20a6';
 
 let _palettes = [];
 
