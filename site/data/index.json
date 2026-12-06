@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:49:10.779829+00:00",
+  "generated_at": "2026-12-06T16:33:30.882127+00:00",
   "count": 5652,
   "papers": [
     {
@@ -170940,6 +170940,78 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2605-10925",
+      "source": "arxiv",
+      "title": "PriorVLA: Prior-Preserving Adaptation for Vision-Language-Action Models",
+      "title_zh": "PriorVLA：保留先验的视觉-语言-动作模型适配方法",
+      "tldr_zh": "PriorVLA通过冻结先验专家并训练适配专家，仅更新25%参数，在机器人任务上超越全微调。",
+      "cover_zh": "只更新25%参数，机器人任务反而更强？这个新框架让先验不被遗忘",
+      "abstract_zh": "大规模预训练使视觉-语言-动作（VLA）模型成为通用机器人操作的有前景基础，但将其适配到下游任务仍然必要。然而，常见的全微调将预训练视为初始化，可能将广泛先验偏移到狭窄的训练分布模式。我们提出PriorVLA，一种新颖框架，保留预训练先验并学习利用它们进行有效适配。PriorVLA保持一个冻结的先验专家作为只读先验源，并训练一个适配专家用于下游特化。专家查询从预训练VLM捕获场景先验，从先验专家捕获运动先验，将两者整合到适配专家中以指导适配。总之，PriorVLA仅更新全微调参数量的25%。在RoboTwin 2.0、LIBERO和真实世界任务上，PriorVLA实现了比全微调和最先进VLA基线更强的整体性能，在分布外（OOD）和少样本设置下增益最大。PriorVLA在RoboTwin 2.0-Hard上比pi0.5提高11个点，在LIBERO上达到99.1%平均成功率。在八个真实世界任务和两种实体上，PriorVLA使用标准数据达到81%分布内（ID）和57% OOD成功率。每任务仅10个演示时，PriorVLA达到48% ID和32% OOD成功率，分别超过pi0.5 24和22个点。",
+      "authors": [
+        "Xinyu Guo",
+        "Bin Xie",
+        "Wei Chai"
+      ],
+      "authors_all": [
+        "Xinyu Guo",
+        "Bin Xie",
+        "Wei Chai",
+        "Xianchi Deng",
+        "Tiancai Wang",
+        "Zhengxing Wu",
+        "Xingyu Chen"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-05-11",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "venue",
+          "label": "🎉 最新收录 · NeurIPS 2026"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2605-10925.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2605-10925-p2.jpg",
+        "assets/img/covers/arxiv-2605-10925-p3.jpg",
+        "assets/img/covers/arxiv-2605-10925-p4.jpg"
+      ],
+      "arxiv_id": "2605.10925",
+      "abs_url": "http://arxiv.org/abs/2605.10925v1",
+      "pdf_url": "https://arxiv.org/pdf/2605.10925v1",
+      "venue": "NeurIPS 2026",
+      "venue_announced": "2026-12-06",
+      "score": 25,
+      "judge": {
+        "relevant": true,
+        "research_value": "high",
+        "primary_channel": "manipulation",
+        "reason": "提出VLA模型适应新任务时保留预训练先验的方法，在多个基准和真实任务上超越SOTA，对操作领域有高参考价值。",
+        "model": "deepseek-v4-flash"
+      },
+      "institutions": [
+        "Institute of Automation, Chinese Academy of Sciences",
+        "Dexmal",
+        "University of Chinese Academy of Sciences",
+        "Zhongguancun Academy"
+      ],
+      "method_tags": [
+        "VLA",
+        "fine-tuning",
+        "prior preservation"
+      ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "yes",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2605-15618",
       "source": "arxiv_discover",
       "title": "Latent Video Prediction Learns Better World Models",
@@ -250180,73 +250252,6 @@
       "sim_stack": [],
       "method_family": "",
       "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2605-10925",
-      "source": "arxiv",
-      "title": "PriorVLA: Prior-Preserving Adaptation for Vision-Language-Action Models",
-      "title_zh": "PriorVLA：保留先验的视觉-语言-动作模型适配方法",
-      "tldr_zh": "PriorVLA通过冻结先验专家并训练适配专家，仅更新25%参数，在机器人任务上超越全微调。",
-      "cover_zh": "只更新25%参数，机器人任务反而更强？这个新框架让先验不被遗忘",
-      "abstract_zh": "大规模预训练使视觉-语言-动作（VLA）模型成为通用机器人操作的有前景基础，但将其适配到下游任务仍然必要。然而，常见的全微调将预训练视为初始化，可能将广泛先验偏移到狭窄的训练分布模式。我们提出PriorVLA，一种新颖框架，保留预训练先验并学习利用它们进行有效适配。PriorVLA保持一个冻结的先验专家作为只读先验源，并训练一个适配专家用于下游特化。专家查询从预训练VLM捕获场景先验，从先验专家捕获运动先验，将两者整合到适配专家中以指导适配。总之，PriorVLA仅更新全微调参数量的25%。在RoboTwin 2.0、LIBERO和真实世界任务上，PriorVLA实现了比全微调和最先进VLA基线更强的整体性能，在分布外（OOD）和少样本设置下增益最大。PriorVLA在RoboTwin 2.0-Hard上比pi0.5提高11个点，在LIBERO上达到99.1%平均成功率。在八个真实世界任务和两种实体上，PriorVLA使用标准数据达到81%分布内（ID）和57% OOD成功率。每任务仅10个演示时，PriorVLA达到48% ID和32% OOD成功率，分别超过pi0.5 24和22个点。",
-      "authors": [
-        "Xinyu Guo",
-        "Bin Xie",
-        "Wei Chai"
-      ],
-      "authors_all": [
-        "Xinyu Guo",
-        "Bin Xie",
-        "Wei Chai",
-        "Xianchi Deng",
-        "Tiancai Wang",
-        "Zhengxing Wu",
-        "Xingyu Chen"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-05-11",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [],
-      "cover_image": "assets/img/covers/arxiv-2605-10925.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2605-10925-p2.jpg",
-        "assets/img/covers/arxiv-2605-10925-p3.jpg",
-        "assets/img/covers/arxiv-2605-10925-p4.jpg"
-      ],
-      "arxiv_id": "2605.10925",
-      "abs_url": "http://arxiv.org/abs/2605.10925v1",
-      "pdf_url": "https://arxiv.org/pdf/2605.10925v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 15,
-      "judge": {
-        "relevant": true,
-        "research_value": "high",
-        "primary_channel": "manipulation",
-        "reason": "提出VLA模型适应新任务时保留预训练先验的方法，在多个基准和真实任务上超越SOTA，对操作领域有高参考价值。",
-        "model": "deepseek-v4-flash"
-      },
-      "institutions": [
-        "Institute of Automation, Chinese Academy of Sciences",
-        "Dexmal",
-        "University of Chinese Academy of Sciences",
-        "Zhongguancun Academy"
-      ],
-      "method_tags": [
-        "VLA",
-        "fine-tuning",
-        "prior preservation"
-      ],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
       "github": {},
