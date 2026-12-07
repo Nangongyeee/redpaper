@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "count": 79,
+  "count": 88,
   "papers": [
     {
       "id": "arxiv-2612-05265",
@@ -180,8 +180,8 @@
       "primary_category": "cs.RO",
       "published": "2026-12-03",
       "channels": [
-        "loco-manip-wbc",
         "locomotion",
+        "loco-manip-wbc",
         "sim2real"
       ],
       "badges": [
@@ -1118,8 +1118,8 @@
       "primary_category": "cs.RO",
       "published": "2026-12-03",
       "channels": [
-        "loco-manip-wbc",
-        "sim2real"
+        "sim2real",
+        "loco-manip-wbc"
       ],
       "badges": [
         {
@@ -2707,6 +2707,71 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2612-06431",
+      "source": "arxiv",
+      "title": "$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation",
+      "title_zh": "$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation",
+      "tldr_zh": "Vision-language-action models predict action chunks efficien",
+      "cover_zh": "Vision-language-action models predict action chunks efficien",
+      "abstract_zh": "Vision-language-action models predict action chunks efficiently but tend to blindly follow training trajectories when facing out-of-domain tasks. While world models generalize more robustly, their longer inference times hinder humanoid loco-manipulation, which demands real-time execution. Combining the best of both, we present $Ψ_{0.1}$, a hybrid humanoid foundation model with unprecedented steerability that enables up to five minutes of autonomous execution on long-horizon, whole-body loco-manipulation tasks. Specifically, we first train a predictor: a time-conditioned image world model that predicts a future image to steer task execution. We then re-purpose an existing VLA model, which predicts actions from only the current observation, to also condition on a future image. It acts as a planner in action space, steering the humanoid from the current observation toward the future image. Finally, we implement a real-time execution pipeline that streams actions to a whole-body controller, enabling more diverse motions, such as kicking and bending, that are challenging for a decoupled controller. To obtain steerability, we draw on priors from the existing image generation model and further condition it on the time horizon and language instruction. In addition, we pretrain the VLA model with variable-length action chunk prediction, allowing it to better understand the dynamics between the current observation and future image. Compared with baselines, $Ψ_{0.1}$ generalizes better, follows language instructions more reliably, and succeeds more often on long-horizon tasks. Across seven real-world tasks, our model achieves the highest overall performance, outperforming the strongest baseline by 25% in success rate in novel scenes with unseen objects and layouts, and by 43% in task progress on cross-task transitions, supporting whole-body loco-manipulation tasks lasting up to five minutes.",
+      "authors": [
+        "Hongyi Jing",
+        "Jionghao Wang",
+        "Songlin Wei"
+      ],
+      "authors_all": [
+        "Hongyi Jing",
+        "Jionghao Wang",
+        "Songlin Wei",
+        "Weiduo Yuan",
+        "Liang Heng",
+        "Haoyi Lin",
+        "Yunwan Fu",
+        "Junsoo Kim",
+        "Andrew Park",
+        "Xiawei Liu",
+        "Muchen Xu",
+        "Xin Li",
+        "Wenping Wang",
+        "Di Huang",
+        "Yue Wang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-03",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Wenping Wang"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-06431.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-06431-p2.jpg",
+        "assets/img/covers/arxiv-2612-06431-p3.jpg",
+        "assets/img/covers/arxiv-2612-06431-p4.jpg"
+      ],
+      "arxiv_id": "2612.06431",
+      "abs_url": "http://arxiv.org/abs/2612.06431v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06431v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 32,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2612-04896",
       "source": "arxiv",
       "title": "PAT: A Local Physical Agent That Teaches Its Own VLA",
@@ -2931,6 +2996,144 @@
       "real_robot": "yes",
       "training_summary": "",
       "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-06487",
+      "source": "arxiv",
+      "title": "Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints",
+      "title_zh": "Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints",
+      "tldr_zh": "Dexterous manipulation with multi-fingered robotic hands dep",
+      "cover_zh": "Dexterous manipulation with multi-fingered robotic hands dep",
+      "abstract_zh": "Dexterous manipulation with multi-fingered robotic hands depends on the precise control of contact forces. For torque-controlled hands, achieving the necessary reliability and, especially for learning in simulation, successful sim-to-real transfer relies heavily on accurately calibrated torque sensing. Conventional calibration methodologies, however, are notoriously tedious, often demanding specialized external measurement hardware and partial system disassembly. This paper introduces a novel, autonomous approach that calibrates a complete multi-fingered hand in situ within minutes, simply through pairwise fingertip contacts in multiple configurations. Adding a single external reference measurement then even allows correct metric scaling. The proposed framework exploits the fact that a low-dimensional contact wrench induces a self-consistency constraint on the joint torques of the involved fingers, completely bypassing the need to know the wrench's actual value. Building on this, we present a thorough Bayesian formulation that accounts for sensor and contact-model uncertainty, integrates optional external measurements, and conduct a comprehensive observability analysis. In experiments with the DLR Hand II, our automated procedure achieves a precision on par with the manual benchmark (which requires disassembling the hand) resulting in a force error of only 0.39 N at the fingertip.",
+      "authors": [
+        "Leon Sievers",
+        "Berthold Bäuml"
+      ],
+      "authors_all": [
+        "Leon Sievers",
+        "Berthold Bäuml"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-03",
+      "channels": [
+        "manipulation",
+        "sim2real"
+      ],
+      "badges": [
+        {
+          "kind": "venue",
+          "label": "🎓 Humanoids 2026"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-06487.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-06487-p2.jpg",
+        "assets/img/covers/arxiv-2612-06487-p3.jpg",
+        "assets/img/covers/arxiv-2612-06487-p4.jpg"
+      ],
+      "arxiv_id": "2612.06487",
+      "abs_url": "http://arxiv.org/abs/2612.06487v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06487v1",
+      "venue": "Humanoids 2026",
+      "venue_announced": "",
+      "score": 30,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-06391",
+      "source": "arxiv",
+      "title": "DOLA: Latent Action Representation Learning from Delta Observations",
+      "title_zh": "DOLA: Latent Action Representation Learning from Delta Observations",
+      "tldr_zh": "Latent action models aim to learn action representations fro",
+      "cover_zh": "Latent action models aim to learn action representations fro",
+      "abstract_zh": "Latent action models aim to learn action representations from video, enabling visuomotor learning beyond action-labeled demonstrations. Since actions cause state changes, their representations should reflect the visual changes they produce. We present DOLA (Delta-Observation Latent Actions), which builds this prior into a jointly learned visual encoder and inverse dynamics model: latent actions are constructed from differences between consecutive observation embeddings, with autoregressive forward prediction and action grounding shaping the representation. We then evaluate latent action models as action representation learners using two standard measures: linear probing of frozen representations, and downstream task performance of policies trained in latent action space. On simulated benchmarks, DOLA achieves the lowest linear probe error on three manipulation benchmarks, and strong downstream policy performance across all four environments, using less than 7% of the parameters of the strongest baseline. Trained on unpaired demonstrations from two robot embodiments, DOLA learns shared action structure that supports cross-embodiment transfer. On a real Franka arm, a single model trained on random task-agnostic calibration data enables zero-shot execution of generated video plans across diverse manipulation tasks, including language-conditioned object pickup in clutter. Videos are available at https://dola-ssl.github.io",
+      "authors": [
+        "Zichen Jeff Cui",
+        "Gaoyue Zhou",
+        "Pierrick Rugery"
+      ],
+      "authors_all": [
+        "Zichen Jeff Cui",
+        "Gaoyue Zhou",
+        "Pierrick Rugery",
+        "Hengkai Pan",
+        "Bowen Tan",
+        "Yann LeCun",
+        "Lerrel Pinto"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-03",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Lerrel Pinto"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-06391.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-06391-p2.jpg",
+        "assets/img/covers/arxiv-2612-06391-p3.jpg",
+        "assets/img/covers/arxiv-2612-06391-p4.jpg"
+      ],
+      "arxiv_id": "2612.06391",
+      "abs_url": "http://arxiv.org/abs/2612.06391v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06391v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 26,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [
+        {
+          "kind": "mp4",
+          "url": "https://dola-anon.github.io/static/videos/calibration-franka.mp4",
+          "embed_url": "https://dola-anon.github.io/static/videos/calibration-franka.mp4",
+          "title": "DOLA: Latent Action Representation Learning from Delta Observations",
+          "source": "project_page"
+        },
+        {
+          "kind": "mp4",
+          "url": "https://dola-anon.github.io/static/videos/cup_stacking_gen.mp4",
+          "embed_url": "https://dola-anon.github.io/static/videos/cup_stacking_gen.mp4",
+          "title": "DOLA: Latent Action Representation Learning from Delta Observations",
+          "source": "project_page"
+        },
+        {
+          "kind": "mp4",
+          "url": "https://dola-anon.github.io/static/videos/cup_stacking_real.mp4",
+          "embed_url": "https://dola-anon.github.io/static/videos/cup_stacking_real.mp4",
+          "title": "DOLA: Latent Action Representation Learning from Delta Observations",
+          "source": "project_page"
+        },
+        {
+          "kind": "mp4",
+          "url": "https://dola-anon.github.io/static/videos/ball_kicking_gen.mp4",
+          "embed_url": "https://dola-anon.github.io/static/videos/ball_kicking_gen.mp4",
+          "title": "DOLA: Latent Action Representation Learning from Delta Observations",
+          "source": "project_page"
+        }
+      ],
       "github": {},
       "source_tags": []
     },
@@ -3994,6 +4197,66 @@
         "multi-view volumetric fusion",
         "hand-object reconstruction"
       ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-06518",
+      "source": "arxiv",
+      "title": "Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models",
+      "title_zh": "Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models",
+      "tldr_zh": "Vision-Language-Action (VLA) models have achieved remarkable",
+      "cover_zh": "Vision-Language-Action (VLA) models have achieved remarkable",
+      "abstract_zh": "Vision-Language-Action (VLA) models have achieved remarkable success in embodied intelligence by enabling end-to-end robotic control from visual observations and language instructions. However, processing dense visual tokens with billion-parameter backbones incurs substantial inference latency, limiting real-time deployment on resource-constrained robots. Existing training-free token pruning methods, largely adapted from Vision-Language Models (VLMs), rely on visual saliency or text-image alignment to rank token importance. Such visual-centric strategies overlook whether retained observations remain compatible with the robot's intended physical interactions, making token selection vulnerable to observation noise and causing action-critical information to be discarded. To address this issue, we propose textbf{PCP} (textbf{P}hysical textbf{C}onsistency textbf{P}runing), a training-free token compression framework guided by textit{physical consistency proxy}, defined as the compatibility between visual observations and future physical interactions. Rather than explicitly modeling physical dynamics, PCP estimates physical consistency through multi-order action-conditioned covariance between projected robot actions and visual tokens, enabling robust and interpretable token selection. Extensive experiments on simulation and real-world benchmarks show that PCP consistently outperforms existing pruning methods, maintains clean-observation performance comparable to the unpruned baseline, and improves robustness under observation noise. It remains nearly lossless even at a 70% pruning ratio. Code will be released.",
+      "authors": [
+        "Jintao Cheng",
+        "Haozhe Wang",
+        "Weibin Li"
+      ],
+      "authors_all": [
+        "Jintao Cheng",
+        "Haozhe Wang",
+        "Weibin Li",
+        "Qiuchi Xiang",
+        "Yipu Zhang",
+        "Gang Wang",
+        "Jin Wu",
+        "Xieyuanli Chen",
+        "Yunhui Liu",
+        "Wei Zhang"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-03",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "venue",
+          "label": "🎓 AAAI 2027"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-06518.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-06518-p2.jpg",
+        "assets/img/covers/arxiv-2612-06518-p3.jpg",
+        "assets/img/covers/arxiv-2612-06518-p4.jpg"
+      ],
+      "arxiv_id": "2612.06518",
+      "abs_url": "http://arxiv.org/abs/2612.06518v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06518v1",
+      "venue": "AAAI 2027",
+      "venue_announced": "",
+      "score": 16,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
@@ -5498,6 +5761,241 @@
       "method_tags": [
         "Agentic Policy"
       ],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-06528",
+      "source": "arxiv",
+      "title": "Learning to Catch a Rocket Booster with Residual Reinforcement Learning",
+      "title_zh": "Learning to Catch a Rocket Booster with Residual Reinforcement Learning",
+      "tldr_zh": "Tower-based booster recovery requires two machines to meet a",
+      "cover_zh": "Tower-based booster recovery requires two machines to meet a",
+      "abstract_zh": "Tower-based booster recovery requires two machines to meet at one point in space and time: the vehicle must null its position, velocity and attitude errors at the catch height, and the catcher arms must be at the right azimuth and reach when it arrives. Unlike a catch tower with fixed arms, our tower's arms rotate about the vertical axis and extend radially, both under slow rate limits, so the catcher can move to meet the booster. We study this as a single continuous-control problem in which one policy commands both the booster (throttle, two gimbal angles and roll torque) and the rotating, extending arms. A catch is declared only if seven conditions hold at the instant the booster crosses the catch plane, so the terminal reward is sparse and conjunctive. We use model-free reinforcement learning throughout. In a MuJoCo implementation of this task, proximal policy optimization (PPO) trained from scratch never catches the booster, and at a 50 Hz decision rate PPO does not improve on a policy cloned from a cascaded controller. Holding each action of a residual policy on top of that controller for five simulator steps (10 Hz decisions) is the change that makes PPO improve: residual PPO reaches 65.2 +/- 3.2% over four seeds and 72.5% for the best policy, against 57.9% for the controller alone. A controller-fade analysis shows that the learned residual supplies 33-53% of the control effort. All results are in a noise-free simulator.",
+      "authors": [
+        "Tanay Kumar",
+        "Priyank Dubey"
+      ],
+      "authors_all": [
+        "Tanay Kumar",
+        "Priyank Dubey"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-03",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2612-06528.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-06528-p2.jpg",
+        "assets/img/covers/arxiv-2612-06528-p3.jpg",
+        "assets/img/covers/arxiv-2612-06528-p4.jpg"
+      ],
+      "arxiv_id": "2612.06528",
+      "abs_url": "http://arxiv.org/abs/2612.06528v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06528v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 6,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-06597",
+      "source": "arxiv",
+      "title": "Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution",
+      "title_zh": "Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution",
+      "tldr_zh": "Executing natural-language goals over long horizons requires",
+      "cover_zh": "Executing natural-language goals over long horizons requires",
+      "abstract_zh": "Executing natural-language goals over long horizons requires robots to connect high-level task reasoning with the constraints and failures of physical execution. Existing modular systems can detect planning or execution failures, but determining whether to repair the current plan, replan, or terminate requires reasoning over the task and failure context. Any corrective action must also use parameters grounded in the current state. We present an agentic robot system that combines VLM-based task planning, symbolic plan validation, primitive action execution, and a unified failure recovery model. Planning and execution failures are represented through a common structured context and processed by the same recovery model. The model performs structured recovery prediction by combining recovery-strategy classification, corrective-action classification, and action-conditioned parameter ranking over context-dependent candidates. This allows corrective actions to use parameters that vary with the task and environment without relying on free-form generation or a fixed parameter vocabulary. On a 100-sample recovery evaluation, the proposed model achieves 87.0\\% overall accuracy with 0.025\\,s inference time per sample, outperforming the evaluated baseline approaches. We further validate the integrated system on a real-world mobile manipulator across three tasks, including a long-horizon multi-floor delivery task, where it recovers from both planning violations and physical execution failures.",
+      "authors": [
+        "Gyuree Kang",
+        "David Hyunchul Shim"
+      ],
+      "authors_all": [
+        "Gyuree Kang",
+        "David Hyunchul Shim"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-03",
+      "channels": [
+        "loco-manip-wbc"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2612-06597.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-06597-p2.jpg",
+        "assets/img/covers/arxiv-2612-06597-p3.jpg",
+        "assets/img/covers/arxiv-2612-06597-p4.jpg"
+      ],
+      "arxiv_id": "2612.06597",
+      "abs_url": "http://arxiv.org/abs/2612.06597v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06597v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 6,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-06608",
+      "source": "arxiv",
+      "title": "GOPHERS: UWB-Enabled Soil Compaction Estimation via Classical Machine Learning",
+      "title_zh": "GOPHERS: UWB-Enabled Soil Compaction Estimation via Classical Machine Learning",
+      "tldr_zh": "Soil compaction, often quantified as soil bulk density (SBD)",
+      "cover_zh": "Soil compaction, often quantified as soil bulk density (SBD)",
+      "abstract_zh": "Soil compaction, often quantified as soil bulk density (SBD), is a significant challenge in modern agriculture, leading to notable costs for farmers and society. SBD can be quantified wirelessly using radar measurements, but current approaches are bulky and often require near-contact operation, making farm-scale sensing applications difficult and motivating the development of a more practical sensing framework. This work presents GOPHERS, a SBD-sensing system that combines a commodity ultrawideband (UWB) radar with a regression-based machine-learning model to map radar backscatter changes to subsurface compaction while investigating the role of volumetric water content (VWC) in predictive performance. By evaluating models on three field soil conditions against two principled baselines, we perform preliminary tests of in-situ model consistency, an underexplored topic in radar-based soil compaction sensing research. Our model generally outperforms the principled baselines, achieving a 17-28% lower RMSE on fields with the same soil type as the training data and 27% lower RMSE on a field with a different soil type. While our model may pick up on SBD-indicative signals from VWC when it lies within ranges seen in active agricultural settings in our study, the effect of VWC in a fallow plot displays anomalous behavior that must be studied further. All zero-shot transfer results indicate a promising approach to UWB-based SBD sensing, but evaluation with a larger, diverse dataset is required before conclusions about model generalization can be made. GOPHERS establishes a practical foundation for a field-deployable soil health monitoring system using low-cost radar and data-driven inference.",
+      "authors": [
+        "Maansa Krovvidi",
+        "Jake Lee",
+        "David Glover"
+      ],
+      "authors_all": [
+        "Maansa Krovvidi",
+        "Jake Lee",
+        "David Glover",
+        "Eric Vetha",
+        "Colleen Josephson"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-03",
+      "channels": [
+        "sim2real"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2612-06608.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-06608-p2.jpg",
+        "assets/img/covers/arxiv-2612-06608-p3.jpg",
+        "assets/img/covers/arxiv-2612-06608-p4.jpg"
+      ],
+      "arxiv_id": "2612.06608",
+      "abs_url": "http://arxiv.org/abs/2612.06608v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06608v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 6,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-06623",
+      "source": "arxiv",
+      "title": "FAR-1: a robotics-native omni-model",
+      "title_zh": "FAR-1: a robotics-native omni-model",
+      "tldr_zh": "We introduce FAR-1, a state-of-the-art foundation model for",
+      "cover_zh": "We introduce FAR-1, a state-of-the-art foundation model for",
+      "abstract_zh": "We introduce FAR-1, a state-of-the-art foundation model for robotics and physical intelligence. FAR-1 is an autoregressive any-to-any model that natively supports text, images, depth maps, segmentation masks, and robot actions. It achieves state-of-the-art performance across many perception and understanding capabilities critical to robotics, and across a range of compute settings, from real-time to multimodal reasoning. Among perception tasks, FAR-1 outperforms specialist models like SAM 3 and DepthAnything3, and is competitive with frontier models like GPT-6 Astra, Gemini 4 Carbon, and Claude Fable 5.2 at a lower compute budget. On visual understanding, embodied reasoning and visual grounding, FAR-1 significantly outperforms the VLM backbones of popular robot manipulation and navigation policies, and also outperforms open-weight VLMs with similar per-token compute. We also demonstrate that FAR-1 can perform visual generation for world modeling applications without hurting its perception or understanding capabilities. We motivate FAR-1's design and showcase it as a powerful base model for a wide range of robotic capabilities, to be explored in future work.",
+      "authors": [
+        "FAR Technical Staff"
+      ],
+      "authors_all": [
+        "FAR Technical Staff"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-03",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2612-06623.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-06623-p2.jpg",
+        "assets/img/covers/arxiv-2612-06623-p3.jpg",
+        "assets/img/covers/arxiv-2612-06623-p4.jpg"
+      ],
+      "arxiv_id": "2612.06623",
+      "abs_url": "http://arxiv.org/abs/2612.06623v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06623v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 6,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-06637",
+      "source": "arxiv",
+      "title": "Efficient Latent Planning with Pretrained Encoders",
+      "title_zh": "Efficient Latent Planning with Pretrained Encoders",
+      "tldr_zh": "World models built on frozen visual encoders typically propa",
+      "cover_zh": "World models built on frozen visual encoders typically propa",
+      "abstract_zh": "World models built on frozen visual encoders typically propagate dense patch features through imagined trajectories, creating a major computational bottleneck during action search. We introduce Frozen Eyes, a framework that compresses these frozen visual features into a single 192-dimensional state for fast latent planning. By jointly training a task-specific adapter and an action-conditioned predictor on reward-free interaction data -- while leaving the visual backbone entirely frozen -- we demonstrate that effective planning does not actually require dense spatial patches. Across four benchmark tasks, the method proves highly efficient. On Push-T, Frozen Eyes (using DINOv2 ViT-S) achieves a 90.0% success rate, outperforming DINO-WM by 16.5 percentage points and approaching the success rate of LeWM. It matches LeWM's sub-second planning latency (0.63s), running roughly 200x faster than DINO-WM. Downstream training, including offline feature extraction, takes only 1.8 hours, compared to 9.4 hours for LeWM and over 30 hours for DINO-WM. The framework also scales well to long-horizon navigation; on Two-Room distant goals, compact V-JEPA 2 states reach 67.7% success, beating LeWM by nearly 50 percentage points. While heavily compressed states still struggle with precise spatial tasks like Cube manipulation, our diagnostics show that selecting the right adapter architecture and applying offline color augmentation significantly improves visual robustness and narrows the accuracy gap. Ultimately, these results establish compact frozen-feature states as a highly efficient and competitive alternative to dense patch rollouts.",
+      "authors": [
+        "Yuchen Fang",
+        "Roger Hsiao",
+        "James Demmel"
+      ],
+      "authors_all": [
+        "Yuchen Fang",
+        "Roger Hsiao",
+        "James Demmel",
+        "Javad Lavaei"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-03",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2612-06637.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-06637-p2.jpg",
+        "assets/img/covers/arxiv-2612-06637-p3.jpg",
+        "assets/img/covers/arxiv-2612-06637-p4.jpg"
+      ],
+      "arxiv_id": "2612.06637",
+      "abs_url": "http://arxiv.org/abs/2612.06637v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06637v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 6,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
       "platform": [],
       "sim_stack": [],
       "method_family": "",
