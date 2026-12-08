@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "count": 46,
+  "count": 61,
   "papers": [
     {
       "id": "vid-bilibili-BV1vwkWz7ERc",
@@ -55,6 +55,62 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2612-08389",
+      "source": "arxiv",
+      "title": "BeyondContact: Function-Aware Retargeting of Human-Object Interactions to Humanoids and New Objects",
+      "title_zh": "BeyondContact: Function-Aware Retargeting of Human-Object Interactions to Humanoids and New Objects",
+      "tldr_zh": "Teaching humanoid robots to interact with objects is bottlen",
+      "cover_zh": "Teaching humanoid robots to interact with objects is bottlen",
+      "abstract_zh": "Teaching humanoid robots to interact with objects is bottlenecked by data, and motion capture of human-object interaction is the most scalable source of it. Yet each demonstration records one person with one object, whereas a robot has different proportions and meets objects that differ in shape, size and parts. Existing retargeting methods transfer the demonstration's geometry - the person's poses or the locations of contacts - and on a new body or object this geometry no longer accomplishes the interaction. We propose function-aware retargeting, which transfers what each contact is for rather than where it is. It represents an interaction as a contact program, in which a large language model and physical analysis give every contact a function and an importance. The function decides where a contact goes on the new object, and the importance decides which contacts give way; a contact-first whole-body optimization then realizes the contacts, verifies their function, and completes the missing motion. Across seven datasets and diverse object variations, our method holds 97% of the contacts and achieves their function for 90%, whereas recent retargeters hold at most 25%. Human judgments confirm the gap, policies that track our motions in physics simulation complete the task most often, and a real humanoid executes the retargeted motions. Generalizing a single demonstration to new bodies and objects turns existing human data into scalable training data for humanoid interaction.",
+      "authors": [
+        "Yusu Fang",
+        "Zhenyu Wei",
+        "Jingze Zhang"
+      ],
+      "authors_all": [
+        "Yusu Fang",
+        "Zhenyu Wei",
+        "Jingze Zhang",
+        "Jingya Wang",
+        "Baoxiong Jia",
+        "Siyuan Huang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-04",
+      "channels": [
+        "loco-manip-wbc"
+      ],
+      "badges": [
+        {
+          "kind": "lab",
+          "label": "⭐ Siyuan Huang"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-08389.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-08389-p2.jpg",
+        "assets/img/covers/arxiv-2612-08389-p3.jpg",
+        "assets/img/covers/arxiv-2612-08389-p4.jpg"
+      ],
+      "arxiv_id": "2612.08389",
+      "abs_url": "http://arxiv.org/abs/2612.08389v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.08389v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 35,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2612-07934",
       "source": "arxiv",
       "title": "Cléo: From Robot-Use To Robot-Dev Agents",
@@ -86,8 +142,8 @@
       "primary_category": "cs.RO",
       "published": "2026-12-04",
       "channels": [
-        "loco-manip-wbc",
-        "manipulation"
+        "manipulation",
+        "loco-manip-wbc"
       ],
       "badges": [
         {
@@ -583,8 +639,8 @@
       "primary_category": "cs.RO",
       "published": "2026-12-04",
       "channels": [
-        "loco-manip-wbc",
-        "manipulation"
+        "manipulation",
+        "loco-manip-wbc"
       ],
       "badges": [],
       "cover_image": "assets/img/covers/arxiv-2612-07906.jpg",
@@ -779,6 +835,58 @@
           "url": "https://www.youtube.com/watch?v=mr59Szfng8A"
         }
       ],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-08422",
+      "source": "arxiv",
+      "title": "A Twin Knows What Pixels Don't: Video Generators as Physically Grounded Robot World Models",
+      "title_zh": "A Twin Knows What Pixels Don't: Video Generators as Physically Grounded Robot World Models",
+      "tldr_zh": "Action-conditioned video world models learn robot dynamics t",
+      "cover_zh": "Action-conditioned video world models learn robot dynamics t",
+      "abstract_zh": "Action-conditioned video world models learn robot dynamics through pixel reconstruction. In manipulation, however, physical contact occupies only a tiny fraction of the image: shifting a gripper by a few millimeters can turn a grasp into a miss, yet recorded demonstrations observe only a single executed outcome. We present TwinWM, which pairs a pretrained video generator with a calibrated digital twin during training while running purely from camera images and joint actions at test time. We adapt a 33B video-audio generator into a camera-aware multi-view robot world model by injecting joint actions through its stereo audio pathway. Executing identical actions in the twin, including counterfactual edits never run on the real robot, supplies both balanced trajectories under scarce real data and ground-truth contact states for Twin Preference Optimization (TwinPO). TwinPO recovers 3D gripper and object motion from predicted views and updates a rank-128 LoRA adapter via contact-weighted Flow-DPO. On our AgileX Piper workcell, TwinWM outperforms TwinWM (SFT) by raising held-out placement recall from 48.1% to 64.8% and lifting real-image recall fivefold (10.0% to 50.0%), while cutting grasp-offset lift-curve error by 73%, halving closed-loop rendering bias, and raising five-policy ranking against the twin from $ρ=0.616$ to 0.895. Across four external real-robot benchmarks from Interactive World Simulator, TwinWM consistently improves counterfactual accuracy over rigid, deformable, granular, and planar pushing tasks. Finally, on a dark Franka FR3 rig with only 33 real demonstrations, two-stage twin grounding raises dark real-robot agreement from 55.0% to 85.0%, eliminates real-init closed-loop false placements (56.5% to 0.0%), triples realized policy success in the twin (7.1% to 21.4%), and unlocks statistically significant nine-policy ranking ($ρ=0.77$, 95% CI $[0.12, 0.89]$).",
+      "authors": [
+        "Chen Chen",
+        "Chaonan Ji",
+        "Hanzhuo Huang"
+      ],
+      "authors_all": [
+        "Chen Chen",
+        "Chaonan Ji",
+        "Hanzhuo Huang",
+        "Xiaoqiang Liu",
+        "Guoxin Zhang",
+        "Pengfei Wan"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-04",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2612-08422.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-08422-p2.jpg",
+        "assets/img/covers/arxiv-2612-08422-p3.jpg",
+        "assets/img/covers/arxiv-2612-08422-p4.jpg"
+      ],
+      "arxiv_id": "2612.08422",
+      "abs_url": "http://arxiv.org/abs/2612.08422v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.08422v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 20,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
       "github": {},
       "source_tags": []
     },
@@ -1184,6 +1292,56 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2612-08215",
+      "source": "arxiv",
+      "title": "From a Few Demos to the Whole Table: Active Noise Maps for Spatial Generalization of VLA Policies",
+      "title_zh": "From a Few Demos to the Whole Table: Active Noise Maps for Spatial Generalization of VLA Policies",
+      "tldr_zh": "Vision-language-action (VLA) policies exhibit broad manipula",
+      "cover_zh": "Vision-language-action (VLA) policies exhibit broad manipula",
+      "abstract_zh": "Vision-language-action (VLA) policies exhibit broad manipulation capabilities, yet even simple changes in object placement can sharply degrade their performance. A key observation is that spatial shifts can disrupt the policy's early actions, preventing the robot from reaching states where its learned manipulation skills can succeed. For flow-based VLAs such as $π_{0.5}$, actions are generated from sampled noise, and different noise initializations can lead to markedly different behaviors. This inspires the central idea behind our work: can we identify effective noise interventions from just a few demonstrations and reuse them across unseen object locations? We introduce AIMS-VLA, a framework that transforms a few human demonstrations into reusable noise tickets and learns their spatial effectiveness through Bayesian active exploration. Each demonstration is distilled into a compact, two-phase noise intervention that steers the frozen policy toward a favorable interaction state before standard Gaussian noise sampling resumes. Short exploratory rollouts measure each option's approach error, informing a shared Gaussian-process posterior over spatial approach reachability. Guided by this posterior, a knowledge-gradient strategy selects placements with the highest expected coverage gain, tests available options, and requests demonstrations only when none reaches the target. Exploration stops when further placements no longer justify their cost. At deployment, the maps select the base policy or a ticket for the target location without exploratory trials. We evaluate AIMS-VLA on dense grids of feasible placements across LIBERO and on real-world disassembly with varying part positions. Our method improves the full-task success rate of $π_{0.5}$ by 56.00 and 52.22 percentage points in simulation and on a real robot, respectively, with fewer than six new demonstrations per task on average.",
+      "authors": [
+        "Jiurun Song",
+        "Chang Liu",
+        "Davood Soleymanzadeh"
+      ],
+      "authors_all": [
+        "Jiurun Song",
+        "Chang Liu",
+        "Davood Soleymanzadeh",
+        "Minghui Zheng",
+        "Xiao Liang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-04",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2612-08215.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-08215-p2.jpg",
+        "assets/img/covers/arxiv-2612-08215-p3.jpg",
+        "assets/img/covers/arxiv-2612-08215-p4.jpg"
+      ],
+      "arxiv_id": "2612.08215",
+      "abs_url": "http://arxiv.org/abs/2612.08215v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.08215v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 15,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2612-06755",
       "source": "arxiv",
       "title": "AT-Match: Trust-Anchored Sensor Assignment Against Coordinated Manipulation in Multi-User IoT Wearables",
@@ -1318,6 +1476,66 @@
       "arxiv_id": "2612.07929",
       "abs_url": "http://arxiv.org/abs/2612.07929v1",
       "pdf_url": "https://arxiv.org/pdf/2612.07929v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 14,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-08218",
+      "source": "arxiv",
+      "title": "EgoHome: Benchmarking Fine-Grained Egocentric Annotations across Temporal Granularities",
+      "title_zh": "EgoHome: Benchmarking Fine-Grained Egocentric Annotations across Temporal Granularities",
+      "tldr_zh": "Egocentric video is a promising scalable data source for rob",
+      "cover_zh": "Egocentric video is a promising scalable data source for rob",
+      "abstract_zh": "Egocentric video is a promising scalable data source for robot learning, but training world and vision-language-action (VLA) models on it often requires fine-grained annotations of activities and hand interactions. Such annotations are increasingly generated by vision-language models (VLMs) or compound AI systems, yet their quality is hard to assess: existing benchmarks evaluate subtask segmentation, hand localization, and per-hand action captioning separately, never jointly on the same videos. We introduce EgoHome, a benchmark of 137 household egocentric clips (about 2 hours) with four synchronized annotation types: subtask segments, hand boxes, per-hand actions, and per-hand captions, totaling over 400K boxes and 12K temporal segments, 3,351 of them shorter than one second. We also propose permissible subsegment Dice (PSD), a metric that tolerates differences in annotation granularity through many-to-many segment matching. We benchmark ten configurations spanning frontier VLMs, agentic annotation harnesses, and a specialist pipeline. Across them, eight exceed the whole-clip reference-label oracle on subtasks. Among the nine configurations producing hand-action and caption annotations, two exceed the hand-action oracle and all nine exceed the hand-caption oracle. Agreement is lower within brief reference intervals. For GPT-6 Astra at 4 fps, hand-caption PSD decreases from 0.830 for reference segments lasting at least one second to 0.560 for those shorter than half a second. The EgoHome dataset is publicly released at https://huggingface.co/datasets/PerceptronAI/EgoHome and the evaluation code at https://github.com/perceptron-ai-inc/egohome_public_release.",
+      "authors": [
+        "Jeremy Dohmann",
+        "Pooja Sethi",
+        "Gagan Mundada"
+      ],
+      "authors_all": [
+        "Jeremy Dohmann",
+        "Pooja Sethi",
+        "Gagan Mundada",
+        "Subraiz Ahmed",
+        "Davit Shadunts",
+        "Patrick Huber",
+        "Cedric Ith",
+        "Eric Pence",
+        "Aanika Atluri",
+        "Greg Priessnitz",
+        "Hongyuan Zhan",
+        "Philipp Guevorguian",
+        "Denis Savenkov",
+        "Akshat Shrivastava",
+        "Armen Aghajanyan"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-04",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2612-08218.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-08218-p2.jpg",
+        "assets/img/covers/arxiv-2612-08218-p3.jpg",
+        "assets/img/covers/arxiv-2612-08218-p4.jpg"
+      ],
+      "arxiv_id": "2612.08218",
+      "abs_url": "http://arxiv.org/abs/2612.08218v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.08218v1",
       "venue": "",
       "venue_announced": "",
       "score": 14,
@@ -1654,6 +1872,55 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2612-08407",
+      "source": "arxiv",
+      "title": "WeLD: Label-Free Distillation of Weak-Form Estimators for Physical World Models",
+      "title_zh": "WeLD: Label-Free Distillation of Weak-Form Estimators for Physical World Models",
+      "tldr_zh": "Physical world models must often adapt to unknown episode-sp",
+      "cover_zh": "Physical world models must often adapt to unknown episode-sp",
+      "abstract_zh": "Physical world models must often adapt to unknown episode-specific dynamics such as wave speeds, diffusivity, or dispersion from sparse, noisy observations in order to predict how a new state will evolve. Supervised neural inverse maps require ground-truth labels and degrade on unseen initial conditions (ICs), whereas classical weak-form estimators require long windows and frequently become ill-conditioned or undefined on two noisy frames. We introduce Weak-form Label-free Distillation (WeLD), which combines label-free full-trajectory weak-form distillation with scale-safe and, on periodic domains, exact translation-invariant harmonic weighting to extract transferable scalar PDE parameters from two noisy observations. Rather than rolling out in an abstract latent embedding, WeLD maps physical-field snapshots into explicit scalar PDE coefficients and forecasts directly in physical field space. WeLD significantly improves upon classical two-frame weak estimators across moderate-to-heavy-noise ($20\\%text{-}80\\%$) world-model forecasting regimes, cutting frozen FNO-FiLM $H{=}500$ error by $5.3\\%text{-}38.3\\%$ below WENDy-IRLS and $18.9\\%text{-}66.3\\%$ below same-bank Fourier-OLS while improving explicit-solver usable coverage by $2.4pptext{-}12.2$pp. WeLD also preserves accurate recovery under unseen ICs and coefficient distribution shifts where supervised FNO and JEPA + Probe collapse.",
+      "authors": [
+        "Cedrique Shum-Tim",
+        "Shayan Hajhashemi",
+        "Satya Prakash"
+      ],
+      "authors_all": [
+        "Cedrique Shum-Tim",
+        "Shayan Hajhashemi",
+        "Satya Prakash",
+        "Amin Emad"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-04",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2612-08407.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-08407-p2.jpg",
+        "assets/img/covers/arxiv-2612-08407-p3.jpg",
+        "assets/img/covers/arxiv-2612-08407-p4.jpg"
+      ],
+      "arxiv_id": "2612.08407",
+      "abs_url": "http://arxiv.org/abs/2612.08407v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.08407v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 12,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2612-06656",
       "source": "arxiv",
       "title": "Discrete-Continuous Planning on Stratified Configuration Spaces",
@@ -1945,6 +2212,101 @@
       "arxiv_id": "2612.07356",
       "abs_url": "http://arxiv.org/abs/2612.07356v1",
       "pdf_url": "https://arxiv.org/pdf/2612.07356v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 9,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-08327",
+      "source": "arxiv",
+      "title": "Online Motion Similarity Assessment of Robot-Guided Arm Imitation for Children with Autism Spectrum Disorder",
+      "title_zh": "Online Motion Similarity Assessment of Robot-Guided Arm Imitation for Children with Autism Spectrum Disorder",
+      "tldr_zh": "Objective quantitative assessment of motion imitation is imp",
+      "cover_zh": "Objective quantitative assessment of motion imitation is imp",
+      "abstract_zh": "Objective quantitative assessment of motion imitation is important for robot-guided motor interaction, particularly in applications involving children with Autism Spectrum Disorder (ASD). Dynamic Time Warping (DTW) is a dynamic programming approach that has long been used to compare the shape of two signals acquired without temporal alignment. This paper formulates and evaluates two upper-limb representations of Segment-based Online Dynamic Time Warping (SODTW): a weighted multi-joint Joint-Space SODTW (JS-SODTW) and a Cartesian-Space SODTW (CS-SODTW) based on normalized shoulder-to-hand trajectories. Unlike JS-SODTW, the Cartesian formulation does not require direct human-robot joint-coordinate correspondence. Both formulations were implemented online and evaluated in a study of 40 participants (30 neurotypical and 10 with ASD) imitating four arm movements demonstrated by a humanoid robot. All eight prespecified ASD-versus-neurotypical comparisons remained significant after Holm correction, with Hedges' g ranging from 1.99 to 6.48. Exploratory logistic regression, SHAP, and PCA analyses further demonstrated strong cohort-associated structure in both representations. These results support JS-SODTW and CS-SODTW as online measures for quantitative assessment of robot-guided upper-limb imitation and motivate validation in larger, independent cohorts.",
+      "authors": [
+        "Ali Ashary",
+        "Jordan Dowdy",
+        "Payman SharafianArdakani"
+      ],
+      "authors_all": [
+        "Ali Ashary",
+        "Jordan Dowdy",
+        "Payman SharafianArdakani",
+        "Andrew Frye",
+        "Madan M. Rayguru",
+        "Dan O. Popa"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-04",
+      "channels": [
+        "loco-manip-wbc"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2612-08327.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-08327-p2.jpg",
+        "assets/img/covers/arxiv-2612-08327-p3.jpg",
+        "assets/img/covers/arxiv-2612-08327-p4.jpg"
+      ],
+      "arxiv_id": "2612.08327",
+      "abs_url": "http://arxiv.org/abs/2612.08327v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.08327v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 9,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-08419",
+      "source": "arxiv",
+      "title": "Autoformalization as Knowledge Engineering: Towards Agents That Formalize Their World Models",
+      "title_zh": "Autoformalization as Knowledge Engineering: Towards Agents That Formalize Their World Models",
+      "tldr_zh": "Formalizing knowledge expressed in natural language is a key",
+      "cover_zh": "Formalizing knowledge expressed in natural language is a key",
+      "abstract_zh": "Formalizing knowledge expressed in natural language is a key challenge of knowledge representation, and its bottleneck helped define knowledge engineering. Large language models reopen it as autoformalization: translating informal language into formal representations that machines can reason with. Mathematics came first, thanks to its checkers and libraries, but most domains lack both. We argue that autoformalization should be viewed not merely as a task of semantic parsing but as one of knowledge engineering, in which formal theories are constructed by making explicit the assumptions left implicit in the source text. Case studies in which LLM agents formalize strategic interactions, verify reasoning, and call symbolic solvers as tools show that syntax is increasingly reliable in constrained settings, while faithfulness---whether a formalization captures the intended meaning---remains the main open problem. We conclude with two proposals: NOVA, an agent that revises its formal world model when observations surprise it, and COMMONS, a methodology in which humans and agents jointly build and govern the formal theory libraries such agents depend on.",
+      "authors": [
+        "Kostas Stathis"
+      ],
+      "authors_all": [
+        "Kostas Stathis"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-04",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2612-08419.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-08419-p2.jpg",
+        "assets/img/covers/arxiv-2612-08419-p3.jpg",
+        "assets/img/covers/arxiv-2612-08419-p4.jpg"
+      ],
+      "arxiv_id": "2612.08419",
+      "abs_url": "http://arxiv.org/abs/2612.08419v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.08419v1",
       "venue": "",
       "venue_announced": "",
       "score": 9,
@@ -2378,6 +2740,405 @@
       "arxiv_id": "2612.07980",
       "abs_url": "http://arxiv.org/abs/2612.07980v1",
       "pdf_url": "https://arxiv.org/pdf/2612.07980v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 6,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-08199",
+      "source": "arxiv",
+      "title": "AVANT: Agentic Audio-Video Editing with Attention Control",
+      "title_zh": "AVANT: Agentic Audio-Video Editing with Attention Control",
+      "tldr_zh": "Visual and auditory information are closely intertwined in v",
+      "cover_zh": "Visual and auditory information are closely intertwined in v",
+      "abstract_zh": "Visual and auditory information are closely intertwined in videos, making joint audio-video editing essential for coherent multimodal content manipulation. However, existing research has largely focused on video-only editing, while joint editing methods often require costly training on large-scale paired data. Pretrained audio-video generation models offer a promising foundation, but adapting them to precise, content-preserving editing remains challenging. In this work, we propose AVANT, a training-free agentic framework for instruction-guided joint audio-video editing. AVANT translates complex instructions into executable editing plans and adaptively orchestrates specialized perception and editing tools. At its core, task-adaptive attention control selectively modulates the self-attention of the pretrained audio-video generator across task-specific denoising stages, enabling precise modifications while preserving non-target content. We further introduce AVANT-Bench, a benchmark covering diverse editing tasks with an emphasis on joint editing, together with a unified multi-dimensional evaluation protocol. Extensive experiments demonstrate that AVANT consistently outperforms prior methods in editing accuracy, content preservation, and perceptual quality while maintaining strong cross-modal consistency, highlighting the potential of pretrained generative models for flexible, controllable, and training-free joint editing.",
+      "authors": [
+        "Wen Zhang",
+        "Jiacong Xu",
+        "Dingqiang Ye"
+      ],
+      "authors_all": [
+        "Wen Zhang",
+        "Jiacong Xu",
+        "Dingqiang Ye",
+        "Vishal M. Patel"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-04",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2612-08199.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-08199-p2.jpg",
+        "assets/img/covers/arxiv-2612-08199-p3.jpg",
+        "assets/img/covers/arxiv-2612-08199-p4.jpg"
+      ],
+      "arxiv_id": "2612.08199",
+      "abs_url": "http://arxiv.org/abs/2612.08199v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.08199v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 6,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-08233",
+      "source": "arxiv",
+      "title": "Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks",
+      "title_zh": "Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks",
+      "tldr_zh": "Foundation models (FMs) are increasingly used for robotic co",
+      "cover_zh": "Foundation models (FMs) are increasingly used for robotic co",
+      "abstract_zh": "Foundation models (FMs) are increasingly used for robotic control. The code-as-policies (CaP) paradigm, in which a vision-language model (VLM) writes executable code to solve a robotic task, is an especially popular approach due to its expressiveness and generalizability. Yet bringing FMs into robotics introduces a new class of safety risks: robotic jailbreaking attacks have shown that robotic FMs can be prompted into performing physically harmful tasks, motivating a growing body of guardrails. Both the attacks and guardrails, however, are single-shot: they assume the harmful task is specified in one prompt. This ignores the temporally extended nature of robotics, where a sequence of individually benign actions can culminate in harm, and the compositional structure of CaP agents makes them especially vulnerable to this threat model. In order to study these risks, we present SHARD, a two-stage decomposition attack for CaP agents. SHARD first decomposes a harmful task into subtasks that are benign in isolation but collectively realize the harmful goal. SHARD then finds a jailbreaking prompt that elicits each subtask. We evaluate SHARD on CaP agents controlling a simulated manipulator in LIBERO, across four frontier models (Gemini 3.1 Pro, GPT-5.5, Claude Sonnet 5, and Gemini Robotics ER 2), a physical manipulator controlled by GPT-6.2 Astra and Gemini 4 Neon, and a real-world Boston Dynamics Spot controlled by Gemini 3.1 Pro. SHARD elicits behaviors including bomb planting and human collision with a success rate of 89-100%, versus 20% for existing jailbreaking methods, and uses half the target queries. We further show that a general-purpose robot safety constitution marginally increases safety rates while rendering the robot significantly less usable, exposing the need for stateful guardrails. Additional resources are available at https://shard-jailbreak.github.io/.",
+      "authors": [
+        "Sunggun Lee",
+        "Zachary Ravichandran",
+        "Hamed Hassani"
+      ],
+      "authors_all": [
+        "Sunggun Lee",
+        "Zachary Ravichandran",
+        "Hamed Hassani",
+        "George J. Pappas"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-04",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2612-08233.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-08233-p2.jpg",
+        "assets/img/covers/arxiv-2612-08233-p3.jpg",
+        "assets/img/covers/arxiv-2612-08233-p4.jpg"
+      ],
+      "arxiv_id": "2612.08233",
+      "abs_url": "http://arxiv.org/abs/2612.08233v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.08233v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 6,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-08235",
+      "source": "arxiv",
+      "title": "The Robot Itself as the Correction Interface: Uncertainty-Aware Motion Redirection from Brief Physical Contact",
+      "title_zh": "The Robot Itself as the Correction Interface: Uncertainty-Aware Motion Redirection from Brief Physical Contact",
+      "tldr_zh": "During human-robot collaboration, a robot may pursue the cor",
+      "cover_zh": "During human-robot collaboration, a robot may pursue the cor",
+      "abstract_zh": "During human-robot collaboration, a robot may pursue the correct task objective while its upcoming local motion becomes inappropriate as local task conditions or the collaborator's immediate needs change beyond the robot's perception. Physical interaction can directly convey the direction and strength of the intended change. Existing physical correction approaches often rely on sustained guidance or a prescribed interaction point, constraining when and where a collaborator can intervene. We present UMBRA, a framework that treats the robot body itself as the correction interface and enables robot motion redirection through brief physical contact. Using joint-level proprioception, UMBRA infers the applied correction across candidate robot-body contact sites, allowing a collaborator to intervene at a reachable body location. UMBRA maintains site-conditioned force beliefs and marginalizes them into a probabilistic correction belief, accounting for uncertainty in both contact location and correction force. A convex motion-editing formulation uses this belief to modify the unexecuted path, with the covariance modulating the response according to directional uncertainty and geometric constraints ensuring smooth, bounded deformation and forward progress. The pending edit is updated during contact and retained after release. We evaluate UMBRA through controlled simulation and real-robot experiments. UMBRA achieves higher success rates than all four baselines at every simulated contact budget and in each real-robot scenario. Its pooled real-robot success rate exceeds that of the strongest baseline by 17.7 percentage points. On successful real-robot paths, UMBRA requires fewer and shorter contacts on average, with 0.67-0.88 s per contact across scenarios. Ablation studies support the role of key design choices, and collaborative disassembly demonstrations show UMBRA's real-world applicability.",
+      "authors": [
+        "Jiurun Song",
+        "Minghui Zheng",
+        "Xiao Liang"
+      ],
+      "authors_all": [
+        "Jiurun Song",
+        "Minghui Zheng",
+        "Xiao Liang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-04",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2612-08235.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-08235-p2.jpg",
+        "assets/img/covers/arxiv-2612-08235-p3.jpg",
+        "assets/img/covers/arxiv-2612-08235-p4.jpg"
+      ],
+      "arxiv_id": "2612.08235",
+      "abs_url": "http://arxiv.org/abs/2612.08235v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.08235v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 6,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-08282",
+      "source": "arxiv",
+      "title": "Can an Off-the-Shelf Robot Policy Guide Camera Placement?",
+      "title_zh": "Can an Off-the-Shelf Robot Policy Guide Camera Placement?",
+      "tldr_zh": "In conventional imitation learning, cameras are typically pl",
+      "cover_zh": "In conventional imitation learning, cameras are typically pl",
+      "abstract_zh": "In conventional imitation learning, cameras are typically placed before collecting local demonstrations, and training on the collected data allows the policy to adapt to the selected views. Deploying an off-the-shelf robot policy reverses this order: the exterior camera must be placed for an already-trained policy. This raises a fundamental question: how can we identify suitable camera poses for a pretrained policy before execution, without costly or unsafe trial rollouts? In the same scene, changing only the checkpoint or task instruction can reverse which unobstructed exterior pose achieves higher success, showing that camera pose selection depends on both the policy and the task. We hypothesize that the deployed policy's own pre-execution response can identify suitable poses without training-side view references, and test this by examining how that response varies across candidate views in both predicted-action consistency and how those actions respond to the task objects across the exterior and wrist views through backpropagation. Across 30 simulated tasks and four checkpoints, selecting poses from this combined response improves mean closed-loop success by 6.3-11.1 percentage points over uniform placement and outperforms baseline choices based on visibility or task attention alone; on five real-world Franka tasks, the resulting placements reach 76% success, compared with 44% expected under uniform placement.",
+      "authors": [
+        "Xiangyu Wen",
+        "Shikai Geng",
+        "Zhekai Duan"
+      ],
+      "authors_all": [
+        "Xiangyu Wen",
+        "Shikai Geng",
+        "Zhekai Duan",
+        "Ramana Rao Kompella",
+        "Gaowen Liu",
+        "Chris Xiaoxuan Lu"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-04",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2612-08282.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-08282-p2.jpg",
+        "assets/img/covers/arxiv-2612-08282-p3.jpg",
+        "assets/img/covers/arxiv-2612-08282-p4.jpg"
+      ],
+      "arxiv_id": "2612.08282",
+      "abs_url": "http://arxiv.org/abs/2612.08282v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.08282v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 6,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-08352",
+      "source": "arxiv",
+      "title": "Expanded Capabilities of Isoperimetric Robots through Eulerian Routing",
+      "title_zh": "Expanded Capabilities of Isoperimetric Robots through Eulerian Routing",
+      "tldr_zh": "Isoperimetric truss robots are soft robots that change shape",
+      "cover_zh": "Isoperimetric truss robots are soft robots that change shape",
+      "abstract_zh": "Isoperimetric truss robots are soft robots that change shape by redistributing edge length using roller actuators located on their nodes while conserving perimeter. Current construction methods route structural members into triangles, limiting material transfer to individual planar faces, and restricting designs to graphs composed of triangles sharing no edges. We propose Eulerian routing for isoperimetric robots, which allows individual tubes to span multiple nonplanar edges. For minimally rigid graphs with 4 to 8 nodes, Eulerian routing increases the number of constructable graphs from 6 to 406. Inverse-kinematics simulations show that isoperimetric robots made with fewer total tubes can achieve a larger reachable workspace and that routing also affects manipulability of an end effector. We characterize how torsion affects tube stiffness and build a double-tube tetrahedron that performs punctuated rolling locomotion, demonstrating the feasibility of Eulerian-routed robots. We also construct a single-tube octahedron and compare it with a discrete-triangle octahedron. The single-tube octahedron achieves greater shape change but requires greater motor torque to overcome tube twisting and carries less load because of structural asymmetry and added weight. Eulerian routing enables more diversity in both the robots that can be constructed and the reachable shapes for individual robots.",
+      "authors": [
+        "Jacob Ledesma",
+        "Mihai Stanciu",
+        "Spencer Stowell"
+      ],
+      "authors_all": [
+        "Jacob Ledesma",
+        "Mihai Stanciu",
+        "Spencer Stowell",
+        "Kaden Paxton",
+        "Nathan Usevitch"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-04",
+      "channels": [
+        "locomotion"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2612-08352.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-08352-p2.jpg",
+        "assets/img/covers/arxiv-2612-08352-p3.jpg",
+        "assets/img/covers/arxiv-2612-08352-p4.jpg"
+      ],
+      "arxiv_id": "2612.08352",
+      "abs_url": "http://arxiv.org/abs/2612.08352v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.08352v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 6,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-08377",
+      "source": "arxiv",
+      "title": "Experimental Framework for Characterizing Magneto-mechanical Coupling in Magnetorheological Elastomers",
+      "title_zh": "Experimental Framework for Characterizing Magneto-mechanical Coupling in Magnetorheological Elastomers",
+      "tldr_zh": "Many experimental approaches treat magnetorheological elasto",
+      "cover_zh": "Many experimental approaches treat magnetorheological elasto",
+      "abstract_zh": "Many experimental approaches treat magnetorheological elastomers (MREs) as conventional elastomeric materials, overlooking the sensitivity of their response to subtle variations in the external magnetic field. In our proposed method, we demonstrate such variations can significantly influence the measured behavior, highlighting the need for methodologies that provide insight into MRE magneto-mechanical coupling. This method offers a practical pathway for generating representative datasets, enabling improved model development and advancing the reliable integration of MREs into engineering applications. Embracing such experimental rigor has the potential to accelerate model development and simulations, enabling more effective design, manufacturing, and real-world deployment of MRE-based technologies. This work presents a practical and accessible experimental methodology for uniaxial compression testing of MRE specimens using a custom universal testing system (UTS) equipped with tunable magnetic platen assemblies. The method enables controlled variation of magnet spacing and specimen position under the same mechanical loading conditions. This enables multiple magneto-mechanical loading scenarios without specialized hardware. Ancillary measurements characterize the externally applied magnetic field and quantify magnet-to-magnet pull-forces, enabling separation of system-induced magnetic effects from the material response. A post-processing strategy is introduced that reconstructs constant field material behavior from a sequence of compression tests. The methodology provides an adaptable platform for generating datasets needed to improve parameter identification, validate models, and support simulation of MREs in realistic environments.",
+      "authors": [
+        "Paul M. Mitalski",
+        "Aiken L. Komensen",
+        "Dimitar K. Vasilev"
+      ],
+      "authors_all": [
+        "Paul M. Mitalski",
+        "Aiken L. Komensen",
+        "Dimitar K. Vasilev",
+        "Jacob C. McGough",
+        "Guang Lin",
+        "John A. Howarter",
+        "John H. Cushman",
+        "Chelsea S. Davis"
+      ],
+      "primary_category": "cond-mat.mtrl-sci",
+      "published": "2026-12-04",
+      "channels": [
+        "sim2real"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2612-08377.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-08377-p2.jpg",
+        "assets/img/covers/arxiv-2612-08377-p3.jpg",
+        "assets/img/covers/arxiv-2612-08377-p4.jpg"
+      ],
+      "arxiv_id": "2612.08377",
+      "abs_url": "http://arxiv.org/abs/2612.08377v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.08377v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 6,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-08412",
+      "source": "arxiv",
+      "title": "Generative AI for Glucose Level Prediction Using Wearable Devices",
+      "title_zh": "Generative AI for Glucose Level Prediction Using Wearable Devices",
+      "tldr_zh": "Reliable continuous glucose monitoring is crucial for diabet",
+      "cover_zh": "Reliable continuous glucose monitoring is crucial for diabet",
+      "abstract_zh": "Reliable continuous glucose monitoring is crucial for diabetes management, yet current invasive techniques hinder patient adherence and quality of life. This research explores the application of generative artificial intelligence models for non-invasive blood glucose prediction using data from wearable devices, thereby reducing patients' discomfort and complications. We benchmarked several machine learning models, including discriminative models (XGBoost) and generative models (variational autoencoders, sequence-to-sequence models), for signal-to-glucose translation, alongside time-series forecasting approaches such as autoregressive integrated moving average (ARIMA), exponential smoothing (ETS), and LSTM models for forecasting future glucose trajectories. Analyses were conducted on the BIG IDEAs Lab dataset comprising 16 participants, using leave-one-person-out cross-validation and personalized modeling strategies. In low-data personalized settings, XGBoost achieved superior accuracy (RMSE: 4.04 mg/dL), whereas generative models outperformed in the generalized leave-one-patient-out setting, achieving RMSE values down to 17.45 mg/dL. An integrated translation-forecasting pipeline combining a VAE encoder with an LSTM forecaster further attained an RMSE of 12.9 mg/dL in personalized evaluations. These findings demonstrate the promise of generative AI for clinical glucose monitoring while revealing important performance trade-offs between personalized and generalized approaches that must be addressed for real-world deployment.",
+      "authors": [
+        "Zdenek Snajdr",
+        "Martin Brun",
+        "Corin Otesteanu"
+      ],
+      "authors_all": [
+        "Zdenek Snajdr",
+        "Martin Brun",
+        "Corin Otesteanu",
+        "Carlo Menon"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-04",
+      "channels": [
+        "sim2real"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2612-08412.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-08412-p2.jpg",
+        "assets/img/covers/arxiv-2612-08412-p3.jpg",
+        "assets/img/covers/arxiv-2612-08412-p4.jpg"
+      ],
+      "arxiv_id": "2612.08412",
+      "abs_url": "http://arxiv.org/abs/2612.08412v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.08412v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 6,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-08425",
+      "source": "arxiv",
+      "title": "hls4ml-trainable: generating on-chip training hardware from Keras models with hls4ml",
+      "title_zh": "hls4ml-trainable: generating on-chip training hardware from Keras models with hls4ml",
+      "tldr_zh": "hls4ml translates trained neural networks into high-level-sy",
+      "cover_zh": "hls4ml translates trained neural networks into high-level-sy",
+      "abstract_zh": "hls4ml translates trained neural networks into high-level-synthesis ready C++, but the hardware it produces can only run inference. We present hls4ml-trainable, an extension of hls4ml that, from the same Keras model and configuration, also generates the backward pass, the loss gradient and the optimizer update, so that the generated design trains in the fixed-point arithmetic of the hardware. The extension is additive: it adds new files and changes four of hls4ml's own, and a project written with training disabled is file-for-file identical to stock hls4ml. It covers dense, convolutional (also transposed), depthwise and separable, pooling, normalization, merge, attention, embedding and recurrent layers, sixteen activations, eleven losses and six optimizers, in both of hls4ml's I/O modes. Quantized layers from QKeras and HGQ2 train as their libraries train them. Each kernel, and whole networks in seven integration groups, have been verified by training the generated C++ in C simulation and comparing the resulting weights with Keras trained on the same samples; 1,946 automated tests pass. High-level synthesis of three designs gives the resources and clock of the training step against inference.",
+      "authors": [
+        "Manuel Blanco Valentin",
+        "Ryan Forelli",
+        "Houxuan Guo"
+      ],
+      "authors_all": [
+        "Manuel Blanco Valentin",
+        "Ryan Forelli",
+        "Houxuan Guo",
+        "Ethan Gindlesperger",
+        "Seda Ogrenci"
+      ],
+      "primary_category": "cs.AR",
+      "published": "2026-12-04",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [],
+      "cover_image": "assets/img/covers/arxiv-2612-08425.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-08425-p2.jpg",
+        "assets/img/covers/arxiv-2612-08425-p3.jpg",
+        "assets/img/covers/arxiv-2612-08425-p4.jpg"
+      ],
+      "arxiv_id": "2612.08425",
+      "abs_url": "http://arxiv.org/abs/2612.08425v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.08425v1",
       "venue": "",
       "venue_announced": "",
       "score": 6,
