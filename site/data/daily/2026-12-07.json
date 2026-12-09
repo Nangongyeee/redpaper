@@ -552,6 +552,67 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2612-11927",
+      "source": "arxiv",
+      "title": "CoWorld: Expanding World Modeling to Diverse and Realistic Multi-Agent Environments",
+      "title_zh": "CoWorld: Expanding World Modeling to Diverse and Realistic Multi-Agent Environments",
+      "tldr_zh": "Video world models hold strong promise for physical AI, inte",
+      "cover_zh": "Video world models hold strong promise for physical AI, inte",
+      "abstract_zh": "Video world models hold strong promise for physical AI, interactive simulation, and human-AI collaboration, yet most existing frameworks assume a single agent and viewpoint. Extending world modeling to realistic multi-agent environments faces three challenges: data scarcity and fragmentation between real-world recordings and single-title games, heterogeneous control and event representations across domains, and cross-view adaptation overhead where bespoke cross-view or action modules degrade pretrained video priors. We introduce CoWorld, a unified dataset-and-modeling framework spanning everyday human interactions and multiplayer games. First, CoWorld Data comprises 415 view-hours of annotated video: two-wearer real-world first-person recordings (80 view-hours), instrumented Grand Theft Auto V (GTA V) sessions (80 view-hours), and curated views from Minecraft, Counter-Strike, and It Takes Two (255 view-hours). Second, a unified temporal annotation protocol aligns participant actions, shared scene events, and per-view camera motion on one timeline, distinguishing simulator controls from visually inferred actions while recording cross-view corroboration. Third, CoWorld Model combines synchronized side-by-side view packing with unified semantic control conditioning, serializing heterogeneous camera trajectories and controls into a single timed prompt. Reusing a pretrained video generator's native visual and text pathways without domain-specific encoders enables efficient joint-view adaptation while preserving pretrained priors. Across all five sources, CoWorld Model outperforms existing multi-agent world models overall in cross-view consistency, visual quality, and motion fidelity, and generalizes zero-shot to unseen multiplayer games and embodied manipulation. Project page: https://sjtuplayer.github.io/projects/CoWorld/.",
+      "authors": [
+        "Teng Hu",
+        "Songhang Shen",
+        "Mingchun Lu"
+      ],
+      "authors_all": [
+        "Teng Hu",
+        "Songhang Shen",
+        "Mingchun Lu",
+        "Yuheng Chen",
+        "Jiachang Zhang",
+        "Yi Lu",
+        "Jiangning Zhang",
+        "Lizhuang Ma",
+        "Ran Yi",
+        "Dacheng Tao"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-07",
+      "channels": [
+        "manipulation",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-11927.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-11927-p2.jpg",
+        "assets/img/covers/arxiv-2612-11927-p3.jpg",
+        "assets/img/covers/arxiv-2612-11927-p4.jpg"
+      ],
+      "arxiv_id": "2612.11927",
+      "abs_url": "http://arxiv.org/abs/2612.11927v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11927v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 30,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2612-11989",
       "source": "arxiv",
       "title": "HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks",
@@ -598,6 +659,7 @@
       "primary_category": "cs.RO",
       "published": "2026-12-07",
       "channels": [
+        "loco-manip-wbc",
         "manipulation",
         "locomotion"
       ],
@@ -616,6 +678,61 @@
       "arxiv_id": "2612.11989",
       "abs_url": "http://arxiv.org/abs/2612.11989v1",
       "pdf_url": "https://arxiv.org/pdf/2612.11989v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 30,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-12040",
+      "source": "arxiv",
+      "title": "Kinodynamic Motion Diffusion via Temporal-Difference Learning",
+      "title_zh": "Kinodynamic Motion Diffusion via Temporal-Difference Learning",
+      "tldr_zh": "Autoregressive motion diffusion models act as kinematic worl",
+      "cover_zh": "Autoregressive motion diffusion models act as kinematic worl",
+      "abstract_zh": "Autoregressive motion diffusion models act as kinematic world models, typically controlled through in-distribution conditioning such as a future pose of the same recorded trajectory. Such models must generalise to compose motions that do not appear together in one demonstration, and their plans ignore what a robot can execute. We introduce Temporal-Difference Motion Diffusion (TD-MD), which treats the world model as the transition of a goal-conditioned decision problem. Recorded motion provides reward only for goals that a clip itself reaches, and TD learning propagates this reward to the rest of the state space. The resulting value function steers the world model towards goals far beyond its prediction window, through its conditioning and through Rolling Value Guidance, a value-gradient step on its noisy frames. Since the value function carries the horizon, the world model can be small. Our kinematic world model, F$^2$OMO, has a fifth of the parameters of the state-of-the-art planner Ardy and 20 times lower latency, at comparable motion quality. Placing a whole-body tracker and the robot's physics inside the transition makes planning kinodynamic, since the value function is then learned on what the robot executes rather than on the generated plan. With start and goal drawn independently from BONES, a simulated Unitree G1 humanoid reaches 94.6% of the goals on flat ground within 10 cm and $10^circ$ and 85.7% within 5 cm and $5^circ$, against 85.0% and 54.6% for closed-loop Ardy with the same tracker. The gain holds across three trackers of different quality, and the method also learns to avoid obstacles in two furnished rooms and transfers to the real robot.",
+      "authors": [
+        "Firas Al-Hafez",
+        "Matteo Pirotta",
+        "Jan Peters"
+      ],
+      "authors_all": [
+        "Firas Al-Hafez",
+        "Matteo Pirotta",
+        "Jan Peters",
+        "Alessandro Lazaric"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-07",
+      "channels": [
+        "loco-manip-wbc",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-12040.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-12040-p2.jpg",
+        "assets/img/covers/arxiv-2612-12040-p3.jpg",
+        "assets/img/covers/arxiv-2612-12040-p4.jpg"
+      ],
+      "arxiv_id": "2612.12040",
+      "abs_url": "http://arxiv.org/abs/2612.12040v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12040v1",
       "venue": "",
       "venue_announced": "",
       "score": 30,
@@ -1470,60 +1587,6 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2612-12040",
-      "source": "arxiv",
-      "title": "Kinodynamic Motion Diffusion via Temporal-Difference Learning",
-      "title_zh": "Kinodynamic Motion Diffusion via Temporal-Difference Learning",
-      "tldr_zh": "Autoregressive motion diffusion models act as kinematic worl",
-      "cover_zh": "Autoregressive motion diffusion models act as kinematic worl",
-      "abstract_zh": "Autoregressive motion diffusion models act as kinematic world models, typically controlled through in-distribution conditioning such as a future pose of the same recorded trajectory. Such models must generalise to compose motions that do not appear together in one demonstration, and their plans ignore what a robot can execute. We introduce Temporal-Difference Motion Diffusion (TD-MD), which treats the world model as the transition of a goal-conditioned decision problem. Recorded motion provides reward only for goals that a clip itself reaches, and TD learning propagates this reward to the rest of the state space. The resulting value function steers the world model towards goals far beyond its prediction window, through its conditioning and through Rolling Value Guidance, a value-gradient step on its noisy frames. Since the value function carries the horizon, the world model can be small. Our kinematic world model, F$^2$OMO, has a fifth of the parameters of the state-of-the-art planner Ardy and 20 times lower latency, at comparable motion quality. Placing a whole-body tracker and the robot's physics inside the transition makes planning kinodynamic, since the value function is then learned on what the robot executes rather than on the generated plan. With start and goal drawn independently from BONES, a simulated Unitree G1 humanoid reaches 94.6% of the goals on flat ground within 10 cm and $10^circ$ and 85.7% within 5 cm and $5^circ$, against 85.0% and 54.6% for closed-loop Ardy with the same tracker. The gain holds across three trackers of different quality, and the method also learns to avoid obstacles in two furnished rooms and transfers to the real robot.",
-      "authors": [
-        "Firas Al-Hafez",
-        "Matteo Pirotta",
-        "Jan Peters"
-      ],
-      "authors_all": [
-        "Firas Al-Hafez",
-        "Matteo Pirotta",
-        "Jan Peters",
-        "Alessandro Lazaric"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-12-07",
-      "channels": [
-        "loco-manip-wbc"
-      ],
-      "badges": [
-        {
-          "kind": "fresh",
-          "label": "⚡ 新鲜出炉"
-        }
-      ],
-      "cover_image": "assets/img/covers/arxiv-2612-12040.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2612-12040-p2.jpg",
-        "assets/img/covers/arxiv-2612-12040-p3.jpg",
-        "assets/img/covers/arxiv-2612-12040-p4.jpg"
-      ],
-      "arxiv_id": "2612.12040",
-      "abs_url": "http://arxiv.org/abs/2612.12040v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.12040v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 19,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
       "id": "arxiv-2612-12063",
       "source": "arxiv",
       "title": "OpenHIPE: An Open-Source Software Ecosystem for Human-Centered Evaluation of Interactive Perception Systems",
@@ -2251,66 +2314,6 @@
       "arxiv_id": "2612.11911",
       "abs_url": "http://arxiv.org/abs/2612.11911v1",
       "pdf_url": "https://arxiv.org/pdf/2612.11911v1",
-      "venue": "",
-      "venue_announced": "",
-      "score": 16,
-      "judge": {},
-      "institutions": [],
-      "method_tags": [],
-      "platform": [],
-      "sim_stack": [],
-      "method_family": "",
-      "real_robot": "",
-      "training_summary": "",
-      "demo_videos": [],
-      "github": {},
-      "source_tags": []
-    },
-    {
-      "id": "arxiv-2612-11927",
-      "source": "arxiv",
-      "title": "CoWorld: Expanding World Modeling to Diverse and Realistic Multi-Agent Environments",
-      "title_zh": "CoWorld: Expanding World Modeling to Diverse and Realistic Multi-Agent Environments",
-      "tldr_zh": "Video world models hold strong promise for physical AI, inte",
-      "cover_zh": "Video world models hold strong promise for physical AI, inte",
-      "abstract_zh": "Video world models hold strong promise for physical AI, interactive simulation, and human-AI collaboration, yet most existing frameworks assume a single agent and viewpoint. Extending world modeling to realistic multi-agent environments faces three challenges: data scarcity and fragmentation between real-world recordings and single-title games, heterogeneous control and event representations across domains, and cross-view adaptation overhead where bespoke cross-view or action modules degrade pretrained video priors. We introduce CoWorld, a unified dataset-and-modeling framework spanning everyday human interactions and multiplayer games. First, CoWorld Data comprises 415 view-hours of annotated video: two-wearer real-world first-person recordings (80 view-hours), instrumented Grand Theft Auto V (GTA V) sessions (80 view-hours), and curated views from Minecraft, Counter-Strike, and It Takes Two (255 view-hours). Second, a unified temporal annotation protocol aligns participant actions, shared scene events, and per-view camera motion on one timeline, distinguishing simulator controls from visually inferred actions while recording cross-view corroboration. Third, CoWorld Model combines synchronized side-by-side view packing with unified semantic control conditioning, serializing heterogeneous camera trajectories and controls into a single timed prompt. Reusing a pretrained video generator's native visual and text pathways without domain-specific encoders enables efficient joint-view adaptation while preserving pretrained priors. Across all five sources, CoWorld Model outperforms existing multi-agent world models overall in cross-view consistency, visual quality, and motion fidelity, and generalizes zero-shot to unseen multiplayer games and embodied manipulation. Project page: https://sjtuplayer.github.io/projects/CoWorld/.",
-      "authors": [
-        "Teng Hu",
-        "Songhang Shen",
-        "Mingchun Lu"
-      ],
-      "authors_all": [
-        "Teng Hu",
-        "Songhang Shen",
-        "Mingchun Lu",
-        "Yuheng Chen",
-        "Jiachang Zhang",
-        "Yi Lu",
-        "Jiangning Zhang",
-        "Lizhuang Ma",
-        "Ran Yi",
-        "Dacheng Tao"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-07",
-      "channels": [
-        "manipulation"
-      ],
-      "badges": [
-        {
-          "kind": "fresh",
-          "label": "⚡ 新鲜出炉"
-        }
-      ],
-      "cover_image": "assets/img/covers/arxiv-2612-11927.jpg",
-      "preview_pages": [
-        "assets/img/covers/arxiv-2612-11927-p2.jpg",
-        "assets/img/covers/arxiv-2612-11927-p3.jpg",
-        "assets/img/covers/arxiv-2612-11927-p4.jpg"
-      ],
-      "arxiv_id": "2612.11927",
-      "abs_url": "http://arxiv.org/abs/2612.11927v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.11927v1",
       "venue": "",
       "venue_announced": "",
       "score": 16,
