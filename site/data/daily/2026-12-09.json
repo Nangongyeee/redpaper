@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "count": 42,
+  "count": 50,
   "papers": [
     {
       "id": "arxiv-2612-15247",
@@ -28,8 +28,8 @@
       "primary_category": "cs.RO",
       "published": "2026-12-09",
       "channels": [
-        "loco-manip-wbc",
-        "locomotion"
+        "locomotion",
+        "loco-manip-wbc"
       ],
       "badges": [
         {
@@ -91,8 +91,8 @@
       "primary_category": "cs.RO",
       "published": "2026-12-09",
       "channels": [
-        "loco-manip-wbc",
         "manipulation",
+        "loco-manip-wbc",
         "locomotion"
       ],
       "badges": [
@@ -510,8 +510,8 @@
       "primary_category": "cs.RO",
       "published": "2026-12-09",
       "channels": [
-        "loco-manip-wbc",
-        "manipulation"
+        "manipulation",
+        "loco-manip-wbc"
       ],
       "badges": [
         {
@@ -598,6 +598,58 @@
       "arxiv_id": "2612.15307",
       "abs_url": "http://arxiv.org/abs/2612.15307v1",
       "pdf_url": "https://arxiv.org/pdf/2612.15307v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 30,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-15864",
+      "source": "arxiv",
+      "title": "Analytic policy gradients for contact-rich loco-manipulation in soft robots",
+      "title_zh": "Analytic policy gradients for contact-rich loco-manipulation in soft robots",
+      "tldr_zh": "Analytic policy gradients are widely considered impractical",
+      "cover_zh": "Analytic policy gradients are widely considered impractical",
+      "abstract_zh": "Analytic policy gradients are widely considered impractical for contact-rich manipulation, where contact discontinuities induce bias and stiff or chaotic dynamics can produce high-variance estimates and exploding gradients over long horizons. Contrary to this view, we demonstrate contact-rich, soccer-inspired loco-manipulation in soft robots with up to 2,420 actuated springs, trained end-to-end with first-order gradients through simulation and control. On one commodity GPU, a single agent learned to locate, pursue, dribble, and kick the ball through the goal in 100 gradient steps---less than a minute of wall-clock time. In multi-agent settings, cooperative \"passing\" emerged strictly from task loss without explicit behavioral shaping, and in a competitive setting a defender---tasked with preventing goals---reduced its opponents' scoring rate by up to 60%. Gradient analysis reveals that sustained contact events inflate gradient energy by up to two orders of magnitude and leave per-window gradients largely misaligned, yet sufficient gradient aggregation yields a reliable signal. We also find that gradient energy is skewed away from the wide output layer that drives spring actuation, starving it of the sparse contact-mediated learning signal under plain stochastic gradient descent (SGD). With per-layer rescaling, SGD nearly matches Adam without per-coordinate adaptation. We release our simulator and task environment as a scalable, fully differentiable foundation for contact-rich, multi-agent learning.",
+      "authors": [
+        "Luke Strgar",
+        "Sam Kriegman"
+      ],
+      "authors_all": [
+        "Luke Strgar",
+        "Sam Kriegman"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-09",
+      "channels": [
+        "loco-manip-wbc",
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-15864.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-15864-p2.jpg",
+        "assets/img/covers/arxiv-2612-15864-p3.jpg",
+        "assets/img/covers/arxiv-2612-15864-p4.jpg"
+      ],
+      "arxiv_id": "2612.15864",
+      "abs_url": "http://arxiv.org/abs/2612.15864v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15864v1",
       "venue": "",
       "venue_announced": "",
       "score": 30,
@@ -1448,6 +1500,65 @@
       "source_tags": []
     },
     {
+      "id": "arxiv-2612-15909",
+      "source": "arxiv",
+      "title": "Self-Supervised Camera-Controllable World Models with Latent Transform Attention",
+      "title_zh": "Self-Supervised Camera-Controllable World Models with Latent Transform Attention",
+      "tldr_zh": "Latent actions learned from unlabeled video are a promising",
+      "cover_zh": "Latent actions learned from unlabeled video are a promising",
+      "abstract_zh": "Latent actions learned from unlabeled video are a promising alternative to action labels for training controllable video world models. However, a latent action only relates a pair of views, so a set of latent actions can be locally sound yet globally unsound: each is valid for its own pair of views, but together they may not correspond to any globally consistent whole. Recent methods address this by regularizing latent actions to be compositional, but such regularization is often too strict and does not necessarily make the model exploit this structure. We instead let compositionality emerge from the way the model uses latent actions. To this end, we introduce Latent Transform Attention (LTA), which represents latent actions as orthogonal matrices and uses them inside attention as relative transformations between views. In this way, reconstruction itself depends on compositions of latent actions, which encourages compositionality without explicit regularization. We learn compositional, order-dependent actions through novel view synthesis with only a reconstruction loss and transfer them to a pretrained video diffusion model to train the camera-controllable video world model. Across novel view synthesis and video world models, LTA controls camera motion more accurately than prior latent action models, with larger gains for more views and longer videos than seen in training. It is also competitive with conditioning on estimated SE(3) camera poses, suggesting that an explicit SE(3) parameterization may not be required.",
+      "authors": [
+        "Youngjoon Jeong",
+        "Hyunwoo Ryu",
+        "Jinwoo Kim"
+      ],
+      "authors_all": [
+        "Youngjoon Jeong",
+        "Hyunwoo Ryu",
+        "Jinwoo Kim",
+        "Thomas W. Mitchel",
+        "Floor Eijkelboom",
+        "Gihoon Kim",
+        "Takeru Miyato",
+        "Vincent Sitzmann",
+        "Taesup Kim"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-09",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-15909.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-15909-p2.jpg",
+        "assets/img/covers/arxiv-2612-15909-p3.jpg",
+        "assets/img/covers/arxiv-2612-15909-p4.jpg"
+      ],
+      "arxiv_id": "2612.15909",
+      "abs_url": "http://arxiv.org/abs/2612.15909v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15909v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 22,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
       "id": "arxiv-2612-14234",
       "source": "arxiv",
       "title": "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back",
@@ -1601,6 +1712,117 @@
       "arxiv_id": "2612.15351",
       "abs_url": "http://arxiv.org/abs/2612.15351v1",
       "pdf_url": "https://arxiv.org/pdf/2612.15351v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 19,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-15687",
+      "source": "arxiv",
+      "title": "A Kresling Origami Locomotor with Adaptive Control for Granular Terrain Mobility",
+      "title_zh": "A Kresling Origami Locomotor with Adaptive Control for Granular Terrain Mobility",
+      "tldr_zh": "Achieving reliable locomotion on granular terrain is challen",
+      "cover_zh": "Achieving reliable locomotion on granular terrain is challen",
+      "abstract_zh": "Achieving reliable locomotion on granular terrain is challenging due to uncertain contact forces, terrain deformation, and varying slip conditions. Addressing these challenges requires co-design of the mechanical structure and the control algorithm. In this study, we present a crawling locomotor based on Kresling origami modules, whose geometric parameters enable tailoring of their force-displacement characteristics and associated energy landscapes. These tunable mechanical properties provide opportunities to shape the locomotor's compliance, elastic energy storage, and restoring forces to facilitate locomotion. However, fixed periodic gaits may become ineffective as robot-terrain interactions vary. To address this limitation, we develop a slip-aware adaptive control law that adjusts the locomotion gait in response to changing terrain conditions while exploiting the underlying mechanical properties of the Kresling modules. The integration of mechanically tunable origami structures with adaptive control enables the locomotor to maintain forward progression under uncertain interactions with granular terrain.",
+      "authors": [
+        "Tanmay Dokania",
+        "Varun Chitiveli",
+        "Amani Siddiqi"
+      ],
+      "authors_all": [
+        "Tanmay Dokania",
+        "Varun Chitiveli",
+        "Amani Siddiqi",
+        "Ananya Padmanabhan",
+        "Harsarth Kalaivanan Raajasekar",
+        "Keegan James Moore",
+        "Ranajay Ghosh",
+        "Yashwanth Kumar Nakka"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-09",
+      "channels": [
+        "locomotion"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-15687.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-15687-p2.jpg",
+        "assets/img/covers/arxiv-2612-15687-p3.jpg",
+        "assets/img/covers/arxiv-2612-15687-p4.jpg"
+      ],
+      "arxiv_id": "2612.15687",
+      "abs_url": "http://arxiv.org/abs/2612.15687v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15687v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 19,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-15903",
+      "source": "arxiv",
+      "title": "Human Demonstrations and RL Data Yield Different Chunking Effectiveness: Activity Sparsity as a Key Indicato",
+      "title_zh": "Human Demonstrations and RL Data Yield Different Chunking Effectiveness: Activity Sparsity as a Key Indicato",
+      "tldr_zh": "Action chunking has emerged as a promising technique for rob",
+      "cover_zh": "Action chunking has emerged as a promising technique for rob",
+      "abstract_zh": "Action chunking has emerged as a promising technique for robotic learning, yet it remains unclear when an action-chunking policy can be more effective. rev{Our extensive empirical studies reveal a human--RL gap: policies trained on human demonstrations perform well with moderate chunk sizes, whereas those trained on reinforcement learning (RL)-generated data often degrade as the chunk size increases, consistently across Diffusion Policy, ACT, and image-based policies. We identify activity sparsity, the extent to which action dimensions are inactive, as a key indicator of this gap: human datasets are sparser than RL-generated datasets, and sparser datasets yield more effective chunking. Finally, we explain why sparsity matters: in human data, inactive dimensions remain at zero over many steps as the state evolves, so a policy trained on such data replans nearly the same zeros and accumulates little open-loop error in them.",
+      "authors": [
+        "Minzhe Guo",
+        "Yubei Chen",
+        "Junshan Zhang"
+      ],
+      "authors_all": [
+        "Minzhe Guo",
+        "Yubei Chen",
+        "Junshan Zhang"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-09",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-15903.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-15903-p2.jpg",
+        "assets/img/covers/arxiv-2612-15903-p3.jpg",
+        "assets/img/covers/arxiv-2612-15903-p4.jpg"
+      ],
+      "arxiv_id": "2612.15903",
+      "abs_url": "http://arxiv.org/abs/2612.15903v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15903v1",
       "venue": "",
       "venue_announced": "",
       "score": 19,
@@ -2366,44 +2588,60 @@
       "source_tags": []
     },
     {
-      "id": "arxiv-2612-14660",
-      "source": "arxiv_discover",
-      "title": "Dynamic Barriers with Idle Time: Coordinating Explicit Phase Transitions under Dynamic Membership",
-      "title_zh": "Dynamic Barriers with Idle Time: Coordinating Explicit Phase Transitions under Dynamic Membership",
-      "tldr_zh": "Concurrent garbage collectors coordinate phase transitions w",
-      "cover_zh": "Concurrent garbage collectors coordinate phase transitions w",
-      "abstract_zh": "Concurrent garbage collectors coordinate phase transitions with program threads through safepoint polling, yet their synchronization requirements have not previously been rig orously formalized. We introduce a new synchronization abstraction, called a dynamic barrier with idle time, that captures these requirements. Unlike existing dynamic barriers, it supports explicitly triggered phase transitions separated by arbitrarily long idle periods. We formally define the abstraction, present an implementation, prove its correctness and progress properties, and discuss additional applications beyond garbage collection.",
+      "id": "arxiv-2612-15683",
+      "source": "arxiv",
+      "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+      "title_zh": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+      "tldr_zh": "Learning to reconstruct, forecast, and imitate human-object",
+      "cover_zh": "Learning to reconstruct, forecast, and imitate human-object",
+      "abstract_zh": "Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation. We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50 subjects interacting with 96 everyday objects. An automatic pipeline annotates the recordings by fusing per-view predictions of vision foundation models into whole-body motion and metric 6-DoF object trajectories. Automated checks and a lightweight human review then flag failure segments without changing any pose. Against marker-based motion capture, the annotations reach centimeter-level accuracy. We further retarget the interactions onto a humanoid robot and learn loco-manipulation policies in physics simulation, yielding successful policy trajectories for every object. Training with FORM-HOI improves the cross-domain generalization of 4D HOI reconstruction and motion forecasting methods. It also makes humanoid policy learning substantially more reliable. Project page: https://nvidia-isaac.github.io/FORM-HOI/",
       "authors": [
-        "Niv Sulimany",
-        "Tomer Cory",
-        "Erez Petrank"
+        "Daniel Zou",
+        "Shalin Jain",
+        "Xianghui Xie"
       ],
       "authors_all": [
-        "Niv Sulimany",
-        "Tomer Cory",
-        "Erez Petrank"
+        "Daniel Zou",
+        "Shalin Jain",
+        "Xianghui Xie",
+        "Ziqiang Huang",
+        "Hang Qiu",
+        "Umar Iqbal",
+        "Jiefeng Li",
+        "Jingrui Yu",
+        "Aleksandr Efitorov",
+        "Xinghao Zhu",
+        "Huihua Zhao",
+        "Jan Kautz",
+        "Yan Chang",
+        "Soha Pouya",
+        "Stan Birchfield",
+        "Hesam Rabeti",
+        "Bowen Wen"
       ],
-      "primary_category": "",
+      "primary_category": "cs.CV",
       "published": "2026-12-09",
-      "channels": [],
+      "channels": [
+        "manipulation"
+      ],
       "badges": [
         {
           "kind": "fresh",
           "label": "⚡ 新鲜出炉"
         }
       ],
-      "cover_image": "assets/img/covers/arxiv-2612-14660.jpg",
+      "cover_image": "assets/img/covers/arxiv-2612-15683.jpg",
       "preview_pages": [
-        "assets/img/covers/arxiv-2612-14660-p2.jpg",
-        "assets/img/covers/arxiv-2612-14660-p3.jpg",
-        "assets/img/covers/arxiv-2612-14660-p4.jpg"
+        "assets/img/covers/arxiv-2612-15683-p2.jpg",
+        "assets/img/covers/arxiv-2612-15683-p3.jpg",
+        "assets/img/covers/arxiv-2612-15683-p4.jpg"
       ],
-      "arxiv_id": "2612.14660",
-      "abs_url": "http://arxiv.org/abs/2612.14660v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.14660v1",
+      "arxiv_id": "2612.15683",
+      "abs_url": "http://arxiv.org/abs/2612.15683v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15683v1",
       "venue": "",
       "venue_announced": "",
-      "score": 13,
+      "score": 16,
       "judge": {},
       "institutions": [],
       "method_tags": [],
@@ -2414,9 +2652,229 @@
       "training_summary": "",
       "demo_videos": [],
       "github": {},
-      "source_tags": [
-        "llm_discover"
-      ]
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-15735",
+      "source": "arxiv",
+      "title": "HellingerIEP: Stable Domain Adaptation under Contaminated Covariate Shift",
+      "title_zh": "HellingerIEP: Stable Domain Adaptation under Contaminated Covariate Shift",
+      "tldr_zh": "Importance weighting is a standard approach to domain adapta",
+      "cover_zh": "Importance weighting is a standard approach to domain adapta",
+      "abstract_zh": "Importance weighting is a standard approach to domain adaptation under covariate shift, but direct density-ratio estimation can be unstable when the unlabeled target sample is contaminated. Existing robust methods often rely on user-specified trimming or reweighting mechanisms. We study how the divergence geometry of a density-ratio objective affects contamination sensitivity. We introduce HellingerIEP, a nonnegative kernel estimator derived from a variational Hellinger objective. Parameterizing the square root of the density ratio yields a convex optimization problem, and, for a fixed kernel dictionary and regularization level, we establish consistency for the corresponding regularized population solution and asymptotic normality under an interiority condition. Under a common square-root ratio parameterization, the Hellinger, KL, and Pearson target-score contributions contain factors of orders $w^{-1}$, $w^{-1/2}$, and $w^{1/2}$, respectively. Thus, Hellinger attenuates added-point score contributions more strongly in high-ratio regions but has greater score magnitude in low-ratio regions, so no uniform sensitivity ordering follows. This nonuniformity suggests a stability-adaptation trade-off, since a large fitted ratio may represent either contamination or genuine target shift. Experiments on synthetic, benchmark, and natural-drift domain adaptation tasks show that HellingerIEP is competitive in clean settings and more stable under contamination in high-ratio regions.",
+      "authors": [
+        "Tengyu Song",
+        "David Kepplinger",
+        "Anand N. Vidyashankar"
+      ],
+      "authors_all": [
+        "Tengyu Song",
+        "David Kepplinger",
+        "Anand N. Vidyashankar"
+      ],
+      "primary_category": "stat.ML",
+      "published": "2026-12-09",
+      "channels": [
+        "sim2real"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-15735.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-15735-p2.jpg",
+        "assets/img/covers/arxiv-2612-15735-p3.jpg",
+        "assets/img/covers/arxiv-2612-15735-p4.jpg"
+      ],
+      "arxiv_id": "2612.15735",
+      "abs_url": "http://arxiv.org/abs/2612.15735v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15735v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 16,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-15791",
+      "source": "arxiv",
+      "title": "EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation",
+      "title_zh": "EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation",
+      "tldr_zh": "Everyday procedural activities require humans to move betwee",
+      "cover_zh": "Everyday procedural activities require humans to move betwee",
+      "abstract_zh": "Everyday procedural activities require humans to move between multiple fixtures while manipulating objects, posing two challenges for egocentric video generation: maintaining spatial consistency under camera motion and modeling interactions that alter the environment. Existing scene-grounded HOI simulators rely on prescribed hand trajectories and rendered scene observations, while joint hand--video generators lack explicit grounding in the surrounding 3D environment. To bridge this gap, we introduce EgoStage, a unified diffusion framework that jointly generates egocentric video and 3D bimanual hand trajectories within real-world environments. Rather than prescribing future RGB scene appearance, EgoStage leverages view-aligned depth and semantic cues from reconstructed 3D environments to maintain spatial grounding while allowing interaction-induced visual changes. A temporal hand decoder predicts 3D trajectories directly from intermediate video diffusion features, eliminating the need for prescribed future hand motion. To support this formulation, we introduce an automated annotation pipeline that augments HD-EPIC with metric 3D hand trajectories, tracked object masks, and interaction labels, yielding EgoStage-Bench. Experiments on two unseen environments demonstrate strong video generation quality, alongside improved 3D hand trajectory accuracy and generalization to unseen datasets.",
+      "authors": [
+        "Bikram Boote",
+        "Ozgur Kara",
+        "Junho Kim"
+      ],
+      "authors_all": [
+        "Bikram Boote",
+        "Ozgur Kara",
+        "Junho Kim",
+        "James M Rehg"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-09",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-15791.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-15791-p2.jpg",
+        "assets/img/covers/arxiv-2612-15791-p3.jpg",
+        "assets/img/covers/arxiv-2612-15791-p4.jpg"
+      ],
+      "arxiv_id": "2612.15791",
+      "abs_url": "http://arxiv.org/abs/2612.15791v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15791v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 16,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-15836",
+      "source": "arxiv",
+      "title": "FoosBench: A Real-Robot Adversarial Benchmark",
+      "title_zh": "FoosBench: A Real-Robot Adversarial Benchmark",
+      "tldr_zh": "Can vision-language-action (VLA) models act effectively in d",
+      "cover_zh": "Can vision-language-action (VLA) models act effectively in d",
+      "abstract_zh": "Can vision-language-action (VLA) models act effectively in dynamic and strategic environments under real-time constraints? We present FoosBench, a benchmark built on a real foosball table with an independent robot on each side, designed to run for long periods without any human intervention. Most benchmarks test VLAs with robots that work alone and objects that stand still, and are limited in how well they measure performance in the real world, which requires the ability to react quickly to unforeseen changes. Foosball, a fast-paced, dynamic game with a reactive opponent, is a natural testbed for these difficult aspects of real-life action, while still having well-defined success criteria. We measure success with two components. Open Play ranks policies by Elo rating from full games. In Simon Says, a policy must demonstrate its ability to carry out complex instructions given in language. Both components run on our physical table without human supervision, which is enabled by our two independent robots, an automatic referee and a ball return system.",
+      "authors": [
+        "Adidev Jhunjhunwala",
+        "Lorenzo De Sanctis",
+        "Richard D. Milvenan"
+      ],
+      "authors_all": [
+        "Adidev Jhunjhunwala",
+        "Lorenzo De Sanctis",
+        "Richard D. Milvenan",
+        "Teo Maayan",
+        "Matthew P So",
+        "Abhishek Kishor",
+        "Jining Yang",
+        "Carina Flaxer",
+        "Nicholas Assaderaghi",
+        "George Wang",
+        "Eytan Abramowitz",
+        "Supanart Barnsongkit",
+        "Favour Oluwanifemi Atewologun",
+        "Leo Sun",
+        "Judah Goldfeder",
+        "Hod Lipson"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-09",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-15836.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-15836-p2.jpg",
+        "assets/img/covers/arxiv-2612-15836-p3.jpg",
+        "assets/img/covers/arxiv-2612-15836-p4.jpg"
+      ],
+      "arxiv_id": "2612.15836",
+      "abs_url": "http://arxiv.org/abs/2612.15836v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15836v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 16,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-15873",
+      "source": "arxiv",
+      "title": "Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models",
+      "title_zh": "Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models",
+      "tldr_zh": "Robots now learn their work from demonstrations recorded on",
+      "cover_zh": "Robots now learn their work from demonstrations recorded on",
+      "abstract_zh": "Robots now learn their work from demonstrations recorded on factory floors, in hospitals and in homes, and federated fine-tuning promises that these recordings never leave the site: the vision-language-action (VLA) model travels, and only gradients come back. Whether those gradients keep the secret is an open question, because gradient inversion was developed on image classifiers, language models and small reinforcement-learning agents, and a VLA looks like a much harder target: it is large, pretrained and mostly frozen, and it buries its continuous actions under random noise that the client never shares. We present the first systematic study of gradient inversion against VLA policies and find that this protection is thinner than it looks. However large such a model is, its state and actions squeeze through a few small trained layers, and our action-pathway attack reads these layers one after another, solving for the client's secret randomness instead of guessing it. A demonstration then comes apart piece by piece: some parts fall to a single gradient, others stay locked until the attacker holds the right key, and noise that hides the robot's actions can still leave enough to tell which task it was performing.",
+      "authors": [
+        "Fei Wang"
+      ],
+      "authors_all": [
+        "Fei Wang"
+      ],
+      "primary_category": "cs.CR",
+      "published": "2026-12-09",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-15873.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-15873-p2.jpg",
+        "assets/img/covers/arxiv-2612-15873-p3.jpg",
+        "assets/img/covers/arxiv-2612-15873-p4.jpg"
+      ],
+      "arxiv_id": "2612.15873",
+      "abs_url": "http://arxiv.org/abs/2612.15873v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15873v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 16,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
     }
   ]
 }
