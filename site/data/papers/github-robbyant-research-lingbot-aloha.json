@@ -1,0 +1,73 @@
+{
+  "id": "github-robbyant-research-lingbot-aloha",
+  "source": "github",
+  "title": "robbyant-research/Lingbot-ALOHA",
+  "title_zh": "robbyant-research/Lingbot-ALOHA",
+  "abstract": "# LingBot ALOHA Policy A Mobile ALOHA adaptation of [OpenPI](https://github.com/Physical-Intelligence/openpi), with RTC prefix conditioning for the JAX π₀.₅ model and training on multiple LeRobot datasets. This release contains source code only. Datasets, pretrained weights, and trained checkpoints must be supplied separately. It registers one example, `pi05_mobile_aloha_rtc`, in [config.py](src/openpi/training/config.py). Both the standard and RTC configuration factories remain available for customization. ## Video data preparation The [data pipeline](data/README.md) removes hands from egocentric videos using CaRe-Ego, SAM 2.1, and DiffuEraser with a ProPainter prior. It includes recursive video processing, a lower-memory ProPainter profile, and quality reports. Follow the [pretrained weight guide](data/weights/README.md) before processing. Use a separate environment for data preparation and policy training. The pipeline produces processed videos; it does not convert them into a LeRobot dataset or modify action and state metadata. ## Setup Follow the [upstream OpenPI installation workflow](https://github.com/Physical-Intelligence/openpi#installation). OpenPI documents Ubuntu 22.04 with an NVIDIA GPU as its supported environment. Its approximate single-GPU memory requirements are more than 8 GB for inference, 22.5 GB for LoRA fine-tuning, and 70 GB for full fine-tuning. These are upstream estimates; this release's RTC example uses full fine-tuning, and its memory use depends on the configuration. Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then run these commands from the root of this release: `GIT_LFS_SKIP_SMUDGE=1` is used when installing the LeRobot dependency. The final command activates the environment for the `python` commands below; alternatively, run them with `uv run python`. The dependency definitions are in [pyproject.toml](pyproject.toml) and [uv.lock](uv.lock). The optional [environment helpers](env_setup/README.md) use the sa",
+  "abstract_zh": "# LingBot ALOHA Policy A Mobile ALOHA adaptation of [OpenPI](https://github.com/Physical-Intelligence/openpi), with RTC prefix conditioning for the JAX π₀.₅ model and training on multiple LeRobot datasets. This release contains source code only. Datasets, pretrained weights, and trained checkpoints must be supplied separately. It registers one example, `pi05_mobile_aloha_rtc`, in [config.py](src/openpi/training/config.py). Both the standard and RTC configuration factories remain available for customization. ## Video data preparation The [data pipeline](data/README.md) removes hands from egocentric videos using CaRe-Ego, SAM 2.1, and DiffuEraser with a ProPainter prior. It includes recursive video processing, a lower-memory ProPainter profile, and quality reports. Follow the [pretrained weight guide](data/weights/README.md) before processing. Use a separate environment for data preparation and policy training. The pipeline produces processed videos; it does not convert them into a LeRobot dataset or modify action and state metadata. ## Setup Follow the [upstream OpenPI installation workflow](https://github.com/Physical-Intelligence/openpi#installation). OpenPI documents Ubuntu 22.04 with an NVIDIA GPU as its supported environment. Its approximate single-GPU memory requirements are more than 8 GB for inference, 22.5 GB for LoRA fine-tuning, and 70 GB for full fine-tuning. These are upstream estimates; this release's RTC example uses full fine-tuning, and its memory use depends on the configuration. Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then run these commands from the root of this release: `GIT_LFS_SKIP_SMUDGE=1` is used when installing the LeRobot dependency. The final command activates the environment for the `python` commands below; alternatively, run them with `uv run python`. The dependency definitions are in [pyproject.toml](pyproject.toml) and [uv.lock](uv.lock). The optional [environment helpers](env_setup/README.md) use the sa",
+  "tldr_zh": "# LingBot ALOHA Policy A Mobile ALOHA adaptation of [OpenPI]",
+  "cover_zh": "# LingBot ALOHA Policy A Mobile ALOHA adaptation of [OpenPI]",
+  "authors": [
+    {
+      "name": "robbyant-research",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "",
+  "categories": [],
+  "published": "",
+  "updated": "2026-11-13",
+  "arxiv_id": "",
+  "pdf_url": "",
+  "abs_url": "https://github.com/robbyant-research/Lingbot-ALOHA",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "",
+  "preview_pages": [],
+  "channels": [
+    "manipulation"
+  ],
+  "badges": [],
+  "related_links": [],
+  "page_count": 0,
+  "source_tags": [
+    "github",
+    "paper_companion"
+  ],
+  "score": 21,
+  "score_breakdown": [
+    {
+      "id": "github_stars",
+      "label": "GitHub 热度",
+      "points": 21,
+      "hint": "⭐ 11"
+    }
+  ],
+  "judge": {
+    "relevant": true,
+    "research_value": "medium",
+    "primary_channel": "manipulation",
+    "reason": "Mobile ALOHA 适配 OpenPI π0.5 的官方研究代码，含 RTC 前缀条件与数据管线，可落地但依赖外部权重。",
+    "model": "deepseek-v4-flash"
+  },
+  "institutions": [],
+  "method_tags": [
+    "操作"
+  ],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {
+    "owner": "robbyant-research",
+    "repo": "Lingbot-ALOHA",
+    "stars": 11,
+    "language": "Python",
+    "pushed_at": "2026-11-13",
+    "created_at": "2026-11-04",
+    "topics": [],
+    "archived": false
+  }
+}
