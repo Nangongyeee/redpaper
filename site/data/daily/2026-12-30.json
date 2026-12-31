@@ -1,0 +1,936 @@
+{
+  "date": "2026-12-30",
+  "count": 17,
+  "papers": [
+    {
+      "id": "arxiv-2612-47745",
+      "source": "arxiv",
+      "title": "IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner",
+      "title_zh": "IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner",
+      "tldr_zh": "Video generation models are emerging as scalable robot plann",
+      "cover_zh": "Video generation models are emerging as scalable robot plann",
+      "abstract_zh": "Video generation models are emerging as scalable robot planners that can be pretrained on internet-scale video data to capture broad physical priors. However, the inverse dynamics that grounds the generated videos to executable robot actions remains challenging. Current works approach this by supervised learning on demonstrations with action labels, intermediate representations like optical flow and depth as a bridge, or random exploration with hindsight relabeling to learn goal-conditioned policies online. However, despite being complemented with heuristic design, such as grasp contact points and object-gripper distances, for grasping primitive, they still struggle with fine-grained behaviors. In this work, we propose IRL4IDM, which uses inverse reinforcement learning to learn an inverse dynamics model from video demonstrations that are originally used to train or finetune video generation models, without relying on any action labels or heuristic design for robot behaviors. We first learn a dense reward function from videos using temporal alignment. Then, we learn the inverse dynamics model by sampling pseudo-subgoals from video demonstrations and training a goal-conditioned policy with learned rewards using online reinforcement learning. Finally, we substitute sampled pseudo-subgoals with model-generated videos for fine-tuning to bridge the domain shift between pseudo-subgoals and synthesized subgoals. We demonstrate the efficacy of our approach in robot manipulation benchmarks, including 5 tasks in Meta-World and 4 tasks in LIBERO, substantially improving the success rates, especially for precise manipulation.",
+      "authors": [
+        "Lei Huang",
+        "Zihan Zhu",
+        "Tong Ren"
+      ],
+      "authors_all": [
+        "Lei Huang",
+        "Zihan Zhu",
+        "Tong Ren",
+        "Zhengbo Zou"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-30",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "venue",
+          "label": "🎓 IROS 2026"
+        },
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-47745.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-47745-p2.jpg",
+        "assets/img/covers/arxiv-2612-47745-p3.jpg",
+        "assets/img/covers/arxiv-2612-47745-p4.jpg"
+      ],
+      "arxiv_id": "2612.47745",
+      "abs_url": "http://arxiv.org/abs/2612.47745v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47745v1",
+      "venue": "IROS 2026",
+      "venue_announced": "",
+      "score": 35,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-47654",
+      "source": "arxiv",
+      "title": "Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation",
+      "title_zh": "Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation",
+      "tldr_zh": "Whole-body humanoid loco-manipulation from head-only egocent",
+      "cover_zh": "Whole-body humanoid loco-manipulation from head-only egocent",
+      "abstract_zh": "Whole-body humanoid loco-manipulation from head-only egocentric RGB requires coordinating bipedal balance, bimanual reaching, and multi-finger contact over 180 s (50 Hz) without wrist cameras or privileged poses. Frontier humanoid VLAs often rely on large-scale external robot pretraining (e.g., >100,000 h in Xiaomi-Robotics-1) or auxiliary world-model bridges, leaving open how far a single-GPU policy with zero external robot pretraining can reach. We present Dobot Robotics, a standalone vision-language flow-matching policy initialized solely from general-purpose Qwen3.5-4B (0 h external robot pretraining) and fine-tuned on official HumanoidDojo demonstrations (50 demos/task; Main-44: 3.37M frames = 18.74 h, ~5,336x or ~3.7 orders of magnitude fewer robot hours than >100,000 h pretraining; both fine-tune on the same 50 official sim demos/task). Dobot Robotics pairs Qwen3.5-4B (unfrozen ViT, LoRA r=32, cross-layer fusion) with a 14-layer FP32 OT-CFM Action-Chunk DiT (d=768, H=32, 629.9M trainable / 4.84B total). Training-only Roll-JEPA (4x8 BPTT + dual-end action anchor) and ProgressHead add zero inference cost, while ContactGatedTacEncoder guarantees exact 0.0 zero-contact drift with WujiDex20SynergyHead. Deployment uses K=4 geometric-medoid 8-step Heun ODE sampling, a SONIC slew guard (r=4.2/s), and a strict-past ring buffer. On the complete official Main-40 800-episode protocol (40x20 at 180 s), one checkpoint (56.3 h on 1xB300) reaches 38.34% PS (95% CI [36.22, 40.58]) and 23.25% SR (186/800, [20.88, 25.62]), exceeding Fast-WAM PS (38.1%) and pi_0.5 (36.0% / 21.5%), leading Industry (46.12%), with 40/40 nonzero tasks (26/40 solved) and 0/800 falls (0/1,432 total). On Wuji-8 Tac-4, it reaches 30.44% PS / 25.0% SR (0.00 pp tactile drop). Six ablations quantify mono-bridge pruning, >60 s solves (32.3%), medoid K=4, soup collapse (-10.52 pp), and length reweighting.",
+      "authors": [
+        "Jingsheng Shi",
+        "Yakun Shi"
+      ],
+      "authors_all": [
+        "Jingsheng Shi",
+        "Yakun Shi"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-30",
+      "channels": [
+        "loco-manip-wbc",
+        "manipulation",
+        "locomotion",
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-47654.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-47654-p2.jpg",
+        "assets/img/covers/arxiv-2612-47654-p3.jpg",
+        "assets/img/covers/arxiv-2612-47654-p4.jpg"
+      ],
+      "arxiv_id": "2612.47654",
+      "abs_url": "http://arxiv.org/abs/2612.47654v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47654v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 30,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-47680",
+      "source": "arxiv",
+      "title": "Arm2Body: Cross-Morphology Whole-Body Motion Retargeting from Robot Arm Demonstrations",
+      "title_zh": "Arm2Body: Cross-Morphology Whole-Body Motion Retargeting from Robot Arm Demonstrations",
+      "tldr_zh": "A robot arm demonstration specifies a tool trajectory but le",
+      "cover_zh": "A robot arm demonstration specifies a tool trajectory but le",
+      "abstract_zh": "A robot arm demonstration specifies a tool trajectory but leaves the motion of a mobile base, torso and legs undetermined. We present Arm2Body, which predicts the shoulder and trunk motion relative to the tool and fits the resulting whole-body reference using banded temporal inverse kinematics. To separate the effect of moving the workstation from that of the motion generator, we compare methods at both the original layout and a shared, scale-preserving layout adapted to each robot. On 60 held-out demonstrations from 12 known tasks, averaged equally over four robot models, Arm2Body achieves 2.83 mm mean wrist error at the adapted layout. Position and orientation errors jointly stay within 20 mm and 5 degrees on 97.42% of operation frames, compared with 86.67% for a PyRoki trajectory optimizer and 65.56% for a Mink differential solver. The advantage over PyRoki shrinks from 26.14 to 10.75 percentage points after layout adaptation. On two bipeds, Arm2Body has shorter CPU runtimes and more frames satisfying unloaded support checks, while PyRoki produces smoother joint trajectories. Accurate wrists frequently coexist with missed finger contacts and collisions. Our results establish the accuracy of kinematic motion references and leave grasping and physical execution open.",
+      "authors": [
+        "Zijian Yang",
+        "Jianqin Yin"
+      ],
+      "authors_all": [
+        "Zijian Yang",
+        "Jianqin Yin"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-30",
+      "channels": [
+        "loco-manip-wbc",
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-47680.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-47680-p2.jpg",
+        "assets/img/covers/arxiv-2612-47680-p3.jpg",
+        "assets/img/covers/arxiv-2612-47680-p4.jpg"
+      ],
+      "arxiv_id": "2612.47680",
+      "abs_url": "http://arxiv.org/abs/2612.47680v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47680v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 30,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-47760",
+      "source": "arxiv",
+      "title": "A Modular and Auditable Policy-to-Controller Contract for Learned Residual Motion on Industry Robot",
+      "title_zh": "A Modular and Auditable Policy-to-Controller Contract for Learned Residual Motion on Industry Robot",
+      "tldr_zh": "Learning-based seam tracking remains vulnerable to the sim-t",
+      "cover_zh": "Learning-based seam tracking remains vulnerable to the sim-t",
+      "abstract_zh": "Learning-based seam tracking remains vulnerable to the sim-to-real gap, where policies that perform reliably in simulation may fail when deployed on physical robots. Observation fields, task-space actions, coordinate frames, units, timing, command freshness, and controller ownership are often specified by different software layers. We present ABBpy as a modular, auditable, executable, and measurable policy-to- controller contract for executing a learned residual policy on an ABB robot. The contract fixes a Compact18 observation, bounded seam-frame residuals, sequence and acknowledgement semantics, watchdog handling, and an ABB RAPID controller- side task with a blocking linear MoveL path; Robot Web Services (RWS) is used for supervision and state acquisition. In a matched 105-episode simulation evaluation, the selected DreamerV3 checkpoint obtains 3.284 mm RMSE, compared with 2.585 mm for a proportional-derivative (PD) feedback reference and 2.578 mm for a behavior-cloned PD (BC-PD) policy. Deterministic offline replay detects all 13 malformed payloads with guards enabled and accepts all 13 when the guards are removed. Previously collected ABB IRB1410/IRC5 evidence contains nine non-welding cold-run episodes with 0.0568 mm macro RMSE, 0.1103 mm macro P95 error, and 0.2413 mm maximum recorded error. The mean inverse Active host period is 11.84 Hz, so the configured 25 Hz timing contract is not satisfied. These results support a modular and auditable deployment boundary under the tested protocol. The DreamerV3 policy is used as a deployment case rather than as a superior control method, and the study does not establish industrial safety certification, visual seam perception, welding-quality validation, or a verified 25 Hz physical execution path.",
+      "authors": [
+        "Yichen Jiang",
+        "Tian Lyu",
+        "Hong Cheng"
+      ],
+      "authors_all": [
+        "Yichen Jiang",
+        "Tian Lyu",
+        "Hong Cheng",
+        "Jinzheng Dai",
+        "Zhi Zeng",
+        "Qingwei Ji",
+        "Caiyan Qin",
+        "Alois Knoll",
+        "Fan Mo"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-30",
+      "channels": [
+        "manipulation",
+        "world-model",
+        "sim2real"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-47760.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-47760-p2.jpg",
+        "assets/img/covers/arxiv-2612-47760-p3.jpg",
+        "assets/img/covers/arxiv-2612-47760-p4.jpg"
+      ],
+      "arxiv_id": "2612.47760",
+      "abs_url": "http://arxiv.org/abs/2612.47760v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47760v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 30,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-47505",
+      "source": "arxiv",
+      "title": "Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching",
+      "title_zh": "Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching",
+      "tldr_zh": "Vision-language-action (VLA) policies often remain effective",
+      "cover_zh": "Vision-language-action (VLA) policies often remain effective",
+      "abstract_zh": "Vision-language-action (VLA) policies often remain effective under visual disturbances such as changes in lighting, but it is not well understood why their behavior is insensitive to some perturbations and highly sensitive to others. As a first step toward understanding this robustness, we study a more local question: given a fixed observation and a perturbation to its visual conditioning, how much can the distribution of executed action chunks change? We formulate this question probabilistically and derive a local bound on the shift of the action distribution under small perturbations. The bound depends on the magnitude and direction of the input perturbation together with the sensitivity of the policy's flow to its conditioning variable, characterized through the Jacobian. This provides a way to relate perturbations in observation space to changes in the distribution of sampled actions without making assumptions about downstream task success. We empirically study this relationship in LIBERO using several classes of visual perturbations and compare the predicted sensitivity with the observed shifts in action distributions. Our results provide an initial framework for analyzing VLA robustness through the geometry of how conditioning perturbations propagate through the generative action policy.",
+      "authors": [
+        "Matthew H. Taylor",
+        "Hongzhan Yu",
+        "Sicun Gao"
+      ],
+      "authors_all": [
+        "Matthew H. Taylor",
+        "Hongzhan Yu",
+        "Sicun Gao"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-30",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "venue",
+          "label": "🎓 ICLR 2027"
+        },
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-47505.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-47505-p2.jpg",
+        "assets/img/covers/arxiv-2612-47505-p3.jpg",
+        "assets/img/covers/arxiv-2612-47505-p4.jpg"
+      ],
+      "arxiv_id": "2612.47505",
+      "abs_url": "http://arxiv.org/abs/2612.47505v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47505v1",
+      "venue": "ICLR 2027",
+      "venue_announced": "",
+      "score": 29,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "qbitai-be43878f47",
+      "source": "qbitai",
+      "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+      "title_zh": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+      "tldr_zh": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+      "cover_zh": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+      "abstract_zh": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+      "authors": [],
+      "authors_all": [],
+      "primary_category": "",
+      "published": "2026-12-30",
+      "channels": [
+        "sim2real"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "",
+      "preview_pages": [],
+      "arxiv_id": "",
+      "abs_url": "https://www.qbitai.com/2026/12/520106.html",
+      "pdf_url": "",
+      "venue": "",
+      "venue_announced": "",
+      "score": 28,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "qbitai"
+      ]
+    },
+    {
+      "id": "qbitai-f894c1a364",
+      "source": "qbitai",
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "title_zh": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "tldr_zh": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+      "cover_zh": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+      "abstract_zh": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+      "authors": [],
+      "authors_all": [],
+      "primary_category": "",
+      "published": "2026-12-30",
+      "channels": [
+        "loco-manip-wbc"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "",
+      "preview_pages": [],
+      "arxiv_id": "",
+      "abs_url": "https://www.qbitai.com/2026/12/520116.html",
+      "pdf_url": "",
+      "venue": "",
+      "venue_announced": "",
+      "score": 28,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": [
+        "qbitai"
+      ]
+    },
+    {
+      "id": "arxiv-2612-47591",
+      "source": "arxiv",
+      "title": "Signal-MPC: Entropy-Constrained Sampling MPC via Natural Gradients",
+      "title_zh": "Signal-MPC: Entropy-Constrained Sampling MPC via Natural Gradients",
+      "tldr_zh": "Standard model predictive path integral control (MPPI) updat",
+      "cover_zh": "Standard model predictive path integral control (MPPI) updat",
+      "abstract_zh": "Standard model predictive path integral control (MPPI) updates only the mean of its Gaussian proposal, fixing its exploration scale, while unconstrained covariance adaptation can collapse the search distribution. Signal-MPC addresses both by updating the mean and covariance from MPPI's own rollouts through natural-gradient steps, and tracking an entropy target across planning cycles to sustain exploration. In simulation on the 19-DoF H1 humanoid, its full-matrix update has the highest walking success at each of five rollout budgets, averaging 78% versus 54% for MPPI, and the lowest mean box-pushing cost among the sampling methods tested. On H1 walking at 256 rollouts, it adds only 2.9 ms of median planner latency over MPPI and meets a 20 ms deadline. In ablations at 64 rollouts, removing the entropy term cuts H1 walking success from 23/30 to 1/30 with all else fixed. Finally, we demonstrate real-world deployment on a Unitree Go2 using onboard state estimation.",
+      "authors": [
+        "Jianghan Zhang",
+        "Irving Fang",
+        "Amey Joshi"
+      ],
+      "authors_all": [
+        "Jianghan Zhang",
+        "Irving Fang",
+        "Amey Joshi",
+        "Armand Jordana",
+        "Brian Plancher",
+        "Ludovic Righetti",
+        "Chen Feng"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-30",
+      "channels": [
+        "locomotion",
+        "sim2real"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-47591.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-47591-p2.jpg",
+        "assets/img/covers/arxiv-2612-47591-p3.jpg",
+        "assets/img/covers/arxiv-2612-47591-p4.jpg"
+      ],
+      "arxiv_id": "2612.47591",
+      "abs_url": "http://arxiv.org/abs/2612.47591v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47591v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 24,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-47702",
+      "source": "arxiv",
+      "title": "Second Nature: Consolidating Experience and Reasoning into the Habits of a Robot-Use Agent",
+      "title_zh": "Second Nature: Consolidating Experience and Reasoning into the Habits of a Robot-Use Agent",
+      "tldr_zh": "Explicit reasoning helps robot-use agents adapt to new instr",
+      "cover_zh": "Explicit reasoning helps robot-use agents adapt to new instr",
+      "abstract_zh": "Explicit reasoning helps robot-use agents adapt to new instructions, but reasoning before every action makes even familiar tasks slow. We introduce Second Nature, a framework that combines two modes of robotic control in a single model. The agent practices in thinking mode, reasoning through each action, and consolidates its own successful experience into a fast habitual mode that acts without explicit reasoning. At deployment, the agent acts in habitual mode and switches to deliberate mode when a behavioral monitor detects signs of failure. Successful episodes, including those rescued by deliberation, feed the next round of consolidation so the agent can learn to handle similar situations by habit. On familiar LIBERO tasks, the habitual mode achieves 84.7\\% success (vs.\\ 83.7\\% with full reasoning) and a $15×$ speedup in median episode time. We find that the same practice that makes a skill second nature can also make it harder to set aside when goals change. This suggests that a central role of deliberation is to recognize when a familiar situation calls for a different response. Our code will be opensourced at https://github.com/NorwegianSmokedSalmon/Second-Nature",
+      "authors": [
+        "Lijie Wang",
+        "Yiming Wang",
+        "Xiaoyu Wang"
+      ],
+      "authors_all": [
+        "Lijie Wang",
+        "Yiming Wang",
+        "Xiaoyu Wang",
+        "Zheng Lu",
+        "Zhengbo Zhang",
+        "Yi Xiong",
+        "Yizhou Hong",
+        "Chenqing Wang",
+        "Fan Yang",
+        "Wei Shan"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-30",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-47702.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-47702-p2.jpg",
+        "assets/img/covers/arxiv-2612-47702-p3.jpg",
+        "assets/img/covers/arxiv-2612-47702-p4.jpg"
+      ],
+      "arxiv_id": "2612.47702",
+      "abs_url": "http://arxiv.org/abs/2612.47702v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47702v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 24,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-47561",
+      "source": "arxiv",
+      "title": "SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models",
+      "title_zh": "SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models",
+      "tldr_zh": "In long-horizon tasks, an overarching goal can remain stable",
+      "cover_zh": "In long-horizon tasks, an overarching goal can remain stable",
+      "abstract_zh": "In long-horizon tasks, an overarching goal can remain stable while the path toward it is revised during execution. An action with limited immediate progress may prepare a later step, yet replanning can replace the continuation on which its value depends. We study how intermediate planning should coordinate its reliance on predicted continuations with selecting the next executable action in hierarchical world models. We propose Short-Horizon Subgoal Execution (SHSE), a training-free method that focuses intermediate search on the next executable segment while preserving upper-level goal guidance. SHSE optimizes one latent macro-action, scores its predicted endpoint against a high-level subgoal via dense upper-level projection, and delegates physical execution to the existing low-level controller. Planning length and goal updating are specified separately, supporting persistent and refreshed targets within one interface. Using frozen H-JEPA models, SHSE achieves positive success-rate gains over the locally reproduced native baseline on two visual navigation benchmarks: persistent SHSE improves success by 4.67 percentage points on Visual AntMaze and 4.00 points on FourRoom, while refreshed SHSE improves success by 4.00 and 5.33 points, respectively. These results highlight the importance of coordinating short-horizon execution with long-horizon guidance in hierarchical world models.",
+      "authors": [
+        "Guojie Wang",
+        "Haitao Wang",
+        "Guowei Zou"
+      ],
+      "authors_all": [
+        "Guojie Wang",
+        "Haitao Wang",
+        "Guowei Zou",
+        "Hejun Wu"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-30",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-47561.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-47561-p2.jpg",
+        "assets/img/covers/arxiv-2612-47561-p3.jpg",
+        "assets/img/covers/arxiv-2612-47561-p4.jpg"
+      ],
+      "arxiv_id": "2612.47561",
+      "abs_url": "http://arxiv.org/abs/2612.47561v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47561v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 22,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-47704",
+      "source": "arxiv",
+      "title": "TideWAM: A Lightweight World-Action Model with Dynamic Memory Routing for Robotic Manipulation",
+      "title_zh": "TideWAM: A Lightweight World-Action Model with Dynamic Memory Routing for Robotic Manipulation",
+      "tldr_zh": "During manipulation, a robot's visual history grows steadily",
+      "cover_zh": "During manipulation, a robot's visual history grows steadily",
+      "abstract_zh": "During manipulation, a robot's visual history grows steadily, but how much of it matters depends on the next action. Verifying a button press may require comparing recent commands with the button's response, whereas a single early view may suffice to return an object to its original location. With joint attention, however, a longer history can receive more weight simply because it contains more tokens. We introduce TideWAM, a lightweight world-action model that reuses past representations while adapting how it reads them at each decision. A shared predictor appends compressed visual features to memory and updates its forecast without re-encoding past observations. Three attention experts separately retrieve spatial references, evidence of past interactions, and predicted scene changes. An action-conditioned router independently adjusts each expert's contribution as the decoder refines the action sequence. With only one billion parameters, TideWAM achieves 85.56% mean success on the memory-dependent RMBench benchmark, surpassing a world-action model roughly six times its size, and outperforms larger baselines on RoboTwin 2.0 and a real dual-arm robot. Code will be released upon acceptance.",
+      "authors": [
+        "Wanruo Zhang",
+        "Minyang Li",
+        "Zhiwei Yang"
+      ],
+      "authors_all": [
+        "Wanruo Zhang",
+        "Minyang Li",
+        "Zhiwei Yang",
+        "Xiao Li"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-30",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-47704.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-47704-p2.jpg",
+        "assets/img/covers/arxiv-2612-47704-p3.jpg",
+        "assets/img/covers/arxiv-2612-47704-p4.jpg"
+      ],
+      "arxiv_id": "2612.47704",
+      "abs_url": "http://arxiv.org/abs/2612.47704v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47704v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 22,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-47515",
+      "source": "arxiv",
+      "title": "DeSimplex: Uncertainty-Aware Runtime Assurance Architecture for Learning-Enabled Autonomy",
+      "title_zh": "DeSimplex: Uncertainty-Aware Runtime Assurance Architecture for Learning-Enabled Autonomy",
+      "tldr_zh": "Learning-enabled autonomy achieves strong empirical performa",
+      "cover_zh": "Learning-enabled autonomy achieves strong empirical performa",
+      "abstract_zh": "Learning-enabled autonomy achieves strong empirical performance but can violate safety constraints under uncertainty in real-world. We present Data-enabled Simplex (DeSimplex), a runtime assurance architecture that supervises a learned policy with an uncertainty-aware autonomy stack. Within this stack, chance-constrained planning accounts for perception uncertainty through a belief calibrated from data, while robust control handles bounded disturbances in the dynamics. Feasibility of the resulting optimization problem provides a safety certificate for the stack's next control input and defines the region in which the stack can take over. The decision logic allows the learned policy to operate beyond this conservative region when a safe return can be certified, and a safety margin governs when the policy may resume control after an intervention. Under the stated assumptions, we prove that DeSimplex preserves recoverability and satisfies a prescribed collision-risk bound at each step without requiring a safety proof for the learned policy. In simulation and hardware experiments on ground navigation, aerial navigation, and contact-rich manipulation, DeSimplex reduced the rate of collisions or external flight-safety interventions by 86-100% relative to the learned policy alone. Mean completion time on successful trials was 12-51% shorter than with the uncertainty-aware stack alone.",
+      "authors": [
+        "Ran Tao",
+        "Minkyung Kim",
+        "Xiangyu Zeng"
+      ],
+      "authors_all": [
+        "Ran Tao",
+        "Minkyung Kim",
+        "Xiangyu Zeng",
+        "Keisuke Ogawa",
+        "Henry Che",
+        "Shenlong Wang",
+        "Xiaofeng Wang",
+        "Naira Hovakimyan"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-30",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-47515.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-47515-p2.jpg",
+        "assets/img/covers/arxiv-2612-47515-p3.jpg",
+        "assets/img/covers/arxiv-2612-47515-p4.jpg"
+      ],
+      "arxiv_id": "2612.47515",
+      "abs_url": "http://arxiv.org/abs/2612.47515v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47515v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 19,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-47722",
+      "source": "arxiv",
+      "title": "Why does $π_0$ forget to speak? Model stitching locates different captioning failures in $π_0$ and $π_{0.5}$",
+      "title_zh": "Why does $π_0$ forget to speak? Model stitching locates different captioning failures in $π_0$ and $π_{0.5}$",
+      "tldr_zh": "Fine-tuning a vision-language model (VLM) into a vision-lang",
+      "cover_zh": "Fine-tuning a vision-language model (VLM) into a vision-lang",
+      "abstract_zh": "Fine-tuning a vision-language model (VLM) into a vision-language-action model (VLA) for robot control often costs the model its language output. Three descendants of PaliGemma show this: $π_0$ and $π_0$-FAST write no COCO captions, and yet $π_{0.5}$ captions when asked a plain question - which naturally begs the question: where in the network is the loss? We use functional diffing with the parent as a fixed reader to swap each descendant's output layers into PaliGemma, feed its intermediate hidden states into PaliGemma's upper layers through linear maps, and probe those states for image content, with the key tests pre-registered on COCO sets. We find that the losses sit in different places. Whilst $π_0$'s output layers still caption from PaliGemma's hidden states, its image tokens carry less linearly decodable object content, so its loss lies upstream of the readout. In contrast, PaliGemma captions from $π_{0.5}$'s mid-network state after a single rescaling, but $π_{0.5}$'s output head no longer reads PaliGemma's states, so its loss lies at the head and the prompt. We also find that sparse crosscoder feature counts could not make this distinction our loss attribution strategy is independent of training choice.",
+      "authors": [
+        "Raahim Arbaz",
+        "Muhammad Ibrahim Khalid",
+        "Walid Khalid"
+      ],
+      "authors_all": [
+        "Raahim Arbaz",
+        "Muhammad Ibrahim Khalid",
+        "Walid Khalid",
+        "Eury Raza",
+        "Daneyal Rafique",
+        "Irtaza Khalid"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-30",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-47722.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-47722-p2.jpg",
+        "assets/img/covers/arxiv-2612-47722-p3.jpg",
+        "assets/img/covers/arxiv-2612-47722-p4.jpg"
+      ],
+      "arxiv_id": "2612.47722",
+      "abs_url": "http://arxiv.org/abs/2612.47722v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47722v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 19,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-47757",
+      "source": "arxiv",
+      "title": "AirDive: Selective Corrections for Frozen Robot Policies",
+      "title_zh": "AirDive: Selective Corrections for Frozen Robot Policies",
+      "tldr_zh": "A second view or a reach toward the target can rescue a froz",
+      "cover_zh": "A second view or a reach toward the target can rescue a froz",
+      "abstract_zh": "A second view or a reach toward the target can rescue a frozen robot policy on one task and disrupt it on another. Which tasks deserve help also depends on the policy, so a list fitted to one policy can decide how it compares with another. We introduce AirDive, a training-free protocol that finds where a correction helps each policy and how this choice shapes a comparison. Our idea is to run each policy with and without the correction from the same start, rank tasks by rescues minus disruptions, and score every policy under its own list, a peer's and a shared one. On LIBERO-PRO, helping $π_{0.5}$ on seven of 27 tasks raises success from 57.8% to 78.2%, above the 71.4% from helping on all 27. Its lead over OpenVLA-OFT is 23.5 points when both use OpenVLA-OFT's list and 51.2 when both use its own. The shift recurs from shared starts with new seeds. On 20 new tasks, swapping equal-length lists shifts the margin by 8.65 points on average. The motion matters too: a return home outscores a reach to the target on some tasks and trails it on others.",
+      "authors": [
+        "Ziying Song",
+        "Wanshui Gan",
+        "Lei Yang"
+      ],
+      "authors_all": [
+        "Ziying Song",
+        "Wanshui Gan",
+        "Lei Yang",
+        "Lin Liu",
+        "Zirui Li",
+        "Zhuoran Xu",
+        "Caiyan Jia",
+        "Chen Lv"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-30",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-47757.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-47757-p2.jpg",
+        "assets/img/covers/arxiv-2612-47757-p3.jpg",
+        "assets/img/covers/arxiv-2612-47757-p4.jpg"
+      ],
+      "arxiv_id": "2612.47757",
+      "abs_url": "http://arxiv.org/abs/2612.47757v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47757v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 19,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-47557",
+      "source": "arxiv",
+      "title": "Where There's a Preference, There's a Way: Embodiment-Aware, Language-Guided Off-Road Planning",
+      "title_zh": "Where There's a Preference, There's a Way: Embodiment-Aware, Language-Guided Off-Road Planning",
+      "tldr_zh": "After a storm, an operator asks a robot to avoid a waterlogg",
+      "cover_zh": "After a storm, an operator asks a robot to avoid a waterlogg",
+      "abstract_zh": "After a storm, an operator asks a robot to avoid a waterlogged meadow on its way to a damaged culvert. The same detour can be slower or riskier for a wheeled robot than for a quadruped. To choose between crossing the meadow and taking the detour, our language-guided planner PREFER (Preference-conditioned Reasoning over Embodiment Features for Efficient Routing) weighs the operator's local terrain preference against whole-route objectives, such as minimizing travel time for the intended robot. It learns how to score routes from alternatives for each request, without optimal demonstrations. How much a detour can improve on the shortest traversable route depends on the instruction and the available terrain. We introduce Corridor-Bounded Intent Regret (CBIR) to measure how much of the improvement available among sampled routes a plan leaves unrealized, and Response to measure how often it captures a meaningful share. Across 6,240 requests on six diverse maps, PREFER had near-zero mean regret and met the Response criterion on about 94%, compared with 83% for the strongest external baseline. Routes planned for the wrong robot still followed local terrain preferences about as well, but were less effective at meeting the intended robot's time or risk goals. For instructions combining terrain preferences with time or risk, this mismatch increased modeled intent regret twice as much when the models ranked different reference routes first as when they agreed. Even with the same terrain preferences, giving travel time higher priority yielded routes that were faster to drive in digital twin simulation. Ten experts each ranked five anonymized routes in ten of 25 scenarios. Their rankings favored the lower-regret route in 90% of comparisons involving PREFER.",
+      "authors": [
+        "Pranay Meshram",
+        "Jillian Manjarrez Guerrero",
+        "Chengxi Luo"
+      ],
+      "authors_all": [
+        "Pranay Meshram",
+        "Jillian Manjarrez Guerrero",
+        "Chengxi Luo",
+        "Souma Chowdhury",
+        "Chen Wang",
+        "Ehsan Esfahani",
+        "Karthik Dantu"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-30",
+      "channels": [
+        "locomotion"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-47557.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-47557-p2.jpg",
+        "assets/img/covers/arxiv-2612-47557-p3.jpg",
+        "assets/img/covers/arxiv-2612-47557-p4.jpg"
+      ],
+      "arxiv_id": "2612.47557",
+      "abs_url": "http://arxiv.org/abs/2612.47557v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47557v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 16,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-47620",
+      "source": "arxiv",
+      "title": "Learning the dynamics of clinical trajectories during hospitalization",
+      "title_zh": "Learning the dynamics of clinical trajectories during hospitalization",
+      "tldr_zh": "Modern healthcare generates vast amounts of heterogeneous cl",
+      "cover_zh": "Modern healthcare generates vast amounts of heterogeneous cl",
+      "abstract_zh": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge. During hospitalization, this challenge is compounded by the high temporal density and irregular timing of diverse clinical observations and therapeutic interventions. Here we present LYNIC, a medical world model that learns the dynamics of inpatient clinical trajectories. We assembled a corpus of 506.4 million clinical events, and pretrained LYNIC on 2.09 million stays from 1.49 million patients. LYNIC learns a unified representation space encompassing over 53,000 standardized clinical concepts spanning diagnoses, medications, laboratory tests, examinations and procedures, alongside free-text clinical narratives. Through self-supervised learning, LYNIC predicts the timing of the next clinical event and its representation in this shared space. At inference, LYNIC combines observed and predicted event embeddings to form a unified patient representation. To assess the generalizability of these patient representations, we evaluated LYNIC on 606 prediction and retrieval tasks across 10 clinical task families involving 37,074 patients from two hospital cohorts. Frozen LYNIC representations supported a broad range of clinical applications, spanning patient phenotyping, clinical risk assessment and outcome prediction during and after hospitalization. Beyond clinical prediction, we demonstrate the potential of LYNIC as a clinical search engine for identifying patients with similar clinical trajectories and retrieving candidate cohorts based on free-text eligibility criteria. By learning transferable patient representations from longitudinal clinical records, LYNIC provides a foundation for advancing clinical prediction and data-driven medical research.",
+      "authors": [
+        "The LYNIC Project Team"
+      ],
+      "authors_all": [
+        "The LYNIC Project Team"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-30",
+      "channels": [
+        "world-model"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-47620.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-47620-p2.jpg",
+        "assets/img/covers/arxiv-2612-47620-p3.jpg",
+        "assets/img/covers/arxiv-2612-47620-p4.jpg"
+      ],
+      "arxiv_id": "2612.47620",
+      "abs_url": "http://arxiv.org/abs/2612.47620v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47620v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 16,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    },
+    {
+      "id": "arxiv-2612-47689",
+      "source": "arxiv",
+      "title": "Honeybee-Inspired Delayed-Credit Recruitment for High-DOF Robotic Manipulation in Confined Spaces",
+      "title_zh": "Honeybee-Inspired Delayed-Credit Recruitment for High-DOF Robotic Manipulation in Confined Spaces",
+      "tldr_zh": "Honeybee colonies continually explore multiple patches acros",
+      "cover_zh": "Honeybee colonies continually explore multiple patches acros",
+      "abstract_zh": "Honeybee colonies continually explore multiple patches across a wide area while recruiting foragers to specific, nectar-rich sites. In continuous, high-dimensional configuration spaces, the randomness of sampling-based motion planning can leave critical regions such as narrow passages underexplored. Honeybee recruitment suggests a way to direct more samples to these regions while continuing to explore the wider space. In this article, we propose Honeybee Tree (HBT*), a motion planner that, inspired by how honeybees recruit foragers, allocates samples to regions using feedback from the search. Employed bees test alternative region centers, and onlookers allocate samples based on shared estimates of regional quality. Moreover, HBT* uses delayed credit assignment to update these estimates when samples from earlier batches extend reachability or reduce path cost. HBT* also attempts to connect the start and goal trees within a time limit. A successful connection supplies the initial upper bound on path cost for informed sampling. These mechanisms aim to accelerate the search for feasible paths and improve path quality under a fixed time limit. A series of simulations and real-world experiments showed that, in terms of median initial solution time and cost, HBT* outperforms existing single-query, sampling-based planners for problems in $mathbb{R}^{4}$ to $mathbb{R}^{32}$ and achieves high planning success rates across three real-world robotic manipulation tasks. A website showcasing our method and experimental results is available at: https://robotzld-lab.github.io/HoneyBee_Tree",
+      "authors": [
+        "Liding Zhang",
+        "Yijia Chen",
+        "Teng Sun"
+      ],
+      "authors_all": [
+        "Liding Zhang",
+        "Yijia Chen",
+        "Teng Sun",
+        "Fan Wu",
+        "Zhenshan Bing",
+        "Jian Huang",
+        "Zhonghua Miao",
+        "Alois Knoll"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-30",
+      "channels": [
+        "manipulation"
+      ],
+      "badges": [
+        {
+          "kind": "fresh",
+          "label": "⚡ 新鲜出炉"
+        }
+      ],
+      "cover_image": "assets/img/covers/arxiv-2612-47689.jpg",
+      "preview_pages": [
+        "assets/img/covers/arxiv-2612-47689-p2.jpg",
+        "assets/img/covers/arxiv-2612-47689-p3.jpg",
+        "assets/img/covers/arxiv-2612-47689-p4.jpg"
+      ],
+      "arxiv_id": "2612.47689",
+      "abs_url": "http://arxiv.org/abs/2612.47689v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47689v1",
+      "venue": "",
+      "venue_announced": "",
+      "score": 16,
+      "judge": {},
+      "institutions": [],
+      "method_tags": [],
+      "platform": [],
+      "sim_stack": [],
+      "method_family": "",
+      "real_robot": "",
+      "training_summary": "",
+      "demo_videos": [],
+      "github": {},
+      "source_tags": []
+    }
+  ]
+}
